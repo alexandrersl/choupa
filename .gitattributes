@@ -1,0 +1,2 @@
+# Reference copies of the source site: keep bytes untouched and out of language statistics.
+tests/fixtures/*.html -text linguist-vendored

@@ -1,0 +1,20 @@
+{
+  "name": "volley37",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Unofficial modern front-end for the UFOLEP/FSGT volleyball championship of Indre-et-Loire",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
