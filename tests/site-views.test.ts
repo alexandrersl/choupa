@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { dayRange, longDay, parisDay, timeOf, weekOf } from '../site/lib/dates.ts';
-import { buildSeason, groupByDay, matchesBetween, roundsOf, teamView, winnerOf } from '../site/lib/views.ts';
+import { badgeLabel, clubColor } from '../site/lib/teams.ts';
+import { buildSeason, formOf, groupByDay, matchesBetween, nextMatchDay, roundsOf, teamView, winnerOf, zonesOf } from '../site/lib/views.ts';
 import { CURRENT_POOL_FIXTURES, parseFixture } from './helpers.ts';
 
 const season = buildSeason(CURRENT_POOL_FIXTURES.map((name) => parseFixture(name).data));
@@ -90,5 +91,37 @@ describe('team page', () => {
     const match = { ...poolE.matches[0]!, status: 'validated' as const, sets: [[25, 10], [25, 10], [25, 10]] as [number, number][] };
     expect(winnerOf(match)).toBe('home');
     expect(winnerOf({ ...match, forfeit: 'home' })).toBe('away');
+  });
+});
+
+describe('standings decorations', () => {
+  it('places promotion and relegation zones, none above pool A nor below pool F', () => {
+    expect(zonesOf(season, poolE)).toEqual({ up: 2, down: 2, upTo: 'D', downTo: 'F' });
+    expect(zonesOf(season, season.pools[0]!)).toMatchObject({ up: 0, upTo: null, down: 2 });
+    expect(zonesOf(season, season.pools.at(-1)!)).toMatchObject({ down: 0, downTo: null, up: 2 });
+  });
+
+  it('gives the recent form of a team, oldest first', () => {
+    expect(formOf(poolE, 'rs-saint-cyr-4')).toEqual(['D', 'D', 'V']);
+    expect(formOf(poolE, 'rs-saint-cyr-4', 2)).toEqual(['D', 'V']);
+  });
+
+  it('finds the next day with matches', () => {
+    expect(nextMatchDay(season, '2026-11-28')).toBe('2026-11-30');
+  });
+});
+
+describe('jersey badges', () => {
+  const team = (name: string, club: string) => ({ id: 'x', name, club });
+
+  it('shows the team number, or the club initial when the team has none', () => {
+    expect(badgeLabel(team('RS Saint-Cyr 4', 'RS Saint-Cyr'))).toBe('4');
+    expect(badgeLabel(team('Volley Azay Club 2 (2058)', 'Volley Azay Club'))).toBe('2');
+    expect(badgeLabel(team('MC Mettray', 'MC Mettray'))).toBe('M');
+  });
+
+  it('gives every team of a club the same colour', () => {
+    expect(clubColor('RS Saint-Cyr')).toBe(clubColor('RS Saint-Cyr'));
+    expect(clubColor('RS Saint-Cyr')).toMatch(/^#[0-9a-f]{6}$/);
   });
 });

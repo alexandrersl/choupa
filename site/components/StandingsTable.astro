@@ -1,76 +1,108 @@
 ---
 import type { Team } from '../../core/model.ts';
 import type { StandingRow } from '../../core/standings.ts';
+import TeamBadge from './TeamBadge.astro';
 import { href } from '../lib/data.ts';
 
 interface Props {
   rows: StandingRow[];
-  mode: 'points' | 'ratio';
+  mode: 'points' | 'ratio' | 'form';
   caption: string;
   teams: Map<string, Team>;
+  zones: { up: number; down: number };
+  forms?: Map<string, ('V' | 'D')[]>;
   highlight?: string;
 }
 
-const { rows, mode, caption, teams, highlight } = Astro.props;
-const sorted = mode === 'points' ? rows : [...rows].sort((a, b) => a.ratioRank - b.ratioRank);
-const signed = (n: number): string => (n > 0 ? `+${n}` : String(n));
+const { rows, mode, caption, teams, zones, forms, highlight } = Astro.props;
+const sorted = mode === 'ratio' ? [...rows].sort((a, b) => a.ratioRank - b.ratioRank) : rows;
+const signed = (n: number): string => (n > 0 ? `+${n}` : n < 0 ? `−${-n}` : '0');
 const perMatch = (value: number, played: number): string =>
-  played === 0 ? '–' : (value / played).toLocaleString('fr-FR', { maximumFractionDigits: 2 });
+  played === 0 ? '–' : (value / played).toLocaleString('fr-FR', { maximumFractionDigits: 2, minimumFractionDigits: 2 });
+const zoneOf = (row: StandingRow): string | undefined => {
+  if (mode === 'ratio') return undefined;
+  if (row.rank <= zones.up) return 'zone-up';
+  if (row.rank > rows.length - zones.down) return 'zone-down';
+  return undefined;
+};
 ---
 
-<div class="table-scroll" role="region" aria-label={caption} tabindex="0">
-  <table class="standings">
+<div class="table-wrap">
+  <table class:list={['standings', `standings-${mode}`]}>
     <caption class="visually-hidden">{caption}</caption>
     <thead>
-      {
-        mode === 'points' ? (
-          <tr>
-            <th scope="col"><abbr title="Rang">#</abbr></th>
-            <th scope="col" class="col-team">Équipe</th>
-            <th scope="col"><abbr title="Points">Pts</abbr></th>
-            <th scope="col"><abbr title="Matchs joués">J</abbr></th>
-            <th scope="col"><abbr title="Victoires">V</abbr></th>
-            <th scope="col"><abbr title="Défaites">D</abbr></th>
-            <th scope="col"><abbr title="Différence de sets">Sets</abbr></th>
-            <th scope="col"><abbr title="Différence de points marqués">Diff.</abbr></th>
-          </tr>
-        ) : (
-          <tr>
-            <th scope="col"><abbr title="Rang à la moyenne">#</abbr></th>
-            <th scope="col" class="col-team">Équipe</th>
-            <th scope="col"><abbr title="Points par match">Pts/m</abbr></th>
-            <th scope="col"><abbr title="Différence de sets par match">Sets/m</abbr></th>
-            <th scope="col"><abbr title="Matchs joués">J</abbr></th>
-          </tr>
-        )
-      }
+      <tr>
+        <th scope="col" class="c-rank"><abbr title="Rang">#</abbr></th>
+        <th scope="col" class="c-team">Équipe</th>
+        {
+          mode === 'points' && (
+            <>
+              <th scope="col"><abbr title="Matchs joués">J</abbr></th>
+              <th scope="col"><abbr title="Victoires">V</abbr></th>
+              <th scope="col"><abbr title="Défaites">D</abbr></th>
+              <th scope="col"><abbr title="Différence de sets">±S</abbr></th>
+              <th scope="col" class="c-pts"><abbr title="Points">Pts</abbr></th>
+            </>
+          )
+        }
+        {
+          mode === 'ratio' && (
+            <>
+              <th scope="col"><abbr title="Matchs joués">J</abbr></th>
+              <th scope="col"><abbr title="Différence de sets par match">±S/m</abbr></th>
+              <th scope="col" class="c-pts"><abbr title="Points par match">Pts/m</abbr></th>
+            </>
+          )
+        }
+        {mode === 'form' && <th scope="col" class="c-form">5 derniers matchs</th>}
+      </tr>
     </thead>
     <tbody>
       {
-        sorted.map((row) => (
-          <tr class:list={{ highlight: row.team === highlight }}>
-            <td>{mode === 'points' ? row.rank : row.ratioRank}</td>
-            <th scope="row" class="col-team">
-              <a href={href(`equipes/${row.team}/`)}>{teams.get(row.team)?.name ?? row.name}</a>
-            </th>
-            {mode === 'points' ? (
-              <>
-                <td class="strong">{row.points}</td>
-                <td>{row.played}</td>
-                <td>{row.won}</td>
-                <td>{row.lost}</td>
-                <td>{signed(row.setsWon - row.setsLost)}</td>
-                <td>{signed(row.pointsWon - row.pointsLost)}</td>
-              </>
-            ) : (
-              <>
-                <td class="strong">{perMatch(row.points, row.played)}</td>
-                <td>{perMatch(row.setsWon - row.setsLost, row.played)}</td>
-                <td>{row.played}</td>
-              </>
-            )}
-          </tr>
-        ))
+        sorted.map((row) => {
+          const team = teams.get(row.team)!;
+          const form = forms?.get(row.team) ?? [];
+          return (
+            <tr class:list={[zoneOf(row), { 'is-highlight': row.team === highlight }]}>
+              <td class="c-rank">{mode === 'ratio' ? row.ratioRank : row.rank}</td>
+              <th scope="row" class="c-team">
+                <a href={href(`equipes/${team.id}/`)}>
+                  <TeamBadge team={team} />
+                  <span>{team.name}</span>
+                </a>
+              </th>
+              {mode === 'points' && (
+                <>
+                  <td>{row.played}</td>
+                  <td>{row.won}</td>
+                  <td>{row.lost}</td>
+                  <td>{signed(row.setsWon - row.setsLost)}</td>
+                  <td class="c-pts">{row.points}</td>
+                </>
+              )}
+              {mode === 'ratio' && (
+                <>
+                  <td>{row.played}</td>
+                  <td>{perMatch(row.setsWon - row.setsLost, row.played)}</td>
+                  <td class="c-pts">{perMatch(row.points, row.played)}</td>
+                </>
+              )}
+              {mode === 'form' && (
+                <td class="c-form">
+                  {form.length === 0 ? (
+                    <span class="muted">Aucun match</span>
+                  ) : (
+                    <span class="form" aria-label={form.map((r) => (r === 'V' ? 'victoire' : 'défaite')).join(', ')}>
+                      {form.map((r) => (
+                        <span class:list={['form-dot', r === 'V' ? 'is-won' : 'is-lost']} aria-hidden="true">{r}</span>
+                      ))}
+                    </span>
+                  )}
+                </td>
+              )}
+            </tr>
+          );
+        })
       }
     </tbody>
   </table>

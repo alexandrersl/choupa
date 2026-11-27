@@ -3,16 +3,18 @@
 ## État
 
 - Étapes 0, 1 et 2 terminées le 27/11/2026. Le site est en ligne : https://alexandrersl.github.io/choupa/
-- Étape suivante : 3 (mon équipe et calendrier), pas encore commencée.
-- Vérifié sur la version en ligne : pages servies, rendu lisible sur un écran de téléphone (390 px),
-  en clair et en sombre. Pas encore testé sur un vrai téléphone.
+- Étape en cours : 2 bis (design), en attente de validation du propriétaire sur son téléphone.
+  Refonte inspirée des sites et applis de ligues sportives (FotMob, Premier League, LNV, Volleyball World) :
+  barre de navigation en bas, sélecteur de jour et de journée, une ligne par équipe dans les matchs,
+  zones de montée et de descente, maillots aux couleurs des clubs.
+- Étape suivante : 3 (mon équipe et calendrier).
 - Le site est reconstruit à chaque push sur `main` et chaque matin à 5 h 30 (heure d'hiver) :
   « matchs du jour » et « cette semaine » sont calculés au moment de la construction.
   Les données, elles, ne sont pas encore collectées automatiquement (étape 4) : `npm run scrape` à la main.
 - Le projet tourne sur Node 26 (LTS en cours, `.nvmrc`). Astro 7 exige Node 22.23 ou plus.
   Sur la machine de développement, Node 26 est installé avec nvm sans changer la version par défaut :
   faire `nvm use` dans le dossier du projet.
-- `npm test` (88 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
+- `npm test` (93 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
 - Dernière mise à jour : 27/11/2026
 
 ## Questions ouvertes
@@ -83,6 +85,17 @@ Critère : les 6 fichiers JSON sont produits et les 6 classements recalculés so
 - [x] Déploiement sur GitHub Pages par GitHub Actions.
 
 Critère : le site est en ligne et lisible sur téléphone, en clair et en sombre.
+
+## Étape 2 bis — Design
+
+Ajoutée le 27/11/2026 : le premier design ne convenait pas.
+
+- [x] Identité visuelle propre au volley (couleurs terrain et ballon, police Barlow, maillots par club).
+- [x] Navigation mobile : barre en bas, onglets Classement et Matchs par poule, sélecteurs horizontaux.
+- [x] Pages : Matchs (jour par jour sur trois semaines), Classements, Équipes (par club), poule, équipe.
+- [ ] Validation par le propriétaire sur son téléphone.
+
+Critère : le propriétaire valide le rendu sur le site en ligne.
 
 ## Étape 3 — Mon équipe et calendrier
 

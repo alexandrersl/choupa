@@ -1,0 +1,42 @@
+---
+import Base from '../../layouts/Base.astro';
+import TeamBadge from '../../components/TeamBadge.astro';
+import { href, loadCurrentSeason } from '../../lib/data.ts';
+
+const season = loadCurrentSeason();
+const byClub = new Map<string, { id: string; name: string; pool: string }[]>();
+for (const { team, pool } of season.teamById.values()) {
+  byClub.set(team.club, [...(byClub.get(team.club) ?? []), { id: team.id, name: team.name, pool: pool.pool }]);
+}
+const clubs = [...byClub]
+  .sort(([a], [b]) => a.localeCompare(b, 'fr'))
+  .map(([club, list]) => ({ club, teams: list.sort((a, b) => a.name.localeCompare(b.name, 'fr', { numeric: true })) }));
+---
+
+<Base title="Équipes" section="equipes">
+  <div class="page-head wrap">
+    <h1>Équipes</h1>
+    <p class="page-sub">{season.teamById.size} équipes de {clubs.length} clubs, rangées par club.</p>
+  </div>
+
+  <div class="wrap club-list">
+    {
+      clubs.map(({ club, teams }) => (
+        <section class="club" aria-label={club}>
+          <h2 class="club-name">{club}</h2>
+          <ul class="team-list">
+            {teams.map((t) => (
+              <li>
+                <a href={href(`equipes/${t.id}/`)}>
+                  <TeamBadge team={season.teamById.get(t.id)!.team} />
+                  <span class="team-list-name">{t.name}</span>
+                  <span class="team-list-pool">Poule {t.pool}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))
+    }
+  </div>
+</Base>

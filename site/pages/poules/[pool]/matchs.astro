@@ -1,0 +1,84 @@
+---
+import Base from '../../../layouts/Base.astro';
+import MatchRow from '../../../components/MatchRow.astro';
+import PoolHeader from '../../../components/PoolHeader.astro';
+import type { PoolData } from '../../../../core/model.ts';
+import { BUILD_DAY, loadCurrentSeason } from '../../../lib/data.ts';
+import { roundsOf, seasonLabel } from '../../../lib/views.ts';
+
+export function getStaticPaths() {
+  return loadCurrentSeason().pools.map((pool) => ({ params: { pool: pool.pool.toLowerCase() }, props: { pool } }));
+}
+
+interface Props {
+  pool: PoolData;
+}
+
+const { pool } = Astro.props;
+const season = loadCurrentSeason();
+const teams = new Map(pool.teams.map((t) => [t.id, t]));
+const rounds = roundsOf(pool, BUILD_DAY).map((r) => ({ ...r, id: `j${r.round}-${r.leg === 'A' ? 'aller' : 'retour'}` }));
+const current = rounds.find((r) => r.isCurrent) ?? rounds[0]!;
+const legs = [
+  { leg: 'A', label: 'Aller' },
+  { leg: 'R', label: 'Retour' },
+] as const;
+---
+
+<Base
+  title={`Matchs de la poule ${pool.pool}`}
+  section="classements"
+  description={`Calendrier et résultats de la poule ${pool.pool}, saison ${seasonLabel(season.season)}.`}
+>
+  <PoolHeader pool={pool} tab="matchs" />
+
+  <div data-switcher={current.id}>
+    <nav class="chips-bar" aria-label="Choisir une journée">
+      <ul class="chips chips-rounds wrap">
+        {
+          legs.map(({ leg, label }) => (
+            <>
+              <li class="chips-label" aria-hidden="true">{label}</li>
+              {rounds
+                .filter((r) => r.leg === leg)
+                .map((r) => (
+                  <li>
+                    <a href={`#${r.id}`} data-switch class:list={['chip-round', { 'is-current': r.isCurrent }]} aria-label={r.title}>
+                      J{r.round}
+                    </a>
+                  </li>
+                ))}
+            </>
+          ))
+        }
+      </ul>
+    </nav>
+
+    <div class="wrap">
+      {
+        rounds.map((r) => {
+          const index = rounds.indexOf(r);
+          const previous = rounds[index - 1];
+          const next = rounds[index + 1];
+          return (
+            <section id={r.id} data-panel class="round-panel" aria-labelledby={`${r.id}-titre`}>
+              <div class="round-head">
+                <h2 id={`${r.id}-titre`}>{r.title}</h2>
+                <p class="round-dates">{r.dates}</p>
+              </div>
+              <ul class="match-list">
+                {r.matches.map((match) => (
+                  <MatchRow match={match} teams={teams} showDay />
+                ))}
+              </ul>
+              <nav class="round-steps" aria-label="Journées voisines">
+                {previous ? <a href={`#${previous.id}`} data-switch>‹ {previous.title}</a> : <span />}
+                {next && <a href={`#${next.id}`} data-switch>{next.title} ›</a>}
+              </nav>
+            </section>
+          );
+        })
+      }
+    </div>
+  </div>
+</Base>

@@ -1,0 +1,48 @@
+---
+import Base from '../../layouts/Base.astro';
+import TeamBadge from '../../components/TeamBadge.astro';
+import { computeStandings } from '../../../core/standings.ts';
+import { href, loadCurrentSeason } from '../../lib/data.ts';
+
+const season = loadCurrentSeason();
+---
+
+<Base title="Classements" section="classements">
+  <div class="page-head wrap">
+    <h1>Classements</h1>
+    <p class="page-sub">Six poules, de la A (la plus forte) à la F.</p>
+  </div>
+
+  <div class="wrap pool-list">
+    {
+      season.pools.map((pool) => {
+        const teams = new Map(pool.teams.map((t) => [t.id, t]));
+        const top = computeStandings(pool).slice(0, 3);
+        return (
+          <section class="pool-card" aria-labelledby={`poule-${pool.pool}`}>
+            <h2 id={`poule-${pool.pool}`}>
+              <a href={href(`poules/${pool.pool.toLowerCase()}/`)}>
+                <span class="pool-letter" aria-hidden="true">{pool.pool}</span>
+                <span>Poule {pool.pool}</span>
+              </a>
+            </h2>
+            <ol class="podium">
+              {top.map((row) => (
+                <li>
+                  <span class="podium-rank">{row.rank}</span>
+                  <TeamBadge team={teams.get(row.team)!} />
+                  <a href={href(`equipes/${row.team}/`)}>{row.name}</a>
+                  <span class="podium-pts">{row.points} pts</span>
+                </li>
+              ))}
+            </ol>
+            <p class="pool-card-links">
+              <a href={href(`poules/${pool.pool.toLowerCase()}/`)}>Classement complet</a>
+              <a href={href(`poules/${pool.pool.toLowerCase()}/matchs/`)}>Matchs</a>
+            </p>
+          </section>
+        );
+      })
+    }
+  </div>
+</Base>

@@ -180,3 +180,35 @@ export function teamView(season: SeasonView, teamId: string, today: DayKey): Tea
     secondLeg: matches.filter((m) => m.match.leg === 'R').sort(byRound),
   };
 }
+
+/**
+ * Promotion and relegation places, from article 15 of the rules: the first two teams go up,
+ * the last two go down. The top pool has no promotion and the bottom pool no relegation.
+ */
+export function zonesOf(season: SeasonView, pool: PoolData): { up: number; down: number; upTo: string | null; downTo: string | null } {
+  const letters = season.pools.map((p) => p.pool);
+  const index = letters.indexOf(pool.pool);
+  const upTo = index > 0 ? letters[index - 1]! : null;
+  const downTo = index < letters.length - 1 ? letters[index + 1]! : null;
+  return { up: upTo ? 2 : 0, down: downTo ? 2 : 0, upTo, downTo };
+}
+
+/** Results of the last matches of a team, oldest first, e.g. ["V", "D", "V"]. */
+export function formOf(pool: PoolData, teamId: string, count = 5): ('V' | 'D')[] {
+  return pool.matches
+    .filter((m) => (m.home === teamId || m.away === teamId) && winnerOf(m) !== null)
+    .sort((a, b) => a.date.localeCompare(b.date))
+    .slice(-count)
+    .map((m) => ((winnerOf(m) === 'home') === (m.home === teamId) ? 'V' : 'D'));
+}
+
+/** First day after `day` with at least one match, if any. */
+export function nextMatchDay(season: SeasonView, day: DayKey): DayKey | null {
+  const days = season.pools
+    .flatMap((p) => p.matches)
+    .filter((m) => !(m.status === 'postponed' && !m.postponed?.rescheduled))
+    .map((m) => dayOf(m.date))
+    .filter((d) => d > day)
+    .sort();
+  return days[0] ?? null;
+}

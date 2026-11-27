@@ -1,0 +1,69 @@
+---
+import Base from '../../../layouts/Base.astro';
+import PoolHeader from '../../../components/PoolHeader.astro';
+import StandingsTable from '../../../components/StandingsTable.astro';
+import type { PoolData } from '../../../../core/model.ts';
+import { computeStandings } from '../../../../core/standings.ts';
+import { loadCurrentSeason } from '../../../lib/data.ts';
+import { formOf, seasonLabel, zonesOf } from '../../../lib/views.ts';
+
+export function getStaticPaths() {
+  return loadCurrentSeason().pools.map((pool) => ({ params: { pool: pool.pool.toLowerCase() }, props: { pool } }));
+}
+
+interface Props {
+  pool: PoolData;
+}
+
+const { pool } = Astro.props;
+const season = loadCurrentSeason();
+const teams = new Map(pool.teams.map((t) => [t.id, t]));
+const standings = computeStandings(pool);
+const zones = zonesOf(season, pool);
+const forms = new Map(pool.teams.map((t) => [t.id, formOf(pool, t.id)]));
+const views = [
+  { id: 'aux-points', label: 'Points', mode: 'points' },
+  { id: 'a-la-moyenne', label: 'Moyenne', mode: 'ratio' },
+  { id: 'forme', label: 'Forme', mode: 'form' },
+] as const;
+---
+
+<Base
+  title={`Classement de la poule ${pool.pool}`}
+  section="classements"
+  description={`Classement de la poule ${pool.pool}, saison ${seasonLabel(season.season)}.`}
+>
+  <PoolHeader pool={pool} tab="classement" />
+
+  <div class="wrap section" data-switcher="aux-points">
+    <h2 class="visually-hidden">Classement</h2>
+    <nav aria-label="Vue du classement">
+      <ul class="segmented">
+        {views.map((v) => <li><a href={`#${v.id}`} data-switch>{v.label}</a></li>)}
+      </ul>
+    </nav>
+    {
+      views.map((v) => (
+        <section id={v.id} data-panel>
+          <h3 class="panel-title">{v.label}</h3>
+          <StandingsTable
+            rows={standings}
+            mode={v.mode}
+            caption={`Poule ${pool.pool}, classement ${v.mode === 'points' ? 'aux points' : v.mode === 'ratio' ? 'à la moyenne' : 'et forme récente'}`}
+            teams={teams}
+            zones={zones}
+            forms={forms}
+          />
+        </section>
+      ))
+    }
+    <ul class="legend">
+      {zones.up > 0 && <li class="legend-up">Les 2 premiers montent en poule {zones.upTo}.</li>}
+      {zones.down > 0 && <li class="legend-down">Les 2 derniers descendent en poule {zones.downTo}.</li>}
+    </ul>
+    <p class="note">
+      Victoire 6 points, défaite 1 point plus 1 par set gagné, forfait 0. Les matchs joués mais pas encore validés
+      sont comptés, comme sur le site officiel. Montées et descentes selon l’article 15 du règlement.
+    </p>
+  </div>
+</Base>

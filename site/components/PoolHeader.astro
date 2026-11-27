@@ -1,0 +1,53 @@
+---
+import CourtHero from './CourtHero.astro';
+import type { PoolData } from '../../core/model.ts';
+import { href, loadCurrentSeason } from '../lib/data.ts';
+
+interface Props {
+  pool: PoolData;
+  tab: 'classement' | 'matchs';
+}
+
+const { pool, tab } = Astro.props;
+const season = loadCurrentSeason();
+const tabs = [
+  { id: 'classement', label: 'Classement', path: '' },
+  { id: 'matchs', label: 'Matchs', path: 'matchs/' },
+] as const;
+const current = tabs.find((t) => t.id === tab)!;
+---
+
+<CourtHero>
+  <h1 class="hero-title">Poule {pool.pool}</h1>
+  <p class="hero-sub">{pool.teams.length} équipes, matchs aller et retour</p>
+  <nav aria-label="Autres poules">
+    <ul class="pool-switch">
+      {
+        season.pools.map((p) => (
+          <li>
+            <a
+              href={href(`poules/${p.pool.toLowerCase()}/${current.path}`)}
+              aria-current={p.pool === pool.pool ? 'page' : undefined}
+              aria-label={`Poule ${p.pool}`}
+            >
+              {p.pool}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </nav>
+</CourtHero>
+<nav class="tabs" aria-label={`Poule ${pool.pool}`}>
+  <ul class="wrap">
+    {
+      tabs.map((t) => (
+        <li>
+          <a href={href(`poules/${pool.pool.toLowerCase()}/${t.path}`)} aria-current={t.id === tab ? 'page' : undefined}>
+            {t.label}
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</nav>
