@@ -90,7 +90,8 @@ Les décimales utilisent un point, deux chiffres au plus.
 
 **Ordre du classement** : points, puis différence de sets, puis différence de points marqués.
 Cet ordre reproduit les 8 classements. La colonne 16 (rang à la moyenne) se retrouve de la même façon
-avec les points par match puis la différence de sets par match. L'ordre écrit dans le règlement est
+avec les points par match, puis la différence de sets par match, puis la différence de points par match
+(ce dernier critère départage 2 paires d'équipes dans les poules B et D). L'ordre écrit dans le règlement est
 différent et ne reproduit pas les classements de 2009 et de 2025 (§ 11).
 
 **Le classement du site compte les matchs « Joué » (non encore validés) en plus des « Validé ».**
@@ -233,7 +234,8 @@ Les forfaits ne se ressemblent pas tous (5 cas, tous dans les archives) :
   lieu de 3, avec le commentaire « Forfait ESO 4 - Résultat non saisi ». C'est compatible avec l'article 11
   du règlement (§ 11).
 - 2 cas (2009) où la colonne des sets gagnés affiche 0-3 alors que les cellules de sets montrent que
-  l'équipe forfait avait gagné 3 sets, et où l'adversaire reçoit 6 points. Raison **inconnue** : le règlement
+  l'équipe forfait avait gagné 3 sets, et où l'adversaire reçoit 6 points. Le classement du site compte
+  alors les sets de la colonne `score` (0-3), pas ceux du détail. Raison **inconnue** : le règlement
   prévoit plusieurs forfaits prononcés après un match joué (articles 4, 6 et 11), et la page ne dit pas lequel.
   **Pour un forfait, la colonne `score` et le détail des sets peuvent se contredire.**
 

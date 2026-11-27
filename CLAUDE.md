@@ -62,10 +62,11 @@ Un fichier par poule et par saison : `data/<saison>/poule-<lettre>.json`.
     "leg": "A", "round": 1,
     "date": "2026-11-04T20:30:00+01:00",
     "home": "eso-4", "away": "rs-saint-cyr-4",
-    "venue": "M. Kobzik et S. Barc",
+    "venue": "Gymnases M. Kobzik et S.Barc",
     "status": "validated",
     "sets": [[25, 20], [26, 24], [19, 25], [25, 18]],
-    "postponed": null
+    "postponed": null,
+    "forfeit": null
   }]
 }
 ```
@@ -85,22 +86,29 @@ Un fichier par poule et par saison : `data/<saison>/poule-<lettre>.json`.
   ou `null` quand le site ne le dit pas (archives, report non imputé à une équipe).
   L'objet reste présent une fois le match rejoué. La date d'origine n'est pas enregistrée :
   le site ne l'affiche plus après un changement de date.
+- `forfeit` : `"home"` ou `"away"` pour l'équipe déclarée forfait, sinon `null`.
+- `sets` : les scores de chaque set, tels qu'affichés, l'équipe à domicile en premier. Vide si le match
+  n'a pas de résultat. Les commentaires libres des équipes ne sont jamais collectés.
+- `fetchedAt` n'est mis à jour que si le reste du fichier change : `data/` ne bouge dans git que
+  quand le championnat bouge.
 
 ## Classement
 
 Le classement n'est pas copié, il est recalculé à partir des sets.
 
-- Victoire : 6 points (3, plus 1 par set gagné). Défaite : 1 point, plus 1 par set gagné. Forfait : 0 point.
+- Victoire : 6 points (3, plus 1 par set gagné). Défaite : 1 point, plus 1 par set gagné.
+- Forfait : 0 point et une défaite pour l'équipe forfait ; une victoire et 6 points pour l'adversaire,
+  quels que soient les sets affichés.
 - Les matchs `played` (saisis, pas encore validés) comptent, comme sur le site source.
 - Tri aux points : points, puis différence de sets, puis différence de points marqués.
-- Tri à la moyenne : points par match, puis différence de sets par match.
+- Tri à la moyenne : points par match, puis différence de sets par match, puis différence de points par match.
 
 Le barème est celui de l'article 13 du règlement 2025-2026 (`docs/rules-2025-2026.pdf`), vérifié sur
-286 matchs des copies de référence. L'ordre de tri est celui que le site source applique ; le règlement,
-lui, place le nombre de victoires avant les points (question ouverte dans `ROADMAP.md`).
-Le modèle de données ne dit pas encore quelle équipe est forfait : ce cas n'est pas couvert.
+286 matchs des copies de référence. L'ordre de tri est celui du site source (points d'abord), décidé le
+27/11/2026 bien que l'article 13 place le nombre de victoires avant les points.
 Le classement affiché par le site source est collecté séparément et sert uniquement de contrôle :
-un test compare les deux, et tout écart est signalé au lieu d'être corrigé en silence.
+`npm run scrape` le compare au nôtre et échoue sans rien écrire au moindre écart, et un test fait de même
+sur les copies de référence. Un écart est signalé, jamais corrigé en silence.
 
 ## Tests
 
