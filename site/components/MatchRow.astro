@@ -1,0 +1,60 @@
+---
+import type { Match, Team } from '../../core/model.ts';
+import { href } from '../lib/data.ts';
+import { shortDay, dayOf, timeOf } from '../lib/dates.ts';
+import { setScore, winnerOf } from '../lib/views.ts';
+
+interface Props {
+  match: Match;
+  teams: Map<string, Team>;
+  /** Show the day as well as the time (lists spanning several days). */
+  showDay?: boolean;
+  /** Pool letter, shown in lists that mix pools. */
+  pool?: string;
+}
+
+const { match, teams, showDay = true, pool } = Astro.props;
+const home = teams.get(match.home)!;
+const away = teams.get(match.away)!;
+const winner = winnerOf(match);
+const [homeSets, awaySets] = setScore(match);
+const hasResult = match.status === 'validated' || match.status === 'played';
+const waitingForDate = match.status === 'postponed' && !match.postponed?.rescheduled;
+---
+
+<li class="match">
+  <div class="match-when">
+    {pool && <a class="pool-badge" href={href(`poules/${pool.toLowerCase()}/`)} aria-label={`Poule ${pool}`}>{pool}</a>}
+    {
+      waitingForDate ? (
+        <span>Reporté, date à fixer</span>
+      ) : (
+        <time datetime={match.date}>
+          {showDay && `${shortDay(dayOf(match.date))} · `}
+          {timeOf(match.date)}
+        </time>
+      )
+    }
+    {match.postponed?.rescheduled && <span class="tag">Reporté</span>}
+  </div>
+  <div class="match-teams">
+    <a class:list={['team', { winner: winner === 'home' }]} href={href(`equipes/${home.id}/`)}>{home.name}</a>
+    {
+      hasResult ? (
+        <span class="score" aria-label={`${homeSets} sets à ${awaySets}`}>
+          {homeSets}<span aria-hidden="true">-</span>{awaySets}
+        </span>
+      ) : (
+        <span class="versus" aria-label="contre">–</span>
+      )
+    }
+    <a class:list={['team', 'team-away', { winner: winner === 'away' }]} href={href(`equipes/${away.id}/`)}>{away.name}</a>
+  </div>
+  <div class="match-details">
+    {hasResult && match.sets.length > 0 && <span class="sets">{match.sets.map(([h, a]) => `${h}-${a}`).join(' · ')}</span>}
+    {match.forfeit && <span class="tag tag-warn">Forfait {match.forfeit === 'home' ? home.name : away.name}</span>}
+    {match.status === 'played' && <span class="tag">À valider</span>}
+    {match.status === 'postponed' && !waitingForDate && <span class="tag">Pas encore joué</span>}
+    {!hasResult && <span class="venue">{match.venue}</span>}
+  </div>
+</li>

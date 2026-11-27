@@ -1,0 +1,75 @@
+---
+import '../styles/global.css';
+import { SOURCE_URL, href, loadCurrentSeason } from '../lib/data.ts';
+import { formatInstant } from '../lib/dates.ts';
+import { seasonLabel } from '../lib/views.ts';
+
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const { title, description } = Astro.props;
+const season = loadCurrentSeason();
+const pageTitle = title === 'Accueil' ? 'Volley 37 – Championnat UFOLEP-FSGT' : `${title} – Volley 37`;
+---
+
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#0b5cad" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0e1621" media="(prefers-color-scheme: dark)" />
+    <title>{pageTitle}</title>
+    <meta
+      name="description"
+      content={description ??
+        `Classements, résultats et calendrier du championnat de volley UFOLEP-FSGT d'Indre-et-Loire, saison ${seasonLabel(season.season)}.`}
+    />
+    <link rel="icon" href={href('favicon.svg')} type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href={href('/')}>
+          <span class="brand-mark" aria-hidden="true">37</span>
+          <span>Volley 37</span>
+        </a>
+        <nav aria-label="Poules">
+          <ul class="pool-nav">
+            {
+              season.pools.map((pool) => (
+                <li>
+                  <a
+                    href={href(`poules/${pool.pool.toLowerCase()}/`)}
+                    aria-current={Astro.url.pathname.endsWith(`/poules/${pool.pool.toLowerCase()}/`) ? 'page' : undefined}
+                  >
+                    <span class="visually-hidden">Poule </span>
+                    {pool.pool}
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenu" class="wrap">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>
+          <strong>Site non officiel.</strong>
+          Les données viennent du <a href={SOURCE_URL}>site du championnat UFOLEP-FSGT d'Indre-et-Loire</a>, qui fait foi.
+        </p>
+        <p>Données relevées le {formatInstant(season.fetchedAt)}.</p>
+      </div>
+    </footer>
+  </body>
+</html>

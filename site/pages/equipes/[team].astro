@@ -1,0 +1,108 @@
+---
+import Base from '../../layouts/Base.astro';
+import { BUILD_DAY, href, loadCurrentSeason } from '../../lib/data.ts';
+import { dayOf, longDay, shortDay, timeOf } from '../../lib/dates.ts';
+import { seasonLabel, teamView, type TeamMatch } from '../../lib/views.ts';
+
+export function getStaticPaths() {
+  return [...loadCurrentSeason().teamById.keys()].map((team) => ({ params: { team } }));
+}
+
+const season = loadCurrentSeason();
+const view = teamView(season, Astro.params.team!, BUILD_DAY);
+const { team, pool, standing, next } = view;
+const signed = (n: number): string => (n > 0 ? `+${n}` : String(n));
+const legs: { title: string; id: string; matches: TeamMatch[] }[] = [
+  { title: 'Matchs aller', id: 'aller', matches: view.firstLeg },
+  { title: 'Matchs retour', id: 'retour', matches: view.secondLeg },
+];
+const statusText = (m: TeamMatch): string => {
+  if (m.match.status === 'postponed') return m.match.postponed?.rescheduled ? 'Reporté' : 'Reporté, date à fixer';
+  if (m.match.status === 'played') return 'À valider';
+  return '';
+};
+---
+
+<Base title={team.name} description={`Calendrier, résultats et bilan de ${team.name}, poule ${pool.pool}, saison ${seasonLabel(season.season)}.`}>
+  <p class="breadcrumb"><a href={href(`poules/${pool.pool.toLowerCase()}/`)}>Poule {pool.pool}</a></p>
+  <h1>{team.name}</h1>
+  <p class="lead">Club : {team.club} · Saison {seasonLabel(season.season)}</p>
+
+  <section aria-labelledby="titre-prochain" class="card next-match">
+    <h2 id="titre-prochain">Prochain match</h2>
+    {
+      next ? (
+        <>
+          <p class="next-when">
+            <time datetime={next.match.date}>{longDay(dayOf(next.match.date))} à {timeOf(next.match.date)}</time>
+          </p>
+          <p class="next-teams">
+            {next.atHome ? 'Reçoit' : 'Se déplace chez'}{' '}
+            <a href={href(`equipes/${next.opponent.id}/`)}>{next.opponent.name}</a>
+          </p>
+          <p class="venue">{next.match.venue}</p>
+        </>
+      ) : (
+        <p class="empty">Aucun match à venir avec une date fixée.</p>
+      )
+    }
+    {
+      view.waiting.length > 0 && (
+        <p class="note">
+          Reporté sans nouvelle date :{' '}
+          {view.waiting.map((m) => `${m.opponent.name} (journée ${m.match.round} ${m.match.leg === 'A' ? 'aller' : 'retour'})`).join(', ')}.
+        </p>
+      )
+    }
+  </section>
+
+  <section aria-labelledby="titre-bilan">
+    <h2 id="titre-bilan">Bilan</h2>
+    <dl class="stats">
+      <div><dt>Classement</dt><dd>{standing.rank}<sup>{standing.rank === 1 ? 'er' : 'e'}</sup> sur {view.teamsInPool}</dd></div>
+      <div><dt>Points</dt><dd>{standing.points}</dd></div>
+      <div><dt>Matchs</dt><dd>{standing.won} V · {standing.lost} D</dd></div>
+      <div><dt>Sets</dt><dd>{standing.setsWon}-{standing.setsLost} ({signed(standing.setsWon - standing.setsLost)})</dd></div>
+      <div><dt>Points marqués</dt><dd>{standing.pointsWon}-{standing.pointsLost} ({signed(standing.pointsWon - standing.pointsLost)})</dd></div>
+      <div><dt>À la moyenne</dt><dd>{standing.ratioRank}<sup>{standing.ratioRank === 1 ? 'er' : 'e'}</sup></dd></div>
+    </dl>
+  </section>
+
+  {
+    legs.map(({ title, id, matches }) => (
+      <section aria-labelledby={`titre-${id}`}>
+        <h2 id={`titre-${id}`}>{title}</h2>
+        <ol class="team-matches">
+          {matches.map((m) => (
+            <li class:list={['team-match', { won: m.outcome === 'V', lost: m.outcome === 'D' }]}>
+              <span class="round-no">J{m.match.round}</span>
+              <span class="tm-when">
+                {m.match.status === 'postponed' && !m.match.postponed?.rescheduled ? (
+                  '—'
+                ) : (
+                  <time datetime={m.match.date}>{shortDay(dayOf(m.match.date))}</time>
+                )}
+              </span>
+              <span class="tm-opponent">
+                <span class="where">{m.atHome ? 'Dom.' : 'Ext.'}</span>
+                <a href={href(`equipes/${m.opponent.id}/`)}>{m.opponent.name}</a>
+              </span>
+              <span class="tm-result">
+                {m.outcome && (
+                  <span class:list={['outcome', m.outcome === 'V' ? 'outcome-won' : 'outcome-lost']}>
+                    <span aria-hidden="true">{m.outcome}</span>
+                    <span class="visually-hidden">{m.outcome === 'V' ? 'Victoire' : 'Défaite'}</span>
+                  </span>
+                )}
+                {m.score && <span class="score">{m.score}</span>}
+                {m.match.forfeit && <span class="tag tag-warn">Forfait</span>}
+                {statusText(m) && <span class="tag">{statusText(m)}</span>}
+                {!m.score && m.match.status === 'scheduled' && <span class="tm-time">{timeOf(m.match.date)}</span>}
+              </span>
+            </li>
+          ))}
+        </ol>
+      </section>
+    ))
+  }
+</Base>

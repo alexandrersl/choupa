@@ -5,21 +5,24 @@
   "description": "Unofficial modern front-end for the UFOLEP/FSGT volleyball championship of Indre-et-Loire",
   "type": "module",
   "engines": {
-    "node": ">=22.12"
+    "node": ">=22.23.4"
   },
   "scripts": {
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
-    "build": "npm run typecheck",
-    "scrape": "node --experimental-strip-types --disable-warning=ExperimentalWarning scraper/cli.ts"
+    "build": "npm run typecheck && astro build",
+    "dev": "astro dev",
+    "preview": "astro preview",
+    "scrape": "node scraper/cli.ts"
   },
   "devDependencies": {
-    "@types/node": "^22.20.7",
+    "@types/node": "^26.6.11",
     "domhandler": "^5.0.3",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
   },
   "dependencies": {
+    "astro": "^7.4.13",
     "cheerio": "^1.2.0"
   }
 }

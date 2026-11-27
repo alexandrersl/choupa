@@ -1,8 +1,9 @@
 import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import type { PoolData } from './model.ts';
+import type { PoolData } from '../core/model.ts';
 import { parsePoolPage } from './parse-pool.ts';
-import { compareWithSite, computeStandings } from './standings.ts';
+import { computeStandings } from '../core/standings.ts';
+import { compareWithSite } from './compare.ts';
 
 export const SOURCE_URL = 'https://volley37-ufolep-fsgt.fr/';
 export const USER_AGENT = 'volley37-refonte/0.1 (+https://github.com/alexandrersl/choupa)';

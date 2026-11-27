@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { StructureError, type Match } from '../scraper/model.ts';
+import type { Match } from '../core/model.ts';
+import { StructureError } from '../scraper/model.ts';
 import { parsePoolPage } from '../scraper/parse-pool.ts';
 import { ARCHIVE_POOL_FIXTURES, CAPTURED_AT, CURRENT_POOL_FIXTURES, parseFixture, readFixture } from './helpers.ts';
 

@@ -1,0 +1,70 @@
+---
+import Base from '../layouts/Base.astro';
+import MatchRow from '../components/MatchRow.astro';
+import { computeStandings } from '../../core/standings.ts';
+import { BUILD_DAY, href, loadCurrentSeason } from '../lib/data.ts';
+import { longDay } from '../lib/dates.ts';
+import { currentWeek, groupByDay, matchesBetween, seasonLabel } from '../lib/views.ts';
+
+const season = loadCurrentSeason();
+const allTeams = new Map([...season.teamById].map(([id, { team }]) => [id, team]));
+const today = matchesBetween(season, BUILD_DAY, BUILD_DAY);
+const week = currentWeek(BUILD_DAY);
+const weekDays = groupByDay(matchesBetween(season, week.start, week.end));
+---
+
+<Base title="Accueil">
+  <h1>Championnat de volley UFOLEP-FSGT d'Indre-et-Loire</h1>
+  <p class="lead">Saison {seasonLabel(season.season)} · {season.pools.length} poules · {season.teamById.size} équipes</p>
+
+  <section aria-labelledby="titre-jour">
+    <h2 id="titre-jour">Matchs du {longDay(BUILD_DAY)}</h2>
+    {
+      today.length === 0 ? (
+        <p class="empty">Aucun match ce jour-là.</p>
+      ) : (
+        <ul class="match-list">
+          {today.map(({ match, pool }) => <MatchRow match={match} teams={allTeams} pool={pool} showDay={false} />)}
+        </ul>
+      )
+    }
+  </section>
+
+  <section aria-labelledby="titre-semaine">
+    <h2 id="titre-semaine">Semaine du {longDay(week.start)} au {longDay(week.end)}</h2>
+    {weekDays.length === 0 && <p class="empty">Aucun match cette semaine.</p>}
+    {
+      weekDays.map(({ day, matches }) => (
+        <>
+          <h3 class="day-title">{longDay(day)}</h3>
+          <ul class="match-list">
+            {matches.map(({ match, pool }) => <MatchRow match={match} teams={allTeams} pool={pool} showDay={false} />)}
+          </ul>
+        </>
+      ))
+    }
+  </section>
+
+  <section aria-labelledby="titre-poules">
+    <h2 id="titre-poules">Les poules</h2>
+    <div class="pool-grid">
+      {
+        season.pools.map((pool) => (
+          <article class="card">
+            <h3>
+              <a href={href(`poules/${pool.pool.toLowerCase()}/`)}>Poule {pool.pool}</a>
+            </h3>
+            <ol class="mini-standings">
+              {computeStandings(pool).map((row) => (
+                <li>
+                  <a href={href(`equipes/${row.team}/`)}>{row.name}</a>
+                  <span class="pts">{row.points} pts</span>
+                </li>
+              ))}
+            </ol>
+          </article>
+        ))
+      }
+    </div>
+  </section>
+</Base>

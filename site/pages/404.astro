@@ -1,0 +1,9 @@
+---
+import Base from '../layouts/Base.astro';
+import { href } from '../lib/data.ts';
+---
+
+<Base title="Page introuvable">
+  <h1>Page introuvable</h1>
+  <p>Cette page n'existe pas ou plus. <a href={href('/')}>Retour à l'accueil</a>.</p>
+</Base>

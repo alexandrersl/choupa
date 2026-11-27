@@ -13,16 +13,20 @@ Site statique, sans serveur ni base de données.
 
 1. `scraper/` : lit le site source et écrit des JSON dans `data/`.
 2. `data/` : la source de vérité du site, versionnée dans git.
-3. `site/` : Astro génère les pages HTML et les fichiers `.ics` à partir de `data/`.
-4. `.github/workflows/` : collecte planifiée, commit uniquement si `data/` a changé, puis déploiement.
+3. `core/` : le modèle de données et le calcul du classement, partagés par le scraper et le site.
+4. `site/` : Astro génère les pages HTML et les fichiers `.ics` à partir de `data/`.
+   La logique d'affichage (dates, journées, bilan d'équipe) est dans `site/lib/`, testée ;
+   les fichiers `.astro` ne font que la mise en page.
+5. `.github/workflows/` : collecte planifiée, commit uniquement si `data/` a changé, puis déploiement.
 
 Le site ne lit jamais le site source au moment de l'affichage. Seul le scraper le fait.
 Cette frontière doit rester nette : le jour où la commission donne un accès direct aux données,
-on remplace `scraper/` et rien d'autre.
+on remplace `scraper/` et rien d'autre. `site/` et `core/` n'importent jamais rien de `scraper/`.
 
 ## Stack
 
-- Node (LTS en cours), TypeScript strict, npm.
+- Node (LTS en cours, version fixée dans `.nvmrc`), TypeScript strict, npm. Les fichiers `.ts` sont
+  exécutés directement par Node, sans compilation.
 - Astro en sortie statique. CSS natif avec variables, pas de framework CSS ni de framework JS côté client.
 - JavaScript côté client limité à : équipe favorite (localStorage), bascules d'affichage, simulateur.
 - cheerio pour l'analyse HTML, vitest pour les tests.

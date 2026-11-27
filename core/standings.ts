@@ -1,4 +1,4 @@
-import type { Match, PoolData, SiteStandingRow } from './model.ts';
+import type { Match, PoolData } from './model.ts';
 
 export interface StandingRow {
   rank: number;
@@ -87,30 +87,4 @@ export function computeStandings(data: PoolData): StandingRow[] {
 
 function sum(sets: [number, number][], side: 0 | 1): number {
   return sets.reduce((total, set) => total + set[side], 0);
-}
-
-const COMPARED = ['rank', 'points', 'played', 'won', 'lost', 'setsWon', 'setsLost', 'pointsWon', 'pointsLost', 'ratioRank'] as const;
-
-/** Differences between our standings and the site's, one readable line each. Empty when identical. */
-export function compareWithSite(computed: StandingRow[], site: SiteStandingRow[]): string[] {
-  const differences: string[] = [];
-  const siteByName = new Map(site.map((row) => [row.name, row]));
-  for (const row of computed) {
-    const theirs = siteByName.get(row.name);
-    if (!theirs) {
-      differences.push(`${row.name} : absente du classement du site`);
-      continue;
-    }
-    for (const field of COMPARED) {
-      if (row[field] !== theirs[field]) {
-        differences.push(`${row.name} : ${field} = ${row[field]} recalculé, ${theirs[field]} sur le site`);
-      }
-    }
-  }
-  for (const theirs of site) {
-    if (!computed.some((row) => row.name === theirs.name)) {
-      differences.push(`${theirs.name} : présente sur le site, absente de nos équipes`);
-    }
-  }
-  return differences;
 }

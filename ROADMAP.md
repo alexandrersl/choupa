@@ -2,17 +2,16 @@
 
 ## État
 
-- Étape 0 terminée le 27/11/2026 : le dépôt est en ligne sur GitHub (public, branche `main`).
-- Étape 1 terminée le 27/11/2026. `npm run scrape` lit les 6 poules de la saison sur le site source
-  (une requête toutes les 1,5 s) et écrit `data/2026/poule-a.json` à `poule-f.json`. Les 6 classements
-  recalculés sont identiques à ceux du site, sur les copies de référence comme lors de la collecte réelle.
-- Étape suivante : 2 (site en lecture), pas encore commencée.
-- Décisions du 27/11/2026, reportées dans `CLAUDE.md` : classement aux points d'abord (comme le site),
-  champ `forfeit`, matchs « Joué » comptés, forme de `postponed`, règle du champ `club`.
-- `npm test` (77 tests) et `npm run build` passent. Pour l'instant `npm run build` ne fait que la
-  vérification TypeScript ; il lancera la construction Astro à partir de l'étape 2.
-- `npm run scrape` utilise `node --experimental-strip-types` (Node 22). Sur Node 24, l'option est
-  sans effet mais sans danger.
+- Étapes 0 et 1 terminées le 27/11/2026.
+- Étape 2 (site en lecture) : pages faites et testées, déploiement en cours de mise en place.
+  Adresse prévue : https://alexandrersl.github.io/choupa/
+- Le site est reconstruit à chaque push sur `main` et chaque matin à 5 h 30 (heure d'hiver) :
+  « matchs du jour » et « cette semaine » sont calculés au moment de la construction.
+  Les données, elles, ne sont pas encore collectées automatiquement (étape 4) : `npm run scrape` à la main.
+- Le projet tourne sur Node 26 (LTS en cours, `.nvmrc`). Astro 7 exige Node 22.23 ou plus.
+  Sur la machine de développement, Node 26 est installé avec nvm sans changer la version par défaut :
+  faire `nvm use` dans le dossier du projet.
+- `npm test` (88 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
 - Dernière mise à jour : 27/11/2026
 
 ## Questions ouvertes
@@ -40,6 +39,8 @@ Modèle de données :
   un nombre (l'accueil cite une ancienne équipe « CSA BA 705 »). À vérifier avant de collecter les archives (étape 5).
 - Poules à 11 équipes : l'équipe exempte de chaque journée n'est pas enregistrée ; elle se déduit des
   matchs de la journée. À revoir si le site en a besoin à l'étape 2.
+- Thème : clair ou sombre selon le réglage du téléphone, sans bouton pour forcer l'un ou l'autre.
+  À ajouter si on le demande (ce serait du JavaScript de « bascule d'affichage »).
 - Gymnases : seul le nom est enregistré (`venue`). L'identifiant du site (`data-gymnase`) permettrait de
   relier un match à la commune donnée par la page Plans. À ajouter si l'étape 3 en a besoin.
 - Commentaires libres des équipes (motif d'un report) : non collectés par prudence, ils peuvent contenir des noms.
@@ -75,9 +76,9 @@ Critère : les 6 fichiers JSON sont produits et les 6 classements recalculés so
 
 ## Étape 2 — Site en lecture
 
-- [ ] Accueil : poules, matchs du jour et de la semaine.
-- [ ] Page poule : classement (points et moyenne), journées, résultats.
-- [ ] Page équipe : prochain match, parcours aller/retour, bilan.
+- [x] Accueil : poules, matchs du jour et de la semaine.
+- [x] Page poule : classement (points et moyenne), journées, résultats.
+- [x] Page équipe : prochain match, parcours aller/retour, bilan.
 - [ ] Déploiement sur GitHub Pages par GitHub Actions.
 
 Critère : le site est en ligne et lisible sur téléphone, en clair et en sombre.

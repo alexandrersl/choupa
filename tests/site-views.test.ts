@@ -1,0 +1,94 @@
+import { describe, expect, it } from 'vitest';
+import { dayRange, longDay, parisDay, timeOf, weekOf } from '../site/lib/dates.ts';
+import { buildSeason, groupByDay, matchesBetween, roundsOf, teamView, winnerOf } from '../site/lib/views.ts';
+import { CURRENT_POOL_FIXTURES, parseFixture } from './helpers.ts';
+
+const season = buildSeason(CURRENT_POOL_FIXTURES.map((name) => parseFixture(name).data));
+const poolE = season.pools.find((p) => p.pool === 'E')!;
+const CAPTURE_DAY = '2026-11-26';
+
+describe('dates shown on the site', () => {
+  it('writes days and times in French', () => {
+    expect(longDay('2026-11-26')).toBe('jeudi 26 novembre');
+    expect(timeOf('2026-11-04T20:30:00+01:00')).toBe('20h30');
+    expect(dayRange('2026-11-02', '2026-11-06')).toBe('2 – 6 nov.');
+    expect(dayRange('2026-11-30', '2026-12-03')).toBe('30 nov. – 3 déc.');
+  });
+
+  it('finds the Paris day of an instant and the Monday-to-Sunday week', () => {
+    expect(parisDay(new Date('2026-11-26T23:30:00Z'))).toBe('2026-11-27');
+    expect(weekOf('2026-11-26')).toEqual({ start: '2026-11-23', end: '2026-11-29' });
+    expect(weekOf('2026-11-29')).toEqual({ start: '2026-11-23', end: '2026-11-29' });
+    expect(weekOf('2026-11-30')).toEqual({ start: '2026-11-30', end: '2026-12-06' });
+  });
+});
+
+describe('season', () => {
+  it('gathers the 6 pools and 71 teams', () => {
+    expect(season.season).toBe(2026);
+    expect(season.pools.map((p) => p.pool)).toEqual(['A', 'B', 'C', 'D', 'E', 'F']);
+    expect(season.teamById.size).toBe(71);
+  });
+
+  it('refuses a team that appears in two pools', () => {
+    expect(() => buildSeason([poolE, { ...poolE, pool: 'Z' }])).toThrow(/deux poules/);
+  });
+
+  it('lists the matches of a day across pools, by time', () => {
+    const today = matchesBetween(season, CAPTURE_DAY, CAPTURE_DAY);
+    expect(today.length).toBeGreaterThan(0);
+    expect(today.every(({ match }) => match.date.startsWith(CAPTURE_DAY))).toBe(true);
+    expect(today.map(({ match }) => match.date)).toEqual([...today.map(({ match }) => match.date)].sort());
+    expect(today.some(({ match, pool }) => pool === 'E' && match.id === '2026-E-A3-blere-vb-3-ste-maure-vb-1')).toBe(true);
+  });
+
+  it('groups a week by day', () => {
+    const week = weekOf(CAPTURE_DAY);
+    const days = groupByDay(matchesBetween(season, week.start, week.end)).map((g) => g.day);
+    expect(days[0]! >= week.start && days.at(-1)! <= week.end).toBe(true);
+    expect(new Set(days).size).toBe(days.length);
+  });
+});
+
+describe('rounds of a pool', () => {
+  it('opens the round that is not over yet', () => {
+    expect(roundsOf(poolE, CAPTURE_DAY).filter((r) => r.isCurrent).map((r) => r.title)).toEqual(['Journée 3 aller']);
+    expect(roundsOf(poolE, '2026-11-27').filter((r) => r.isCurrent).map((r) => r.title)).toEqual(['Journée 4 aller']);
+    expect(roundsOf(poolE, '2027-08-01').filter((r) => r.isCurrent).map((r) => r.title)).toEqual(['Journée 11 retour']);
+  });
+
+  it('gives the dates of a round without the matches moved to another week', () => {
+    const round9 = roundsOf(poolE, CAPTURE_DAY).find((r) => r.leg === 'A' && r.round === 9)!;
+    expect(round9.dates).toBe('18 – 21 janv.');
+    expect(round9.matches).toHaveLength(6);
+  });
+});
+
+describe('team page', () => {
+  it('gives the next match, the results and the record of RS Saint-Cyr 4', () => {
+    const view = teamView(season, 'rs-saint-cyr-4', CAPTURE_DAY);
+    expect(view.next).toMatchObject({ atHome: true, opponent: { id: 'ste-maure-vb-1' } });
+    expect(view.next?.match.date).toBe('2026-11-30T20:45:00+01:00');
+    expect(view.firstLeg.slice(0, 3).map((m) => [m.opponent.id, m.outcome, m.score])).toEqual([
+      ['eso-4', 'D', '1-3'],
+      ['esvres-vb-4', 'D', '1-3'],
+      ['useab-4', 'V', '3-1'],
+    ]);
+    expect(view.firstLeg).toHaveLength(11);
+    expect(view.secondLeg).toHaveLength(11);
+    expect(view.standing).toMatchObject({ played: 3, won: 1, lost: 2, points: 10 });
+    expect(view.waiting).toEqual([]);
+  });
+
+  it('lists postponed matches still waiting for a date apart', () => {
+    const view = teamView(season, 'useab-4', CAPTURE_DAY);
+    expect(view.waiting.map((m) => m.opponent.id)).toEqual(['nppvb-3']);
+    expect(view.next?.match.id).not.toBe('2026-E-A2-nppvb-3-useab-4');
+  });
+
+  it('gives the win to the opponent of a forfeiting team', () => {
+    const match = { ...poolE.matches[0]!, status: 'validated' as const, sets: [[25, 10], [25, 10], [25, 10]] as [number, number][] };
+    expect(winnerOf(match)).toBe('home');
+    expect(winnerOf({ ...match, forfeit: 'home' })).toBe('away');
+  });
+});

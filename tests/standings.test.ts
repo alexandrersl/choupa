@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import type { PoolData } from '../scraper/model.ts';
-import { compareWithSite, computeStandings } from '../scraper/standings.ts';
+import type { PoolData } from '../core/model.ts';
+import { computeStandings } from '../core/standings.ts';
+import { compareWithSite } from '../scraper/compare.ts';
 import { CURRENT_POOL_FIXTURES, parseFixture } from './helpers.ts';
 
 describe('recomputed standings against the standings shown by the source site', () => {

@@ -1,0 +1,77 @@
+---
+import type { Team } from '../../core/model.ts';
+import type { StandingRow } from '../../core/standings.ts';
+import { href } from '../lib/data.ts';
+
+interface Props {
+  rows: StandingRow[];
+  mode: 'points' | 'ratio';
+  caption: string;
+  teams: Map<string, Team>;
+  highlight?: string;
+}
+
+const { rows, mode, caption, teams, highlight } = Astro.props;
+const sorted = mode === 'points' ? rows : [...rows].sort((a, b) => a.ratioRank - b.ratioRank);
+const signed = (n: number): string => (n > 0 ? `+${n}` : String(n));
+const perMatch = (value: number, played: number): string =>
+  played === 0 ? '–' : (value / played).toLocaleString('fr-FR', { maximumFractionDigits: 2 });
+---
+
+<div class="table-scroll" role="region" aria-label={caption} tabindex="0">
+  <table class="standings">
+    <caption class="visually-hidden">{caption}</caption>
+    <thead>
+      {
+        mode === 'points' ? (
+          <tr>
+            <th scope="col"><abbr title="Rang">#</abbr></th>
+            <th scope="col" class="col-team">Équipe</th>
+            <th scope="col"><abbr title="Points">Pts</abbr></th>
+            <th scope="col"><abbr title="Matchs joués">J</abbr></th>
+            <th scope="col"><abbr title="Victoires">V</abbr></th>
+            <th scope="col"><abbr title="Défaites">D</abbr></th>
+            <th scope="col"><abbr title="Différence de sets">Sets</abbr></th>
+            <th scope="col"><abbr title="Différence de points marqués">Diff.</abbr></th>
+          </tr>
+        ) : (
+          <tr>
+            <th scope="col"><abbr title="Rang à la moyenne">#</abbr></th>
+            <th scope="col" class="col-team">Équipe</th>
+            <th scope="col"><abbr title="Points par match">Pts/m</abbr></th>
+            <th scope="col"><abbr title="Différence de sets par match">Sets/m</abbr></th>
+            <th scope="col"><abbr title="Matchs joués">J</abbr></th>
+          </tr>
+        )
+      }
+    </thead>
+    <tbody>
+      {
+        sorted.map((row) => (
+          <tr class:list={{ highlight: row.team === highlight }}>
+            <td>{mode === 'points' ? row.rank : row.ratioRank}</td>
+            <th scope="row" class="col-team">
+              <a href={href(`equipes/${row.team}/`)}>{teams.get(row.team)?.name ?? row.name}</a>
+            </th>
+            {mode === 'points' ? (
+              <>
+                <td class="strong">{row.points}</td>
+                <td>{row.played}</td>
+                <td>{row.won}</td>
+                <td>{row.lost}</td>
+                <td>{signed(row.setsWon - row.setsLost)}</td>
+                <td>{signed(row.pointsWon - row.pointsLost)}</td>
+              </>
+            ) : (
+              <>
+                <td class="strong">{perMatch(row.points, row.played)}</td>
+                <td>{perMatch(row.setsWon - row.setsLost, row.played)}</td>
+                <td>{row.played}</td>
+              </>
+            )}
+          </tr>
+        ))
+      }
+    </tbody>
+  </table>
+</div>
