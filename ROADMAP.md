@@ -2,9 +2,8 @@
 
 ## État
 
-- Étape en cours : 0, terminée à un point près : rien n'est encore poussé sur GitHub
-  (`git push -u origin main`). Le dépôt GitHub existe, il est public et vide.
-- Étape suivante : 1 (collecteur). Point de départ : `docs/source-structure.md`.
+- Étape 0 terminée le 27/11/2026 : le dépôt est en ligne sur GitHub (public, branche `main`).
+- Étape en cours : 1 (collecteur), pas encore commencée. Point de départ : `docs/source-structure.md`.
 - Le règlement 2025-2026 a été lu (`docs/rules-2025-2026.pdf`). Décisions du 27/11/2026, reportées dans
   `CLAUDE.md` : les matchs « Joué » comptent au classement, forme du champ `postponed`, règle du champ `club`.
 - `npm test` (29 tests) et `npm run build` passent. Pour l'instant `npm run build` ne fait que la
@@ -51,8 +50,7 @@ Divers :
 
 ## Étape 0 — Cadrage
 
-- [ ] Dépôt GitHub public créé, avec `CLAUDE.md` et `ROADMAP.md` à la racine.
-      Dépôt créé et public ; les fichiers y seront après le premier `git push`.
+- [x] Dépôt GitHub public créé, avec `CLAUDE.md` et `ROADMAP.md` à la racine.
 - [x] Squelette : `scraper/`, `site/`, `data/`, `tests/fixtures/`, `package.json`, TypeScript strict, vitest.
 - [x] Copies HTML de référence dans `tests/fixtures/` : accueil, les 6 poules de la saison en cours,
       une poule d'archive récente (2025) et une ancienne (2009), règlement, clubs, plans.
