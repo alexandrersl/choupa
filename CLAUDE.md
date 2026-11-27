@@ -33,7 +33,7 @@ on remplace `scraper/` et rien d'autre.
 
 - WordPress. Les pages de compétition sont générées par le serveur.
 - Poules de la saison en cours : `?page_id=19` (A), `21` (B), `23` (C), `25` (D), `27` (E), `29` (F).
-- Archives : `?page_id=46&saison=AAAA&poule=N` (N de 1 à 6), saisons 2009 à 2025, sauf 2019 et 2020.
+- Archives : `?page_id=46&saison=AAAA&poule=N` (N à partir de 1 ; 5, 6 ou 7 poules selon la saison), saisons 2009 à 2025, sauf 2019 et 2020.
 - Pages éditoriales : présentation `66`, commission `70`, règlement `68`, clubs `72`, tournois `61`, plans `75`.
 - Une page de poule contient : classement, résultats avec détail des sets, calendrier aller/retour, bloc d'informations sur les reports.
 
@@ -74,19 +74,33 @@ Un fichier par poule et par saison : `data/<saison>/poule-<lettre>.json`.
 - `status` : `scheduled`, `played` (joué, en attente de validation), `validated`, `postponed`.
 - `id` d'un match stable d'une collecte à l'autre : il sert d'UID dans les calendriers.
 - Les identifiants d'équipe sont des slugs stables dérivés du nom.
+- `club` : le nom de l'équipe sans son numéro final (« RS Saint-Cyr 4 » donne « RS Saint-Cyr »).
+  Une parenthèse finale est ignorée (« Volley Azay Club 1 (2058) » donne « Volley Azay Club »).
+  Une équipe sans numéro est son propre club.
+- `date` : la date affichée par le site source. Pour un match reporté, c'est la nouvelle date dès
+  qu'elle est fixée, et la date d'origine tant qu'elle ne l'est pas.
+- `postponed` : `null` si le match n'a jamais été reporté, sinon
+  `{ "rescheduled": true, "requestedBy": "rs-saint-cyr-4" }`.
+  `rescheduled` dit si une nouvelle date est fixée. `requestedBy` est l'équipe qui a pris le report,
+  ou `null` quand le site ne le dit pas (archives, report non imputé à une équipe).
+  L'objet reste présent une fois le match rejoué. La date d'origine n'est pas enregistrée :
+  le site ne l'affiche plus après un changement de date.
 
 ## Classement
 
 Le classement n'est pas copié, il est recalculé à partir des sets.
 
-- Victoire : 6 points. Défaite : 1 point, plus 1 par set gagné.
+- Victoire : 6 points (3, plus 1 par set gagné). Défaite : 1 point, plus 1 par set gagné. Forfait : 0 point.
+- Les matchs `played` (saisis, pas encore validés) comptent, comme sur le site source.
 - Tri aux points : points, puis différence de sets, puis différence de points marqués.
 - Tri à la moyenne : points par match, puis différence de sets par match.
 
-Ce barème a été déduit des 16 premiers matchs de la poule E, pas lu dans le règlement.
-Les forfaits et pénalités ne sont pas couverts. Le classement affiché par le site source est
-collecté séparément et sert uniquement de contrôle : un test compare les deux, et tout écart
-est signalé au lieu d'être corrigé en silence.
+Le barème est celui de l'article 13 du règlement 2025-2026 (`docs/rules-2025-2026.pdf`), vérifié sur
+286 matchs des copies de référence. L'ordre de tri est celui que le site source applique ; le règlement,
+lui, place le nombre de victoires avant les points (question ouverte dans `ROADMAP.md`).
+Le modèle de données ne dit pas encore quelle équipe est forfait : ce cas n'est pas couvert.
+Le classement affiché par le site source est collecté séparément et sert uniquement de contrôle :
+un test compare les deux, et tout écart est signalé au lieu d'être corrigé en silence.
 
 ## Tests
 

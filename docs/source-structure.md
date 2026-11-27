@@ -7,6 +7,7 @@ Tout ce qui suit a été **observé** dans les 12 copies de `tests/fixtures/`, c
 liste et adresses dans `tests/fixtures/README.md`).
 Ce que ces copies ne permettent pas de trancher est signalé comme **inconnu**. Les chiffres cités
 (« vérifié sur 970 matchs ») portent sur ces 8 pages de poule et sur rien d'autre.
+Seul le § 11 vient d'une autre source : le règlement, lu dans son PDF.
 
 ## 1. Vue d'ensemble
 
@@ -30,7 +31,7 @@ Ce que ces copies ne permettent pas de trancher est signalé comme **inconnu**. 
 Les identifiants de `CLAUDE.md` sont confirmés, avec deux précisions :
 
 - `saison` est l'année de début. `poule=1` est la poule A (vérifié pour 2009), `poule=5` la poule E (vérifié pour 2025).
-- Le nombre de poules **varie selon la saison** (`CLAUDE.md` indique « N de 1 à 6 ») :
+- Le nombre de poules **varie selon la saison** :
 
 | Saisons | Poules dans le menu |
 | --- | --- |
@@ -86,6 +87,11 @@ Où lire l'identité de la page :
 | 16 | `ratio` | rang au classement à la moyenne |
 
 Les décimales utilisent un point, deux chiffres au plus.
+
+**Ordre du classement** : points, puis différence de sets, puis différence de points marqués.
+Cet ordre reproduit les 8 classements. La colonne 16 (rang à la moyenne) se retrouve de la même façon
+avec les points par match puis la différence de sets par match. L'ordre écrit dans le règlement est
+différent et ne reproduit pas les classements de 2009 et de 2025 (§ 11).
 
 **Le classement du site compte les matchs « Joué » (non encore validés) en plus des « Validé ».**
 Vérifié sur les 8 pages : pour chaque équipe, les points et le nombre de matchs joués du classement
@@ -200,7 +206,9 @@ Conséquences pour le collecteur :
 - `#tabs-man` (« Matchs manquants ») liste des matchs « Reporté » ou « Joué ». Dans la poule E, le report
   déjà replanifié en février n'y figure pas ; la règle exacte est **inconnue**.
 
-La forme de `postponed` dans le modèle de données reste à définir à l'étape 1 (voir `ROADMAP.md`).
+Pour les 5 reports pris dans les poules 2026, l'équipe et la journée indiquées dans `#tab_poule` désignent
+à chaque fois un seul match, soit « Reporté », soit marqué d'un astérisque. C'est ce qui permet de remplir
+le champ `postponed` décrit dans `CLAUDE.md`.
 
 ## 7. Forfaits et points attribués
 
@@ -215,15 +223,19 @@ Sur les 286 matchs joués des 8 pages :
 | Défaite 0-3 | 1 | 99 |
 | Forfait (`td.forfaitEquipe`) | 0 | 5 |
 
-Cela confirme le barème de `CLAUDE.md` (6 ; 1 + sets gagnés), y compris en 2009, et ajoute un cas :
-**une équipe forfait reçoit 0 point**. Le règlement n'a pas été lu (§ 9) : ce sont des constats.
+Le barème observé est donc : victoire 6 points, défaite 1 point + 1 par set gagné, **forfait 0 point**,
+y compris en 2009. C'est aussi ce qu'écrit le règlement (§ 11).
 
 Les forfaits ne se ressemblent pas tous (5 cas, tous dans les archives) :
 
 - 2 cas « classiques » : 0-3, sets à 0-25.
-- 1 cas où le match a été joué (2-3) puis marqué forfait : 0 point au lieu de 3.
+- 1 cas (2025) où le match a été joué (2-3) puis marqué forfait pour l'équipe à domicile : 0 point au
+  lieu de 3, avec le commentaire « Forfait ESO 4 - Résultat non saisi ». C'est compatible avec l'article 11
+  du règlement (§ 11).
 - 2 cas (2009) où la colonne des sets gagnés affiche 0-3 alors que les cellules de sets montrent que
-  l'équipe forfait avait gagné 3 sets. **Pour un forfait, la colonne `score` et le détail des sets peuvent se contredire.**
+  l'équipe forfait avait gagné 3 sets, et où l'adversaire reçoit 6 points. Raison **inconnue** : le règlement
+  prévoit plusieurs forfaits prononcés après un match joué (articles 4, 6 et 11), et la page ne dit pas lequel.
+  **Pour un forfait, la colonne `score` et le détail des sets peuvent se contredire.**
 
 ## 8. Informations (`#tab_poule`)
 
@@ -239,8 +251,9 @@ Pièges sur les noms d'équipe :
 - Espace en fin de nom dans le HTML pour certaines équipes (4 cas dans cet onglet) : toujours nettoyer.
 - Suffixe entre parenthèses pour deux équipes d'un même club (« … 1 (2058) »), sens **inconnu**.
 - Le nom du club n'est pas dans la page de poule. La page Clubs donne des noms longs (« Etoile Sportive
-  Oésienne ») sans lien avec les noms d'équipe (« ESO 4 ») : le champ `club` du modèle ne peut pas
-  toujours se déduire automatiquement.
+  Oésienne ») sans lien avec les noms d'équipe (« ESO 4 »). Le modèle retient donc le nom de l'équipe
+  sans son numéro (règle dans `CLAUDE.md`). Appliquée aux 73 noms d'équipe des copies, cette règle donne
+  26 clubs ; 3 équipes n'ont pas de numéro et les 2 équipes à parenthèse demandent de l'ignorer.
 
 ## 9. Autres pages
 
@@ -250,8 +263,8 @@ Pièges sur les noms d'équipe :
   (tournois, réunions de la commission) : `titre`, `datefr`, `heurefr`. Pas de nom de personne.
   À regarder pour la page Tournois de l'étape 5.
 - **Règlement** (`?page_id=68`) : la page ne contient qu'un lien vers un PDF,
-  `wp-content/uploads/2025/10/Reglement-2025-2026.pdf`. Le règlement n'est donc pas dans le HTML,
-  et le PDF n'a pas été téléchargé.
+  `wp-content/uploads/2025/10/Reglement-2025-2026.pdf`. Le règlement n'est donc pas dans le HTML.
+  Copie du PDF dans `docs/rules-2025-2026.pdf` (§ 11).
 - **Clubs** (`?page_id=72`) : `div.clubs`, suite de `h4` (commune) et `ul > li` (club). 22 communes, 25 clubs.
   Aucun nom de responsable, aucun contact.
 - **Plans** (`?page_id=75`) : onglets `#tabs-1` à `#tabs-6` (poules A à F), `#tabs-beach`, `#tabs-autres`.
@@ -280,7 +293,34 @@ un exempt (F 2026, E 2025), 10 équipes et 18 journées (A 2009).
 Le même analyseur devrait donc lire les deux types de pages, à condition de ne pas exiger les onglets
 propres à la saison en cours ni un nombre fixe d'équipes ou de journées.
 
-## 11. À ne pas utiliser
+## 11. Ce que dit le règlement
+
+Source : `docs/rules-2025-2026.pdf`, copie identique du fichier
+https://volley37-ufolep-fsgt.fr/wp-content/uploads/2025/10/Reglement-2025-2026.pdf, téléchargée le
+26/11/2026 à 18:25 (heure de Paris). 10 pages, 17 articles. C'est l'édition **2025-2026**, la seule
+proposée par le site pendant la saison 2026-2027, et le titre interne du PDF se termine par « (proposition) ».
+Le document ne contient ni nom de personne ni téléphone, seulement l'adresse e-mail générique de la commission.
+
+| Sujet | Règlement | Observé sur le site |
+| --- | --- | --- |
+| Points (art. 13) | match gagné : 3 + 1 par set gagné ; perdu : 1 + 1 par set gagné ; forfait : 0 | identique (§ 7) |
+| Ordre du classement (art. 13) | 1. victoires, 2. points, 3. différence de sets, 4. différence de points, 5. sets gagnés, 6. points gagnés | **points d'abord** (§ 3) |
+| Feuille de match en retard (art. 11) | au-delà de 8 jours : forfait (0 point) pour l'équipe qui reçoit, l'équipe visiteuse garde les points de son résultat | 1 cas compatible en 2025 (§ 7) |
+| Autres motifs de forfait (art. 4, 6, 10) | joueur sans licence ou renfort non autorisé (après le match), retard de plus de 30 minutes | la page n'indique pas le motif d'un forfait, sauf commentaire |
+| Feuille de match jamais envoyée (art. 11) | forfait pour l'équipe qui reçoit, 6 points pour l'équipe visiteuse | non identifiable dans les copies |
+| Reports (art. 12) | 2 par saison, hors cas exceptionnels (intempéries, épidémie, réquisition du gymnase) ; le texte ne précise pas « par équipe » | un report par phase affiché pour chaque équipe (§ 6) |
+| Ce qui n'est pas un report (art. 12) | match décalé à un autre jour de la même semaine ; matchs aller et retour inversés | les 10 dates avec astérisque sont hors semaine (§ 6) |
+| Match interrompu (art. 7) | les sets terminés restent acquis, la suite se joue plus tard | aucun exemple : affichage **inconnu** |
+| Horaire (art. 10) | les équipes ont jusqu'à 30 minutes après l'heure du calendrier pour se présenter ; début contractuel du match à cette heure + 30 minutes | le calendrier n'affiche qu'une heure |
+| Poules (art. 15) | 10 à 12 équipes ; 2 montées et 2 descentes | 10, 11 ou 12 équipes (§ 10) |
+
+**Écart sur l'ordre du classement.** Avec l'ordre du règlement, trois paires d'équipes seraient inversées
+par rapport à ce que le site affiche : une dans la poule A 2009 et deux dans la poule E 2025, saison que
+ce règlement couvre. Exemple : en 2025, US Chambray 1 est 3ᵉ avec 11 victoires et 90 points, devant
+Joué VB 4, 12 victoires et 87 points. Dans les 6 poules 2026, aucune paire ne départage encore les deux ordres.
+La question est dans `ROADMAP.md`.
+
+## 12. À ne pas utiliser
 
 - L'onglet Statistiques affiche « 110 joués sur 100 » pour la poule E 2025 : ses totaux ne sont pas fiables.
 - `wp-login.php`, l'espace personnel et `admin-ajax.php` : jamais appelés.

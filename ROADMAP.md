@@ -2,43 +2,51 @@
 
 ## État
 
-- Étape en cours : 0, terminée à un point près : le premier commit n'est pas encore poussé sur GitHub
+- Étape en cours : 0, terminée à un point près : rien n'est encore poussé sur GitHub
   (`git push -u origin main`). Le dépôt GitHub existe, il est public et vide.
 - Étape suivante : 1 (collecteur). Point de départ : `docs/source-structure.md`.
+- Le règlement 2025-2026 a été lu (`docs/rules-2025-2026.pdf`). Décisions du 27/11/2026, reportées dans
+  `CLAUDE.md` : les matchs « Joué » comptent au classement, forme du champ `postponed`, règle du champ `club`.
 - `npm test` (29 tests) et `npm run build` passent. Pour l'instant `npm run build` ne fait que la
   vérification TypeScript ; il lancera la construction Astro à partir de l'étape 2.
-- Dernière mise à jour : 26/11/2026
+- Dernière mise à jour : 27/11/2026
 
 ## Questions ouvertes
 
-Règles du championnat :
+Règles du championnat (détail dans `docs/source-structure.md`, § 11) :
 
-- Barème exact, forfaits et pénalités : toujours à lire dans le règlement. La page `?page_id=68` ne contient
-  qu'un lien vers un PDF (règlement 2025-2026), qui n'a pas été téléchargé.
-  Constaté sur 286 matchs joués (2009, 2025, 2026) : victoire 6 points, défaite 1 point + 1 par set gagné,
-  **forfait 0 point** (5 cas). Aucune trace de pénalité dans les pages.
-- Forfaits : la colonne des sets gagnés et le détail des sets peuvent se contredire (2 cas en 2009).
-  Lequel compte pour la différence de sets et de points ? À trancher avant de recalculer une archive.
-- Le classement du site compte les matchs « Joué » (saisis, pas encore validés). Le nôtre doit-il faire
-  pareil ? Sans cela, la comparaison avec le site échoue dès qu'un match attend sa validation.
-- Nombre de reports autorisés par équipe et règles associées. Constaté : la page affiche un report par
-  équipe et par phase (aller, retour). À confirmer dans le règlement.
+- **Ordre du classement : le règlement et le site ne disent pas la même chose.** L'article 13 classe d'abord
+  au nombre de victoires, puis aux points. Le site classe aux points d'abord : 3 paires d'équipes le montrent
+  dans les archives 2009 et 2025 (en 2025, US Chambray 1 est 3ᵉ avec 11 victoires et 90 points, devant
+  Joué VB 4, 12 victoires et 87 points). Rien ne les départage encore dans les poules 2026.
+  Choix prudent retenu : faire comme le site, ce que le test de contrôle exige de toute façon.
+  À poser à la commission. À noter : le PDF est l'édition 2025-2026 et son titre interne dit « (proposition) ».
+- Forfaits. Le règlement donne 0 point à l'équipe forfait, et l'article 11 décrit un forfait administratif
+  (feuille de match envoyée après 8 jours) où seule l'équipe qui reçoit est pénalisée.
+  D'autres articles (4, 6) prononcent aussi un forfait après un match joué, pour l'une ou l'autre équipe.
+  Deux forfaits de 2009 restent inexpliqués : la colonne des sets gagnés contredit le détail des sets.
+  Lequel compte pour les différences de sets et de points ? À vérifier sur le classement 2009 avant de
+  recalculer cette archive.
+- Match interrompu puis terminé plus tard (article 7) : aucun exemple dans les copies, affichage inconnu.
 
-Modèle de données (à trancher à l'étape 1, voir `docs/source-structure.md`) :
+Modèle de données :
 
-- Forme du champ `postponed`. La date d'origine d'un match disparaît de la page dès qu'une nouvelle date
-  est fixée, et un report sans nouvelle date n'est signalé que par le statut.
-- Champ `club` : le nom du club n'est pas dans les pages de poule et ne se déduit pas toujours du nom
-  de l'équipe (« ESO 4 » et « Etoile Sportive Oésienne »).
-- Poules à 11 équipes : faut-il enregistrer l'équipe exempte de chaque journée ?
+- Forfait : le modèle n'a pas de champ pour dire quelle équipe est forfait, et le classement en a besoin
+  (0 point). Proposition pour l'étape 1 : `"forfeit": "home" | "away" | null`. À valider.
+- Reports : l'article 12 ne compte pas comme report l'inversion des matchs aller et retour. Cette inversion
+  échange domicile et extérieur, donc l'`id` du match changerait. Aucun exemple rencontré.
+- Champ `club` : la règle « nom sans son numéro final » se tromperait pour un club dont le nom finit par
+  un nombre (l'accueil cite une ancienne équipe « CSA BA 705 »). À vérifier avant de collecter les archives (étape 5).
+- Poules à 11 équipes : faut-il enregistrer l'équipe exempte de chaque journée ? Proposition : non, elle se
+  déduit des matchs de la journée.
 - Commentaires libres des équipes (motif d'un report) : non collectés par prudence, ils peuvent contenir des noms.
 - Adresse des gymnases : seuls le nom et la commune sont dans les pages. L'adresse passe par
   `admin-ajax.php`, qu'on n'appelle pas. Est-ce suffisant pour le lien d'itinéraire de l'étape 3 ?
+- Heure de début dans les calendriers `.ics` (étape 3) : l'heure affichée, ou 30 minutes plus tard
+  (début contractuel du match selon l'article 10) ?
 
 Divers :
 
-- `CLAUDE.md` indique des archives avec « N de 1 à 6 » : en réalité 5, 6 ou 7 poules selon la saison
-  (7 en 2015). À corriger dans `CLAUDE.md` si le propriétaire est d'accord.
 - Nom définitif du site et adresse.
 
 ## Étape 0 — Cadrage
