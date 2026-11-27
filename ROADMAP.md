@@ -2,9 +2,10 @@
 
 ## État
 
-- Étapes 0 et 1 terminées le 27/11/2026.
-- Étape 2 (site en lecture) : pages faites et testées, déploiement en cours de mise en place.
-  Adresse prévue : https://alexandrersl.github.io/choupa/
+- Étapes 0, 1 et 2 terminées le 27/11/2026. Le site est en ligne : https://alexandrersl.github.io/choupa/
+- Étape suivante : 3 (mon équipe et calendrier), pas encore commencée.
+- Vérifié sur la version en ligne : pages servies, rendu lisible sur un écran de téléphone (390 px),
+  en clair et en sombre. Pas encore testé sur un vrai téléphone.
 - Le site est reconstruit à chaque push sur `main` et chaque matin à 5 h 30 (heure d'hiver) :
   « matchs du jour » et « cette semaine » sont calculés au moment de la construction.
   Les données, elles, ne sont pas encore collectées automatiquement (étape 4) : `npm run scrape` à la main.
@@ -79,7 +80,7 @@ Critère : les 6 fichiers JSON sont produits et les 6 classements recalculés so
 - [x] Accueil : poules, matchs du jour et de la semaine.
 - [x] Page poule : classement (points et moyenne), journées, résultats.
 - [x] Page équipe : prochain match, parcours aller/retour, bilan.
-- [ ] Déploiement sur GitHub Pages par GitHub Actions.
+- [x] Déploiement sur GitHub Pages par GitHub Actions.
 
 Critère : le site est en ligne et lisible sur téléphone, en clair et en sombre.
 
