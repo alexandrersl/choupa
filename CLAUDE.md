@@ -128,9 +128,11 @@ sur les copies de référence. Un écart est signalé, jamais corrigé en silenc
 - Accessibilité : HTML sémantique, contrastes suffisants, navigation au clavier, thèmes clair et sombre.
 - Mobile d'abord : la majorité des visites se fera sur téléphone.
 - Mention « Site non officiel » et lien vers le site source dans le pied de chaque page.
-- Identité visuelle : bleu terrain `#1546A0`, bleu nuit `#0B2559`, jaune ballon `#FFD23F` (seulement sur fond
-  bleu ou en aplat), police Barlow et Barlow Condensed pour les titres et les chiffres. Une équipe est
-  représentée par un maillot à la couleur de son club, avec son numéro. Tout est dans `site/styles/global.css`.
+- Design : interface monochrome et sobre (gris neutres, noir et blanc), police Geist. La couleur ne sert qu'à
+  porter une information : victoire et défaite, zones de montée et de descente, jour sélectionné.
+  Une équipe est représentée par une pastille teintée avec l'initiale du club et son numéro (« R4 »).
+  Pas d'imagerie liée au volley : l'identité « terrain et ballon » a été essayée puis refusée le 27/11/2026.
+  Tout est dans `site/styles/global.css`.
 - Navigation : barre en bas de l'écran sur téléphone (Matchs, Classements, Équipes), en haut sur grand écran.
 
 ## Méthode de travail

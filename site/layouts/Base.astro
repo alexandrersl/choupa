@@ -1,9 +1,5 @@
 ---
-import '@fontsource/barlow/400.css';
-import '@fontsource/barlow/500.css';
-import '@fontsource/barlow/600.css';
-import '@fontsource/barlow-condensed/600.css';
-import '@fontsource/barlow-condensed/700.css';
+import '@fontsource-variable/geist/wght.css';
 import '../styles/global.css';
 import { SOURCE_URL, href, loadCurrentSeason } from '../lib/data.ts';
 import { formatInstant } from '../lib/dates.ts';
@@ -32,7 +28,8 @@ const nav = [
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
-    <meta name="theme-color" content="#1546a0" />
+    <meta name="theme-color" content="#f6f6f7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
     <title>{pageTitle}</title>
     <meta
       name="description"
@@ -46,10 +43,6 @@ const nav = [
     <div class="topbar">
       <div class="wrap topbar-inner">
         <a class="brand" href={href('/')}>
-          <svg class="brand-ball" viewBox="0 0 32 32" aria-hidden="true">
-            <circle cx="16" cy="16" r="14" />
-            <path d="M16 2c-3 6-3 14 2 21M4.5 9c6 .5 12 4 15.5 11M7 26c3-6 9-10 16-10.5" />
-          </svg>
           <span>Volley 37</span>
           <span class="brand-season">{seasonLabel(season.season)}</span>
         </a>
@@ -68,7 +61,10 @@ const nav = [
                       )}
                       {item.id === 'classements' && <path d="M4 20V11h5v9M9.5 20V5h5v15M15 20v-6h5v6M3 20h18" />}
                       {item.id === 'equipes' && (
-                        <path d="M8.5 3 3.5 5.8l2 4.3 2.2-.8V21h8.6V9.3l2.2.8 2-4.3L15.5 3c-.7 1.7-2 2.8-3.5 2.8S9.2 4.7 8.5 3Z" />
+                        <>
+                          <circle cx="9" cy="8" r="3.5" />
+                          <path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.8c2 .7 3.2 2.4 3.5 5.2" />
+                        </>
                       )}
                     </svg>
                     <span>{item.label}</span>

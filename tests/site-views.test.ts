@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { dayRange, longDay, parisDay, timeOf, weekOf } from '../site/lib/dates.ts';
-import { badgeLabel, clubColor } from '../site/lib/teams.ts';
+import { badgeLabel, clubHue } from '../site/lib/teams.ts';
 import { buildSeason, formOf, groupByDay, matchesBetween, nextMatchDay, roundsOf, teamView, winnerOf, zonesOf } from '../site/lib/views.ts';
 import { CURRENT_POOL_FIXTURES, parseFixture } from './helpers.ts';
 
@@ -111,17 +111,17 @@ describe('standings decorations', () => {
   });
 });
 
-describe('jersey badges', () => {
+describe('team badges', () => {
   const team = (name: string, club: string) => ({ id: 'x', name, club });
 
-  it('shows the team number, or the club initial when the team has none', () => {
-    expect(badgeLabel(team('RS Saint-Cyr 4', 'RS Saint-Cyr'))).toBe('4');
-    expect(badgeLabel(team('Volley Azay Club 2 (2058)', 'Volley Azay Club'))).toBe('2');
+  it('shows the club initial and the team number', () => {
+    expect(badgeLabel(team('RS Saint-Cyr 4', 'RS Saint-Cyr'))).toBe('R4');
+    expect(badgeLabel(team('Volley Azay Club 2 (2058)', 'Volley Azay Club'))).toBe('V2');
     expect(badgeLabel(team('MC Mettray', 'MC Mettray'))).toBe('M');
   });
 
   it('gives every team of a club the same colour', () => {
-    expect(clubColor('RS Saint-Cyr')).toBe(clubColor('RS Saint-Cyr'));
-    expect(clubColor('RS Saint-Cyr')).toMatch(/^#[0-9a-f]{6}$/);
+    expect(clubHue('RS Saint-Cyr')).toBe(clubHue('RS Saint-Cyr'));
+    expect(clubHue('RS Saint-Cyr')).toBeGreaterThanOrEqual(0);
   });
 });

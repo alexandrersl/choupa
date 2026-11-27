@@ -1,11 +1,9 @@
 ---
 import Base from '../../layouts/Base.astro';
-import CourtHero from '../../components/CourtHero.astro';
 import TeamBadge from '../../components/TeamBadge.astro';
 import { BUILD_DAY, href, loadCurrentSeason } from '../../lib/data.ts';
 import { dayOf, longDay, shortDay, timeOf } from '../../lib/dates.ts';
 import { formOf, seasonLabel, teamView, zonesOf, type TeamMatch } from '../../lib/views.ts';
-import { clubColor } from '../../lib/teams.ts';
 
 export function getStaticPaths() {
   return [...loadCurrentSeason().teamById.keys()].map((team) => ({ params: { team } }));
@@ -44,7 +42,8 @@ const statusOf = (m: TeamMatch): string | null => {
   section="equipes"
   description={`Prochain match, résultats et classement de ${team.name}, poule ${pool.pool}, saison ${seasonLabel(season.season)}.`}
 >
-  <CourtHero color={clubColor(team.club)}>
+  <header class="hero">
+  <div class="wrap">
     <div class="team-hero">
       <TeamBadge team={team} size="large" />
       <div>
@@ -68,7 +67,8 @@ const statusOf = (m: TeamMatch): string | null => {
         <dd>{standing.won}<small> sur {standing.played}</small></dd>
       </div>
     </dl>
-  </CourtHero>
+  </div>
+  </header>
 
   <div class="wrap">
     <section class="next" aria-labelledby="prochain">

@@ -1,5 +1,4 @@
 ---
-import CourtHero from './CourtHero.astro';
 import type { PoolData } from '../../core/model.ts';
 import { href, loadCurrentSeason } from '../lib/data.ts';
 
@@ -17,7 +16,8 @@ const tabs = [
 const current = tabs.find((t) => t.id === tab)!;
 ---
 
-<CourtHero>
+<header class="hero">
+<div class="wrap">
   <h1 class="hero-title">Poule {pool.pool}</h1>
   <p class="hero-sub">{pool.teams.length} équipes, matchs aller et retour</p>
   <nav aria-label="Autres poules">
@@ -37,7 +37,8 @@ const current = tabs.find((t) => t.id === tab)!;
       }
     </ul>
   </nav>
-</CourtHero>
+</div>
+</header>
 <nav class="tabs" aria-label={`Poule ${pool.pool}`}>
   <ul class="wrap">
     {

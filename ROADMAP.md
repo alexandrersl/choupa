@@ -4,9 +4,10 @@
 
 - Étapes 0, 1 et 2 terminées le 27/11/2026. Le site est en ligne : https://alexandrersl.github.io/choupa/
 - Étape en cours : 2 bis (design), en attente de validation du propriétaire sur son téléphone.
-  Refonte inspirée des sites et applis de ligues sportives (FotMob, Premier League, LNV, Volleyball World) :
+  Ergonomie inspirée des sites et applis de ligues sportives (FotMob, Premier League, LNV, Volleyball World) :
   barre de navigation en bas, sélecteur de jour et de journée, une ligne par équipe dans les matchs,
-  zones de montée et de descente, maillots aux couleurs des clubs.
+  zones de montée et de descente. Style : monochrome et sobre, à la manière des applis récentes ;
+  une première version aux couleurs du volley a été refusée.
 - Étape suivante : 3 (mon équipe et calendrier).
 - Le site est reconstruit à chaque push sur `main` et chaque matin à 5 h 30 (heure d'hiver) :
   « matchs du jour » et « cette semaine » sont calculés au moment de la construction.
@@ -90,7 +91,8 @@ Critère : le site est en ligne et lisible sur téléphone, en clair et en sombr
 
 Ajoutée le 27/11/2026 : le premier design ne convenait pas.
 
-- [x] Identité visuelle propre au volley (couleurs terrain et ballon, police Barlow, maillots par club).
+- [x] Style visuel moderne et sobre (monochrome, police Geist, pastilles d'équipe teintées).
+      Une première version aux couleurs du volley (terrain, ballon, maillots) a été refusée.
 - [x] Navigation mobile : barre en bas, onglets Classement et Matchs par poule, sélecteurs horizontaux.
 - [x] Pages : Matchs (jour par jour sur trois semaines), Classements, Équipes (par club), poule, équipe.
 - [ ] Validation par le propriétaire sur son téléphone.
