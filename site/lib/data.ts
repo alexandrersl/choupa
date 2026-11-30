@@ -33,6 +33,9 @@ export function absoluteUrl(path: string): string {
   return new URL(href(path), import.meta.env.SITE).toString();
 }
 
+/** Address of a match page, relative to the site. */
+export const matchPath = (matchId: string): string => `matchs/${matchId}/`;
+
 /** Address of a team's calendar file, relative to the site. */
 export const calendarPath = (teamId: string): string => `calendriers/${teamId}.ics`;
 

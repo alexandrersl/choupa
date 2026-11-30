@@ -2742,3 +2742,232 @@ h2 {
     font-size: 1.75rem;
   }
 }
+
+/* Whole match rows open the match page; team names and menus keep their own links. */
+
+.match,
+.tm {
+  position: relative;
+}
+
+/* Positioned, so that it takes no cell of the row's grid. */
+.m-link {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.m-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+  border-radius: 10px;
+}
+
+.m-team,
+.m-foot .directions,
+.m-pool,
+.tm-opponent,
+.tm-result .tag {
+  position: relative;
+  z-index: 1;
+}
+
+@media (hover: hover) {
+  .match:hover,
+  .tm:hover {
+    background: var(--hover);
+  }
+}
+
+.next-hero-more {
+  margin: 0.9rem 0 0;
+  font-size: 0.9rem;
+  font-weight: 550;
+}
+
+/* Match page */
+
+.match-hero .breadcrumb {
+  margin: 0 0 0.75rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.match-state {
+  margin: 0;
+}
+
+.match-when {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  margin: 0.5rem 0 0;
+  font-size: 1.4rem;
+  font-weight: 750;
+  letter-spacing: -0.02em;
+}
+
+.match-when time::first-letter {
+  text-transform: uppercase;
+}
+
+.match-when span {
+  font-variant-numeric: tabular-nums;
+}
+
+.versus {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: stretch;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+}
+
+.versus-team {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 1rem 0.5rem;
+  border-radius: 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  text-align: center;
+}
+
+.versus-team:hover {
+  text-decoration: none;
+  background: var(--hover);
+}
+
+.versus-name {
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+.versus-team small {
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.versus-team.is-loser .versus-name {
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.versus-score {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 2rem;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
+
+.versus-score .is-winner {
+  color: var(--ink);
+}
+
+.versus-vs {
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.match-actions {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.6rem;
+  margin-top: 0.5rem;
+}
+
+.match-actions .directions {
+  margin: 0;
+}
+
+.match-actions .directions summary {
+  justify-content: center;
+  width: 100%;
+  padding: 0.85rem 1rem;
+  font-size: 1rem;
+}
+
+.match-actions .add-to-calendar summary {
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+
+@media (min-width: 30rem) {
+  .match-actions {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.match-subscribe {
+  margin-top: 1.5rem;
+}
+
+.sets-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.sets-table th,
+.sets-table td {
+  padding: 0.6rem 0.5rem;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.sets-table thead th {
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 550;
+  border-bottom: 1px solid var(--line);
+}
+
+.sets-table tbody th {
+  text-align: left;
+  font-weight: 550;
+  padding-left: 0.9rem;
+}
+
+.sets-table tbody tr + tr > * {
+  border-top: 1px solid var(--line);
+}
+
+.sets-table td {
+  color: var(--muted);
+}
+
+.sets-table td.is-winner {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.sets-table .sets-total {
+  color: var(--ink);
+  font-weight: 650;
+  padding-right: 0.9rem;
+}
+
+@media (min-width: 64rem) {
+  .match-hero .wrap,
+  .match-body {
+    max-width: 52rem;
+  }
+
+  .versus-score {
+    font-size: 2.75rem;
+    padding: 0 1rem;
+  }
+
+  .match-when {
+    font-size: 1.75rem;
+  }
+}

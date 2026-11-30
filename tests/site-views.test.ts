@@ -8,6 +8,9 @@ import {
   clubsOf,
   formOf,
   groupByDay,
+  isUpcoming,
+  matchById,
+  otherLegOf,
   matchesBetween,
   nextMatchDay,
   roundsOf,
@@ -204,5 +207,22 @@ describe('my team page', () => {
       ['esvres-vb-4', 'D'],
       ['eso-4', 'D'],
     ]);
+  });
+});
+
+describe('match page', () => {
+  it('finds a match, its pool and its other leg', () => {
+    const { match, pool } = matchById(season, '2026-E-A1-eso-4-rs-saint-cyr-4');
+    expect(pool.pool).toBe('E');
+    expect(otherLegOf(pool, match)?.id).toBe('2026-E-R1-rs-saint-cyr-4-eso-4');
+    expect(() => matchById(season, 'nope')).toThrow(/Match inconnu/);
+  });
+
+  it('puts directions and calendar first only for matches still to play on a known date', () => {
+    const status = (id: string) => isUpcoming(matchById(season, id).match);
+    expect(status('2026-E-A4-rs-saint-cyr-4-ste-maure-vb-1')).toBe(true);
+    expect(status('2026-E-A9-rs-saint-cyr-4-us-chambray-1')).toBe(true);
+    expect(status('2026-E-A2-nppvb-3-useab-4')).toBe(false);
+    expect(status('2026-E-A1-eso-4-rs-saint-cyr-4')).toBe(false);
   });
 });

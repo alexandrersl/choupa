@@ -1,5 +1,5 @@
 import type { APIRoute } from 'astro';
-import { absoluteUrl, loadCurrentSeason } from '../../lib/data.ts';
+import { absoluteUrl, loadCurrentSeason, matchPath } from '../../lib/data.ts';
 import { teamCalendar } from '../../lib/ics.ts';
 
 export function getStaticPaths() {
@@ -17,7 +17,7 @@ export const GET: APIRoute = ({ params }) => {
     teams: new Map(pool.teams.map((t) => [t.id, t])),
     venues: season.venueById,
     fetchedAt: pool.fetchedAt,
-    pageUrl: absoluteUrl(`equipes/${team.id}/`),
+    matchUrl: (matchId) => absoluteUrl(matchPath(matchId)),
   });
   return new Response(body, { headers: { 'Content-Type': 'text/calendar; charset=utf-8' } });
 };

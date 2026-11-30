@@ -1,0 +1,196 @@
+---
+import Base from '../../layouts/Base.astro';
+import AddToCalendar from '../../components/AddToCalendar.astro';
+import Directions from '../../components/Directions.astro';
+import MatchRow from '../../components/MatchRow.astro';
+import TeamBadge from '../../components/TeamBadge.astro';
+import { computeStandings } from '../../../core/standings.ts';
+import { BUILD_DAY, href, loadCurrentSeason } from '../../lib/data.ts';
+import { dayOf, longDay, timeOf } from '../../lib/dates.ts';
+import { isUpcoming, matchById, otherLegOf, seasonLabel, setScore, venueOf, winnerOf } from '../../lib/views.ts';
+
+export function getStaticPaths() {
+  return loadCurrentSeason().pools.flatMap((pool) => pool.matches.map((match) => ({ params: { match: match.id } })));
+}
+
+const season = loadCurrentSeason();
+const { match, pool } = matchById(season, Astro.params.match!);
+const teams = new Map(pool.teams.map((t) => [t.id, t]));
+const home = teams.get(match.home)!;
+const away = teams.get(match.away)!;
+const venue = venueOf(season, match);
+const upcoming = isUpcoming(match);
+const hasResult = match.status === 'validated' || match.status === 'played';
+const waitingForDate = match.status === 'postponed' && !match.postponed?.rescheduled;
+const winner = winnerOf(match);
+const [homeSets, awaySets] = setScore(match);
+const other = otherLegOf(pool, match);
+const standings = computeStandings(pool);
+const rankOf = (teamId: string) => standings.find((row) => row.team === teamId)!;
+const ordinal = (n: number): string => (n === 1 ? '1er' : `${n}e`);
+const legLabel = match.leg === 'A' ? 'aller' : 'retour';
+const roundAnchor = `j${match.round}-${legLabel}`;
+const status = hasResult
+  ? match.status === 'played'
+    ? 'Résultat à valider'
+    : 'Terminé'
+  : waitingForDate
+    ? 'Reporté, date à fixer'
+    : match.status === 'missing'
+      ? 'Résultat non connu'
+      : match.postponed
+        ? 'Reporté à une nouvelle date'
+        : dayOf(match.date) === BUILD_DAY
+          ? 'Aujourd’hui'
+          : 'À venir';
+const sides = [
+  { team: home, sets: homeSets, side: 'home', label: 'Domicile' },
+  { team: away, sets: awaySets, side: 'away', label: 'Extérieur' },
+] as const;
+---
+
+<Base
+  title={`${home.name} - ${away.name}`}
+  section="matchs"
+  description={`${home.name} contre ${away.name}, poule ${pool.pool}, journée ${match.round} ${legLabel}, saison ${seasonLabel(season.season)}.`}
+>
+  <header class="hero match-hero">
+    <div class="wrap">
+      <p class="breadcrumb">
+        <a href={href(`poules/${pool.pool.toLowerCase()}/`)}>Poule {pool.pool}</a>
+        <span aria-hidden="true"> › </span>
+        <a href={href(`poules/${pool.pool.toLowerCase()}/matchs/#${roundAnchor}`)}>Journée {match.round} {legLabel}</a>
+      </p>
+      <h1 class="visually-hidden">{home.name} contre {away.name}</h1>
+      <p class="match-state"><span class:list={['tag', { 'tag-warn': waitingForDate || match.status === 'missing' }]}>{status}</span></p>
+      {
+        !waitingForDate && (
+          <p class="match-when">
+            <time datetime={match.date}>{longDay(dayOf(match.date))} {match.date.slice(0, 4)}</time>
+            <span>{timeOf(match.date)}</span>
+          </p>
+        )
+      }
+
+      <div class="versus">
+        {
+          sides.map(({ team, sets, side, label }, index) => (
+            <>
+              {index === 1 && (
+                <div class="versus-score" aria-label={hasResult ? `${homeSets} sets à ${awaySets}` : undefined}>
+                  {hasResult ? (
+                    <>
+                      <span class:list={{ 'is-winner': winner === 'home' }}>{homeSets}</span>
+                      <span aria-hidden="true">-</span>
+                      <span class:list={{ 'is-winner': winner === 'away' }}>{awaySets}</span>
+                    </>
+                  ) : (
+                    <span class="versus-vs">contre</span>
+                  )}
+                </div>
+              )}
+              <a class:list={['versus-team', { 'is-winner': winner === side, 'is-loser': winner !== null && winner !== side }]} href={href(`equipes/${team.id}/`)}>
+                <TeamBadge team={team} size="large" />
+                <span class="versus-name">{team.name}</span>
+                <small>
+                  {label}, {ordinal(rankOf(team.id).rank)} ({rankOf(team.id).points} pts)
+                </small>
+                {match.forfeit === side && <span class="tag tag-warn">Forfait</span>}
+              </a>
+            </>
+          ))
+        }
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap match-body">
+    {
+      upcoming && (
+        <section class="match-actions" aria-label="Préparer le match">
+          {venue && <Directions venue={venue} variant="button" />}
+          <AddToCalendar match={match} />
+        </section>
+      )
+    }
+
+    {
+      hasResult && match.sets.length > 0 && (
+        <section class="section" aria-labelledby="sets">
+          <h2 id="sets">Détail des sets</h2>
+          <div class="table-wrap">
+            <table class="sets-table">
+              <thead>
+                <tr>
+                  <th scope="col">Équipe</th>
+                  {match.sets.map((_, i) => <th scope="col">Set {i + 1}</th>)}
+                  <th scope="col">Total</th>
+                </tr>
+              </thead>
+              <tbody>
+                {sides.map(({ team, side }) => (
+                  <tr>
+                    <th scope="row">{team.name}</th>
+                    {match.sets.map(([h, a]) => {
+                      const mine = side === 'home' ? h : a;
+                      const theirs = side === 'home' ? a : h;
+                      return <td class:list={{ 'is-winner': mine > theirs }}>{mine}</td>;
+                    })}
+                    <td class="sets-total">{match.sets.reduce((sum, [h, a]) => sum + (side === 'home' ? h : a), 0)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      )
+    }
+
+    <section class="section" aria-labelledby="lieu">
+      <h2 id="lieu">Lieu</h2>
+      <dl class="figures">
+        <div>
+          <dt>Gymnase</dt>
+          <dd>{match.venue}</dd>
+        </div>
+        {
+          venue && (
+            <div>
+              <dt>Commune</dt>
+              <dd>{venue.town}</dd>
+            </div>
+          )
+        }
+        {
+          upcoming && (
+            <div>
+              <dt>Rendez-vous</dt>
+              <dd>{timeOf(match.date)}, début du match au plus tard 30 min après</dd>
+            </div>
+          )
+        }
+      </dl>
+      {waitingForDate && <p class="note">La nouvelle date n’est pas encore fixée. Elle apparaîtra ici dès qu’elle sera publiée.</p>}
+    </section>
+
+    {
+      upcoming && (
+        <p class="note match-subscribe">
+          Pour avoir toute la saison dans votre agenda, abonnez-vous au calendrier de{' '}
+          <a href={href(`equipes/${home.id}/#agenda`)}>{home.name}</a> ou de <a href={href(`equipes/${away.id}/#agenda`)}>{away.name}</a>.
+        </p>
+      )
+    }
+
+    {
+      other && (
+        <section class="section" aria-labelledby="autre-match">
+          <h2 id="autre-match">Match {other.leg === 'A' ? 'aller' : 'retour'}</h2>
+          <ul class="match-list">
+            <MatchRow match={other} teams={teams} showDay />
+          </ul>
+        </section>
+      )
+    }
+  </div>
+</Base>

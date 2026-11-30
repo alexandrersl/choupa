@@ -148,7 +148,8 @@ sur les copies de référence. Un écart est signalé, jamais corrigé en silenc
   Tout est dans `site/styles/global.css`.
 - Navigation : barre en bas de l'écran sur téléphone (Mon équipe, Matchs, Classements, Clubs), en haut sur
   grand écran. Pages : `/` mon équipe, `/matchs/` jour par jour, `/poules/<lettre>/` et `.../matchs/`,
-  `/clubs/` et `/clubs/<club>/`, `/equipes/<équipe>/`, `/calendriers/<équipe>.ics`.
+  `/clubs/` et `/clubs/<club>/`, `/equipes/<équipe>/`, `/matchs/<match>/`, `/calendriers/<équipe>.ics`
+  (abonnement) et `/calendriers/matchs/<match>.ics` (un seul match, même UID que dans les abonnements).
   `/mon-equipe/<équipe>/` est un fragment HTML (sans page autour) que l'accueil charge pour l'équipe suivie :
   le site est statique et ne peut pas savoir à l'avance quelle équipe le visiteur suit. L'identifiant d'un club est le slug de son nom (`rs-saint-cyr`).
 - Grand écran (à partir de 1024 px) : contenu principal et colonne latérale (classement, journée en cours,

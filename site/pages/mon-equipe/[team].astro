@@ -7,7 +7,7 @@ import StandingsTable from '../../components/StandingsTable.astro';
 import TeamBadge from '../../components/TeamBadge.astro';
 import { computeStandings } from '../../../core/standings.ts';
 import { slugify } from '../../../core/slug.ts';
-import { BUILD_DAY, href, loadCurrentSeason } from '../../lib/data.ts';
+import { BUILD_DAY, href, loadCurrentSeason, matchPath } from '../../lib/data.ts';
 import { dayOf, longDay, timeOf } from '../../lib/dates.ts';
 import { formOf, teamHighlights, teamView, venueOf, zonesOf } from '../../lib/views.ts';
 
@@ -71,6 +71,9 @@ const nextSides = next
                 {nextVenue && <Directions venue={nextVenue} variant="button" />}
               </div>
               {next.match.postponed?.rescheduled && <p class="note">Match reporté, nouvelle date.</p>}
+              <p class="next-hero-more">
+                <a href={href(matchPath(next.match.id))}>Ajouter à mon agenda et détails du match</a>
+              </p>
             </>
           ) : (
             <p class="empty">Aucun match à venir avec une date fixée.</p>

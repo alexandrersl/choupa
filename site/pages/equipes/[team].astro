@@ -4,7 +4,7 @@ import CalendarCard from '../../components/CalendarCard.astro';
 import StandingsMini from '../../components/StandingsMini.astro';
 import TeamBadge from '../../components/TeamBadge.astro';
 import { slugify } from '../../../core/slug.ts';
-import { BUILD_DAY, href, loadCurrentSeason } from '../../lib/data.ts';
+import { BUILD_DAY, href, loadCurrentSeason, matchPath } from '../../lib/data.ts';
 import Directions from '../../components/Directions.astro';
 import { dayOf, longDay, shortDay, timeOf } from '../../lib/dates.ts';
 import { formOf, seasonLabel, teamView, venueOf, zonesOf, type TeamMatch } from '../../lib/views.ts';
@@ -163,6 +163,9 @@ const statusOf = (m: TeamMatch): string | null => {
             <ol class="team-matches">
               {l.matches.map((m) => (
                 <li class:list={['tm', { 'is-won': m.outcome === 'V', 'is-lost': m.outcome === 'D' }]}>
+                  <a class="m-link" href={href(matchPath(m.match.id))}>
+                    <span class="visually-hidden">Voir le match contre {m.opponent.name}, journée {m.match.round}</span>
+                  </a>
                   <span class="tm-round">J{m.match.round}</span>
                   <span class="tm-when">
                     {m.match.status === 'postponed' && !m.match.postponed?.rescheduled ? (

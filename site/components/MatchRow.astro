@@ -4,7 +4,7 @@ import TeamBadge from './TeamBadge.astro';
 import { href } from '../lib/data.ts';
 import { dayOf, shortDay, timeOf } from '../lib/dates.ts';
 import Directions from './Directions.astro';
-import { loadCurrentSeason } from '../lib/data.ts';
+import { loadCurrentSeason, matchPath } from '../lib/data.ts';
 import { setScore, venueOf, winnerOf } from '../lib/views.ts';
 
 interface Props {
@@ -29,6 +29,9 @@ const sides = [
 ---
 
 <li class:list={['match', { 'has-result': hasResult, 'has-day': showDay }]} data-teams={`${match.home} ${match.away}`}>
+  <a class="m-link" href={href(matchPath(match.id))}>
+    <span class="visually-hidden">Voir le match {teams.get(match.home)!.name} contre {teams.get(match.away)!.name}</span>
+  </a>
   <div class="m-when">
     {
       waitingForDate ? (

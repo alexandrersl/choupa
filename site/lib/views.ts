@@ -340,3 +340,21 @@ export function teamHighlights(view: TeamView, following = 2, recent = 3): { fol
     recent: all.filter((m) => m.outcome !== null).reverse().slice(0, recent),
   };
 }
+
+/** A match of the season by id, with its pool. */
+export function matchById(season: SeasonView, matchId: string): { match: Match; pool: PoolData } {
+  for (const pool of season.pools) {
+    const match = pool.matches.find((m) => m.id === matchId);
+    if (match) return { match, pool };
+  }
+  throw new Error(`Match inconnu : ${matchId}`);
+}
+
+/** The other leg between the same two teams (return match of a first-leg match, and the reverse). */
+export function otherLegOf(pool: PoolData, match: Match): Match | null {
+  return pool.matches.find((m) => m.home === match.away && m.away === match.home) ?? null;
+}
+
+/** Whether a match is still to be played on a known date: the page then puts directions and calendar first. */
+export const isUpcoming = (match: Match): boolean =>
+  match.status === 'scheduled' || (match.status === 'postponed' && match.postponed?.rescheduled === true);
