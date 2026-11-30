@@ -42,32 +42,3 @@ export function calendarLinks(fileUrl: string, name: string): CalendarLinks {
   };
 }
 
-const utcBasic = (date: Date): string => date.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
-
-/** "Add this event" links of Google Calendar and Outlook (Outlook.com and Microsoft 365 accounts). */
-export function addEventLinks(event: { title: string; location: string; details: string; start: Date; end: Date }): {
-  google: string;
-  outlook: string;
-} {
-  const google = new URLSearchParams({
-    action: 'TEMPLATE',
-    text: event.title,
-    dates: `${utcBasic(event.start)}/${utcBasic(event.end)}`,
-    ctz: 'Europe/Paris',
-    location: event.location,
-    details: event.details,
-  });
-  const outlook = new URLSearchParams({
-    path: '/calendar/action/compose',
-    rru: 'addevent',
-    subject: event.title,
-    startdt: event.start.toISOString(),
-    enddt: event.end.toISOString(),
-    location: event.location,
-    body: event.details,
-  });
-  return {
-    google: `https://calendar.google.com/calendar/render?${google}`,
-    outlook: `https://outlook.live.com/calendar/0/deeplink/compose?${outlook}`,
-  };
-}

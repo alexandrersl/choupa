@@ -17,7 +17,7 @@
 - Le projet tourne sur Node 26 (LTS en cours, `.nvmrc`). Astro 7 exige Node 22.23 ou plus.
   Sur la machine de développement, Node 26 est installé avec nvm sans changer la version par défaut :
   faire `nvm use` dans le dossier du projet.
-- `npm test` (169 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
+- `npm test` (167 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
 - Dernière mise à jour : 30/11/2026
 
 ## Questions ouvertes
@@ -126,9 +126,10 @@ Critère : le propriétaire valide le rendu sur le site en ligne.
       `/calendriers/<équipe>.ics`, vérifié par ical.js dans les tests. Report sans date : événement annulé ;
       nouvelle date : l'événement se déplace (même UID).
 - [x] Boutons « S'abonner » (Google Agenda, Apple, Outlook) et « Télécharger ».
-- [x] Page de chaque match (ajoutée le 30/11/2026) : à venir, elle met en avant « Itinéraire » et « Ajouter à mon
-      agenda » (ce match seul : fichier pour iPhone et Mac, liens Google Agenda et Outlook) ; jouée, le score
-      et le détail des sets. Toute ligne de match y mène.
+- [x] Page de chaque match (ajoutée le 30/11/2026) : à venir, elle met en avant « Itinéraire » et « S'abonner au
+      calendrier » (calendrier complet de l'une des deux équipes) ; jouée, le score et le détail des sets.
+      Toute ligne de match y mène. L'ajout d'un match seul à l'agenda a été retiré à la demande du propriétaire :
+      seul l'abonnement au calendrier complet est proposé.
 - [x] Lien d'itinéraire vers le gymnase sur chaque match (gymnases et communes tirés de la page Plans).
       Au choix : Google Maps, Waze, Plans (Apple) et, sur Android, toute autre appli de cartes.
       Sur téléphone le choix s'ouvre en bas de l'écran ; sur ordinateur, en menu déroulant.

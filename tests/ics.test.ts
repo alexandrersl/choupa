@@ -2,9 +2,8 @@ import ICAL from 'ical.js';
 import { describe, expect, it } from 'vitest';
 import type { Match } from '../core/model.ts';
 import { buildVenues, parseVenues } from '../scraper/parse-clubs.ts';
-import { matchCalendar, teamCalendar, type TeamCalendarInput } from '../site/lib/ics.ts';
-import { addEventLinks, calendarLinks, directionsLinks } from '../site/lib/links.ts';
-import { matchEvent } from '../site/lib/ics.ts';
+import { teamCalendar, type TeamCalendarInput } from '../site/lib/ics.ts';
+import { calendarLinks, directionsLinks } from '../site/lib/links.ts';
 import { CAPTURED_AT, parseFixture, readFixture } from './helpers.ts';
 
 const pool = parseFixture('poule-e.html').data;
@@ -102,29 +101,10 @@ describe('links', () => {
   });
 });
 
-describe('one match', () => {
-  const match = input.matches.find((m) => m.id === '2026-E-A9-rs-saint-cyr-4-us-chambray-1')!;
-
-  it('has a one-event calendar file with the same UID as the team calendars', () => {
-    const [only, ...rest] = parse(matchCalendar(match, input, CAPTURED_AT));
-    expect(rest).toEqual([]);
-    expect(only!.uid).toBe(`${match.id}@volley37`);
-    expect(only!.summary).toBe('RS Saint-Cyr 4 - US Chambray 1');
-    expect(only!.startDate.toJSDate().toISOString()).toBe(new Date('2027-02-15T20:45:00+01:00').toISOString());
-    expect(only!.component.getFirstPropertyValue('url')).toBe(`https://alexandrersl.github.io/choupa/matchs/${match.id}/`);
-  });
-
-  it('links to the Google Calendar and Outlook "new event" forms, two hours from the meeting time', () => {
-    const links = addEventLinks(matchEvent(match, input));
-    const google = new URL(links.google);
-    expect(google.origin + google.pathname).toBe('https://calendar.google.com/calendar/render');
-    expect(google.searchParams.get('action')).toBe('TEMPLATE');
-    expect(google.searchParams.get('text')).toBe('RS Saint-Cyr 4 - US Chambray 1');
-    expect(google.searchParams.get('dates')).toBe('20270215T194500Z/20270215T214500Z');
-    expect(google.searchParams.get('location')).toBe('Gymnase Louis Stanichit, Saint-Cyr-sur-Loire');
-    const outlook = new URL(links.outlook);
-    expect(outlook.searchParams.get('startdt')).toBe('2027-02-15T19:45:00.000Z');
-    expect(outlook.searchParams.get('enddt')).toBe('2027-02-15T21:45:00.000Z');
-    expect(outlook.searchParams.get('subject')).toBe('RS Saint-Cyr 4 - US Chambray 1');
+describe('team calendar events', () => {
+  it('link to the match page', () => {
+    expect(event('2026-E-A1-eso-4-rs-saint-cyr-4').component.getFirstPropertyValue('url')).toBe(
+      'https://alexandrersl.github.io/choupa/matchs/2026-E-A1-eso-4-rs-saint-cyr-4/',
+    );
   });
 });

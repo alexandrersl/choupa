@@ -47,7 +47,7 @@ export interface MatchEvent {
   url: string;
 }
 
-/** Everything a calendar needs to know about a match, shared by the .ics files and the "add to calendar" links. */
+/** Everything a calendar needs to know about a match. */
 export function matchEvent(match: Match, context: MatchContext): MatchEvent {
   const { pool, teams, venues, matchUrl } = context;
   const home = teams.get(match.home)!;
@@ -140,11 +140,6 @@ export function teamCalendar(input: TeamCalendarInput): string {
   );
 }
 
-/** One-event calendar file, to add a single match to a calendar. Same UID as in the team calendars. */
-export function matchCalendar(match: Match, context: MatchContext, fetchedAt: string): string {
-  const event = matchEvent(match, context);
-  return calendar(event.title, 'Match de volley. Site non officiel.', [eventLines(event, fetchedAt)], false);
-}
 
 /** TEXT value escaping (RFC 5545, 3.3.11). */
 function text(value: string): string {

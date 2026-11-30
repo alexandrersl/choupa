@@ -1,8 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
-import AddToCalendar from '../../components/AddToCalendar.astro';
 import Directions from '../../components/Directions.astro';
 import MatchRow from '../../components/MatchRow.astro';
+import SubscribeMenu from '../../components/SubscribeMenu.astro';
 import TeamBadge from '../../components/TeamBadge.astro';
 import { computeStandings } from '../../../core/standings.ts';
 import { BUILD_DAY, href, loadCurrentSeason } from '../../lib/data.ts';
@@ -109,7 +109,7 @@ const sides = [
       upcoming && (
         <section class="match-actions" aria-label="Préparer le match">
           {venue && <Directions venue={venue} variant="button" />}
-          <AddToCalendar match={match} />
+          <SubscribeMenu teams={[home, away]} />
         </section>
       )
     }
@@ -172,15 +172,6 @@ const sides = [
       </dl>
       {waitingForDate && <p class="note">La nouvelle date n’est pas encore fixée. Elle apparaîtra ici dès qu’elle sera publiée.</p>}
     </section>
-
-    {
-      upcoming && (
-        <p class="note match-subscribe">
-          Pour avoir toute la saison dans votre agenda, abonnez-vous au calendrier de{' '}
-          <a href={href(`equipes/${home.id}/#agenda`)}>{home.name}</a> ou de <a href={href(`equipes/${away.id}/#agenda`)}>{away.name}</a>.
-        </p>
-      )
-    }
 
     {
       other && (
