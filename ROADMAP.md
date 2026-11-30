@@ -4,12 +4,16 @@
 
 - Étapes 0, 1 et 2 terminées le 27/11/2026, étape 2 bis (design) le 30/11/2026.
   Le site est en ligne : https://alexandrersl.github.io/choupa/
-- Étape en cours : 3 (mon équipe et calendrier). Tout est fait et en ligne ; reste le critère, qui demande
-  un essai réel par le propriétaire : s'abonner depuis Google Agenda et depuis un iPhone.
-- Étape suivante : 4 (automatisation).
-- Le site est reconstruit à chaque push sur `main` et chaque matin à 5 h 30 (heure d'hiver) :
-  « matchs du jour » et « cette semaine » sont calculés au moment de la construction.
-  Les données, elles, ne sont pas encore collectées automatiquement (étape 4) : `npm run scrape` à la main.
+- Étape 3 (mon équipe et calendrier) : tout est en ligne ; reste l'essai réel d'abonnement au calendrier
+  dans Google Agenda et sur iPhone, par le propriétaire.
+- Étape en cours : 4 (automatisation), mise en place le 30/11/2026. Reste à constater le critère : un résultat
+  saisi un soir de match doit apparaître sur le site sans intervention.
+- Collecte automatique (`.github/workflows/collect.yml`) : toutes les 30 minutes les soirs de semaine
+  (22 h à 0 h 30 en hiver), toutes les 2 heures en journée. Commit et redéploiement seulement si `data/` change.
+  En cas d'échec, une issue « La collecte automatique échoue » est ouverte (e-mail de GitHub au propriétaire)
+  et se ferme seule à la collecte réussie suivante.
+- Le site est aussi reconstruit chaque matin à 5 h 30 (heure d'hiver) : « aujourd'hui » et « cette semaine »
+  sont calculés au moment de la construction.
 - Le projet tourne sur Node 26 (LTS en cours, `.nvmrc`). Astro 7 exige Node 22.23 ou plus.
   Sur la machine de développement, Node 26 est installé avec nvm sans changer la version par défaut :
   faire `nvm use` dans le dossier du projet.
@@ -130,10 +134,17 @@ Critère : l'abonnement fonctionne dans Google Agenda et sur iPhone, et un repor
 
 ## Étape 4 — Automatisation
 
-- [ ] Workflow planifié : collecte, commit seulement si `data/` change, déploiement.
-- [ ] Fréquence : plus souvent les soirs de match (lundi à jeudi), rarement le reste du temps.
-- [ ] Alerte en cas d'échec de la collecte (issue GitHub ou e-mail).
-- [ ] Parade à la désactivation des workflows planifiés après 60 jours sans activité.
+- [x] Workflow planifié : collecte, commit seulement si `data/` change, déploiement.
+      Le déploiement est appelé par la collecte : un push fait par un workflow ne déclenche pas les autres.
+- [x] Fréquence : plus souvent les soirs de match, rarement le reste du temps. Les matchs se jouent du lundi
+      au vendredi (20 h à 21 h) : toutes les 30 min de 22 h à 0 h 30 (heure d'hiver) du lundi au vendredi,
+      toutes les 2 h de 7 h à 21 h tous les jours. Au plus 14 collectes de 8 pages par jour.
+- [x] Alerte en cas d'échec de la collecte : une seule issue ouverte à la fois, mise à jour, fermée au retour
+      à la normale. Les avertissements (égalité à la moyenne…) n'ouvrent pas d'issue.
+- [x] Parade à la désactivation des workflows planifiés après 60 jours sans activité : le 1er de chaque mois,
+      les deux workflows sont réactivés par l'API de GitHub, sans commit. À surveiller à l'intersaison
+      (juin à octobre) : si un workflow est quand même désactivé, le réactiver dans l'onglet Actions.
+- [ ] Constater qu'un résultat saisi un soir de match apparaît sans intervention.
 
 Critère : un résultat saisi sur le site source apparaît sans intervention.
 

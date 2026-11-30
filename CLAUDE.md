@@ -17,7 +17,8 @@ Site statique, sans serveur ni base de données.
 4. `site/` : Astro génère les pages HTML et les fichiers `.ics` à partir de `data/`.
    La logique d'affichage (dates, journées, bilan d'équipe) est dans `site/lib/`, testée ;
    les fichiers `.astro` ne font que la mise en page.
-5. `.github/workflows/` : collecte planifiée, commit uniquement si `data/` a changé, puis déploiement.
+5. `.github/workflows/` : `collect.yml` (collecte planifiée, commit uniquement si `data/` a changé, puis
+   appel de `deploy.yml`, issue en cas d'échec) et `deploy.yml` (tests, construction, GitHub Pages).
 
 Le site ne lit jamais le site source au moment de l'affichage. Seul le scraper le fait.
 Cette frontière doit rester nette : le jour où la commission donne un accès direct aux données,

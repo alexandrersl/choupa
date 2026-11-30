@@ -7,21 +7,28 @@ on:
   schedule:
     - cron: '30 4 * * *'
   workflow_dispatch:
+  # Called by the collection workflow after it commits new data: pushes made by a workflow
+  # do not trigger other workflows, so the "push" trigger above would not fire.
+  workflow_call:
+    inputs:
+      ref:
+        description: Commit or branch to build (the one just pushed by the collection).
+        type: string
+        default: ''
 
 permissions:
   contents: read
   pages: write
   id-token: write
 
-concurrency:
-  group: pages
-  cancel-in-progress: false
-
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          # When called after a data commit, build that commit rather than the one that started the run.
+          ref: ${{ inputs.ref }}
       - uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
@@ -37,6 +44,9 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    concurrency:
+      group: pages
+      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
