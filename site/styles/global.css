@@ -2153,8 +2153,9 @@ h2 {
   font-weight: 650;
 }
 
+/* Matches of the followed team: a light tint, which follows the rounded corners of the list. */
 .match.is-mine {
-  box-shadow: inset 3px 0 0 var(--accent);
+  background: color-mix(in srgb, var(--accent) 7%, var(--surface));
 }
 
 @media (min-width: 64rem) {
@@ -2490,8 +2491,9 @@ h2 {
   justify-self: start;
 }
 
+/* On the "my team" page every match is the team's own: no tint. */
 .mine .match.is-mine {
-  box-shadow: none;
+  background: none;
 }
 
 .mine-title {
@@ -2784,9 +2786,27 @@ h2 {
 
 @media (hover: hover) {
   .match:hover,
-  .tm:hover {
+  .tm:hover,
+  .mine .match.is-mine:hover {
     background: var(--hover);
   }
+
+  .match.is-mine:hover {
+    background: color-mix(in srgb, var(--accent) 12%, var(--surface));
+  }
+}
+
+/* Rows take the rounded corners of their list, so that a background never overflows them. */
+.match-list > li:first-child,
+.team-matches > li:first-child {
+  border-top-left-radius: calc(var(--radius) - 1px);
+  border-top-right-radius: calc(var(--radius) - 1px);
+}
+
+.match-list > li:last-child,
+.team-matches > li:last-child {
+  border-bottom-left-radius: calc(var(--radius) - 1px);
+  border-bottom-right-radius: calc(var(--radius) - 1px);
 }
 
 .next-hero-more {
@@ -3002,5 +3022,4 @@ h2 {
 
 .is-my-pool .match-list {
   border-color: var(--accent);
-  box-shadow: 0 0 0 1px var(--accent);
 }
