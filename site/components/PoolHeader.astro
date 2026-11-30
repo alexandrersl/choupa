@@ -21,8 +21,10 @@ const currentTab = tabs.find((t) => t.id === tab)!;
 
 <header class="hero">
 <div class="wrap">
+  <div class="head-row">
   <h1 class="hero-title" data-pool-group={current ? pool.pool : undefined} data-keep-place>Poule {pool.pool} <span class="my-tag">Ma poule</span></h1>
   <SeasonSelect target={(s) => (s.pools.some((p) => p.pool === pool.pool) ? `poules/${pool.pool.toLowerCase()}/${currentTab.path}` : 'poules/')} />
+  </div>
   <p class="hero-sub">{pool.teams.length} équipes, matchs aller et retour</p>
   <nav aria-label="Autres poules">
     <ul class="pool-switch">

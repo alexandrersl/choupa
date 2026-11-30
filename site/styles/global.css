@@ -2089,6 +2089,59 @@ h2 {
   margin: 0.6rem 0 0;
 }
 
+/*
+ * Page title with the season selector on its right, centred on the first line of the title.
+ * When the title does not fit beside it (long team names on phones), the selector goes below.
+ */
+.head-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  column-gap: 0.75rem;
+}
+
+.head-row > h1 {
+  min-width: 0;
+}
+
+.head-row > .season-select {
+  flex: none;
+  margin: calc((1.15 * var(--head-size, 2.25rem) - 1.95rem) / 2) 0 0;
+}
+
+.head-row .season-menu {
+  left: auto;
+  right: 0;
+}
+
+.team-hero > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.team-hero .head-row {
+  --head-size: 1.9rem;
+}
+
+/* On phones the selector shows the season only: the title keeps the room. */
+@media (max-width: 47.99rem) {
+  .season-select summary .season-word,
+  .season-select summary .season-now {
+    display: none;
+  }
+}
+
+@media (min-width: 64rem) {
+  .head-row {
+    --head-size: 2.75rem;
+  }
+
+  .hero-team .head-row {
+    --head-size: 2.5rem;
+  }
+}
+
 .season-select summary {
   padding: 0.35rem 0.8rem;
   border: 1px solid var(--line);

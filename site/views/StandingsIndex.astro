@@ -14,8 +14,10 @@ const letters = season.pools.map((p) => p.pool);
 
 <Base title="Classements" section="classements">
   <div class="page-head wrap">
-    <h1>Classements</h1>
-    <SeasonSelect target={() => 'poules/'} />
+    <div class="head-row">
+      <h1>Classements</h1>
+      <SeasonSelect target={() => 'poules/'} />
+    </div>
     <p class="page-sub">
       {COUNTS[letters.length] ?? letters.length} poules, de la {letters[0]} (la plus forte) à la {letters.at(-1)}{current ? '.' : ', classements finaux.'}
     </p>

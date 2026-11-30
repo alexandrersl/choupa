@@ -16,8 +16,10 @@ const clubCount = clubsOf(season).length;
 
 <Base title="Clubs" section="clubs">
   <div class="page-head wrap">
-    <h1>Clubs</h1>
-    <SeasonSelect target={() => 'clubs/'} />
+    <div class="head-row">
+      <h1>Clubs</h1>
+      <SeasonSelect target={() => 'clubs/'} />
+    </div>
     <p class="page-sub">
       {clubCount} clubs et {season.teamById.size} équipes, rangés par commune.
       {current && ' Touchez l’étoile d’une équipe pour en faire votre équipe.'}

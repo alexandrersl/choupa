@@ -13,7 +13,8 @@ const shown = pageSeason(Astro.locals);
 
 <details class="directions season-select">
   <summary aria-label={`Saison ${seasonLabel(shown.season)}. Changer de saison`}>
-    Saison {seasonLabel(shown.season)}
+    <span class="season-word">Saison</span>
+    {seasonLabel(shown.season)}
     {isCurrentSeason(shown) && <span class="season-now">en cours</span>}
   </summary>
   <ul class="directions-menu season-menu">

@@ -33,7 +33,10 @@ const pools = [...new Set(club.teams.map(({ pool }) => pool.pool))].sort();
     <div class="wrap team-hero">
       <ClubBadge club={club.name} size="large" />
       <div>
-        <h1 class="hero-title" data-club-group={club.id} data-keep-place>{club.name} <span class="my-tag">Mon club</span></h1>
+        <div class="head-row">
+          <h1 class="hero-title" data-club-group={club.id} data-keep-place>{club.name} <span class="my-tag">Mon club</span></h1>
+          <SeasonSelect target={(s) => (clubsOf(s).some((c) => c.id === club.id) ? `clubs/${club.id}/` : 'clubs/')} />
+        </div>
         {
           (club.fullName || club.town) && (
             <p class="hero-sub hero-sub-strong">
@@ -46,7 +49,6 @@ const pools = [...new Set(club.teams.map(({ pool }) => pool.pool))].sort();
           {pools.length === 1 ? ` poule ${pools[0]}` : ` poules ${pools.slice(0, -1).join(', ')} et ${pools.at(-1)}`},
           saison {seasonLabel(season.season)}
         </p>
-        <SeasonSelect target={(s) => (clubsOf(s).some((c) => c.id === club.id) ? `clubs/${club.id}/` : 'clubs/')} />
       </div>
     </div>
   </header>

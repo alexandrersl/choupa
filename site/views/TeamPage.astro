@@ -59,11 +59,13 @@ const statusOf = (m: TeamMatch): string | null => {
     <div class="team-hero">
       <TeamBadge team={team} size="large" />
       <div>
-        <h1 class="hero-title">{team.name}</h1>
+        <div class="head-row">
+          <h1 class="hero-title">{team.name}</h1>
+          <SeasonSelect target={otherSeason} />
+        </div>
         <p class="hero-sub">
           <a href={link(`clubs/${slugify(team.club)}/`)}>{team.club}</a>, <a href={link(`poules/${pool.pool.toLowerCase()}/`)}>poule {pool.pool}</a>
         </p>
-        <SeasonSelect target={otherSeason} />
         {current && (
           <button type="button" class="follow" data-follow={team.id} aria-pressed="false" hidden>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9L12 3.5Z" /></svg>
