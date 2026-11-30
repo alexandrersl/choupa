@@ -1,0 +1,14 @@
+---
+import TeamPage from '../../../../views/TeamPage.astro';
+import { loadArchivedSeasons } from '../../../../lib/data.ts';
+
+export function getStaticPaths() {
+  return loadArchivedSeasons().flatMap((season) =>
+    [...season.teamById.keys()].map((team) => ({ params: { season: String(season.season), team }, props: { season } })),
+  );
+}
+
+Astro.locals.season = Astro.props.season;
+---
+
+<TeamPage team={Astro.params.team} />

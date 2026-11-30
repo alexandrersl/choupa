@@ -1,0 +1,15 @@
+---
+import ClubPage from '../../../../views/ClubPage.astro';
+import { loadArchivedSeasons } from '../../../../lib/data.ts';
+import { clubsOf } from '../../../../lib/views.ts';
+
+export function getStaticPaths() {
+  return loadArchivedSeasons().flatMap((season) =>
+    clubsOf(season).map((club) => ({ params: { season: String(season.season), club: club.id }, props: { season } })),
+  );
+}
+
+Astro.locals.season = Astro.props.season;
+---
+
+<ClubPage club={Astro.params.club} />

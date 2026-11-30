@@ -17,7 +17,10 @@
 - Le projet tourne sur Node 26 (LTS en cours, `.nvmrc`). Astro 7 exige Node 22.23 ou plus.
   Sur la machine de développement, Node 26 est installé avec nvm sans changer la version par défaut :
   faire `nvm use` dans le dossier du projet.
-- `npm test` (167 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
+- Étape 5 commencée le 30/11/2026 par les archives : les 85 poules de 2009 à 2025 sont collectées
+  (`npm run scrape:archives`, une fois) et consultables avec le sélecteur de saison. Leur classement recalculé
+  est identique à celui du site source, après correction des règles de forfait et de départage.
+- `npm test` (280 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
 - Dernière mise à jour : 30/11/2026
 
 ## Questions ouvertes
@@ -155,7 +158,10 @@ Critère : un résultat saisi sur le site source apparaît sans intervention.
 ## Étape 5 — Contenu et archives
 
 - [ ] Pages éditoriales : présentation, règlement, clubs, gymnases et plans.
-- [ ] Archives depuis 2009 et historique d'une équipe sur plusieurs saisons.
+- [x] Archives depuis 2009 (30/11/2026) : classements, matchs des poules, clubs et équipes de chaque saison,
+      sous `/saisons/<année>/`, avec un sélecteur de saison sur ces pages. Sans pages match (poids du site).
+      Les communes et gymnases des archives sont ceux de la saison en cours (le site source ne les archive pas).
+- [ ] Historique d'une équipe sur plusieurs saisons (classement final de chaque saison sur sa page).
 
 ## Étape 6 — Finitions
 

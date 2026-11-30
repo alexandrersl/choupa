@@ -1894,6 +1894,10 @@ h2 {
     align-items: start;
   }
 
+  .club-columns.is-single {
+    grid-template-columns: 1fr;
+  }
+
   .hero-team .wrap {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(24rem, auto);
@@ -2076,6 +2080,53 @@ h2 {
 
 .directions-title {
   display: none;
+}
+
+/* Season selector: the current season by default, archives under /saisons/<year>/. */
+.season-select {
+  display: block;
+  width: fit-content;
+  margin: 0.6rem 0 0;
+}
+
+.season-select summary {
+  padding: 0.35rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 0.875rem;
+  font-weight: 550;
+  font-variant-numeric: tabular-nums;
+}
+
+.season-select summary:hover {
+  background: var(--hover);
+}
+
+.season-now {
+  color: var(--muted);
+  font-size: 0.8em;
+  font-weight: 500;
+}
+
+.season-menu {
+  max-height: min(24rem, 60dvh);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  font-variant-numeric: tabular-nums;
+}
+
+.season-menu a {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.season-menu a[aria-current] {
+  background: var(--hover);
+  font-weight: 650;
 }
 
 /* On phones the menu is a sheet above the bottom bar: always on screen, large targets. */

@@ -2,8 +2,7 @@
 import type { PoolData } from '../../core/model.ts';
 import { computeStandings } from '../../core/standings.ts';
 import TeamBadge from './TeamBadge.astro';
-import { href, loadCurrentSeason } from '../lib/data.ts';
-import { zonesOf } from '../lib/views.ts';
+import { href, pageSeason, seasonPath, seasonZones } from '../lib/data.ts';
 
 interface Props {
   pool: PoolData;
@@ -12,7 +11,8 @@ interface Props {
 
 const { pool, highlight } = Astro.props;
 const rows = computeStandings(pool);
-const zones = zonesOf(loadCurrentSeason(), pool);
+const season = pageSeason(Astro.locals);
+const zones = seasonZones(season, pool);
 const teams = new Map(pool.teams.map((t) => [t.id, t]));
 ---
 
@@ -39,7 +39,7 @@ const teams = new Map(pool.teams.map((t) => [t.id, t]));
         >
           <td class="c-rank">{row.rank}</td>
           <th scope="row" class="c-team">
-            <a href={href(`equipes/${row.team}/`)}>
+            <a href={href(seasonPath(season, `equipes/${row.team}/`))}>
               <TeamBadge team={teams.get(row.team)!} />
               <span>{row.name}</span>
             </a>

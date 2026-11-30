@@ -1,0 +1,70 @@
+---
+import Base from '../layouts/Base.astro';
+import ClubBadge from '../components/ClubBadge.astro';
+import TeamBadge from '../components/TeamBadge.astro';
+import SeasonSelect from '../components/SeasonSelect.astro';
+import { href, isCurrentSeason, pageSeason, seasonPath } from '../lib/data.ts';
+import { slugify } from '../../core/slug.ts';
+import { clubsByTown, clubsOf } from '../lib/views.ts';
+
+const season = pageSeason(Astro.locals);
+const current = isCurrentSeason(season);
+const link = (path: string): string => href(seasonPath(season, path));
+const towns = clubsByTown(season);
+const clubCount = clubsOf(season).length;
+---
+
+<Base title="Clubs" section="clubs">
+  <div class="page-head wrap">
+    <h1>Clubs</h1>
+    <SeasonSelect target={() => 'clubs/'} />
+    <p class="page-sub">
+      {clubCount} clubs et {season.teamById.size} équipes, rangés par commune.
+      {current && ' Touchez l’étoile d’une équipe pour en faire votre équipe.'}
+    </p>
+  </div>
+
+  <div class="wrap club-list">
+    {
+      towns.map(({ town, clubs }) => (
+        <section class="town" id={slugify(town ?? 'autres')} aria-labelledby={`commune-${slugify(town ?? 'autres')}`} data-town-group>
+          <h2 class="town-name" id={`commune-${slugify(town ?? 'autres')}`}>
+            {town ?? 'Commune non renseignée'}
+          </h2>
+          {clubs.map((club) => (
+            <div class="club-card" data-club-group={club.id}>
+              <h3 class="club-card-head">
+                <a href={link(`clubs/${club.id}/`)}>
+                  <ClubBadge club={club.name} />
+                  <span class="club-card-name">
+                    {club.name}
+                    {club.fullName && <span class="club-card-full">{club.fullName}</span>}
+                  </span>
+                  <span class="my-tag">Mon club</span>
+                  <span class="club-card-count">{club.teams.length === 1 ? '1 équipe' : `${club.teams.length} équipes`}</span>
+                  <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
+                </a>
+              </h3>
+              <ul class="team-list">
+                {club.teams.map(({ team, pool }) => (
+                  <li class="team-list-item" data-team={team.id}>
+                    <a href={link(`equipes/${team.id}/`)}>
+                      <TeamBadge team={team} />
+                      <span class="team-list-name">{team.name}</span>
+                      <span class="team-list-pool">Poule {pool.pool}</span>
+                    </a>
+                    {current && (
+                      <button type="button" class="star" data-follow={team.id} aria-pressed="false" aria-label={`Choisir ${team.name} comme mon équipe`} hidden>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9L12 3.5Z" /></svg>
+                      </button>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </section>
+      ))
+    }
+  </div>
+</Base>

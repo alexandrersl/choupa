@@ -1,6 +1,7 @@
 ---
 import type { PoolData } from '../../core/model.ts';
-import { href, loadCurrentSeason } from '../lib/data.ts';
+import SeasonSelect from './SeasonSelect.astro';
+import { href, isCurrentSeason, pageSeason, seasonPath } from '../lib/data.ts';
 
 interface Props {
   pool: PoolData;
@@ -8,17 +9,20 @@ interface Props {
 }
 
 const { pool, tab } = Astro.props;
-const season = loadCurrentSeason();
+const season = pageSeason(Astro.locals);
+const current = isCurrentSeason(season);
+const link = (path: string): string => href(seasonPath(season, path));
 const tabs = [
   { id: 'classement', label: 'Classement', path: '' },
   { id: 'matchs', label: 'Matchs', path: 'matchs/' },
 ] as const;
-const current = tabs.find((t) => t.id === tab)!;
+const currentTab = tabs.find((t) => t.id === tab)!;
 ---
 
 <header class="hero">
 <div class="wrap">
-  <h1 class="hero-title" data-pool-group={pool.pool} data-keep-place>Poule {pool.pool} <span class="my-tag">Ma poule</span></h1>
+  <h1 class="hero-title" data-pool-group={current ? pool.pool : undefined} data-keep-place>Poule {pool.pool} <span class="my-tag">Ma poule</span></h1>
+  <SeasonSelect target={(s) => (s.pools.some((p) => p.pool === pool.pool) ? `poules/${pool.pool.toLowerCase()}/${currentTab.path}` : 'poules/')} />
   <p class="hero-sub">{pool.teams.length} équipes, matchs aller et retour</p>
   <nav aria-label="Autres poules">
     <ul class="pool-switch">
@@ -26,8 +30,8 @@ const current = tabs.find((t) => t.id === tab)!;
         season.pools.map((p) => (
           <li>
             <a
-              href={href(`poules/${p.pool.toLowerCase()}/${current.path}`)}
-              data-pool-group={p.pool}
+              href={link(`poules/${p.pool.toLowerCase()}/${currentTab.path}`)}
+              data-pool-group={current ? p.pool : undefined}
               data-keep-place
               aria-current={p.pool === pool.pool ? 'page' : undefined}
               aria-label={`Poule ${p.pool}`}
@@ -46,7 +50,7 @@ const current = tabs.find((t) => t.id === tab)!;
     {
       tabs.map((t) => (
         <li>
-          <a href={href(`poules/${pool.pool.toLowerCase()}/${t.path}`)} aria-current={t.id === tab ? 'page' : undefined}>
+          <a href={link(`poules/${pool.pool.toLowerCase()}/${t.path}`)} aria-current={t.id === tab ? 'page' : undefined}>
             {t.label}
           </a>
         </li>

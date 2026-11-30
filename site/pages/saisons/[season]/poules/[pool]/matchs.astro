@@ -1,0 +1,14 @@
+---
+import PoolMatches from '../../../../../views/PoolMatches.astro';
+import { loadArchivedSeasons } from '../../../../../lib/data.ts';
+
+export function getStaticPaths() {
+  return loadArchivedSeasons().flatMap((season) =>
+    season.pools.map((pool) => ({ params: { season: String(season.season), pool: pool.pool.toLowerCase() }, props: { season, pool } })),
+  );
+}
+
+Astro.locals.season = Astro.props.season;
+---
+
+<PoolMatches pool={Astro.props.pool} />

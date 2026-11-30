@@ -156,6 +156,13 @@ sur les copies de référence. Un écart est signalé, jamais corrigé en silenc
   (abonnement au calendrier complet d'une équipe ; pas d'ajout d'un match seul, choix du 30/11/2026).
   `/mon-equipe/<équipe>/` est un fragment HTML (sans page autour) que l'accueil charge pour l'équipe suivie :
   le site est statique et ne peut pas savoir à l'avance quelle équipe le visiteur suit. L'identifiant d'un club est le slug de son nom (`rs-saint-cyr`).
+  `/choisir-equipe/` est aussi un fragment : la liste du sélecteur d'équipe, chargée à son ouverture.
+- Saisons : la saison en cours est à la racine ; les archives reprennent les pages classements, poules, clubs
+  et équipes sous `/saisons/<année>/` (mêmes vues dans `site/views/`, saison passée par `Astro.locals.season`).
+  Un sélecteur de saison, réglé sur la saison en cours, mène à la page équivalente d'une autre saison.
+  Pas de pages match, d'équipe suivie, de calendrier, de prochain match ni de zones de montée et de descente
+  dans les archives. Les archives (2009 à 2025) sont collectées une fois par `npm run scrape:archives`,
+  pas par la collecte automatique.
 - Grand écran (à partir de 1024 px) : contenu principal et colonne latérale (classement, journée en cours,
   prochain match), tableaux de classement complets, listes en grille. Le rendu téléphone reste la référence.
 

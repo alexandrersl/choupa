@@ -201,6 +201,9 @@ export function teamView(season: SeasonView, teamId: string, today: DayKey): Tea
  * Promotion and relegation places, from article 15 of the rules: the first two teams go up,
  * the last two go down. The top pool has no promotion and the bottom pool no relegation.
  */
+/** No promotion or relegation shown: archived seasons, whose rules are not known. */
+export const NO_ZONES = { up: 0, down: 0, upTo: null, downTo: null };
+
 export function zonesOf(season: SeasonView, pool: PoolData): { up: number; down: number; upTo: string | null; downTo: string | null } {
   const letters = season.pools.map((p) => p.pool);
   const index = letters.indexOf(pool.pool);

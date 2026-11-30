@@ -3,7 +3,7 @@ import '@fontsource-variable/geist/wght.css';
 import '../styles/global.css';
 import TeamPicker from '../components/TeamPicker.astro';
 import ThemeSwitch from '../components/ThemeSwitch.astro';
-import { SOURCE_URL, href, loadCurrentSeason } from '../lib/data.ts';
+import { SOURCE_URL, href, isCurrentSeason, loadCurrentSeason, pageSeason } from '../lib/data.ts';
 import { formatInstant } from '../lib/dates.ts';
 import { seasonLabel } from '../lib/views.ts';
 
@@ -17,7 +17,12 @@ interface Props {
 const { title, description, section } = Astro.props;
 const season = loadCurrentSeason();
 const SITE_NAME = 'Volley UFOLEP-FSGT 37';
-const pageTitle = section === 'mon-equipe' ? `${SITE_NAME} : championnat d’Indre-et-Loire` : `${title} | ${SITE_NAME}`;
+const shown = pageSeason(Astro.locals);
+const archived = isCurrentSeason(shown) ? null : shown.season;
+const pageTitle =
+  section === 'mon-equipe'
+    ? `${SITE_NAME} : championnat d’Indre-et-Loire`
+    : `${title}${archived === null ? '' : `, saison ${archived}-${archived + 1}`} | ${SITE_NAME}`;
 const nav = [
   { id: 'mon-equipe', label: 'Mon équipe', path: '/' },
   { id: 'matchs', label: 'Matchs', path: 'matchs/' },
@@ -44,7 +49,7 @@ const nav = [
     <meta
       name="description"
       content={description ??
-        `Résultats, classements et calendrier du championnat de volley UFOLEP-FSGT d’Indre-et-Loire, saison ${seasonLabel(season.season)}.`}
+        `Résultats, classements et calendrier du championnat de volley UFOLEP-FSGT d’Indre-et-Loire, saison ${seasonLabel(shown.season)}.`}
     />
     <link rel="icon" href={href('favicon.svg')} type="image/svg+xml" />
   </head>
@@ -55,7 +60,7 @@ const nav = [
         <a class="brand" href={href('/')}>
           <img class="brand-logo" src={href('logo.svg')} alt="" width="714" height="714" />
           <span>Volley <span class="brand-league">UFOLEP-FSGT</span> 37</span>
-          <span class="brand-season">{seasonLabel(season.season)}</span>
+          <span class="brand-season">{seasonLabel(shown.season)}</span>
         </a>
         <nav class="mainnav" aria-label="Navigation principale">
           <ul>

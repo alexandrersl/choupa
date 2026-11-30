@@ -1,25 +1,64 @@
 import type { ClubsData, PoolData, VenuesData } from '../../core/model.ts';
 import { parisDay, type DayKey } from './dates.ts';
-import { buildSeason, type SeasonView } from './views.ts';
+import { buildSeason, NO_ZONES, zonesOf, type SeasonView } from './views.ts';
 
 const poolFiles = import.meta.glob<PoolData>('../../data/*/poule-*.json', { eager: true, import: 'default' });
 const clubFiles = import.meta.glob<ClubsData>('../../data/*/clubs.json', { eager: true, import: 'default' });
 const venueFiles = import.meta.glob<VenuesData>('../../data/*/venues.json', { eager: true, import: 'default' });
 
-let cached: SeasonView | undefined;
+let seasons: SeasonView[] | undefined;
 
-/** The most recent season found in data/, read once per build. */
-export function loadCurrentSeason(): SeasonView {
-  if (cached) return cached;
+/**
+ * Every season found in data/, most recent first, read once per build. Archived seasons have no
+ * clubs or halls file: they use those of the current season (towns, full names, hall towns).
+ */
+export function loadSeasons(): SeasonView[] {
+  if (seasons) return seasons;
   const pools = Object.values(poolFiles);
-  const latest = Math.max(...pools.map((p) => p.season));
-  if (!Number.isFinite(latest)) {
+  const years = [...new Set(pools.map((p) => p.season))].sort((a, b) => b - a);
+  const latest = years[0];
+  if (latest === undefined) {
     throw new Error('Aucune donnée dans data/ : lancer `npm run scrape`.');
   }
   const clubs = Object.values(clubFiles).find((c) => c.season === latest);
   const venues = Object.values(venueFiles).find((v) => v.season === latest);
-  cached = buildSeason(pools.filter((p) => p.season === latest), clubs, venues);
-  return cached;
+  seasons = years.map((year) => buildSeason(pools.filter((p) => p.season === year), clubs, venues));
+  return seasons;
+}
+
+/** The season in progress: the most recent one in data/. */
+export function loadCurrentSeason(): SeasonView {
+  return loadSeasons()[0]!;
+}
+
+export function loadSeason(year: number): SeasonView {
+  const season = loadSeasons().find((s) => s.season === year);
+  if (!season) throw new Error(`Saison absente de data/ : ${year}`);
+  return season;
+}
+
+/** Archived seasons, most recent first. */
+export const loadArchivedSeasons = (): SeasonView[] => loadSeasons().slice(1);
+
+export const isCurrentSeason = (season: SeasonView): boolean => season.season === loadCurrentSeason().season;
+
+/**
+ * Season shown by the page being built: archive routes set `Astro.locals.season`, every other page
+ * shows the current season.
+ */
+export function pageSeason(locals: App.Locals): SeasonView {
+  return locals.season ?? loadCurrentSeason();
+}
+
+/** Promotion and relegation zones, shown for the current season only. */
+export function seasonZones(season: SeasonView, pool: PoolData): ReturnType<typeof zonesOf> {
+  return isCurrentSeason(season) ? zonesOf(season, pool) : NO_ZONES;
+}
+
+/** Path of a page within a season: the current season at the root, archives under /saisons/<year>/. */
+export function seasonPath(season: SeasonView, path: string): string {
+  const clean = path.replace(/^\//, '');
+  return isCurrentSeason(season) ? clean : `saisons/${season.season}/${clean}`;
 }
 
 /** URL of a page of the site, with the deployment base path. */

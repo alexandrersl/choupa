@@ -228,3 +228,17 @@ describe('match page', () => {
     expect(status('2026-E-A1-eso-4-rs-saint-cyr-4')).toBe(false);
   });
 });
+
+describe('seasons', () => {
+  it('serves the current season at the root and archives under /saisons/<year>/', async () => {
+    const { loadArchivedSeasons, loadCurrentSeason, loadSeasons, seasonPath, seasonZones } = await import('../site/lib/data.ts');
+    const current = loadCurrentSeason();
+    const archives = loadArchivedSeasons();
+    expect(loadSeasons()[0]).toBe(current);
+    expect(archives.map((s) => s.season)).toEqual([...archives.map((s) => s.season)].sort((a, b) => b - a));
+    expect(seasonPath(current, '/poules/e/')).toBe('poules/e/');
+    expect(seasonPath(archives[0]!, 'poules/e/')).toBe(`saisons/${archives[0]!.season}/poules/e/`);
+    expect(seasonZones(archives[0]!, archives[0]!.pools[0]!)).toMatchObject({ up: 0, down: 0 });
+    expect(seasonZones(current, current.pools[1]!)).toMatchObject({ up: 2, down: 2 });
+  });
+});

@@ -2,7 +2,7 @@
 import type { Team } from '../../core/model.ts';
 import type { StandingRow } from '../../core/standings.ts';
 import TeamBadge from './TeamBadge.astro';
-import { href } from '../lib/data.ts';
+import { href, pageSeason, seasonPath } from '../lib/data.ts';
 
 interface Props {
   rows: StandingRow[];
@@ -72,7 +72,7 @@ const zoneOf = (row: StandingRow): string | undefined => {
             <tr class:list={[zoneOf(row), { 'is-highlight': row.team === highlight }]} data-team={row.team}>
               <td class="c-rank">{mode === 'ratio' ? row.ratioRank : row.rank}</td>
               <th scope="row" class="c-team">
-                <a href={href(`equipes/${team.id}/`)}>
+                <a href={href(seasonPath(pageSeason(Astro.locals), `equipes/${team.id}/`))}>
                   <TeamBadge team={team} />
                   <span>{team.name}</span>
                 </a>

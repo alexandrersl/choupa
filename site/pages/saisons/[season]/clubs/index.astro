@@ -1,0 +1,12 @@
+---
+import ClubsIndex from '../../../../views/ClubsIndex.astro';
+import { loadArchivedSeasons } from '../../../../lib/data.ts';
+
+export function getStaticPaths() {
+  return loadArchivedSeasons().map((season) => ({ params: { season: String(season.season) }, props: { season } }));
+}
+
+Astro.locals.season = Astro.props.season;
+---
+
+<ClubsIndex />

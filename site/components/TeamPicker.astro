@@ -1,17 +1,16 @@
 ---
-import TeamBadge from './TeamBadge.astro';
-import { loadCurrentSeason } from '../lib/data.ts';
+import { href, loadCurrentSeason } from '../lib/data.ts';
 import { clubsOf } from '../lib/views.ts';
 
-const clubs = clubsOf(loadCurrentSeason());
-const searchable = (...parts: (string | null)[]): string =>
-  parts
-    .filter(Boolean)
-    .join(' ')
-    .normalize('NFD')
-    .replace(/\p{Diacritic}/gu, '')
-    .toLowerCase();
+// The list of teams is loaded when the picker opens (/choisir-equipe/), so that every page does not
+// carry it. The pool and club of each team stay in the page: they mark "Ma poule" and "Mon club".
+const index = Object.fromEntries(
+  clubsOf(loadCurrentSeason()).flatMap((club) => club.teams.map(({ team, pool }) => [team.id, [pool.pool, club.id]])),
+);
 ---
+
+<script type="application/json" data-team-index set:html={JSON.stringify(index)} />
+
 
 <dialog class="picker" data-team-picker aria-labelledby="picker-title" tabindex="-1">
   <div class="picker-inner">
@@ -26,29 +25,8 @@ const searchable = (...parts: (string | null)[]): string =>
     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.5 4.5" /></svg>
     <input type="search" placeholder="Équipe, club ou commune" autocomplete="off" data-picker-search />
   </label>
-  <div class="picker-list">
-    {
-      clubs.map((club) => (
-        <section class="picker-club" data-picker-club>
-          <h3>
-            {club.name}
-            {club.town && <span>{club.town}</span>}
-          </h3>
-          <ul>
-            {club.teams.map(({ team, pool }) => (
-              <li data-search={searchable(team.name, club.name, club.fullName, club.town, `poule ${pool.pool}`)}>
-                <button type="button" data-pick={team.id} data-pool={pool.pool} data-club={club.id}>
-                  <TeamBadge team={team} />
-                  <span class="picker-name">{team.name}</span>
-                  <span class="picker-pool">Poule {pool.pool}</span>
-                  <svg class="picker-check" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" /></svg>
-                </button>
-              </li>
-            ))}
-          </ul>
-        </section>
-      ))
-    }
+  <div class="picker-list" data-picker-list data-src={href('choisir-equipe/')}>
+    <p class="picker-empty" data-picker-status>Chargement des équipes…</p>
     <p class="picker-empty" data-picker-empty hidden>Aucune équipe ne correspond.</p>
   </div>
   <div class="picker-foot" data-picker-unfollow hidden>

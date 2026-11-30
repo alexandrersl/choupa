@@ -1,0 +1,32 @@
+---
+import { href, isCurrentSeason, loadSeasons, pageSeason, seasonPath } from '../lib/data.ts';
+import { seasonLabel, type SeasonView } from '../lib/views.ts';
+
+interface Props {
+  /** Path of the equivalent page in a given season (the same pool, team or club when it existed). */
+  target: (season: SeasonView) => string;
+}
+
+const { target } = Astro.props;
+const shown = pageSeason(Astro.locals);
+---
+
+<details class="directions season-select">
+  <summary aria-label={`Saison ${seasonLabel(shown.season)}. Changer de saison`}>
+    Saison {seasonLabel(shown.season)}
+    {isCurrentSeason(shown) && <span class="season-now">en cours</span>}
+  </summary>
+  <ul class="directions-menu season-menu">
+    <li class="directions-title" aria-hidden="true">Choisir une saison</li>
+    {
+      loadSeasons().map((season) => (
+        <li>
+          <a href={href(seasonPath(season, target(season)))} aria-current={season.season === shown.season ? 'true' : undefined}>
+            {seasonLabel(season.season)}
+            {isCurrentSeason(season) && <span class="season-now">en cours</span>}
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</details>

@@ -1,0 +1,159 @@
+---
+import Base from '../layouts/Base.astro';
+import ClubBadge from '../components/ClubBadge.astro';
+import MatchRow from '../components/MatchRow.astro';
+import TeamBadge from '../components/TeamBadge.astro';
+import SeasonSelect from '../components/SeasonSelect.astro';
+import { BUILD_DAY, href, isCurrentSeason, pageSeason, seasonPath } from '../lib/data.ts';
+import { dayOf, shortDay, timeOf } from '../lib/dates.ts';
+import Directions from '../components/Directions.astro';
+import HomeAway from '../components/HomeAway.astro';
+import { clubView, clubsOf, seasonLabel } from '../lib/views.ts';
+
+interface Props {
+  club: string;
+}
+
+
+const season = pageSeason(Astro.locals);
+const current = isCurrentSeason(season);
+const link = (path: string): string => href(seasonPath(season, path));
+const club = clubView(season, Astro.props.club, BUILD_DAY);
+const teams = new Map([...season.teamById].map(([id, { team }]) => [id, team]));
+const ordinal = (n: number): string => (n === 1 ? '1er' : `${n}e`);
+const pools = [...new Set(club.teams.map(({ pool }) => pool.pool))].sort();
+---
+
+<Base
+  title={club.name}
+  section="clubs"
+  description={`Équipes${current ? ', prochains matchs' : ''} et résultats du club ${club.name}, saison ${seasonLabel(season.season)}.`}
+>
+  <header class="hero">
+    <div class="wrap team-hero">
+      <ClubBadge club={club.name} size="large" />
+      <div>
+        <h1 class="hero-title" data-club-group={club.id} data-keep-place>{club.name} <span class="my-tag">Mon club</span></h1>
+        {
+          (club.fullName || club.town) && (
+            <p class="hero-sub hero-sub-strong">
+              {[club.fullName, club.town].filter(Boolean).join(', ')}
+            </p>
+          )
+        }
+        <p class="hero-sub">
+          {club.teams.length === 1 ? '1 équipe' : `${club.teams.length} équipes`} en
+          {pools.length === 1 ? ` poule ${pools[0]}` : ` poules ${pools.slice(0, -1).join(', ')} et ${pools.at(-1)}`},
+          saison {seasonLabel(season.season)}
+        </p>
+        <SeasonSelect target={(s) => (clubsOf(s).some((c) => c.id === club.id) ? `clubs/${club.id}/` : 'clubs/')} />
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <section aria-labelledby="equipes" class="section-first">
+      <h2 id="equipes" class="section-title">Équipes</h2>
+      <ul class="club-teams">
+        {
+          club.clubTeams.map(({ team, pool, standing, form, next }) => (
+            <li class="club-team">
+              <div class="club-team-head">
+                <TeamBadge team={team} />
+                <a class="club-team-name" href={link(`equipes/${team.id}/`)}>{team.name}</a>
+                <a class="club-team-pool" href={link(`poules/${pool.pool.toLowerCase()}/`)}>Poule {pool.pool}</a>
+              </div>
+              <dl class="club-team-stats">
+                <div>
+                  <dt>Classement</dt>
+                  <dd>{ordinal(standing.rank)}<small> sur {pool.teams.length}</small></dd>
+                </div>
+                <div>
+                  <dt>Points</dt>
+                  <dd>{standing.points}</dd>
+                </div>
+                <div>
+                  <dt>Forme</dt>
+                  <dd>
+                    {form.length === 0 ? (
+                      <small>Aucun match</small>
+                    ) : (
+                      <span class="form" aria-label={form.map((r) => (r === 'V' ? 'victoire' : 'défaite')).join(', ')}>
+                        {form.map((r) => (
+                          <span class:list={['form-dot', 'form-dot-small', r === 'V' ? 'is-won' : 'is-lost']} aria-hidden="true">{r}</span>
+                        ))}
+                      </span>
+                    )}
+                  </dd>
+                </div>
+              </dl>
+              {current && <p class="club-team-next">
+                {next ? (
+                  <>
+                    <span class="muted">Prochain match :</span> {shortDay(dayOf(next.match.date))} à {timeOf(next.match.date)},{' '}
+                    {next.opponent.name} <HomeAway atHome={next.atHome} variant="label" />
+                  </>
+                ) : (
+                  <span class="muted">Pas de match à venir avec une date fixée.</span>
+                )}
+              </p>}
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <div class:list={['club-columns', { 'is-single': !current }]}>
+      {current && <section aria-labelledby="a-venir" class="section">
+        <h2 id="a-venir">Prochains matchs</h2>
+        {
+          club.upcoming.length === 0 ? (
+            <p class="empty">Pas de match à venir avec une date fixée.</p>
+          ) : (
+            <ul class="match-list">
+              {club.upcoming.map(({ match, pool }) => (
+                <MatchRow match={match} teams={teams} showDay pool={pool} />
+              ))}
+            </ul>
+          )
+        }
+      </section>}
+
+      <section aria-labelledby="resultats" class="section">
+        <h2 id="resultats">{current ? 'Derniers résultats' : 'Derniers résultats de la saison'}</h2>
+        {
+          club.recent.length === 0 ? (
+            <p class="empty">Pas encore de match joué.</p>
+          ) : (
+            <ul class="match-list">
+              {club.recent.map(({ match, pool }) => (
+                <MatchRow match={match} teams={teams} showDay pool={pool} />
+              ))}
+            </ul>
+          )
+        }
+      </section>
+    </div>
+
+    {
+      current && club.venues.length > 0 && (
+        <section aria-labelledby="gymnases" class="section">
+          <h2 id="gymnases">{club.venues.length === 1 ? 'Gymnase' : 'Gymnases'}</h2>
+          <ul class="figures venues">
+            {club.venues.map(({ name, venue }) => (
+              <li>
+                <span>
+                  {name}
+                  {venue && <span class="muted">, {venue.town}</span>}
+                </span>
+                {venue && (
+                  <Directions venue={venue} />
+                )}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
+  </div>
+</Base>

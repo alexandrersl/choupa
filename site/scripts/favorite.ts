@@ -7,6 +7,11 @@
  */
 const KEY = 'volley37-team';
 
+/** Pool and club of each team of the current season, written in every page by the team picker. */
+const teamIndex: Record<string, [string, string]> = JSON.parse(
+  document.querySelector('script[data-team-index]')?.textContent || '{}',
+);
+
 function read(): string | null {
   try {
     return localStorage.getItem(KEY);
@@ -42,7 +47,7 @@ function highlight(teamId: string | null): void {
 
   // The followed team's pool and club are marked ("Ma poule", "Mon club") and, in lists, moved first.
   // Elements with data-keep-place (titles, the A-F switch) are only marked.
-  const pick = teamId ? document.querySelector<HTMLElement>(`button[data-pick="${CSS.escape(teamId)}"]`) : null;
+  const [pool, club] = (teamId && teamIndex[teamId]) || [];
   const mark = (selector: string, value: string | undefined, key: 'poolGroup' | 'clubGroup', className: string): void => {
     for (const group of document.querySelectorAll<HTMLElement>(selector)) {
       const mine = value !== undefined && group.dataset[key] === value;
@@ -54,8 +59,8 @@ function highlight(teamId: string | null): void {
       }
     }
   };
-  mark('[data-pool-group]', pick?.dataset.pool, 'poolGroup', 'is-my-pool');
-  mark('[data-club-group]', pick?.dataset.club, 'clubGroup', 'is-my-club');
+  mark('[data-pool-group]', pool, 'poolGroup', 'is-my-pool');
+  mark('[data-club-group]', club, 'clubGroup', 'is-my-club');
 }
 
 /** The home page loads the "my team" block of the followed team (one static file per team). */
@@ -128,11 +133,36 @@ function filter(query: string): void {
   if (empty) empty.hidden = shown > 0;
 }
 
-function openPicker(): void {
+let listLoaded: Promise<void> | null = null;
+
+/** Loads the teams of the picker once; a failure is shown in the picker and retried at the next opening. */
+function loadList(): Promise<void> {
+  const list = picker?.querySelector<HTMLElement>('[data-picker-list]');
+  const status = picker?.querySelector<HTMLElement>('[data-picker-status]');
+  if (!list?.dataset.src || !status) return Promise.resolve();
+  listLoaded ??= fetch(list.dataset.src)
+    .then((response) => {
+      if (!response.ok) throw new Error(String(response.status));
+      return response.text();
+    })
+    .then((html) => {
+      status.insertAdjacentHTML('beforebegin', html);
+      status.remove();
+      render(read());
+    })
+    .catch(() => {
+      status.textContent = 'Impossible de charger la liste des équipes. Vérifiez la connexion et réessayez.';
+      listLoaded = null;
+    });
+  return listLoaded;
+}
+
+async function openPicker(): Promise<void> {
   if (!picker) return;
+  if (!picker.open) picker.showModal();
+  await loadList();
   if (search) search.value = '';
   filter('');
-  picker.showModal();
   const current = picker.querySelector<HTMLElement>('button[data-pick][aria-pressed="true"]');
   current?.scrollIntoView({ block: 'center' });
   // On phones, focusing the search field would open the keyboard over the list.
@@ -147,7 +177,7 @@ document.addEventListener('click', (event) => {
   const opener = target.closest('[data-open-picker]');
   if (opener && picker) {
     event.preventDefault();
-    openPicker();
+    void openPicker();
     return;
   }
   const pick = target.closest<HTMLButtonElement>('button[data-pick]');

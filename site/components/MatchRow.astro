@@ -1,10 +1,9 @@
 ---
 import type { Match, Team } from '../../core/model.ts';
 import TeamBadge from './TeamBadge.astro';
-import { href } from '../lib/data.ts';
 import { dayOf, shortDay, timeOf } from '../lib/dates.ts';
 import Directions from './Directions.astro';
-import { loadCurrentSeason, matchPath } from '../lib/data.ts';
+import { href, isCurrentSeason, matchPath, pageSeason, seasonPath } from '../lib/data.ts';
 import { setScore, venueOf, winnerOf } from '../lib/views.ts';
 
 interface Props {
@@ -21,7 +20,11 @@ const winner = winnerOf(match);
 const [homeSets, awaySets] = setScore(match);
 const hasResult = match.status === 'validated' || match.status === 'played';
 const waitingForDate = match.status === 'postponed' && !match.postponed?.rescheduled;
-const venue = venueOf(loadCurrentSeason(), match);
+const season = pageSeason(Astro.locals);
+const link = (path: string): string => href(seasonPath(season, path));
+// Match pages exist for the current season only.
+const matchPage = isCurrentSeason(season) ? href(matchPath(match.id)) : null;
+const venue = venueOf(season, match);
 const sides = [
   { team: teams.get(match.home)!, sets: homeSets, side: 'home' },
   { team: teams.get(match.away)!, sets: awaySets, side: 'away' },
@@ -29,9 +32,13 @@ const sides = [
 ---
 
 <li class:list={['match', { 'has-result': hasResult, 'has-day': showDay }]} data-teams={`${match.home} ${match.away}`}>
-  <a class="m-link" href={href(matchPath(match.id))}>
-    <span class="visually-hidden">Voir le match {teams.get(match.home)!.name} contre {teams.get(match.away)!.name}</span>
-  </a>
+  {
+    matchPage && (
+      <a class="m-link" href={matchPage}>
+        <span class="visually-hidden">Voir le match {teams.get(match.home)!.name} contre {teams.get(match.away)!.name}</span>
+      </a>
+    )
+  }
   <div class="m-when">
     {
       waitingForDate ? (
@@ -49,13 +56,13 @@ const sides = [
         </>
       )
     }
-    {pool && <a class="m-pool" href={href(`poules/${pool.toLowerCase()}/`)}>Poule {pool}</a>}
+    {pool && <a class="m-pool" href={link(`poules/${pool.toLowerCase()}/`)}>Poule {pool}</a>}
   </div>
   <div class="m-teams">
     {
       sides.map(({ team, sets, side }) => (
         <div class:list={['m-team', { 'is-winner': winner === side, 'is-loser': winner !== null && winner !== side }]}>
-          <a class="m-team-link" href={href(`equipes/${team.id}/`)}>
+          <a class="m-team-link" href={link(`equipes/${team.id}/`)}>
             <TeamBadge team={team} />
             <span class="m-name">{team.name}</span>
           </a>

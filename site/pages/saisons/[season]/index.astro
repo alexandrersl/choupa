@@ -1,0 +1,22 @@
+---
+import { href, loadArchivedSeasons } from '../../../lib/data.ts';
+
+export function getStaticPaths() {
+  return loadArchivedSeasons().map((season) => ({ params: { season: String(season.season) } }));
+}
+
+const target = href(`saisons/${Astro.params.season}/poules/`);
+---
+
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="refresh" content={`0; url=${target}`} />
+    <link rel="canonical" href={target} />
+    <title>Classements | Volley UFOLEP-FSGT 37</title>
+  </head>
+  <body>
+    <p>Voir les <a href={target}>classements de la saison</a>.</p>
+  </body>
+</html>

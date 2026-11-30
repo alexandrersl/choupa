@@ -1,0 +1,37 @@
+---
+import TeamBadge from './TeamBadge.astro';
+import { loadCurrentSeason } from '../lib/data.ts';
+import { clubsOf } from '../lib/views.ts';
+
+const clubs = clubsOf(loadCurrentSeason());
+const searchable = (...parts: (string | null)[]): string =>
+  parts
+    .filter(Boolean)
+    .join(' ')
+    .normalize('NFD')
+    .replace(/\p{Diacritic}/gu, '')
+    .toLowerCase();
+---
+
+{
+  clubs.map((club) => (
+    <section class="picker-club" data-picker-club>
+      <h3>
+        {club.name}
+        {club.town && <span>{club.town}</span>}
+      </h3>
+      <ul>
+        {club.teams.map(({ team, pool }) => (
+          <li data-search={searchable(team.name, club.name, club.fullName, club.town, `poule ${pool.pool}`)}>
+            <button type="button" data-pick={team.id} data-pool={pool.pool} data-club={club.id}>
+              <TeamBadge team={team} />
+              <span class="picker-name">{team.name}</span>
+              <span class="picker-pool">Poule {pool.pool}</span>
+              <svg class="picker-check" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" /></svg>
+            </button>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))
+}
