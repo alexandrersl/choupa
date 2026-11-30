@@ -142,7 +142,7 @@ sur les copies de référence. Un écart est signalé, jamais corrigé en silenc
 - Mobile d'abord : la majorité des visites se fera sur téléphone.
 - Mention « Site non officiel » et lien vers le site source dans le pied de chaque page.
 - Nom affiché : « Volley UFOLEP-FSGT 37 » (le championnat est commun à l'UFOLEP et à la FSGT).
-  Logo : `site/public/logo.svg` (version « inversée », sans contour, fournie par le propriétaire le 30/11/2026),
+  Logo : `site/public/logo.svg` (version « inversée », sans contour, dégradé du rouge à gauche au bleu à droite, fournie par le propriétaire le 30/11/2026),
   dans la barre du haut et comme icône d'onglet (`favicon.svg`, même fichier). C'est le seul élément en couleurs
   vives de l'interface.
 - Design : interface monochrome et sobre (gris neutres, noir et blanc), police Geist. La couleur ne sert qu'à
