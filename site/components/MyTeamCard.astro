@@ -82,6 +82,7 @@ const ordinal = (n: number): string => (n === 1 ? '1er' : `${n}e`);
     </div>
   </div>
   <p class="my-team-links">
+    <a href={href('clubs/')} data-open-picker class="my-team-change">Changer d’équipe</a>
     <a href={href(`equipes/${team.id}/`)}>Tous les matchs</a>
     <a href={href(`equipes/${team.id}/#agenda`)}>Ajouter à mon agenda</a>
     <a href={href(`poules/${pool.pool.toLowerCase()}/`)}>Classement de la poule {pool.pool}</a>

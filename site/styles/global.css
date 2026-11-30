@@ -2233,3 +2233,265 @@ h2 {
     grid-area: agenda;
   }
 }
+
+/* Team picker */
+
+.picker {
+  width: min(32rem, 100% - 1.5rem);
+  max-height: min(42rem, 100% - 3rem);
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 20px 60px rgb(0 0 0 / 0.3);
+}
+
+.picker:focus {
+  outline: none;
+}
+
+.picker::backdrop {
+  background: rgb(0 0 0 / 0.45);
+}
+
+.picker-inner {
+  display: flex;
+  flex-direction: column;
+  max-height: inherit;
+}
+
+.picker-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1rem 0.5rem 1.25rem;
+}
+
+.picker-head h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.picker-close {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--fill);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.picker-close svg,
+.picker-search svg {
+  width: 1.1rem;
+  height: 1.1rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.picker-search {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.25rem 1rem 0.5rem;
+  padding: 0 0.85rem;
+  border-radius: 12px;
+  background: var(--fill);
+  color: var(--muted);
+}
+
+.picker-search input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.7rem 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  font-size: 1rem;
+  outline: none;
+}
+
+.picker-search:focus-within {
+  outline: 2px solid var(--accent);
+}
+
+.picker-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0 0.5rem 0.75rem;
+  overscroll-behavior: contain;
+}
+
+.picker-club h3 {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 0.75rem 0.5rem 0.25rem;
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+.picker-club h3 span {
+  font-weight: 450;
+}
+
+.picker-club ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.picker-club button {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  width: 100%;
+  min-height: 2.9rem;
+  padding: 0.35rem 0.5rem;
+  border: 0;
+  border-radius: 10px;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.picker-club button:hover {
+  background: var(--hover);
+}
+
+.picker-name {
+  flex: 1;
+  font-weight: 500;
+}
+
+.picker-pool {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.picker-check {
+  width: 1.1rem;
+  height: 1.1rem;
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  visibility: hidden;
+}
+
+.picker-club button[aria-pressed='true'] {
+  background: var(--fill);
+}
+
+.picker-club button[aria-pressed='true'] .picker-name {
+  font-weight: 650;
+}
+
+.picker-club button[aria-pressed='true'] .picker-check {
+  visibility: visible;
+}
+
+.picker-empty {
+  margin: 1.5rem 0.75rem;
+  color: var(--muted);
+  text-align: center;
+}
+
+.picker-foot {
+  padding: 0.6rem 1rem 0.9rem;
+  border-top: 1px solid var(--line);
+}
+
+.picker-unfollow {
+  border: 0;
+  background: none;
+  color: var(--loss);
+  font: inherit;
+  font-weight: 550;
+  cursor: pointer;
+}
+
+/* On phones the picker takes the whole height, like a native sheet. */
+@media (max-width: 47.99rem) {
+  .picker {
+    width: 100%;
+    max-width: none;
+    height: calc(100% - 2.5rem);
+    max-height: none;
+    margin: 2.5rem 0 0;
+    border-radius: 20px 20px 0 0;
+    border-bottom: 0;
+  }
+
+  .picker-inner {
+    height: 100%;
+  }
+
+  .picker-foot {
+    padding-bottom: calc(0.9rem + env(safe-area-inset-bottom));
+  }
+}
+
+/* Stars of the clubs page */
+
+.team-list-item {
+  display: flex;
+  align-items: center;
+}
+
+.team-list-item > a {
+  flex: 1;
+  min-width: 0;
+}
+
+.star {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  margin-right: 0.35rem;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.star svg {
+  width: 1.3rem;
+  height: 1.3rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linejoin: round;
+}
+
+.star:hover {
+  background: var(--hover);
+  color: var(--ink);
+}
+
+.star[aria-pressed='true'] {
+  color: #e0a100;
+}
+
+.star[aria-pressed='true'] svg {
+  fill: currentColor;
+}
+
+.team-list-item.is-mine > a .team-list-name {
+  font-weight: 650;
+}

@@ -1,0 +1,58 @@
+---
+import TeamBadge from './TeamBadge.astro';
+import { loadCurrentSeason } from '../lib/data.ts';
+import { clubsOf } from '../lib/views.ts';
+
+const clubs = clubsOf(loadCurrentSeason());
+const searchable = (...parts: (string | null)[]): string =>
+  parts
+    .filter(Boolean)
+    .join(' ')
+    .normalize('NFD')
+    .replace(/\p{Diacritic}/gu, '')
+    .toLowerCase();
+---
+
+<dialog class="picker" data-team-picker aria-labelledby="picker-title" tabindex="-1">
+  <div class="picker-inner">
+  <div class="picker-head">
+    <h2 id="picker-title">Choisir mon équipe</h2>
+    <button type="button" class="picker-close" data-close-picker aria-label="Fermer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
+    </button>
+  </div>
+  <label class="picker-search">
+    <span class="visually-hidden">Rechercher une équipe, un club ou une commune</span>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.5 4.5" /></svg>
+    <input type="search" placeholder="Équipe, club ou commune" autocomplete="off" data-picker-search />
+  </label>
+  <div class="picker-list">
+    {
+      clubs.map((club) => (
+        <section class="picker-club" data-picker-club>
+          <h3>
+            {club.name}
+            {club.town && <span>{club.town}</span>}
+          </h3>
+          <ul>
+            {club.teams.map(({ team, pool }) => (
+              <li data-search={searchable(team.name, club.name, club.fullName, club.town, `poule ${pool.pool}`)}>
+                <button type="button" data-pick={team.id}>
+                  <TeamBadge team={team} />
+                  <span class="picker-name">{team.name}</span>
+                  <span class="picker-pool">Poule {pool.pool}</span>
+                  <svg class="picker-check" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" /></svg>
+                </button>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))
+    }
+    <p class="picker-empty" data-picker-empty hidden>Aucune équipe ne correspond.</p>
+  </div>
+  <div class="picker-foot" data-picker-unfollow hidden>
+    <button type="button" class="picker-unfollow" data-pick="">Ne plus suivre d’équipe</button>
+  </div>
+  </div>
+</dialog>

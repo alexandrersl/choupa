@@ -15,7 +15,7 @@ const clubCount = clubsOf(season).length;
   <div class="page-head wrap">
     <h1>Clubs</h1>
     <p class="page-sub">
-      {clubCount} clubs et {season.teamById.size} équipes, rangés par commune. Choisissez un club ou directement une équipe.
+      {clubCount} clubs et {season.teamById.size} équipes, rangés par commune. Touchez l’étoile d’une équipe pour en faire votre équipe.
     </p>
   </div>
 
@@ -41,12 +41,15 @@ const clubCount = clubsOf(season).length;
               </h3>
               <ul class="team-list">
                 {club.teams.map(({ team, pool }) => (
-                  <li>
+                  <li class="team-list-item" data-team={team.id}>
                     <a href={href(`equipes/${team.id}/`)}>
                       <TeamBadge team={team} />
                       <span class="team-list-name">{team.name}</span>
                       <span class="team-list-pool">Poule {pool.pool}</span>
                     </a>
+                    <button type="button" class="star" data-follow={team.id} aria-pressed="false" aria-label={`Choisir ${team.name} comme mon équipe`} hidden>
+                      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9L12 3.5Z" /></svg>
+                    </button>
                   </li>
                 ))}
               </ul>

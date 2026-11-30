@@ -39,7 +39,7 @@ const byDay = days.map((day) => {
       <p>
         <strong>Suivez votre équipe</strong> pour voir ici son prochain match, son dernier résultat et son classement.
       </p>
-      <a class="button" href={href('clubs/')}>Choisir mon équipe</a>
+      <a class="button" href={href('clubs/')} data-open-picker>Choisir mon équipe</a>
     </aside>
     {[...season.teamById.keys()].map((id) => <template data-my-team={id}><MyTeamCard teamId={id} /></template>)}
   </div>

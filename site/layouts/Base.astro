@@ -1,6 +1,7 @@
 ---
 import '@fontsource-variable/geist/wght.css';
 import '../styles/global.css';
+import TeamPicker from '../components/TeamPicker.astro';
 import ThemeSwitch from '../components/ThemeSwitch.astro';
 import { SOURCE_URL, href, loadCurrentSeason } from '../lib/data.ts';
 import { formatInstant } from '../lib/dates.ts';
@@ -85,6 +86,8 @@ const nav = [
     <main id="contenu">
       <slot />
     </main>
+
+    <TeamPicker />
 
     <footer class="site-footer">
       <div class="wrap">

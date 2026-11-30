@@ -13,7 +13,7 @@
 - Le projet tourne sur Node 26 (LTS en cours, `.nvmrc`). Astro 7 exige Node 22.23 ou plus.
   Sur la machine de développement, Node 26 est installé avec nvm sans changer la version par défaut :
   faire `nvm use` dans le dossier du projet.
-- `npm test` (158 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
+- `npm test` (159 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
 - Dernière mise à jour : 30/11/2026
 
 ## Questions ouvertes
@@ -111,8 +111,9 @@ Critère : le propriétaire valide le rendu sur le site en ligne.
 ## Étape 3 — Mon équipe et calendrier
 
 - [x] Choix de l'équipe favorite, mémorisé dans le navigateur, mis en avant dès l'accueil.
-      Bouton « Suivre cette équipe » sur la page équipe ; carte « Mon équipe » en tête de l'accueil ;
-      l'équipe suivie est surlignée dans les classements et les listes de matchs.
+      Choix en un geste : sélecteur avec recherche (« Choisir mon équipe » sur l'accueil, « Changer d'équipe »
+      sur la carte), étoile devant chaque équipe de la page Clubs, bouton sur la page équipe.
+      Carte « Mon équipe » en tête de l'accueil ; équipe surlignée dans les classements et les matchs.
 - [x] Un fichier `.ics` par équipe, avec UID stables, fuseau `Europe/Paris`, lieu et durée de 2 h.
       `/calendriers/<équipe>.ics`, vérifié par ical.js dans les tests. Report sans date : événement annulé ;
       nouvelle date : l'événement se déplace (même UID).
