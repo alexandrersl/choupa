@@ -3044,12 +3044,20 @@ a:has(> .badge):hover > span:not(.badge) {
   font-weight: 600;
   letter-spacing: 0;
   white-space: nowrap;
-  vertical-align: 0.3em;
 }
 
 .hero-title .my-tag {
   font-size: 0.8rem;
-  vertical-align: 0.6em;
+}
+
+/* Titles holding a label: label and text centred on one line. */
+.pool-group-title,
+.pool-card h2,
+.hero-title:has(.my-tag) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  row-gap: 0.25rem;
 }
 
 .is-my-pool .my-tag,
