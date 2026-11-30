@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import CalendarCard from '../../components/CalendarCard.astro';
+import HomeAway from '../../components/HomeAway.astro';
 import StandingsMini from '../../components/StandingsMini.astro';
 import TeamBadge from '../../components/TeamBadge.astro';
 import { slugify } from '../../../core/slug.ts';
@@ -91,9 +92,10 @@ const statusOf = (m: TeamMatch): string | null => {
                 {longDay(dayOf(next.match.date))} à {timeOf(next.match.date)}
               </time>
             </p>
+            <HomeAway atHome={next.atHome} variant="label" />
             <a class="next-opponent" href={href(`equipes/${next.opponent.id}/`)}>
               <TeamBadge team={next.opponent} />
-              <span>{next.atHome ? 'Reçoit' : 'Chez'} {next.opponent.name}</span>
+              <span>{next.opponent.name}</span>
             </a>
             <p class="next-venue">
               {next.match.venue}
@@ -156,6 +158,10 @@ const statusOf = (m: TeamMatch): string | null => {
           </ul>
         </nav>
       </div>
+      <p class="home-away-legend" aria-hidden="true">
+        <HomeAway atHome={true} variant="label" />
+        <HomeAway atHome={false} variant="label" />
+      </p>
       {
         legs.map((l) => (
           <div id={l.id} data-panel>
@@ -174,10 +180,11 @@ const statusOf = (m: TeamMatch): string | null => {
                       <time datetime={m.match.date}>{shortDay(dayOf(m.match.date))}</time>
                     )}
                   </span>
+                  <HomeAway atHome={m.atHome} />
                   <a class="tm-opponent" href={href(`equipes/${m.opponent.id}/`)}>
                     <TeamBadge team={m.opponent} />
                     <span>
-                      <span class="tm-where">{m.atHome ? 'Reçoit' : 'Chez'}</span> {m.opponent.name}
+                      {m.opponent.name}
                     </span>
                   </a>
                   <span class="tm-result">

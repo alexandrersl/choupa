@@ -1513,13 +1513,17 @@ h2 {
 
 .tm {
   display: grid;
-  grid-template-columns: 2.25rem 1fr auto;
+  grid-template-columns: 2.25rem 1.25rem 1fr auto;
   grid-template-areas:
-    'round opponent result'
-    'round when result';
+    'round side opponent result'
+    'round side when result';
   align-items: center;
   column-gap: 0.5rem;
   padding: 0.6rem 0.9rem;
+}
+
+.tm > .home-away {
+  grid-area: side;
 }
 
 .tm + .tm {
@@ -3097,4 +3101,57 @@ a:has(> .badge):hover > span:not(.badge) {
   border-radius: 50%;
   background: var(--accent);
   box-shadow: 0 0 0 2px var(--bg);
+}
+
+/* Home or away: a house or a car instead of words */
+
+.home-away {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: var(--muted);
+}
+
+.home-away svg {
+  flex: none;
+  width: 1.1rem;
+  height: 1.1rem;
+  fill: currentColor;
+}
+
+.home-away.is-home {
+  color: var(--accent);
+}
+
+.home-away-label {
+  padding: 0.15rem 0.55rem 0.15rem 0.4rem;
+  border-radius: 999px;
+  background: var(--fill);
+  font-size: 0.8rem;
+  font-weight: 550;
+}
+
+.home-away-label svg {
+  width: 0.95rem;
+  height: 0.95rem;
+}
+
+.home-away-legend {
+  display: flex;
+  gap: 0.5rem;
+  margin: -0.25rem 0 0.75rem;
+}
+
+.next-card .home-away-label {
+  margin: 0.6rem 0.5rem 0 0;
+  vertical-align: middle;
+}
+
+.next-card .next-opponent {
+  vertical-align: middle;
+}
+
+.club-team-next .home-away-label {
+  margin-left: 0.25rem;
+  vertical-align: middle;
 }

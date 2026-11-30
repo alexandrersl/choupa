@@ -6,6 +6,7 @@ import TeamBadge from '../../components/TeamBadge.astro';
 import { BUILD_DAY, href, loadCurrentSeason } from '../../lib/data.ts';
 import { dayOf, shortDay, timeOf } from '../../lib/dates.ts';
 import Directions from '../../components/Directions.astro';
+import HomeAway from '../../components/HomeAway.astro';
 import { clubView, clubsOf, seasonLabel } from '../../lib/views.ts';
 
 export function getStaticPaths() {
@@ -85,7 +86,7 @@ const pools = [...new Set(club.teams.map(({ pool }) => pool.pool))].sort();
                 {next ? (
                   <>
                     <span class="muted">Prochain match :</span> {shortDay(dayOf(next.match.date))} à {timeOf(next.match.date)},{' '}
-                    {next.atHome ? 'reçoit' : 'chez'} {next.opponent.name}
+                    {next.opponent.name} <HomeAway atHome={next.atHome} variant="label" />
                   </>
                 ) : (
                   <span class="muted">Pas de match à venir avec une date fixée.</span>
