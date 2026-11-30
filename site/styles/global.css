@@ -252,6 +252,48 @@ h2 {
   display: none;
 }
 
+.theme-cycle {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--fill);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.theme-cycle svg {
+  display: none;
+  width: 1.1rem;
+  height: 1.1rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.theme-cycle[data-choice='system'] [data-theme-icon='system'],
+.theme-cycle[data-choice='light'] [data-theme-icon='light'],
+.theme-cycle[data-choice='dark'] [data-theme-icon='dark'] {
+  display: block;
+}
+
+/* Phones: one button that cycles; larger screens: the three options side by side. */
+@media (max-width: 47.99rem) {
+  .theme-switch {
+    display: none !important;
+  }
+}
+
+@media (min-width: 48rem) {
+  .theme-cycle {
+    display: none !important;
+  }
+}
+
 .theme-switch label {
   display: grid;
   place-items: center;
@@ -321,13 +363,13 @@ h2 {
   white-space: nowrap;
 }
 
-@media (max-width: 29.99rem) {
+@media (max-width: 25.99rem) {
   .brand-season {
     display: none;
   }
 }
 
-@media (max-width: 23.5rem) {
+@media (max-width: 20.5rem) {
   .brand {
     gap: 0.35rem;
     font-size: 0.95rem;
@@ -335,10 +377,6 @@ h2 {
 
   .brand-logo {
     height: 1.5rem;
-  }
-
-  .theme-switch label {
-    width: 1.6rem;
   }
 }
 

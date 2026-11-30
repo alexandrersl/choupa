@@ -29,7 +29,8 @@ on remplace `scraper/` et rien d'autre. `site/` et `core/` n'importent jamais ri
   exécutés directement par Node, sans compilation.
 - Astro en sortie statique. CSS natif avec variables, pas de framework CSS ni de framework JS côté client.
 - JavaScript côté client limité à : équipe favorite (localStorage), choix du thème clair / sombre / appareil
-  (localStorage), bascules d'affichage, simulateur. Sans JavaScript, toutes les pages restent lisibles.
+  (localStorage ; un bouton qui alterne les trois sur téléphone, trois icônes sur grand écran), bascules
+  d'affichage, simulateur. Sans JavaScript, toutes les pages restent lisibles.
 - cheerio pour l'analyse HTML, vitest pour les tests.
 - Hébergement : GitHub Pages, déployé par GitHub Actions. Dépôt public.
 - Avant d'installer une dépendance, vérifie sa version actuelle dans sa documentation. N'ajoute une dépendance que si elle évite un vrai travail.

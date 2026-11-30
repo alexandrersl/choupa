@@ -31,22 +31,45 @@ function stored(): Choice {
   }
 }
 
-const current = stored();
-apply(current);
+const LABELS: Record<Choice, string> = { system: 'appareil', light: 'clair', dark: 'sombre' };
+const CYCLE: Choice[] = ['system', 'light', 'dark'];
+let current = stored();
+
+function save(choice: Choice): void {
+  try {
+    if (choice === 'system') localStorage.removeItem(KEY);
+    else localStorage.setItem(KEY, choice);
+  } catch {
+    // Private browsing: the choice lasts for this page only.
+  }
+}
+
+/** Applies a choice and shows it in both controls: the three-option switch and the one-button cycle. */
+function choose(choice: Choice, persist: boolean): void {
+  current = choice;
+  apply(choice);
+  if (persist) save(choice);
+  for (const input of document.querySelectorAll<HTMLInputElement>('[data-theme-switch] input[name="theme"]')) {
+    input.checked = input.value === choice;
+  }
+  const next = CYCLE[(CYCLE.indexOf(choice) + 1) % CYCLE.length]!;
+  for (const button of document.querySelectorAll<HTMLButtonElement>('[data-theme-cycle]')) {
+    button.dataset.choice = choice;
+    button.setAttribute('aria-label', `Thème : ${LABELS[choice]}. Passer au thème ${LABELS[next]}`);
+    button.title = `Thème : ${LABELS[choice]}`;
+  }
+}
 
 for (const form of document.querySelectorAll<HTMLFieldSetElement>('[data-theme-switch]')) {
   form.hidden = false;
   for (const input of form.querySelectorAll<HTMLInputElement>('input[name="theme"]')) {
-    input.checked = input.value === current;
-    input.addEventListener('change', () => {
-      const choice = input.value as Choice;
-      apply(choice);
-      try {
-        if (choice === 'system') localStorage.removeItem(KEY);
-        else localStorage.setItem(KEY, choice);
-      } catch {
-        // Private browsing: the choice lasts for this page only.
-      }
-    });
+    input.addEventListener('change', () => choose(input.value as Choice, true));
   }
 }
+
+for (const button of document.querySelectorAll<HTMLButtonElement>('[data-theme-cycle]')) {
+  button.hidden = false;
+  button.addEventListener('click', () => choose(CYCLE[(CYCLE.indexOf(current) + 1) % CYCLE.length]!, true));
+}
+
+choose(current, false);
