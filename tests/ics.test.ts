@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import type { Match } from '../core/model.ts';
 import { buildVenues, parseVenues } from '../scraper/parse-clubs.ts';
 import { teamCalendar, type TeamCalendarInput } from '../site/lib/ics.ts';
-import { calendarLinks, directionsUrl } from '../site/lib/links.ts';
+import { calendarLinks, directionsLinks } from '../site/lib/links.ts';
 import { CAPTURED_AT, parseFixture, readFixture } from './helpers.ts';
 
 const pool = parseFixture('poule-e.html').data;
@@ -89,9 +89,14 @@ describe('links', () => {
     expect(links.outlook).toContain('url=https%3A%2F%2Falexandrersl.github.io%2Fchoupa%2Fcalendriers%2Frs-saint-cyr-4.ics');
   });
 
-  it('searches a hall by name and town for directions', () => {
-    expect(directionsUrl({ name: 'Gymnase Louis Stanichit', town: 'Saint-Cyr-sur-Loire' })).toBe(
-      'https://www.google.com/maps/search/?api=1&query=Gymnase%20Louis%20Stanichit%2C%20Saint-Cyr-sur-Loire',
-    );
+  it('offers directions to a hall in Google Maps, Waze, Apple Plans and, on Android, any maps app', () => {
+    const links = directionsLinks({ name: 'Gymnase Louis Stanichit', town: 'Saint-Cyr-sur-Loire' });
+    const place = 'Gymnase%20Louis%20Stanichit%2C%20Saint-Cyr-sur-Loire';
+    expect(links.map((l) => [l.label, l.url, l.androidOnly])).toEqual([
+      ['Google Maps', `https://www.google.com/maps/dir/?api=1&destination=${place}`, false],
+      ['Waze', `https://waze.com/ul?q=${place}&navigate=yes`, false],
+      ['Plans (Apple)', `https://maps.apple.com/?daddr=${place}&dirflg=d`, false],
+      ['Autre application', `geo:0,0?q=${place}`, true],
+    ]);
   });
 });

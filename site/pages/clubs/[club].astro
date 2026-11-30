@@ -5,7 +5,7 @@ import MatchRow from '../../components/MatchRow.astro';
 import TeamBadge from '../../components/TeamBadge.astro';
 import { BUILD_DAY, href, loadCurrentSeason } from '../../lib/data.ts';
 import { dayOf, shortDay, timeOf } from '../../lib/dates.ts';
-import { directionsUrl } from '../../lib/links.ts';
+import Directions from '../../components/Directions.astro';
 import { clubView, clubsOf, seasonLabel } from '../../lib/views.ts';
 
 export function getStaticPaths() {
@@ -141,9 +141,7 @@ const pools = [...new Set(club.teams.map(({ pool }) => pool.pool))].sort();
                   {venue && <span class="muted">, {venue.town}</span>}
                 </span>
                 {venue && (
-                  <a class="directions" href={directionsUrl(venue)} aria-label={`Itinéraire vers ${venue.name}, ${venue.town}`}>
-                    Itinéraire
-                  </a>
+                  <Directions venue={venue} />
                 )}
               </li>
             ))}

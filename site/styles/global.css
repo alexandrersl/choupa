@@ -1965,7 +1965,8 @@ h2 {
   letter-spacing: 0;
 }
 
-.my-team-body p {
+.my-team-body p,
+.my-team-venue {
   margin: 0.15rem 0 0;
 }
 
@@ -2032,28 +2033,136 @@ h2 {
   fill: currentColor;
 }
 
-.button-small {
-  margin-top: 0.75rem;
-  padding: 0.45rem 0.95rem;
-  font-size: 0.875rem;
+.directions {
+  position: relative;
+  display: inline-block;
+  margin-left: 0.35rem;
 }
 
-.directions {
-  margin-left: 0.35rem;
+.directions summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25em;
+  color: var(--accent);
   font-weight: 550;
   white-space: nowrap;
+  cursor: pointer;
+  list-style: none;
 }
 
-.directions::before {
+.directions summary::-webkit-details-marker {
+  display: none;
+}
+
+.directions summary::before {
   content: '';
   display: inline-block;
   width: 0.7em;
   height: 0.7em;
-  margin-right: 0.25em;
   border-radius: 50% 50% 50% 0;
   border: 1.5px solid currentColor;
   transform: rotate(-45deg) translate(-0.05em, 0.05em);
-  vertical-align: -0.05em;
+}
+
+.directions summary::after {
+  content: '';
+  width: 0.35em;
+  height: 0.35em;
+  margin-left: 0.1em;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: translateY(-0.15em) rotate(45deg);
+}
+
+.directions-button {
+  margin: 0.75rem 0 0;
+}
+
+.directions-button summary {
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--bg);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.directions-menu {
+  position: absolute;
+  z-index: 15;
+  top: calc(100% + 0.35rem);
+  left: 0;
+  min-width: 12rem;
+  margin: 0;
+  padding: 0.3rem;
+  list-style: none;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgb(0 0 0 / 0.18);
+}
+
+.directions-menu a {
+  display: block;
+  padding: 0.6rem 0.75rem;
+  border-radius: 8px;
+  color: var(--ink);
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.directions-menu a:hover {
+  text-decoration: none;
+  background: var(--hover);
+}
+
+.directions-menu .android-only {
+  display: none;
+}
+
+.is-android .directions-menu .android-only {
+  display: block;
+}
+
+.venues .directions-menu {
+  left: auto;
+  right: 0;
+}
+
+.directions-title {
+  display: none;
+}
+
+/* On phones the menu is a sheet above the bottom bar: always on screen, large targets. */
+@media (max-width: 47.99rem) {
+  .directions-menu,
+  .venues .directions-menu {
+    position: fixed;
+    top: auto;
+    left: 0.75rem;
+    right: 0.75rem;
+    bottom: calc(var(--nav-height) + env(safe-area-inset-bottom) + 0.75rem);
+    z-index: 30;
+    padding: 0.4rem;
+    border-radius: 16px;
+    box-shadow: 0 -4px 40px rgb(0 0 0 / 0.3);
+  }
+
+  .directions-title {
+    display: block;
+    padding: 0.6rem 0.8rem 0.5rem;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+
+  .directions-menu a {
+    padding: 0.85rem 0.8rem;
+    font-size: 1.05rem;
+  }
+
+  .directions-menu li + li:not(.directions-title) {
+    border-top: 1px solid var(--line);
+  }
 }
 
 .venues li {

@@ -1,8 +1,25 @@
 import type { Venue } from '../../core/model.ts';
 
-/** Route search for a hall, opened by the maps app of the phone (Google Maps link, also handled on iPhone). */
-export function directionsUrl(venue: Pick<Venue, 'name' | 'town'>): string {
-  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${venue.name}, ${venue.town}`)}`;
+export interface DirectionsLink {
+  app: 'google' | 'waze' | 'apple' | 'other';
+  label: string;
+  url: string;
+  /** Only meaningful on Android, where `geo:` lets the phone offer every installed maps app. */
+  androidOnly: boolean;
+}
+
+/**
+ * Directions to a hall in each maps app. The hall is searched by name and town: the source site
+ * gives no address. Each link opens the app when it is installed, its website otherwise.
+ */
+export function directionsLinks(venue: Pick<Venue, 'name' | 'town'>): DirectionsLink[] {
+  const place = encodeURIComponent(`${venue.name}, ${venue.town}`);
+  return [
+    { app: 'google', label: 'Google Maps', url: `https://www.google.com/maps/dir/?api=1&destination=${place}`, androidOnly: false },
+    { app: 'waze', label: 'Waze', url: `https://waze.com/ul?q=${place}&navigate=yes`, androidOnly: false },
+    { app: 'apple', label: 'Plans (Apple)', url: `https://maps.apple.com/?daddr=${place}&dirflg=d`, androidOnly: false },
+    { app: 'other', label: 'Autre application', url: `geo:0,0?q=${place}`, androidOnly: true },
+  ];
 }
 
 export interface CalendarLinks {

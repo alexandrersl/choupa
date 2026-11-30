@@ -3,7 +3,7 @@ import type { Match, Team } from '../../core/model.ts';
 import TeamBadge from './TeamBadge.astro';
 import { href } from '../lib/data.ts';
 import { dayOf, shortDay, timeOf } from '../lib/dates.ts';
-import { directionsUrl } from '../lib/links.ts';
+import Directions from './Directions.astro';
 import { loadCurrentSeason } from '../lib/data.ts';
 import { setScore, venueOf, winnerOf } from '../lib/views.ts';
 
@@ -75,17 +75,15 @@ const sides = [
       </p>
     ) : (
       !hasResult && (
-        <p class="m-foot">
+        <div class="m-foot">
           {match.venue}
           {venue && !waitingForDate && (
             <>
               {' '}
-              <a class="directions" href={directionsUrl(venue)} aria-label={`Itinéraire vers ${venue.name}, ${venue.town}`}>
-                Itinéraire
-              </a>
+              <Directions venue={venue} />
             </>
           )}
-        </p>
+        </div>
       )
     )
   }

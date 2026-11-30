@@ -4,7 +4,8 @@ import StandingsMini from '../../components/StandingsMini.astro';
 import TeamBadge from '../../components/TeamBadge.astro';
 import { slugify } from '../../../core/slug.ts';
 import { BUILD_DAY, absoluteUrl, calendarPath, href, loadCurrentSeason } from '../../lib/data.ts';
-import { calendarLinks, directionsUrl } from '../../lib/links.ts';
+import Directions from '../../components/Directions.astro';
+import { calendarLinks } from '../../lib/links.ts';
 import { dayOf, longDay, shortDay, timeOf } from '../../lib/dates.ts';
 import { formOf, seasonLabel, teamView, venueOf, zonesOf, type TeamMatch } from '../../lib/views.ts';
 
@@ -101,9 +102,7 @@ const statusOf = (m: TeamMatch): string | null => {
             </p>
             {
               nextVenue && (
-                <a class="button button-small" href={directionsUrl(nextVenue)}>
-                  Itinéraire
-                </a>
+                <Directions venue={nextVenue} variant="button" />
               )
             }
           </div>

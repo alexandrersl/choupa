@@ -1,0 +1,28 @@
+---
+import type { Venue } from '../../core/model.ts';
+import { directionsLinks } from '../lib/links.ts';
+
+interface Props {
+  venue: Venue;
+  /** "link" inside a line of text, "button" for a call to action. */
+  variant?: 'link' | 'button';
+}
+
+const { venue, variant = 'link' } = Astro.props;
+---
+
+<details class:list={['directions', `directions-${variant}`]}>
+  <summary aria-label={`Itinéraire vers ${venue.name}, ${venue.town}`}>Itinéraire</summary>
+  <ul class="directions-menu">
+    <li class="directions-title" aria-hidden="true">{venue.name}, {venue.town}</li>
+    {
+      directionsLinks(venue).map((link) => (
+        <li class:list={{ 'android-only': link.androidOnly }}>
+          <a href={link.url} rel="noopener">
+            {link.label}
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</details>

@@ -13,7 +13,7 @@
 - Le projet tourne sur Node 26 (LTS en cours, `.nvmrc`). Astro 7 exige Node 22.23 ou plus.
   Sur la machine de développement, Node 26 est installé avec nvm sans changer la version par défaut :
   faire `nvm use` dans le dossier du projet.
-- `npm test` (156 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
+- `npm test` (158 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
 - Dernière mise à jour : 30/11/2026
 
 ## Questions ouvertes
@@ -51,7 +51,7 @@ Modèle de données :
   matchs de la journée. À revoir si le site en a besoin à l'étape 2.
 - Commentaires libres des équipes (motif d'un report) : non collectés par prudence, ils peuvent contenir des noms.
 - Adresse des gymnases : seuls le nom et la commune sont dans les pages (l'adresse passe par
-  `admin-ajax.php`, qu'on n'appelle pas). L'itinéraire est une recherche « gymnase, commune » dans Google Maps.
+  `admin-ajax.php`, qu'on n'appelle pas). L'itinéraire est une recherche « gymnase, commune » dans l'appli choisie.
   À vérifier sur quelques gymnases : si la recherche tombe mal, demander les adresses à la commission.
 - Heure dans les calendriers `.ics` : choix du 30/11/2026, l'heure affichée par le site (heure de rendez-vous),
   avec la mention de l'article 10 dans la description. À revoir si les joueurs préfèrent l'heure de début.
@@ -118,6 +118,8 @@ Critère : le propriétaire valide le rendu sur le site en ligne.
       nouvelle date : l'événement se déplace (même UID).
 - [x] Boutons « S'abonner » (Google Agenda, Apple, Outlook) et « Télécharger ».
 - [x] Lien d'itinéraire vers le gymnase sur chaque match (gymnases et communes tirés de la page Plans).
+      Au choix : Google Maps, Waze, Plans (Apple) et, sur Android, toute autre appli de cartes.
+      Sur téléphone le choix s'ouvre en bas de l'écran ; sur ordinateur, en menu déroulant.
 - [ ] Essai réel d'abonnement dans Google Agenda et sur iPhone (à faire par le propriétaire).
 
 Critère : l'abonnement fonctionne dans Google Agenda et sur iPhone, et un report modifié dans `data/` se répercute.
