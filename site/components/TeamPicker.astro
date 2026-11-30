@@ -37,7 +37,7 @@ const searchable = (...parts: (string | null)[]): string =>
           <ul>
             {club.teams.map(({ team, pool }) => (
               <li data-search={searchable(team.name, club.name, club.fullName, club.town, `poule ${pool.pool}`)}>
-                <button type="button" data-pick={team.id}>
+                <button type="button" data-pick={team.id} data-pool={pool.pool}>
                   <TeamBadge team={team} />
                   <span class="picker-name">{team.name}</span>
                   <span class="picker-pool">Poule {pool.pool}</span>

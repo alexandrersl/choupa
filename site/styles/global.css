@@ -2981,3 +2981,30 @@ h2 {
     font-size: 1.75rem;
   }
 }
+
+/* Matches page: the followed team's pool comes first */
+
+.my-pool-tag {
+  display: none;
+  margin-left: 0.5rem;
+  padding: 0.05rem 0.5rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--surface);
+  font-size: 0.72rem;
+  font-weight: 600;
+  vertical-align: 0.1em;
+}
+
+.is-my-pool .my-pool-tag {
+  display: inline-block;
+}
+
+.is-my-pool .pool-group-title a {
+  color: var(--ink);
+}
+
+.is-my-pool .match-list {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent);
+}

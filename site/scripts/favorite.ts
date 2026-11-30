@@ -26,10 +26,19 @@ function write(teamId: string | null): void {
 
 function highlight(teamId: string | null): void {
   for (const el of document.querySelectorAll<HTMLElement>('.is-mine')) el.classList.remove('is-mine');
-  if (!teamId) return;
-  for (const el of document.querySelectorAll<HTMLElement>('[data-team], [data-teams]')) {
-    const ids = (el.dataset.teams ?? el.dataset.team ?? '').split(' ');
-    if (ids.includes(teamId)) el.classList.add('is-mine');
+  if (teamId) {
+    for (const el of document.querySelectorAll<HTMLElement>('[data-team], [data-teams]')) {
+      const ids = (el.dataset.teams ?? el.dataset.team ?? '').split(' ');
+      if (ids.includes(teamId)) el.classList.add('is-mine');
+    }
+  }
+
+  // Lists grouped by pool (the matches page) show the followed team's pool first.
+  const pool = teamId ? document.querySelector<HTMLElement>(`button[data-pick="${CSS.escape(teamId)}"]`)?.dataset.pool : undefined;
+  for (const group of document.querySelectorAll<HTMLElement>('[data-pool-group]')) {
+    const mine = group.dataset.poolGroup === pool;
+    group.classList.toggle('is-my-pool', mine);
+    if (mine) group.parentElement?.prepend(group);
   }
 }
 
