@@ -4,8 +4,8 @@
 
 - Étapes 0, 1 et 2 terminées le 27/11/2026, étape 2 bis (design) le 30/11/2026.
   Le site est en ligne : https://alexandrersl.github.io/choupa/
-- Étape 3 (mon équipe et calendrier) : tout est en ligne ; reste l'essai réel d'abonnement au calendrier
-  dans Google Agenda et sur iPhone, par le propriétaire.
+- Étape 3 (mon équipe et calendrier) : tout est en ligne ; l'abonnement au calendrier fonctionne sur iPhone
+  (essai du propriétaire, 30/11/2026). Reste l'essai dans Google Agenda.
 - Étape en cours : 4 (automatisation), mise en place le 30/11/2026. Reste à constater le critère : un résultat
   saisi un soir de match doit apparaître sur le site sans intervention.
 - Collecte automatique (`.github/workflows/collect.yml`) : toutes les 30 minutes les soirs de semaine
@@ -128,7 +128,8 @@ Critère : le propriétaire valide le rendu sur le site en ligne.
 - [x] Lien d'itinéraire vers le gymnase sur chaque match (gymnases et communes tirés de la page Plans).
       Au choix : Google Maps, Waze, Plans (Apple) et, sur Android, toute autre appli de cartes.
       Sur téléphone le choix s'ouvre en bas de l'écran ; sur ordinateur, en menu déroulant.
-- [ ] Essai réel d'abonnement dans Google Agenda et sur iPhone (à faire par le propriétaire).
+- [x] Essai réel d'abonnement sur iPhone : fonctionne (propriétaire, 30/11/2026).
+- [ ] Essai réel d'abonnement dans Google Agenda.
 
 Critère : l'abonnement fonctionne dans Google Agenda et sur iPhone, et un report modifié dans `data/` se répercute.
 
