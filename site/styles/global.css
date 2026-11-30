@@ -809,6 +809,7 @@ h2 {
   gap: 0.2rem;
 }
 
+/* A team line: only the badge and the name link to the team, the rest of the row opens the match. */
 .m-team {
   display: flex;
   align-items: center;
@@ -817,18 +818,25 @@ h2 {
   color: var(--ink);
 }
 
-.m-team:hover {
+.m-team-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-width: 0;
+  color: inherit;
+}
+
+.m-team-link:hover {
   text-decoration: none;
 }
 
-.m-team:hover .m-name {
+.m-team-link:hover .m-name {
   text-decoration: underline;
   text-underline-offset: 0.2em;
 }
 
-.m-name {
-  flex: 1;
-  min-width: 0;
+.m-sets {
+  margin-left: auto;
 }
 
 .m-team.is-winner {
@@ -841,6 +849,7 @@ h2 {
 
 .m-forfeit {
   color: var(--loss);
+  font-size: 0.8rem;
   font-weight: 600;
 }
 
@@ -1521,6 +1530,7 @@ h2 {
 
 .tm-opponent {
   grid-area: opponent;
+  justify-self: start;
   display: flex;
   align-items: center;
   gap: 0.55rem;
@@ -2763,7 +2773,7 @@ h2 {
   border-radius: 10px;
 }
 
-.m-team,
+.m-team-link,
 .m-foot .directions,
 .m-pool,
 .tm-opponent,

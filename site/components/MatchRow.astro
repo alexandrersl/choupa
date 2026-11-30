@@ -54,17 +54,14 @@ const sides = [
   <div class="m-teams">
     {
       sides.map(({ team, sets, side }) => (
-        <a
-          class:list={['m-team', { 'is-winner': winner === side, 'is-loser': winner !== null && winner !== side }]}
-          href={href(`equipes/${team.id}/`)}
-        >
-          <TeamBadge team={team} />
-          <span class="m-name">
-            {team.name}
-            {match.forfeit === side && <span class="m-forfeit"> (forfait)</span>}
-          </span>
+        <div class:list={['m-team', { 'is-winner': winner === side, 'is-loser': winner !== null && winner !== side }]}>
+          <a class="m-team-link" href={href(`equipes/${team.id}/`)}>
+            <TeamBadge team={team} />
+            <span class="m-name">{team.name}</span>
+          </a>
+          {match.forfeit === side && <span class="m-forfeit">forfait</span>}
           {hasResult && <span class="m-sets">{sets}</span>}
-        </a>
+        </div>
       ))
     }
   </div>
