@@ -15,6 +15,7 @@ const STATUS_BY_CLASS: Record<string, MatchStatus> = {
   statutJ: 'played',
   statutV: 'validated',
   statutR: 'postponed',
+  statutN: 'missing',
 };
 
 interface CalendarEntry {

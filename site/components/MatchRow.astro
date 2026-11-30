@@ -38,6 +38,7 @@ const sides = [
           ) : (
             <time class="m-time" datetime={match.date}>{timeOf(match.date)}</time>
           )}
+          {match.status === 'missing' && <span class="m-status m-status-warn">Résultat non connu</span>}
           {match.postponed && match.status === 'postponed' && <span class="m-status m-status-warn">Reporté</span>}
         </>
       )

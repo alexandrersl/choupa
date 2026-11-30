@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "A",
-  "fetchedAt": "2026-11-27T10:11:06+01:00",
+  "fetchedAt": "2026-11-30T09:59:37+01:00",
   "teams": [
     {
       "id": "amboise-vb-1",
@@ -292,8 +292,12 @@
       "home": "joue-vb-1",
       "away": "aspo-1",
       "venue": "Gymnase Beaulieu",
-      "status": "scheduled",
-      "sets": [],
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 23],
+        [25, 14]
+      ],
       "postponed": null,
       "forfeit": null
     },
@@ -361,7 +365,7 @@
       "home": "useab-1",
       "away": "amboise-vb-1",
       "venue": "Salle Omnisports",
-      "status": "played",
+      "status": "validated",
       "sets": [
         [20, 25],
         [20, 25],

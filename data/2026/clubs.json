@@ -1,0 +1,156 @@
+{
+  "season": 2026,
+  "fetchedAt": "2026-11-30T09:59:37+01:00",
+  "clubs": [
+    {
+      "id": "amboise-vb",
+      "name": "Amboise VB",
+      "fullName": "Avenir d'Amboise Volley Ball",
+      "town": "Amboise"
+    },
+    {
+      "id": "as-luynes",
+      "name": "AS Luynes",
+      "fullName": "AS Luynes",
+      "town": "Luynes"
+    },
+    {
+      "id": "as-montlouis",
+      "name": "AS Montlouis",
+      "fullName": "AS Montlouis",
+      "town": "Montlouis-sur-Loire"
+    },
+    {
+      "id": "as-monts",
+      "name": "AS Monts",
+      "fullName": "AS Monts",
+      "town": "Monts"
+    },
+    {
+      "id": "aspo",
+      "name": "ASPO",
+      "fullName": "ASPO",
+      "town": "Tours"
+    },
+    {
+      "id": "astut",
+      "name": "ASTUT",
+      "fullName": "ASTUT",
+      "town": "Tours"
+    },
+    {
+      "id": "asv-poceen",
+      "name": "ASV Pocéen",
+      "fullName": "ASV Pocéen",
+      "town": "Pocé-sur-Cisse"
+    },
+    {
+      "id": "ballan-mire-vb",
+      "name": "Ballan-Miré VB",
+      "fullName": "Ballan-Miré Volley-Ball",
+      "town": "Ballan-Miré"
+    },
+    {
+      "id": "blere-vb",
+      "name": "Bléré VB",
+      "fullName": "Bléré VB",
+      "town": "Bléré"
+    },
+    {
+      "id": "eso",
+      "name": "ESO",
+      "fullName": "Etoile Sportive Oésienne",
+      "town": "Notre-Dame d'Oé"
+    },
+    {
+      "id": "esvres-vb",
+      "name": "Esvres VB",
+      "fullName": "Esvres Volley Ball",
+      "town": "Esvres"
+    },
+    {
+      "id": "gazelec",
+      "name": "Gazélec",
+      "fullName": "Gazélec",
+      "town": "Saint-Cyr-sur-Loire"
+    },
+    {
+      "id": "joue-vb",
+      "name": "Joué VB",
+      "fullName": "Joué Volley Ball",
+      "town": "Joué-lès-Tours"
+    },
+    {
+      "id": "loches-vb",
+      "name": "Loches VB",
+      "fullName": "Loches Volley Ball",
+      "town": "Loches"
+    },
+    {
+      "id": "macs-ripault",
+      "name": "MACS Ripault",
+      "fullName": "MACS Ripault",
+      "town": "Montbazon"
+    },
+    {
+      "id": "mc-mettray",
+      "name": "MC Mettray",
+      "fullName": "MC Mettray",
+      "town": "Mettray"
+    },
+    {
+      "id": "nppvb",
+      "name": "NPPVB",
+      "fullName": "Neuillé Pont-Pierre Volley-Ball",
+      "town": "Neuillé Pont-Pierre"
+    },
+    {
+      "id": "pl-paul-bert",
+      "name": "PL Paul Bert",
+      "fullName": "PL Paul Bert",
+      "town": "Tours"
+    },
+    {
+      "id": "rs-saint-cyr",
+      "name": "RS Saint-Cyr",
+      "fullName": "RS Saint-Cyr",
+      "town": "Saint-Cyr-sur-Loire"
+    },
+    {
+      "id": "sas-vb",
+      "name": "SAS VB",
+      "fullName": "Saint Avertin Sports Volley Ball",
+      "town": "Saint-Avertin"
+    },
+    {
+      "id": "ste-maure-vb",
+      "name": "Ste Maure VB",
+      "fullName": "Sainte Maure Volley Ball",
+      "town": "Sainte-Maure-de-Touraine"
+    },
+    {
+      "id": "us-chambray",
+      "name": "US Chambray",
+      "fullName": "US Chambray",
+      "town": "Chambray-lès-Tours"
+    },
+    {
+      "id": "useab",
+      "name": "USEAB",
+      "fullName": "USEAB",
+      "town": "Avoine"
+    },
+    {
+      "id": "usr",
+      "name": "USR",
+      "fullName": "US Renaudine",
+      "town": "Château-Renault"
+    },
+    {
+      "id": "volley-azay-club",
+      "name": "Volley Azay Club",
+      "fullName": "Volley Azay Club",
+      "town": "Azay-sur-Cher"
+    }
+  ]
+}

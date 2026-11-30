@@ -1,8 +1,9 @@
-import type { PoolData } from '../../core/model.ts';
+import type { ClubsData, PoolData } from '../../core/model.ts';
 import { parisDay, type DayKey } from './dates.ts';
 import { buildSeason, type SeasonView } from './views.ts';
 
 const poolFiles = import.meta.glob<PoolData>('../../data/*/poule-*.json', { eager: true, import: 'default' });
+const clubFiles = import.meta.glob<ClubsData>('../../data/*/clubs.json', { eager: true, import: 'default' });
 
 let cached: SeasonView | undefined;
 
@@ -14,7 +15,8 @@ export function loadCurrentSeason(): SeasonView {
   if (!Number.isFinite(latest)) {
     throw new Error('Aucune donnée dans data/ : lancer `npm run scrape`.');
   }
-  cached = buildSeason(pools.filter((p) => p.season === latest));
+  const clubs = Object.values(clubFiles).find((c) => c.season === latest);
+  cached = buildSeason(pools.filter((p) => p.season === latest), clubs);
   return cached;
 }
 

@@ -7,9 +7,10 @@ const read = (name: string): string => readFileSync(fixturesDir + name, 'utf8');
 const count = (html: string, needle: string): number => html.split(needle).length - 1;
 
 const currentPools = ['a', 'b', 'c', 'd', 'e', 'f'].map((letter) => `poule-${letter}.html`);
+const laterPools = ['poule-f-2026-11-30.html'];
 const archivePools = ['archive-2009-poule-a.html', 'archive-2025-poule-e.html'];
 const otherPages = ['home.html', 'clubs.html', 'plans.html', 'rules.html'];
-const allPages = [...currentPools, ...archivePools, ...otherPages].sort();
+const allPages = [...currentPools, ...laterPools, ...archivePools, ...otherPages].sort();
 
 const tabsOnEveryPoolPage = ['tabs-cla', 'tabs-infos', 'tabs-calendrier', 'tabs-scores', 'tabs-sta'];
 const tabsOnCurrentSeasonOnly = ['tabs-pro', 'tabs-recap', 'tabs-nex', 'tabs-rep', 'tabs-man'];
@@ -41,7 +42,7 @@ describe('reference copies of the source site', () => {
     expect(html).not.toMatch(/[?&;]author=\d/);
   });
 
-  it.each([...currentPools, ...archivePools])('%s has the pool page structure described in docs/source-structure.md', (name) => {
+  it.each([...currentPools, ...laterPools, ...archivePools])('%s has the pool page structure described in docs/source-structure.md', (name) => {
     const html = read(name);
 
     expect(count(html, '<table id="classement">')).toBe(1);
@@ -55,7 +56,7 @@ describe('reference copies of the source site', () => {
     expect(resultRounds).toBe(calendarRounds);
   });
 
-  it.each(currentPools)('%s has the tabs that only exist for the current season', (name) => {
+  it.each([...currentPools, ...laterPools])('%s has the tabs that only exist for the current season', (name) => {
     const html = read(name);
     for (const tab of tabsOnCurrentSeasonOnly) {
       expect(count(html, `<div id="${tab}">`), tab).toBe(1);

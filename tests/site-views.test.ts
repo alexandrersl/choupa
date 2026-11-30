@@ -4,6 +4,7 @@ import { badgeLabel, clubHue } from '../site/lib/teams.ts';
 import {
   buildSeason,
   clubView,
+  clubsByTown,
   clubsOf,
   formOf,
   groupByDay,
@@ -14,9 +15,12 @@ import {
   winnerOf,
   zonesOf,
 } from '../site/lib/views.ts';
-import { CURRENT_POOL_FIXTURES, parseFixture } from './helpers.ts';
+import { buildClubs, parseClubsPage, parsePlansPage } from '../scraper/parse-clubs.ts';
+import { CAPTURED_AT, CURRENT_POOL_FIXTURES, parseFixture, readFixture } from './helpers.ts';
 
-const season = buildSeason(CURRENT_POOL_FIXTURES.map((name) => parseFixture(name).data));
+const pools = CURRENT_POOL_FIXTURES.map((name) => parseFixture(name).data);
+const clubsData = buildClubs(pools, parseClubsPage(readFixture('clubs.html')), parsePlansPage(readFixture('plans.html')), CAPTURED_AT).data;
+const season = buildSeason(pools, clubsData);
 const poolE = season.pools.find((p) => p.pool === 'E')!;
 const CAPTURE_DAY = '2026-11-26';
 
@@ -170,5 +174,20 @@ describe('clubs', () => {
     const ids = [...club.upcoming, ...club.recent].map(({ match }) => match.id);
     expect(new Set(ids).size).toBe(ids.length);
     expect(ids.some((id) => id.includes('blere-vb-3') && id.includes('blere-vb-4'))).toBe(true);
+  });
+});
+
+describe('clubs by town', () => {
+  it('groups the clubs under their town, in alphabetical order, as on the source site', () => {
+    const towns = clubsByTown(season);
+    expect(towns.map((t) => t.town)).toEqual([...towns.map((t) => t.town)].sort((a, b) => a!.localeCompare(b!, 'fr')));
+    expect(towns.find((t) => t.town === 'Tours')?.clubs.map((c) => c.name)).toEqual(['ASPO', 'ASTUT', 'PL Paul Bert']);
+    expect(towns.find((t) => t.town === 'Saint-Cyr-sur-Loire')?.clubs.map((c) => c.name)).toEqual(['Gazélec', 'RS Saint-Cyr']);
+    expect(clubsOf(season).find((c) => c.id === 'eso')).toMatchObject({ fullName: 'Etoile Sportive Oésienne', town: "Notre-Dame d'Oé" });
+    expect(clubsOf(season).find((c) => c.id === 'rs-saint-cyr')?.fullName).toBeNull();
+  });
+
+  it('puts every club under "unknown town" when the clubs file is missing', () => {
+    expect(clubsByTown(buildSeason(pools)).map((t) => t.town)).toEqual([null]);
   });
 });

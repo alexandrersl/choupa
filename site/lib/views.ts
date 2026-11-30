@@ -1,4 +1,4 @@
-import type { Leg, Match, PoolData, Team } from '../../core/model.ts';
+import type { Club, ClubsData, Leg, Match, PoolData, Team } from '../../core/model.ts';
 import { computeStandings, type StandingRow } from '../../core/standings.ts';
 import { dayOf, dayRange, weekOf, type DayKey } from './dates.ts';
 import { slugify } from '../../core/slug.ts';
@@ -9,9 +9,11 @@ export interface SeasonView {
   /** Most recent collection among the pools. */
   fetchedAt: string;
   teamById: Map<string, { team: Team; pool: PoolData }>;
+  /** Town and full name of the clubs, by club id; empty when data/ has no clubs file. */
+  clubById: Map<string, Club>;
 }
 
-export function buildSeason(pools: PoolData[]): SeasonView {
+export function buildSeason(pools: PoolData[], clubs?: ClubsData): SeasonView {
   if (pools.length === 0) {
     throw new Error('Aucune poule dans data/');
   }
@@ -33,6 +35,7 @@ export function buildSeason(pools: PoolData[]): SeasonView {
     pools: [...pools].sort((a, b) => a.pool.localeCompare(b.pool)),
     fetchedAt: pools.map((p) => p.fetchedAt).sort().at(-1)!,
     teamById,
+    clubById: new Map((clubs?.clubs ?? []).map((club) => [club.id, club])),
   };
 }
 
@@ -217,6 +220,9 @@ export function nextMatchDay(season: SeasonView, day: DayKey): DayKey | null {
 export interface ClubSummary {
   id: string;
   name: string;
+  /** Name on the source site's clubs page, when it differs from `name`. */
+  fullName: string | null;
+  town: string | null;
   teams: { team: Team; pool: PoolData }[];
 }
 
@@ -227,11 +233,17 @@ export function clubsOf(season: SeasonView): ClubSummary[] {
     byName.set(entry.team.club, [...(byName.get(entry.team.club) ?? []), entry]);
   }
   const clubs = [...byName]
-    .map(([name, teams]) => ({
-      id: slugify(name),
-      name,
-      teams: teams.sort((a, b) => a.team.name.localeCompare(b.team.name, 'fr', { numeric: true })),
-    }))
+    .map(([name, teams]) => {
+      const id = slugify(name);
+      const info = season.clubById.get(id);
+      return {
+        id,
+        name,
+        fullName: info?.fullName && info.fullName !== name ? info.fullName : null,
+        town: info?.town ?? null,
+        teams: teams.sort((a, b) => a.team.name.localeCompare(b.team.name, 'fr', { numeric: true })),
+      };
+    })
     .sort((a, b) => a.name.localeCompare(b.name, 'fr'));
   if (new Set(clubs.map((c) => c.id)).size !== clubs.length) {
     throw new Error('Deux clubs ont le même identifiant');
@@ -292,4 +304,15 @@ export function clubView(season: SeasonView, clubId: string, today: DayKey, limi
       .slice(0, limit),
     venues: [...venueCount].sort((a, b) => b[1] - a[1]).map(([venue]) => venue),
   };
+}
+
+/** Clubs grouped by town, towns in alphabetical order; clubs without a known town come last. */
+export function clubsByTown(season: SeasonView): { town: string | null; clubs: ClubSummary[] }[] {
+  const groups = new Map<string | null, ClubSummary[]>();
+  for (const club of clubsOf(season)) {
+    groups.set(club.town, [...(groups.get(club.town) ?? []), club]);
+  }
+  return [...groups]
+    .sort(([a], [b]) => (a === null ? 1 : b === null ? -1 : a.localeCompare(b, 'fr')))
+    .map(([town, clubs]) => ({ town, clubs }));
 }

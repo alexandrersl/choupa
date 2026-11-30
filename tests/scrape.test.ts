@@ -3,24 +3,41 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import {
+  CLUBS_URL,
   CURRENT_POOLS,
+  PLANS_URL,
   ScrapeError,
   USER_AGENT,
-  formatPoolFile,
+  clubsFilePath,
+  formatDataFile,
   politeFetcher,
   poolFilePath,
   scrapeCurrentSeason,
-  writePools,
+  writeSeason,
 } from '../scraper/scrape.ts';
 import { CAPTURED_AT, readFixture } from './helpers.ts';
 
-const fixtureByUrl = new Map<string, string>(CURRENT_POOLS.map(({ pool, url }) => [url, `poule-${pool.toLowerCase()}.html`]));
+const fixtureByUrl = new Map<string, string>([
+  ...CURRENT_POOLS.map(({ pool, url }) => [url, `poule-${pool.toLowerCase()}.html`] as const),
+  [CLUBS_URL, 'clubs.html'],
+  [PLANS_URL, 'plans.html'],
+]);
 const fromFixtures = async (url: string): Promise<string> => readFixture(fixtureByUrl.get(url) ?? 'missing');
 
 describe('scrapeCurrentSeason', () => {
-  it('reads the 6 pools of the season from the reference copies', async () => {
-    const pools = await scrapeCurrentSeason(fromFixtures, CAPTURED_AT);
+  it('reads the 6 pools of the season and the clubs from the reference copies', async () => {
+    const { pools, clubs, warnings } = await scrapeCurrentSeason(fromFixtures, CAPTURED_AT);
     expect(pools.map((p) => `${p.season}-${p.pool}`)).toEqual(['2026-A', '2026-B', '2026-C', '2026-D', '2026-E', '2026-F']);
+    expect(clubs.clubs).toHaveLength(25);
+    expect(warnings).toEqual([]);
+  });
+
+  it('fails when the clubs page has changed', async () => {
+    const broken = async (url: string) => {
+      const html = await fromFixtures(url);
+      return url === CLUBS_URL ? html.replace('<div class="clubs">', '<div class="autre">') : html;
+    };
+    await expect(scrapeCurrentSeason(broken, CAPTURED_AT)).rejects.toThrow(/Clubs .*div\.clubs/);
   });
 
   it('fails as a whole, listing the faulty pool, when one page has changed', async () => {
@@ -41,31 +58,36 @@ describe('scrapeCurrentSeason', () => {
   });
 });
 
-describe('writePools', () => {
-  it('writes data/<season>/poule-<letter>.json, and does not rewrite a file when only fetchedAt changed', async () => {
+describe('writeSeason', () => {
+  it('writes data/<season>/poule-<letter>.json and clubs.json, and does not rewrite a file when only fetchedAt changed', async () => {
     const dataDir = await mkdtemp(join(tmpdir(), 'volley37-data-'));
-    const pools = await scrapeCurrentSeason(fromFixtures, CAPTURED_AT);
+    const { pools, clubs } = await scrapeCurrentSeason(fromFixtures, CAPTURED_AT);
 
-    const first = await writePools(dataDir, pools);
-    expect(first).toHaveLength(6);
-    expect((await readdir(join(dataDir, '2026'))).sort()).toEqual(['a', 'b', 'c', 'd', 'e', 'f'].map((l) => `poule-${l}.json`));
+    const first = await writeSeason(dataDir, { pools, clubs });
+    expect(first).toHaveLength(7);
+    expect((await readdir(join(dataDir, '2026'))).sort()).toEqual([
+      'clubs.json',
+      ...['a', 'b', 'c', 'd', 'e', 'f'].map((l) => `poule-${l}.json`),
+    ]);
+    expect(JSON.parse(await readFile(clubsFilePath(dataDir, clubs), 'utf8'))).toEqual(clubs);
 
     const poolE = pools.find((p) => p.pool === 'E')!;
     const path = poolFilePath(dataDir, poolE);
     expect(JSON.parse(await readFile(path, 'utf8'))).toEqual(poolE);
     expect(await readFile(path, 'utf8')).toContain('[25, 20]');
 
-    const later = pools.map((p) => ({ ...p, fetchedAt: '2026-11-27T09:00:00+01:00' }));
-    expect(await writePools(dataDir, later)).toEqual([]);
+    const laterAt = '2026-11-27T09:00:00+01:00';
+    const later = pools.map((p) => ({ ...p, fetchedAt: laterAt }));
+    expect(await writeSeason(dataDir, { pools: later, clubs: { ...clubs, fetchedAt: laterAt } })).toEqual([]);
     expect(JSON.parse(await readFile(path, 'utf8')).fetchedAt).toBe(CAPTURED_AT);
 
     const changed = later.map((p) => (p.pool === 'E' ? { ...p, matches: p.matches.slice(1) } : p));
-    expect(await writePools(dataDir, changed)).toEqual([path]);
+    expect(await writeSeason(dataDir, { pools: changed, clubs })).toEqual([path]);
   });
 
   it('formats a file with a final newline', async () => {
-    const pools = await scrapeCurrentSeason(fromFixtures, CAPTURED_AT);
-    expect(formatPoolFile(pools[0]!).endsWith('}\n')).toBe(true);
+    const { pools } = await scrapeCurrentSeason(fromFixtures, CAPTURED_AT);
+    expect(formatDataFile(pools[0]!).endsWith('}\n')).toBe(true);
   });
 });
 

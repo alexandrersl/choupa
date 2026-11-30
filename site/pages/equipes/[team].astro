@@ -35,6 +35,7 @@ const defaultLeg = next?.match.leg === 'R' || view.firstLeg.every((m) => m.outco
 const statusOf = (m: TeamMatch): string | null => {
   if (m.match.status === 'postponed') return m.match.postponed?.rescheduled ? 'Reporté' : 'Reporté, date à fixer';
   if (m.match.status === 'played') return 'À valider';
+  if (m.match.status === 'missing') return 'Résultat non connu';
   return null;
 };
 ---

@@ -7,14 +7,29 @@ import { CURRENT_POOL_FIXTURES, parseFixture } from './helpers.ts';
 describe('recomputed standings against the standings shown by the source site', () => {
   it.each([...CURRENT_POOL_FIXTURES, 'archive-2025-poule-e.html'])('%s: identical', (name) => {
     const { data, siteStandings } = parseFixture(name);
-    expect(compareWithSite(computeStandings(data), siteStandings)).toEqual([]);
+    expect(compareWithSite(computeStandings(data), siteStandings)).toEqual({ differences: [], warnings: [] });
+  });
+
+  it('poule-f-2026-11-30.html: identical, except the order of a tie at the average, reported as a warning', () => {
+    const { data, siteStandings } = parseFixture('poule-f-2026-11-30.html');
+    const { differences, warnings } = compareWithSite(computeStandings(data), siteStandings);
+    expect(differences).toEqual([]);
+    expect(warnings).toEqual([expect.stringMatching(/US Chambray 2.*PL Paul Bert 4|PL Paul Bert 4.*US Chambray 2/)]);
+  });
+
+  it('still stops on a real difference of the average ranking', () => {
+    const { data, siteStandings } = parseFixture('poule-e.html');
+    const swapped = siteStandings.map((row) =>
+      row.name === 'Ste Maure VB 1' ? { ...row, ratioRank: 12 } : row.name === 'USEAB 4' ? { ...row, ratioRank: 1 } : row,
+    );
+    expect(compareWithSite(computeStandings(data), swapped).differences).toHaveLength(2);
   });
 
   // Open question in ROADMAP.md: for two 2009 forfeits the site counts the sets of the
   // "sets won" column, which contradicts the set details we store.
   it('archive-2009-poule-a.html: only the sets of the teams involved in contradictory forfeits differ', () => {
     const { data, siteStandings } = parseFixture('archive-2009-poule-a.html');
-    const differences = compareWithSite(computeStandings(data), siteStandings);
+    const { differences } = compareWithSite(computeStandings(data), siteStandings);
     expect(differences.every((d) => /^(USEAB 1|Esvres VB 1|Bléré VB 1) : sets(Won|Lost) =/.test(d))).toBe(true);
     expect(differences).toHaveLength(6);
   });

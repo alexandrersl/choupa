@@ -1,6 +1,6 @@
 # Copies de référence du site source
 
-Copies HTML réelles de https://volley37-ufolep-fsgt.fr/, capturées le **26/11/2026**.
+Copies HTML réelles de https://volley37-ufolep-fsgt.fr/, capturées le **26/11/2026** (une page ajoutée le 30/11/2026).
 Les tests du collecteur tournent sur ces fichiers, jamais sur le réseau.
 
 La structure de ces pages est décrite dans [`docs/source-structure.md`](../../docs/source-structure.md).
@@ -21,8 +21,13 @@ La structure de ces pages est décrite dans [`docs/source-structure.md`](../../d
 | `rules.html` | https://volley37-ufolep-fsgt.fr/?page_id=68 (règlement) | 26/11/2026 17:47:14 |
 | `clubs.html` | https://volley37-ufolep-fsgt.fr/?page_id=72 | 26/11/2026 17:47:17 |
 | `plans.html` | https://volley37-ufolep-fsgt.fr/?page_id=75 | 26/11/2026 17:47:19 |
+| `poule-f-2026-11-30.html` | https://volley37-ufolep-fsgt.fr/?page_id=29 | 30/11/2026 09:57:20 |
 
 Les 12 réponses étaient des HTTP 200 sans redirection.
+
+`poule-f-2026-11-30.html` a été ajouté le 30/11/2026, après un échec de la collecte : il contient le premier
+match au statut « Non connu » (`statutN`) et une égalité au classement à la moyenne départagée par une
+règle inconnue (voir `ROADMAP.md`).
 
 Les noms de fichiers sont en anglais, comme le reste du dépôt. `poule` est gardé tel quel, comme dans
 `data/<saison>/poule-<lettre>.json`.
@@ -44,7 +49,7 @@ Les fichiers sont identiques à ce que le serveur a renvoyé (mêmes octets, fin
 2. Dans `home.html`, chaque signature d'article (`<a … rel="author">…</a>`) est remplacée par
    `<a href="#" rel="author">[auteur masqué]</a>` : le nom et le lien vers la page de l'auteur disparaissent.
 
-Aucune adresse e-mail ni numéro de téléphone n'a été trouvé dans ces 12 pages.
+Aucune adresse e-mail ni numéro de téléphone n'a été trouvé dans ces 13 pages.
 
 `npm test` vérifie que la liste ci-dessus correspond aux fichiers présents, et qu'aucun fichier ne contient
 d'e-mail, de numéro de téléphone ou de nom d'auteur non masqué.

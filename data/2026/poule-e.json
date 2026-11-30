@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "E",
-  "fetchedAt": "2026-11-27T10:11:06+01:00",
+  "fetchedAt": "2026-11-30T09:59:37+01:00",
   "teams": [
     {
       "id": "as-luynes-3",
@@ -176,14 +176,14 @@
       "id": "2026-E-A2-nppvb-3-useab-4",
       "leg": "A",
       "round": 2,
-      "date": "2026-11-16T20:15:00+01:00",
+      "date": "2027-02-15T20:15:00+01:00",
       "home": "nppvb-3",
       "away": "useab-4",
       "venue": "Gymnase Marine Cotereau",
       "status": "postponed",
       "sets": [],
       "postponed": {
-        "rescheduled": false,
+        "rescheduled": true,
         "requestedBy": "useab-4"
       },
       "forfeit": null
@@ -196,7 +196,7 @@
       "home": "rs-saint-cyr-4",
       "away": "esvres-vb-4",
       "venue": "Gymnase Louis Stanichit",
-      "status": "played",
+      "status": "validated",
       "sets": [
         [22, 25],
         [25, 23],
@@ -377,7 +377,7 @@
       "home": "esvres-vb-4",
       "away": "as-luynes-3",
       "venue": "Gymnase d'Esvres",
-      "status": "played",
+      "status": "validated",
       "sets": [
         [25, 23],
         [25, 18],

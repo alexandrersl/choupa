@@ -1,6 +1,7 @@
 export type Leg = 'A' | 'R';
 
-export type MatchStatus = 'scheduled' | 'played' | 'validated' | 'postponed';
+/** `missing`: the date has passed and no result has been entered (« Non connu » on the source site). */
+export type MatchStatus = 'scheduled' | 'played' | 'validated' | 'postponed' | 'missing';
 
 export interface Team {
   id: string;
@@ -33,4 +34,21 @@ export interface PoolData {
   fetchedAt: string;
   teams: Team[];
   matches: Match[];
+}
+
+export interface Club {
+  /** Slug of the club name, e.g. "rs-saint-cyr". */
+  id: string;
+  /** Club name as it appears in team names, e.g. "ESO". */
+  name: string;
+  /** Name given on the source site's clubs page, e.g. "Etoile Sportive Oésienne", when it can be matched. */
+  fullName: string | null;
+  /** Town the club is listed under on the source site, when it can be matched. */
+  town: string | null;
+}
+
+export interface ClubsData {
+  season: number;
+  fetchedAt: string;
+  clubs: Club[];
 }

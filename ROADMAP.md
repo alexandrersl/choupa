@@ -15,7 +15,7 @@
 - Le projet tourne sur Node 26 (LTS en cours, `.nvmrc`). Astro 7 exige Node 22.23 ou plus.
   Sur la machine de développement, Node 26 est installé avec nvm sans changer la version par défaut :
   faire `nvm use` dans le dossier du projet.
-- `npm test` (123 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
+- `npm test` (141 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
 - Dernière mise à jour : 30/11/2026
 
 ## Questions ouvertes
@@ -36,6 +36,14 @@ Règles du championnat (détail dans `docs/source-structure.md`, § 11) :
 - Match interrompu puis terminé plus tard (article 7) : aucun exemple dans les copies, affichage inconnu.
 
 Modèle de données :
+
+- Classement à la moyenne : comment le site départage deux équipes à égalité de points et de sets par match
+  quand elles n'ont pas joué le même nombre de matchs ? Vu le 30/11/2026 en poule F (US Chambray 2 devant
+  PL Paul Bert 4). Plusieurs règles possibles (moins de matchs joués, moins de points encaissés…).
+  Choix prudent : la collecte n'échoue plus sur ce cas, elle affiche un avertissement ; notre site peut alors
+  montrer un ordre différent du site source pour ces équipes. À demander à la commission.
+- Statut « Non connu » (`missing`) apparu le 30/11/2026 : date passée sans résultat saisi. Il ne compte pas au
+  classement, comme sur le site source.
 
 - Reports : l'article 12 ne compte pas comme report l'inversion des matchs aller et retour. Cette inversion
   échange domicile et extérieur, donc l'`id` du match changerait. Aucun exemple rencontré.
@@ -96,6 +104,7 @@ Ajoutée le 27/11/2026 : le premier design ne convenait pas.
 - [x] Navigation mobile : barre en bas, onglets Classement et Matchs par poule, sélecteurs horizontaux.
 - [x] Pages : Matchs (jour par jour sur trois semaines), Classements, Équipes (par club), poule, équipe.
 - [x] Choix du thème clair, sombre ou selon l'appareil, mémorisé dans le navigateur.
+- [x] Page Clubs rangée par commune, comme sur l'ancien site, avec le nom complet des clubs.
 - [x] Pages club (équipes, prochains matchs, derniers résultats, gymnases) ; l'onglet « Équipes »
       devient « Clubs ». L'ancienne adresse `/equipes/` redirige vers `/clubs/`.
 - [x] Mise en page pour ordinateur : colonne latérale, classement détaillé, grilles (inspirée de FotMob,

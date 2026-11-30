@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "F",
-  "fetchedAt": "2026-11-27T10:11:06+01:00",
+  "fetchedAt": "2026-11-30T09:59:37+01:00",
   "teams": [
     {
       "id": "amboise-vb-3",
@@ -160,7 +160,7 @@
       "home": "volley-azay-club-2-2058",
       "away": "pl-paul-bert-4",
       "venue": "Gymnase Alain Foucher",
-      "status": "played",
+      "status": "validated",
       "sets": [
         [25, 16],
         [25, 21],
@@ -178,7 +178,7 @@
       "home": "gazelec-2",
       "away": "us-chambray-2",
       "venue": "Salle Gazélec",
-      "status": "played",
+      "status": "validated",
       "sets": [
         [25, 23],
         [26, 28],
@@ -250,7 +250,7 @@
       "home": "us-chambray-2",
       "away": "joue-vb-5",
       "venue": "Gymnase Danguillaume (Chambray)",
-      "status": "scheduled",
+      "status": "missing",
       "sets": [],
       "postponed": null,
       "forfeit": null
@@ -280,8 +280,12 @@
       "home": "pl-paul-bert-4",
       "away": "eso-5",
       "venue": "Gymnase Vaucanson",
-      "status": "scheduled",
-      "sets": [],
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [19, 25],
+        [17, 25]
+      ],
       "postponed": null,
       "forfeit": null
     },
@@ -310,8 +314,12 @@
       "home": "amboise-vb-3",
       "away": "astut-3",
       "venue": "Gymnase Claude Ménard",
-      "status": "scheduled",
-      "sets": [],
+      "status": "validated",
+      "sets": [
+        [25, 9],
+        [25, 15],
+        [25, 16]
+      ],
       "postponed": null,
       "forfeit": null
     },

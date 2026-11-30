@@ -28,6 +28,13 @@ const pools = [...new Set(club.teams.map(({ pool }) => pool.pool))].sort();
       <ClubBadge club={club.name} size="large" />
       <div>
         <h1 class="hero-title">{club.name}</h1>
+        {
+          (club.fullName || club.town) && (
+            <p class="hero-sub hero-sub-strong">
+              {[club.fullName, club.town].filter(Boolean).join(', ')}
+            </p>
+          )
+        }
         <p class="hero-sub">
           {club.teams.length === 1 ? '1 équipe' : `${club.teams.length} équipes`} en
           {pools.length === 1 ? ` poule ${pools[0]}` : ` poules ${pools.slice(0, -1).join(', ')} et ${pools.at(-1)}`},

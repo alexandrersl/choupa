@@ -3,41 +3,61 @@ import Base from '../../layouts/Base.astro';
 import ClubBadge from '../../components/ClubBadge.astro';
 import TeamBadge from '../../components/TeamBadge.astro';
 import { href, loadCurrentSeason } from '../../lib/data.ts';
-import { clubsOf } from '../../lib/views.ts';
+import { slugify } from '../../../core/slug.ts';
+import { clubsByTown, clubsOf } from '../../lib/views.ts';
 
 const season = loadCurrentSeason();
-const clubs = clubsOf(season);
+const towns = clubsByTown(season);
+const clubCount = clubsOf(season).length;
 ---
 
 <Base title="Clubs" section="clubs">
   <div class="page-head wrap">
     <h1>Clubs</h1>
-    <p class="page-sub">{clubs.length} clubs et {season.teamById.size} équipes. Choisissez un club ou directement une équipe.</p>
+    <p class="page-sub">
+      {clubCount} clubs et {season.teamById.size} équipes, rangés par commune. Choisissez un club ou directement une équipe.
+    </p>
   </div>
+
+  <nav class="wrap town-index" aria-label="Communes">
+    <ul>
+      {towns.map(({ town }) => <li><a href={`#${slugify(town ?? 'autres')}`}>{town ?? 'Autres'}</a></li>)}
+    </ul>
+  </nav>
 
   <div class="wrap club-list">
     {
-      clubs.map((club) => (
-        <section class="club-card" aria-labelledby={`club-${club.id}`}>
-          <h2 id={`club-${club.id}`} class="club-card-head">
-            <a href={href(`clubs/${club.id}/`)}>
-              <ClubBadge club={club.name} />
-              <span class="club-card-name">{club.name}</span>
-              <span class="club-card-count">{club.teams.length === 1 ? '1 équipe' : `${club.teams.length} équipes`}</span>
-              <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
-            </a>
+      towns.map(({ town, clubs }) => (
+        <section class="town" id={slugify(town ?? 'autres')} aria-labelledby={`commune-${slugify(town ?? 'autres')}`}>
+          <h2 class="town-name" id={`commune-${slugify(town ?? 'autres')}`}>
+            {town ?? 'Commune non renseignée'}
           </h2>
-          <ul class="team-list">
-            {club.teams.map(({ team, pool }) => (
-              <li>
-                <a href={href(`equipes/${team.id}/`)}>
-                  <TeamBadge team={team} />
-                  <span class="team-list-name">{team.name}</span>
-                  <span class="team-list-pool">Poule {pool.pool}</span>
+          {clubs.map((club) => (
+            <div class="club-card">
+              <h3 class="club-card-head">
+                <a href={href(`clubs/${club.id}/`)}>
+                  <ClubBadge club={club.name} />
+                  <span class="club-card-name">
+                    {club.name}
+                    {club.fullName && <span class="club-card-full">{club.fullName}</span>}
+                  </span>
+                  <span class="club-card-count">{club.teams.length === 1 ? '1 équipe' : `${club.teams.length} équipes`}</span>
+                  <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
                 </a>
-              </li>
-            ))}
-          </ul>
+              </h3>
+              <ul class="team-list">
+                {club.teams.map(({ team, pool }) => (
+                  <li>
+                    <a href={href(`equipes/${team.id}/`)}>
+                      <TeamBadge team={team} />
+                      <span class="team-list-name">{team.name}</span>
+                      <span class="team-list-pool">Poule {pool.pool}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
         </section>
       ))
     }

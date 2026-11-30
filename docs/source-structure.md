@@ -91,7 +91,9 @@ Les décimales utilisent un point, deux chiffres au plus.
 **Ordre du classement** : points, puis différence de sets, puis différence de points marqués.
 Cet ordre reproduit les 8 classements. La colonne 16 (rang à la moyenne) se retrouve de la même façon
 avec les points par match, puis la différence de sets par match, puis la différence de points par match
-(ce dernier critère départage 2 paires d'équipes dans les poules B et D). L'ordre écrit dans le règlement est
+(ce dernier critère départage 2 paires d'équipes dans les poules B et D). Le 30/11/2026, la poule F a montré
+une égalité entre équipes n'ayant pas joué le même nombre de matchs, départagée autrement : la règle réelle
+est **inconnue** (copie `poule-f-2026-11-30.html`). L'ordre écrit dans le règlement est
 différent et ne reproduit pas les classements de 2009 et de 2025 (§ 11).
 
 **Le classement du site compte les matchs « Joué » (non encore validés) en plus des « Validé ».**
@@ -162,6 +164,7 @@ Statuts, portés à la fois par la cellule de date et par la cellule d'état :
 | `statutJ` | Joué | résultat saisi, pas encore validé | `played` |
 | `statutV` | Validé | résultat validé | `validated` |
 | `statutR` | Reporté | match reporté, pas encore joué | `postponed` |
+| `statutN` | Non connu | date passée, aucun résultat saisi (vu le 30/11/2026, poule F) | `missing` |
 
 Un match peut rester « A venir » alors que sa date est passée (5 cas le jour de la capture).
 
@@ -268,6 +271,10 @@ Pièges sur les noms d'équipe :
   `wp-content/uploads/2025/10/Reglement-2025-2026.pdf`. Le règlement n'est donc pas dans le HTML.
   Copie du PDF dans `docs/rules-2025-2026.pdf` (§ 11).
 - **Clubs** (`?page_id=72`) : `div.clubs`, suite de `h4` (commune) et `ul > li` (club). 22 communes, 25 clubs.
+  Les noms y sont longs (« Etoile Sportive Oésienne » pour ESO) : le collecteur rattache chaque club à sa
+  commune grâce à la page Plans (commune du gymnase de chaque équipe), puis prend l'orthographe de la page Clubs.
+  La page Plans écrit parfois autrement (« Notre Dame d'Oé », « Neuillé-Pont-Pierre ») et l'USEAB y joue dans
+  deux communes (Avoine et Beaumont-en-Véron) : c'est la page Clubs qui tranche.
   Aucun nom de responsable, aucun contact.
 - **Plans** (`?page_id=75`) : onglets `#tabs-1` à `#tabs-6` (poules A à F), `#tabs-beach`, `#tabs-autres`.
   Dans chaque `table.tablePlans`, un `div.info_plan` par équipe :

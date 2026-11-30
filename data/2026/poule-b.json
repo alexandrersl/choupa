@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "B",
-  "fetchedAt": "2026-11-27T10:11:06+01:00",
+  "fetchedAt": "2026-11-30T09:59:37+01:00",
   "teams": [
     {
       "id": "as-luynes-2",
@@ -340,7 +340,7 @@
       "home": "blere-vb-1",
       "away": "joue-vb-3",
       "venue": "Gymnase des Aigremonts",
-      "status": "played",
+      "status": "validated",
       "sets": [
         [25, 23],
         [25, 21],
@@ -375,8 +375,13 @@
       "home": "usr-1",
       "away": "gazelec-1",
       "venue": "Gymnase municipal",
-      "status": "scheduled",
-      "sets": [],
+      "status": "played",
+      "sets": [
+        [28, 26],
+        [25, 11],
+        [17, 25],
+        [25, 16]
+      ],
       "postponed": null,
       "forfeit": null
     },

@@ -54,6 +54,16 @@ describe('pool E, season 2026-2027', () => {
     expect(m).toMatchObject({ status: 'scheduled', sets: [], postponed: null, date: '2026-11-30T20:45:00+01:00' });
   });
 
+  it('reads a past match without a result as "missing"', () => {
+    const html = readFixture('poule-e.html').replace(
+      /(class="eso-date )statutA(">Jeu\. 26 Nov\. 2026<\/td>\s*<td class="equipe vide">Bléré VB 3[\s\S]*?class="etat )statutA"><b>A venir/,
+      '$1statutN$2statutN"><b>Non connu',
+    );
+    const { data } = parsePoolPage(html, CAPTURED_AT);
+    expect(data.matches.find((m) => m.id === '2026-E-A3-blere-vb-3-ste-maure-vb-1')).toMatchObject({ status: 'missing', sets: [] });
+    expect(data.matches.filter((m) => m.status === 'missing')).toHaveLength(1);
+  });
+
   it('reads a postponement without a new date', () => {
     expect(match('2026-E-A2-nppvb-3-useab-4')).toMatchObject({
       status: 'postponed',
@@ -138,5 +148,12 @@ describe('a page whose structure has changed', () => {
 
   it('fails when a date cannot be read', () => {
     expect(parse(html.replace('Lun. 02 Nov. 2026', '02/11/2026'))).toThrow(/Date illisible|Dates différentes/);
+  });
+});
+
+describe('pool F on 30/11/2026', () => {
+  it('reads the first match whose result is not known', () => {
+    const { data } = parseFixture('poule-f-2026-11-30.html');
+    expect(data.matches.filter((m) => m.status === 'missing').map((m) => m.id)).toEqual(['2026-F-A3-us-chambray-2-joue-vb-5']);
   });
 });

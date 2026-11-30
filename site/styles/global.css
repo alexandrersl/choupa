@@ -1092,9 +1092,58 @@ h2 {
 
 /* Clubs index */
 
-.club-card {
+.town-index ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0 0 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.town-index a {
+  display: block;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  background: var(--fill);
+  color: var(--ink);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.town-index a:hover {
+  text-decoration: none;
+  background: var(--line);
+}
+
+.town {
   break-inside: avoid;
-  margin-bottom: 1.25rem;
+  margin-bottom: 1.75rem;
+}
+
+.town-name {
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--line);
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.club-card-full {
+  display: block;
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 450;
+  letter-spacing: 0;
+}
+
+.hero-sub-strong {
+  color: var(--ink);
+  font-weight: 550;
+}
+
+.club-card + .club-card {
+  margin-top: 1rem;
 }
 
 .club-card-head {

@@ -54,7 +54,8 @@ Ces identifiants ont été relevés le 26/11/2026. Vérifie-les sur les copies d
 
 ## Modèle de données
 
-Un fichier par poule et par saison : `data/<saison>/poule-<lettre>.json`.
+Un fichier par poule et par saison : `data/<saison>/poule-<lettre>.json`, plus `data/<saison>/clubs.json`
+(commune et nom complet de chaque club, tirés des pages Clubs et Plans du site source).
 
 ```json
 {
@@ -77,7 +78,8 @@ Un fichier par poule et par saison : `data/<saison>/poule-<lettre>.json`.
 ```
 
 - `season` est l'année de début (2026 pour 2026-2027).
-- `status` : `scheduled`, `played` (joué, en attente de validation), `validated`, `postponed`.
+- `status` : `scheduled`, `played` (joué, en attente de validation), `validated`, `postponed`,
+  `missing` (date passée sans résultat saisi, « Non connu » sur le site source ; ajouté le 30/11/2026).
 - `id` d'un match stable d'une collecte à l'autre : il sert d'UID dans les calendriers.
 - Les identifiants d'équipe sont des slugs stables dérivés du nom.
 - `club` : le nom de l'équipe sans son numéro final (« RS Saint-Cyr 4 » donne « RS Saint-Cyr »).
@@ -107,6 +109,8 @@ Le classement n'est pas copié, il est recalculé à partir des sets.
 - Les matchs `played` (saisis, pas encore validés) comptent, comme sur le site source.
 - Tri aux points : points, puis différence de sets, puis différence de points marqués.
 - Tri à la moyenne : points par match, puis différence de sets par match, puis différence de points par match.
+  Ce troisième critère est une supposition : le site départage parfois autrement (question ouverte). Un ordre
+  différent entre équipes à égalité sur les deux premiers critères est un avertissement, pas une erreur.
 
 Le barème est celui de l'article 13 du règlement 2025-2026 (`docs/rules-2025-2026.pdf`), vérifié sur
 286 matchs des copies de référence. L'ordre de tri est celui du site source (points d'abord), décidé le
