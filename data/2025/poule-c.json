@@ -1,0 +1,2721 @@
+{
+  "season": 2025,
+  "pool": "C",
+  "fetchedAt": "2026-11-30T17:16:36+01:00",
+  "teams": [
+    {
+      "id": "amboise-vb-2",
+      "name": "Amboise VB 2",
+      "club": "Amboise VB"
+    },
+    {
+      "id": "as-monts-2",
+      "name": "AS Monts 2",
+      "club": "AS Monts"
+    },
+    {
+      "id": "aspo-3",
+      "name": "ASPO 3",
+      "club": "ASPO"
+    },
+    {
+      "id": "ballan-mire-vb-1",
+      "name": "Ballan-Miré VB 1",
+      "club": "Ballan-Miré VB"
+    },
+    {
+      "id": "blere-vb-2",
+      "name": "Bléré VB 2",
+      "club": "Bléré VB"
+    },
+    {
+      "id": "eso-1",
+      "name": "ESO 1",
+      "club": "ESO"
+    },
+    {
+      "id": "joue-vb-3",
+      "name": "Joué VB 3",
+      "club": "Joué VB"
+    },
+    {
+      "id": "mc-mettray",
+      "name": "MC Mettray",
+      "club": "MC Mettray"
+    },
+    {
+      "id": "nppvb-1",
+      "name": "NPPVB 1",
+      "club": "NPPVB"
+    },
+    {
+      "id": "pl-paul-bert-3",
+      "name": "PL Paul Bert 3",
+      "club": "PL Paul Bert"
+    },
+    {
+      "id": "useab-3",
+      "name": "USEAB 3",
+      "club": "USEAB"
+    },
+    {
+      "id": "volley-azay-club-1-2058",
+      "name": "Volley Azay Club 1 (2058)",
+      "club": "Volley Azay Club"
+    }
+  ],
+  "matches": [
+    {
+      "id": "2025-C-A1-joue-vb-3-aspo-3",
+      "leg": "A",
+      "round": 1,
+      "date": "2025-11-04T20:30:00+01:00",
+      "home": "joue-vb-3",
+      "away": "aspo-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 17],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A1-eso-1-mc-mettray",
+      "leg": "A",
+      "round": 1,
+      "date": "2025-11-05T20:30:00+01:00",
+      "home": "eso-1",
+      "away": "mc-mettray",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [22, 25],
+        [25, 23],
+        [25, 21],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A1-pl-paul-bert-3-as-monts-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2025-11-05T20:30:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "as-monts-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [22, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A1-useab-3-volley-azay-club-1-2058",
+      "leg": "A",
+      "round": 1,
+      "date": "2025-11-05T21:00:00+01:00",
+      "home": "useab-3",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [28, 26],
+        [16, 25],
+        [19, 25],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A1-blere-vb-2-nppvb-1",
+      "leg": "A",
+      "round": 1,
+      "date": "2025-11-06T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "nppvb-1",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 10],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A1-amboise-vb-2-ballan-mire-vb-1",
+      "leg": "A",
+      "round": 1,
+      "date": "2025-11-07T20:00:00+01:00",
+      "home": "amboise-vb-2",
+      "away": "ballan-mire-vb-1",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [26, 28],
+        [25, 22],
+        [25, 27]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A2-nppvb-1-amboise-vb-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2025-11-17T20:00:00+01:00",
+      "home": "nppvb-1",
+      "away": "amboise-vb-2",
+      "venue": "Gymnase Marine Cotereau",
+      "venueId": 50,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [15, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A2-volley-azay-club-1-2058-eso-1",
+      "leg": "A",
+      "round": 2,
+      "date": "2025-11-19T20:15:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "eso-1",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [27, 29],
+        [28, 26],
+        [25, 16],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A2-pl-paul-bert-3-joue-vb-3",
+      "leg": "A",
+      "round": 2,
+      "date": "2025-11-19T20:30:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [11, 25],
+        [16, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A2-aspo-3-useab-3",
+      "leg": "A",
+      "round": 2,
+      "date": "2025-11-20T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "useab-3",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [25, 12],
+        [25, 20],
+        [25, 12]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A2-blere-vb-2-mc-mettray",
+      "leg": "A",
+      "round": 2,
+      "date": "2025-11-20T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "mc-mettray",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 21],
+        [24, 26],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A2-ballan-mire-vb-1-as-monts-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2025-11-20T20:30:00+01:00",
+      "home": "ballan-mire-vb-1",
+      "away": "as-monts-2",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 21],
+        [20, 25],
+        [25, 19],
+        [9, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A3-joue-vb-3-nppvb-1",
+      "leg": "A",
+      "round": 3,
+      "date": "2025-11-25T20:30:00+01:00",
+      "home": "joue-vb-3",
+      "away": "nppvb-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [22, 25],
+        [25, 20],
+        [25, 12]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A3-volley-azay-club-1-2058-blere-vb-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2025-11-26T20:15:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "blere-vb-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 27],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A3-useab-3-pl-paul-bert-3",
+      "leg": "A",
+      "round": 3,
+      "date": "2025-11-26T21:00:00+01:00",
+      "home": "useab-3",
+      "away": "pl-paul-bert-3",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [24, 26],
+        [25, 16],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A3-aspo-3-ballan-mire-vb-1",
+      "leg": "A",
+      "round": 3,
+      "date": "2025-11-27T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "ballan-mire-vb-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [22, 25],
+        [25, 19],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A3-amboise-vb-2-eso-1",
+      "leg": "A",
+      "round": 3,
+      "date": "2025-11-28T20:00:00+01:00",
+      "home": "amboise-vb-2",
+      "away": "eso-1",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 17],
+        [18, 25],
+        [25, 12],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A3-mc-mettray-as-monts-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2025-11-28T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "as-monts-2",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [21, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A4-nppvb-1-useab-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2025-12-01T20:00:00+01:00",
+      "home": "nppvb-1",
+      "away": "useab-3",
+      "venue": "Gymnase Marine Cotereau",
+      "venueId": 50,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [18, 25],
+        [21, 25],
+        [25, 22],
+        [9, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A4-joue-vb-3-blere-vb-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2025-12-02T20:30:00+01:00",
+      "home": "joue-vb-3",
+      "away": "blere-vb-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [20, 25],
+        [23, 25],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A4-volley-azay-club-1-2058-ballan-mire-vb-1",
+      "leg": "A",
+      "round": 4,
+      "date": "2025-12-03T20:15:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "ballan-mire-vb-1",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [17, 25],
+        [13, 25],
+        [9, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A4-eso-1-pl-paul-bert-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2025-12-03T20:30:00+01:00",
+      "home": "eso-1",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [20, 25],
+        [25, 20],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A4-amboise-vb-2-as-monts-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2025-12-05T20:00:00+01:00",
+      "home": "amboise-vb-2",
+      "away": "as-monts-2",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [21, 25],
+        [23, 25],
+        [25, 20],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A4-mc-mettray-aspo-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2025-12-05T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "aspo-3",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [25, 20],
+        [28, 26]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A5-nppvb-1-ballan-mire-vb-1",
+      "leg": "A",
+      "round": 5,
+      "date": "2025-12-08T20:00:00+01:00",
+      "home": "nppvb-1",
+      "away": "ballan-mire-vb-1",
+      "venue": "Gymnase Marine Cotereau",
+      "venueId": 50,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [21, 25],
+        [16, 25],
+        [17, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A5-volley-azay-club-1-2058-amboise-vb-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2025-12-10T20:15:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "amboise-vb-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [26, 28],
+        [24, 26]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A5-eso-1-as-monts-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2025-12-10T20:30:00+01:00",
+      "home": "eso-1",
+      "away": "as-monts-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [18, 25],
+        [27, 25],
+        [25, 14]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A5-pl-paul-bert-3-mc-mettray",
+      "leg": "A",
+      "round": 5,
+      "date": "2025-12-10T20:30:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "mc-mettray",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [28, 26],
+        [18, 25],
+        [23, 25],
+        [25, 23],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A5-useab-3-joue-vb-3",
+      "leg": "A",
+      "round": 5,
+      "date": "2025-12-10T21:00:00+01:00",
+      "home": "useab-3",
+      "away": "joue-vb-3",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 16],
+        [17, 25],
+        [6, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A5-blere-vb-2-aspo-3",
+      "leg": "A",
+      "round": 5,
+      "date": "2025-12-11T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "aspo-3",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [19, 25],
+        [25, 15],
+        [25, 15]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A6-nppvb-1-pl-paul-bert-3",
+      "leg": "A",
+      "round": 6,
+      "date": "2025-12-15T20:00:00+01:00",
+      "home": "nppvb-1",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase Marine Cotereau",
+      "venueId": 50,
+      "status": "validated",
+      "sets": [
+        [28, 26],
+        [21, 25],
+        [33, 31],
+        [21, 25],
+        [15, 7]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A6-mc-mettray-useab-3",
+      "leg": "A",
+      "round": 6,
+      "date": "2025-12-16T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "useab-3",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [23, 25],
+        [25, 23],
+        [22, 25],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A6-volley-azay-club-1-2058-joue-vb-3",
+      "leg": "A",
+      "round": 6,
+      "date": "2025-12-17T20:15:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 27],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A6-aspo-3-amboise-vb-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2025-12-18T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "amboise-vb-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 16],
+        [17, 25],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A6-ballan-mire-vb-1-eso-1",
+      "leg": "A",
+      "round": 6,
+      "date": "2025-12-18T20:30:00+01:00",
+      "home": "ballan-mire-vb-1",
+      "away": "eso-1",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 14],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A6-blere-vb-2-as-monts-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2025-12-18T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "as-monts-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [22, 25],
+        [19, 25],
+        [25, 19],
+        [15, 5]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A7-as-monts-2-nppvb-1",
+      "leg": "A",
+      "round": 7,
+      "date": "2026-01-07T20:15:00+01:00",
+      "home": "as-monts-2",
+      "away": "nppvb-1",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 19],
+        [22, 25],
+        [25, 20],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A7-eso-1-aspo-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2026-02-11T20:30:00+01:00",
+      "home": "eso-1",
+      "away": "aspo-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 21],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A7-ballan-mire-vb-1-joue-vb-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2026-01-08T20:30:00+01:00",
+      "home": "ballan-mire-vb-1",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 17],
+        [25, 12],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A7-blere-vb-2-pl-paul-bert-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2026-01-08T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 16],
+        [24, 26],
+        [25, 12]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A7-amboise-vb-2-useab-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2026-01-09T20:00:00+01:00",
+      "home": "amboise-vb-2",
+      "away": "useab-3",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 23],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A7-mc-mettray-volley-azay-club-1-2058",
+      "leg": "A",
+      "round": 7,
+      "date": "2026-01-09T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [17, 25],
+        [25, 19],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A8-nppvb-1-aspo-3",
+      "leg": "A",
+      "round": 8,
+      "date": "2026-01-12T20:00:00+01:00",
+      "home": "nppvb-1",
+      "away": "aspo-3",
+      "venue": "Gymnase Marine Cotereau",
+      "venueId": 50,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [22, 25],
+        [25, 17],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A8-joue-vb-3-eso-1",
+      "leg": "A",
+      "round": 8,
+      "date": "2026-01-13T20:30:00+01:00",
+      "home": "joue-vb-3",
+      "away": "eso-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [20, 25],
+        [25, 21],
+        [25, 11]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A8-volley-azay-club-1-2058-as-monts-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2026-01-14T20:15:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "as-monts-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [25, 16],
+        [21, 25],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A8-useab-3-blere-vb-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2026-01-14T21:00:00+01:00",
+      "home": "useab-3",
+      "away": "blere-vb-2",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [22, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A8-ballan-mire-vb-1-mc-mettray",
+      "leg": "A",
+      "round": 8,
+      "date": "2026-01-15T20:30:00+01:00",
+      "home": "ballan-mire-vb-1",
+      "away": "mc-mettray",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 22],
+        [25, 23],
+        [27, 25]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A8-amboise-vb-2-pl-paul-bert-3",
+      "leg": "A",
+      "round": 8,
+      "date": "2026-01-16T20:00:00+01:00",
+      "home": "amboise-vb-2",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [27, 25],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A9-nppvb-1-eso-1",
+      "leg": "A",
+      "round": 9,
+      "date": "2026-01-19T20:00:00+01:00",
+      "home": "nppvb-1",
+      "away": "eso-1",
+      "venue": "Gymnase Marine Cotereau",
+      "venueId": 50,
+      "status": "validated",
+      "sets": [
+        [9, 25],
+        [20, 25],
+        [25, 20],
+        [11, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A9-mc-mettray-joue-vb-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2026-01-20T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [26, 24],
+        [24, 26],
+        [17, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A9-as-monts-2-aspo-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2026-01-21T20:15:00+01:00",
+      "home": "as-monts-2",
+      "away": "aspo-3",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 23],
+        [21, 25],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A9-pl-paul-bert-3-volley-azay-club-1-2058",
+      "leg": "A",
+      "round": 9,
+      "date": "2026-01-21T20:30:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 21],
+        [25, 21],
+        [26, 24]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A9-ballan-mire-vb-1-useab-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2026-01-22T20:30:00+01:00",
+      "home": "ballan-mire-vb-1",
+      "away": "useab-3",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 12],
+        [25, 8]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A9-amboise-vb-2-blere-vb-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2026-01-23T20:00:00+01:00",
+      "home": "amboise-vb-2",
+      "away": "blere-vb-2",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [27, 25],
+        [25, 14]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A10-joue-vb-3-as-monts-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2026-06-09T20:30:00+02:00",
+      "home": "joue-vb-3",
+      "away": "as-monts-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 15],
+        [31, 29]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A10-volley-azay-club-1-2058-nppvb-1",
+      "leg": "A",
+      "round": 10,
+      "date": "2026-01-28T20:15:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "nppvb-1",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 19],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A10-pl-paul-bert-3-aspo-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2026-01-28T20:30:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "aspo-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [23, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A10-useab-3-eso-1",
+      "leg": "A",
+      "round": 10,
+      "date": "2026-01-28T21:00:00+01:00",
+      "home": "useab-3",
+      "away": "eso-1",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [25, 23],
+        [14, 25],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A10-ballan-mire-vb-1-blere-vb-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2026-01-29T20:30:00+01:00",
+      "home": "ballan-mire-vb-1",
+      "away": "blere-vb-2",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 23],
+        [25, 16],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A10-mc-mettray-amboise-vb-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2026-01-30T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "amboise-vb-2",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [21, 25],
+        [25, 19],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A11-joue-vb-3-amboise-vb-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2026-02-03T20:30:00+01:00",
+      "home": "joue-vb-3",
+      "away": "amboise-vb-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 21],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A11-mc-mettray-nppvb-1",
+      "leg": "A",
+      "round": 11,
+      "date": "2026-04-13T20:30:00+02:00",
+      "home": "mc-mettray",
+      "away": "nppvb-1",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 22],
+        [31, 33],
+        [20, 25],
+        [11, 15]
+      ],
+      "score": [2, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": "home"
+    },
+    {
+      "id": "2025-C-A11-eso-1-blere-vb-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2026-02-04T20:30:00+01:00",
+      "home": "eso-1",
+      "away": "blere-vb-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [24, 26],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A11-useab-3-as-monts-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2026-02-04T21:00:00+01:00",
+      "home": "useab-3",
+      "away": "as-monts-2",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [15, 25],
+        [25, 22],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A11-aspo-3-volley-azay-club-1-2058",
+      "leg": "A",
+      "round": 11,
+      "date": "2026-02-05T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 18],
+        [22, 25],
+        [25, 21],
+        [9, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-A11-ballan-mire-vb-1-pl-paul-bert-3",
+      "leg": "A",
+      "round": 11,
+      "date": "2026-02-05T20:30:00+01:00",
+      "home": "ballan-mire-vb-1",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 15],
+        [26, 24]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R1-nppvb-1-blere-vb-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2026-03-02T20:00:00+01:00",
+      "home": "nppvb-1",
+      "away": "blere-vb-2",
+      "venue": "Gymnase Marine Cotereau",
+      "venueId": 50,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [27, 25],
+        [19, 25],
+        [23, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R1-volley-azay-club-1-2058-useab-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2026-03-04T20:15:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "useab-3",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [26, 28],
+        [25, 13],
+        [25, 18],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R1-as-monts-2-pl-paul-bert-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2026-03-04T20:15:00+01:00",
+      "home": "as-monts-2",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 21],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R1-aspo-3-joue-vb-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2026-03-05T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [9, 25],
+        [12, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R1-ballan-mire-vb-1-amboise-vb-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2026-03-05T20:30:00+01:00",
+      "home": "ballan-mire-vb-1",
+      "away": "amboise-vb-2",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 14],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R1-mc-mettray-eso-1",
+      "leg": "R",
+      "round": 1,
+      "date": "2026-03-06T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "eso-1",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [24, 26],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R2-joue-vb-3-pl-paul-bert-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2026-03-10T20:30:00+01:00",
+      "home": "joue-vb-3",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [25, 17],
+        [29, 27]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R2-as-monts-2-ballan-mire-vb-1",
+      "leg": "R",
+      "round": 2,
+      "date": "2026-03-11T20:15:00+01:00",
+      "home": "as-monts-2",
+      "away": "ballan-mire-vb-1",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [20, 25],
+        [12, 25],
+        [25, 20],
+        [9, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R2-eso-1-volley-azay-club-1-2058",
+      "leg": "R",
+      "round": 2,
+      "date": "2026-03-11T20:30:00+01:00",
+      "home": "eso-1",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [22, 25],
+        [23, 25],
+        [26, 24],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R2-useab-3-aspo-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2026-03-11T21:00:00+01:00",
+      "home": "useab-3",
+      "away": "aspo-3",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 23],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R2-amboise-vb-2-nppvb-1",
+      "leg": "R",
+      "round": 2,
+      "date": "2026-03-13T20:00:00+01:00",
+      "home": "amboise-vb-2",
+      "away": "nppvb-1",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [26, 24],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R2-mc-mettray-blere-vb-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2026-03-13T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "blere-vb-2",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [19, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R3-nppvb-1-joue-vb-3",
+      "leg": "R",
+      "round": 3,
+      "date": "2026-03-16T20:00:00+01:00",
+      "home": "nppvb-1",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Marine Cotereau",
+      "venueId": 50,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [13, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R3-as-monts-2-mc-mettray",
+      "leg": "R",
+      "round": 3,
+      "date": "2026-03-18T20:15:00+01:00",
+      "home": "as-monts-2",
+      "away": "mc-mettray",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [20, 25],
+        [25, 22],
+        [26, 24],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R3-eso-1-amboise-vb-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2026-03-18T20:30:00+01:00",
+      "home": "eso-1",
+      "away": "amboise-vb-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [23, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R3-ballan-mire-vb-1-aspo-3",
+      "leg": "R",
+      "round": 3,
+      "date": "2026-03-19T20:30:00+01:00",
+      "home": "ballan-mire-vb-1",
+      "away": "aspo-3",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [13, 25],
+        [25, 22],
+        [25, 9]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R3-blere-vb-2-volley-azay-club-1-2058",
+      "leg": "R",
+      "round": 3,
+      "date": "2026-03-19T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [18, 25],
+        [25, 17],
+        [27, 25],
+        [15, 9]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R3-pl-paul-bert-3-useab-3",
+      "leg": "R",
+      "round": 3,
+      "date": "2026-03-20T20:00:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "useab-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [28, 30],
+        [25, 21],
+        [15, 25],
+        [7, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R4-as-monts-2-amboise-vb-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2026-03-25T20:15:00+01:00",
+      "home": "as-monts-2",
+      "away": "amboise-vb-2",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [22, 25],
+        [25, 23],
+        [23, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R4-pl-paul-bert-3-eso-1",
+      "leg": "R",
+      "round": 4,
+      "date": "2026-03-25T20:30:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "eso-1",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [18, 25],
+        [11, 25],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R4-useab-3-nppvb-1",
+      "leg": "R",
+      "round": 4,
+      "date": "2026-03-25T21:00:00+01:00",
+      "home": "useab-3",
+      "away": "nppvb-1",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [21, 25],
+        [25, 18],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R4-aspo-3-mc-mettray",
+      "leg": "R",
+      "round": 4,
+      "date": "2026-03-26T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "mc-mettray",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [23, 25],
+        [25, 23],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R4-ballan-mire-vb-1-volley-azay-club-1-2058",
+      "leg": "R",
+      "round": 4,
+      "date": "2026-03-26T20:30:00+01:00",
+      "home": "ballan-mire-vb-1",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 17],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R4-blere-vb-2-joue-vb-3",
+      "leg": "R",
+      "round": 4,
+      "date": "2026-03-26T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "joue-vb-3",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [14, 25],
+        [10, 25],
+        [25, 22],
+        [7, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R5-joue-vb-3-useab-3",
+      "leg": "R",
+      "round": 5,
+      "date": "2026-03-31T20:30:00+02:00",
+      "home": "joue-vb-3",
+      "away": "useab-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 20],
+        [23, 25],
+        [25, 14]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R5-as-monts-2-eso-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2026-04-01T20:15:00+02:00",
+      "home": "as-monts-2",
+      "away": "eso-1",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [13, 25],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R5-aspo-3-blere-vb-2",
+      "leg": "R",
+      "round": 5,
+      "date": "2026-04-02T20:00:00+02:00",
+      "home": "aspo-3",
+      "away": "blere-vb-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [24, 26],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R5-ballan-mire-vb-1-nppvb-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2026-04-02T20:30:00+02:00",
+      "home": "ballan-mire-vb-1",
+      "away": "nppvb-1",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 19],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R5-amboise-vb-2-volley-azay-club-1-2058",
+      "leg": "R",
+      "round": 5,
+      "date": "2026-04-03T20:00:00+02:00",
+      "home": "amboise-vb-2",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 21],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R5-mc-mettray-pl-paul-bert-3",
+      "leg": "R",
+      "round": 5,
+      "date": "2026-04-03T20:30:00+02:00",
+      "home": "mc-mettray",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [11, 25],
+        [25, 23],
+        [14, 25],
+        [7, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R6-joue-vb-3-volley-azay-club-1-2058",
+      "leg": "R",
+      "round": 6,
+      "date": "2026-04-07T20:30:00+02:00",
+      "home": "joue-vb-3",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 9],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R6-as-monts-2-blere-vb-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2026-05-13T20:15:00+02:00",
+      "home": "as-monts-2",
+      "away": "blere-vb-2",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 14],
+        [26, 24]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R6-eso-1-ballan-mire-vb-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2026-04-08T20:30:00+02:00",
+      "home": "eso-1",
+      "away": "ballan-mire-vb-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [16, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R6-pl-paul-bert-3-nppvb-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2026-04-08T20:30:00+02:00",
+      "home": "pl-paul-bert-3",
+      "away": "nppvb-1",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 22],
+        [25, 23],
+        [13, 25],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R6-useab-3-mc-mettray",
+      "leg": "R",
+      "round": 6,
+      "date": "2026-04-08T21:00:00+02:00",
+      "home": "useab-3",
+      "away": "mc-mettray",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [25, 22],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R6-amboise-vb-2-aspo-3",
+      "leg": "R",
+      "round": 6,
+      "date": "2026-05-13T20:00:00+02:00",
+      "home": "amboise-vb-2",
+      "away": "aspo-3",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [25, 18],
+        [25, 15],
+        [26, 28],
+        [15, 9]
+      ],
+      "score": [3, 2],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R7-nppvb-1-as-monts-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2026-04-27T20:00:00+02:00",
+      "home": "nppvb-1",
+      "away": "as-monts-2",
+      "venue": "Gymnase Marine Cotereau",
+      "venueId": 50,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [15, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R7-joue-vb-3-ballan-mire-vb-1",
+      "leg": "R",
+      "round": 7,
+      "date": "2026-04-28T20:30:00+02:00",
+      "home": "joue-vb-3",
+      "away": "ballan-mire-vb-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [25, 17],
+        [17, 25],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R7-volley-azay-club-1-2058-mc-mettray",
+      "leg": "R",
+      "round": 7,
+      "date": "2026-04-29T20:15:00+02:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "mc-mettray",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [20, 25],
+        [24, 26]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R7-pl-paul-bert-3-blere-vb-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2026-04-29T20:30:00+02:00",
+      "home": "pl-paul-bert-3",
+      "away": "blere-vb-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [17, 25],
+        [25, 13],
+        [12, 25],
+        [19, 21]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R7-useab-3-amboise-vb-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2026-04-29T21:00:00+02:00",
+      "home": "useab-3",
+      "away": "amboise-vb-2",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [22, 25],
+        [16, 25],
+        [25, 22],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R7-aspo-3-eso-1",
+      "leg": "R",
+      "round": 7,
+      "date": "2026-04-30T20:00:00+02:00",
+      "home": "aspo-3",
+      "away": "eso-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [23, 25],
+        [25, 23],
+        [25, 23],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R8-mc-mettray-ballan-mire-vb-1",
+      "leg": "R",
+      "round": 8,
+      "date": "2026-05-12T20:30:00+02:00",
+      "home": "mc-mettray",
+      "away": "ballan-mire-vb-1",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [22, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R8-as-monts-2-volley-azay-club-1-2058",
+      "leg": "R",
+      "round": 8,
+      "date": "2026-05-06T20:15:00+02:00",
+      "home": "as-monts-2",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 16],
+        [27, 25]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R8-eso-1-joue-vb-3",
+      "leg": "R",
+      "round": 8,
+      "date": "2026-06-01T20:30:00+02:00",
+      "home": "eso-1",
+      "away": "joue-vb-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [20, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R8-pl-paul-bert-3-amboise-vb-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2026-05-06T20:30:00+02:00",
+      "home": "pl-paul-bert-3",
+      "away": "amboise-vb-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [21, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R8-aspo-3-nppvb-1",
+      "leg": "R",
+      "round": 8,
+      "date": "2026-06-11T20:00:00+02:00",
+      "home": "aspo-3",
+      "away": "nppvb-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 22],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R8-blere-vb-2-useab-3",
+      "leg": "R",
+      "round": 8,
+      "date": "2026-06-11T20:30:00+02:00",
+      "home": "blere-vb-2",
+      "away": "useab-3",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [10, 25],
+        [25, 21],
+        [25, 14],
+        [15, 17]
+      ],
+      "score": [2, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R9-joue-vb-3-mc-mettray",
+      "leg": "R",
+      "round": 9,
+      "date": "2026-05-19T20:30:00+02:00",
+      "home": "joue-vb-3",
+      "away": "mc-mettray",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [22, 25],
+        [25, 14],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R9-volley-azay-club-1-2058-pl-paul-bert-3",
+      "leg": "R",
+      "round": 9,
+      "date": "2026-05-20T20:15:00+02:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 19],
+        [21, 25],
+        [25, 10],
+        [15, 9]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R9-eso-1-nppvb-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2026-05-20T20:30:00+02:00",
+      "home": "eso-1",
+      "away": "nppvb-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 20],
+        [25, 20],
+        [18, 25],
+        [16, 14]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R9-useab-3-ballan-mire-vb-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2026-05-20T21:00:00+02:00",
+      "home": "useab-3",
+      "away": "ballan-mire-vb-1",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [20, 25],
+        [12, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R9-aspo-3-as-monts-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2026-05-21T20:00:00+02:00",
+      "home": "aspo-3",
+      "away": "as-monts-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [21, 25],
+        [25, 20],
+        [14, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R9-blere-vb-2-amboise-vb-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2026-05-21T20:30:00+02:00",
+      "home": "blere-vb-2",
+      "away": "amboise-vb-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 22],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R10-as-monts-2-joue-vb-3",
+      "leg": "R",
+      "round": 10,
+      "date": "2026-05-27T20:15:00+02:00",
+      "home": "as-monts-2",
+      "away": "joue-vb-3",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [7, 25],
+        [12, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R10-eso-1-useab-3",
+      "leg": "R",
+      "round": 10,
+      "date": "2026-05-27T20:30:00+02:00",
+      "home": "eso-1",
+      "away": "useab-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [23, 25],
+        [25, 22],
+        [25, 11],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R10-aspo-3-pl-paul-bert-3",
+      "leg": "R",
+      "round": 10,
+      "date": "2026-06-16T20:00:00+02:00",
+      "home": "aspo-3",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 15],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R10-blere-vb-2-ballan-mire-vb-1",
+      "leg": "R",
+      "round": 10,
+      "date": "2026-05-28T20:30:00+02:00",
+      "home": "blere-vb-2",
+      "away": "ballan-mire-vb-1",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 16],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R10-amboise-vb-2-mc-mettray",
+      "leg": "R",
+      "round": 10,
+      "date": "2026-06-10T20:00:00+02:00",
+      "home": "amboise-vb-2",
+      "away": "mc-mettray",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [16, 25],
+        [25, 18],
+        [25, 20],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R10-nppvb-1-volley-azay-club-1-2058",
+      "leg": "R",
+      "round": 10,
+      "date": "2026-06-08T20:00:00+02:00",
+      "home": "nppvb-1",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase Marine Cotereau",
+      "venueId": 50,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 22],
+        [22, 25],
+        [25, 23],
+        [16, 14]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R11-nppvb-1-mc-mettray",
+      "leg": "R",
+      "round": 11,
+      "date": "2026-06-01T20:00:00+02:00",
+      "home": "nppvb-1",
+      "away": "mc-mettray",
+      "venue": "Gymnase Marine Cotereau",
+      "venueId": 50,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [13, 25],
+        [24, 26]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R11-as-monts-2-useab-3",
+      "leg": "R",
+      "round": 11,
+      "date": "2026-06-03T20:15:00+02:00",
+      "home": "as-monts-2",
+      "away": "useab-3",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 21],
+        [19, 25],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R11-volley-azay-club-1-2058-aspo-3",
+      "leg": "R",
+      "round": 11,
+      "date": "2026-06-03T20:15:00+02:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "aspo-3",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [11, 25],
+        [20, 25],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R11-pl-paul-bert-3-ballan-mire-vb-1",
+      "leg": "R",
+      "round": 11,
+      "date": "2026-06-03T20:30:00+02:00",
+      "home": "pl-paul-bert-3",
+      "away": "ballan-mire-vb-1",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 10],
+        [21, 25],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R11-blere-vb-2-eso-1",
+      "leg": "R",
+      "round": 11,
+      "date": "2026-06-04T20:30:00+02:00",
+      "home": "blere-vb-2",
+      "away": "eso-1",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 12],
+        [25, 27],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-C-R11-amboise-vb-2-joue-vb-3",
+      "leg": "R",
+      "round": 11,
+      "date": "2026-06-03T20:00:00+02:00",
+      "home": "amboise-vb-2",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [20, 25],
+        [25, 22],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    }
+  ]
+}

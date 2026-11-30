@@ -1,0 +1,1851 @@
+{
+  "season": 2009,
+  "pool": "B",
+  "fetchedAt": "2026-11-30T17:16:36+01:00",
+  "teams": [
+    {
+      "id": "amboise-vb-1",
+      "name": "Amboise VB 1",
+      "club": "Amboise VB"
+    },
+    {
+      "id": "as-luynes-1",
+      "name": "AS Luynes 1",
+      "club": "AS Luynes"
+    },
+    {
+      "id": "aspo-2",
+      "name": "ASPO 2",
+      "club": "ASPO"
+    },
+    {
+      "id": "asv-poceen",
+      "name": "ASV Pocéen",
+      "club": "ASV Pocéen"
+    },
+    {
+      "id": "joue-vb-1",
+      "name": "Joué VB 1",
+      "club": "Joué VB"
+    },
+    {
+      "id": "macs-ripault-2",
+      "name": "MACS Ripault 2",
+      "club": "MACS Ripault"
+    },
+    {
+      "id": "pl-paul-bert-1",
+      "name": "PL Paul Bert 1",
+      "club": "PL Paul Bert"
+    },
+    {
+      "id": "raby-volley",
+      "name": "Raby volley",
+      "club": "Raby volley"
+    },
+    {
+      "id": "us-chambray-1",
+      "name": "US Chambray 1",
+      "club": "US Chambray"
+    },
+    {
+      "id": "us-chambray-2",
+      "name": "US Chambray 2",
+      "club": "US Chambray"
+    }
+  ],
+  "matches": [
+    {
+      "id": "2009-B-A1-asv-poceen-amboise-vb-1",
+      "leg": "A",
+      "round": 1,
+      "date": "2009-11-17T20:00:00+01:00",
+      "home": "asv-poceen",
+      "away": "amboise-vb-1",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [25, 22],
+        [26, 24]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A1-us-chambray-1-pl-paul-bert-1",
+      "leg": "A",
+      "round": 1,
+      "date": "2009-11-17T20:00:00+01:00",
+      "home": "us-chambray-1",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [29, 27],
+        [26, 24],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A1-joue-vb-1-aspo-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2009-11-17T20:30:00+01:00",
+      "home": "joue-vb-1",
+      "away": "aspo-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 9],
+        [25, 10],
+        [25, 15]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A1-macs-ripault-2-raby-volley",
+      "leg": "A",
+      "round": 1,
+      "date": "2009-11-19T19:30:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "raby-volley",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [19, 25],
+        [25, 23],
+        [22, 25],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A1-as-luynes-1-us-chambray-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2009-11-19T20:30:00+01:00",
+      "home": "as-luynes-1",
+      "away": "us-chambray-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 12],
+        [18, 25],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A2-us-chambray-2-joue-vb-1",
+      "leg": "A",
+      "round": 2,
+      "date": "2009-11-24T20:00:00+01:00",
+      "home": "us-chambray-2",
+      "away": "joue-vb-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [22, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A2-asv-poceen-us-chambray-1",
+      "leg": "A",
+      "round": 2,
+      "date": "2009-11-24T20:00:00+01:00",
+      "home": "asv-poceen",
+      "away": "us-chambray-1",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 20],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A2-amboise-vb-1-as-luynes-1",
+      "leg": "A",
+      "round": 2,
+      "date": "2009-11-25T20:00:00+01:00",
+      "home": "amboise-vb-1",
+      "away": "as-luynes-1",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 20],
+        [17, 25],
+        [20, 25],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A2-aspo-2-macs-ripault-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2009-11-25T20:00:00+01:00",
+      "home": "aspo-2",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2009-B-A2-raby-volley-pl-paul-bert-1",
+      "leg": "A",
+      "round": 2,
+      "date": "2009-11-25T20:30:00+01:00",
+      "home": "raby-volley",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 22],
+        [27, 25]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A3-pl-paul-bert-1-aspo-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2009-11-30T20:30:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "aspo-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [22, 25],
+        [25, 14],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A3-us-chambray-1-raby-volley",
+      "leg": "A",
+      "round": 3,
+      "date": "2009-12-01T20:00:00+01:00",
+      "home": "us-chambray-1",
+      "away": "raby-volley",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [23, 25],
+        [26, 24],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A3-joue-vb-1-amboise-vb-1",
+      "leg": "A",
+      "round": 3,
+      "date": "2009-12-01T20:30:00+01:00",
+      "home": "joue-vb-1",
+      "away": "amboise-vb-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 20],
+        [18, 25],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A3-macs-ripault-2-us-chambray-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2009-12-03T19:30:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "us-chambray-2",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [23, 25],
+        [25, 14],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A3-as-luynes-1-asv-poceen",
+      "leg": "A",
+      "round": 3,
+      "date": "2009-12-03T20:30:00+01:00",
+      "home": "as-luynes-1",
+      "away": "asv-poceen",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 19],
+        [23, 25],
+        [25, 14],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A4-us-chambray-2-pl-paul-bert-1",
+      "leg": "A",
+      "round": 4,
+      "date": "2009-12-08T20:00:00+01:00",
+      "home": "us-chambray-2",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [10, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A4-asv-poceen-joue-vb-1",
+      "leg": "A",
+      "round": 4,
+      "date": "2009-12-08T20:00:00+01:00",
+      "home": "asv-poceen",
+      "away": "joue-vb-1",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [21, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A4-aspo-2-raby-volley",
+      "leg": "A",
+      "round": 4,
+      "date": "2009-12-09T20:00:00+01:00",
+      "home": "aspo-2",
+      "away": "raby-volley",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [19, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A4-amboise-vb-1-macs-ripault-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2009-12-09T20:00:00+01:00",
+      "home": "amboise-vb-1",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [27, 29],
+        [25, 19],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A4-as-luynes-1-us-chambray-1",
+      "leg": "A",
+      "round": 4,
+      "date": "2009-12-10T20:30:00+01:00",
+      "home": "as-luynes-1",
+      "away": "us-chambray-1",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [21, 25],
+        [25, 21],
+        [24, 26],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A5-pl-paul-bert-1-amboise-vb-1",
+      "leg": "A",
+      "round": 5,
+      "date": "2009-12-14T20:30:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "amboise-vb-1",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 22],
+        [19, 25],
+        [15, 25],
+        [7, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A5-us-chambray-1-aspo-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2009-12-15T20:00:00+01:00",
+      "home": "us-chambray-1",
+      "away": "aspo-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [29, 27],
+        [26, 24],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A5-joue-vb-1-as-luynes-1",
+      "leg": "A",
+      "round": 5,
+      "date": "2009-12-15T20:30:00+01:00",
+      "home": "joue-vb-1",
+      "away": "as-luynes-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 8],
+        [25, 19],
+        [25, 14]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A5-raby-volley-us-chambray-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2009-12-16T20:30:00+01:00",
+      "home": "raby-volley",
+      "away": "us-chambray-2",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [23, 25],
+        [25, 23],
+        [25, 15],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A5-macs-ripault-2-asv-poceen",
+      "leg": "A",
+      "round": 5,
+      "date": "2009-12-17T19:30:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "asv-poceen",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [25, 27],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A6-us-chambray-2-aspo-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2010-01-05T20:00:00+01:00",
+      "home": "us-chambray-2",
+      "away": "aspo-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 21],
+        [25, 23],
+        [24, 26],
+        [15, 7]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A6-asv-poceen-pl-paul-bert-1",
+      "leg": "A",
+      "round": 6,
+      "date": "2010-01-05T20:00:00+01:00",
+      "home": "asv-poceen",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 21],
+        [23, 25],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A6-joue-vb-1-us-chambray-1",
+      "leg": "A",
+      "round": 6,
+      "date": "2010-01-05T20:30:00+01:00",
+      "home": "joue-vb-1",
+      "away": "us-chambray-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 22],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A6-amboise-vb-1-raby-volley",
+      "leg": "A",
+      "round": 6,
+      "date": "2010-01-06T20:00:00+01:00",
+      "home": "amboise-vb-1",
+      "away": "raby-volley",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2009-B-A6-as-luynes-1-macs-ripault-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2010-01-07T20:30:00+01:00",
+      "home": "as-luynes-1",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 20],
+        [26, 24]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A7-pl-paul-bert-1-as-luynes-1",
+      "leg": "A",
+      "round": 7,
+      "date": "2010-01-11T20:30:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "as-luynes-1",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 15],
+        [20, 25],
+        [25, 14],
+        [8, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A7-us-chambray-1-us-chambray-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2010-01-12T20:00:00+01:00",
+      "home": "us-chambray-1",
+      "away": "us-chambray-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 14],
+        [21, 25],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A7-aspo-2-amboise-vb-1",
+      "leg": "A",
+      "round": 7,
+      "date": "2010-01-13T20:00:00+01:00",
+      "home": "aspo-2",
+      "away": "amboise-vb-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [16, 25],
+        [25, 23],
+        [25, 21],
+        [9, 15]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2009-B-A7-raby-volley-asv-poceen",
+      "leg": "A",
+      "round": 7,
+      "date": "2010-01-13T20:30:00+01:00",
+      "home": "raby-volley",
+      "away": "asv-poceen",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 12],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A7-macs-ripault-2-joue-vb-1",
+      "leg": "A",
+      "round": 7,
+      "date": "2010-01-14T19:30:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "joue-vb-1",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 16],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A8-asv-poceen-aspo-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2010-01-19T20:00:00+01:00",
+      "home": "asv-poceen",
+      "away": "aspo-2",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [21, 25],
+        [25, 21],
+        [25, 12]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A8-joue-vb-1-pl-paul-bert-1",
+      "leg": "A",
+      "round": 8,
+      "date": "2010-01-19T20:30:00+01:00",
+      "home": "joue-vb-1",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [25, 23],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A8-amboise-vb-1-us-chambray-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2010-01-20T20:00:00+01:00",
+      "home": "amboise-vb-1",
+      "away": "us-chambray-2",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [28, 26],
+        [25, 18],
+        [24, 26],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A8-macs-ripault-2-us-chambray-1",
+      "leg": "A",
+      "round": 8,
+      "date": "2010-01-21T19:30:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "us-chambray-1",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [29, 31],
+        [20, 25],
+        [25, 17],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A8-as-luynes-1-raby-volley",
+      "leg": "A",
+      "round": 8,
+      "date": "2010-01-21T20:30:00+01:00",
+      "home": "as-luynes-1",
+      "away": "raby-volley",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [30, 32],
+        [25, 15],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A9-pl-paul-bert-1-macs-ripault-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2010-01-25T20:30:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [21, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A9-us-chambray-1-amboise-vb-1",
+      "leg": "A",
+      "round": 9,
+      "date": "2010-01-26T20:00:00+01:00",
+      "home": "us-chambray-1",
+      "away": "amboise-vb-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [26, 24],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A9-us-chambray-2-asv-poceen",
+      "leg": "A",
+      "round": 9,
+      "date": "2010-01-26T20:00:00+01:00",
+      "home": "us-chambray-2",
+      "away": "asv-poceen",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 23],
+        [22, 25],
+        [25, 17],
+        [9, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A9-aspo-2-as-luynes-1",
+      "leg": "A",
+      "round": 9,
+      "date": "2010-01-27T20:00:00+01:00",
+      "home": "aspo-2",
+      "away": "as-luynes-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [14, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-A9-raby-volley-joue-vb-1",
+      "leg": "A",
+      "round": 9,
+      "date": "2010-01-27T20:30:00+01:00",
+      "home": "raby-volley",
+      "away": "joue-vb-1",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [0, 25],
+        [0, 25],
+        [0, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2009-B-R1-pl-paul-bert-1-us-chambray-1",
+      "leg": "R",
+      "round": 1,
+      "date": "2010-02-22T20:30:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "us-chambray-1",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [17, 25],
+        [17, 25],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R1-us-chambray-2-as-luynes-1",
+      "leg": "R",
+      "round": 1,
+      "date": "2010-02-23T20:00:00+01:00",
+      "home": "us-chambray-2",
+      "away": "as-luynes-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [25, 19],
+        [16, 25],
+        [25, 22],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R1-amboise-vb-1-asv-poceen",
+      "leg": "R",
+      "round": 1,
+      "date": "2010-02-24T20:00:00+01:00",
+      "home": "amboise-vb-1",
+      "away": "asv-poceen",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 15],
+        [25, 20],
+        [16, 25],
+        [17, 15]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R1-aspo-2-joue-vb-1",
+      "leg": "R",
+      "round": 1,
+      "date": "2010-02-24T20:00:00+01:00",
+      "home": "aspo-2",
+      "away": "joue-vb-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [16, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R1-raby-volley-macs-ripault-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2010-02-24T20:30:00+01:00",
+      "home": "raby-volley",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [0, 25],
+        [0, 25],
+        [0, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2009-B-R2-pl-paul-bert-1-raby-volley",
+      "leg": "R",
+      "round": 2,
+      "date": "2010-03-01T20:30:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "raby-volley",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [15, 25],
+        [18, 25],
+        [25, 17],
+        [8, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R2-us-chambray-1-asv-poceen",
+      "leg": "R",
+      "round": 2,
+      "date": "2010-03-02T20:00:00+01:00",
+      "home": "us-chambray-1",
+      "away": "asv-poceen",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [23, 25],
+        [25, 19],
+        [19, 25],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R2-joue-vb-1-us-chambray-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2010-03-02T20:30:00+01:00",
+      "home": "joue-vb-1",
+      "away": "us-chambray-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 11],
+        [25, 18],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R2-macs-ripault-2-aspo-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2010-03-04T19:30:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "aspo-2",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 17],
+        [15, 25],
+        [25, 11]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R2-as-luynes-1-amboise-vb-1",
+      "leg": "R",
+      "round": 2,
+      "date": "2010-03-04T20:30:00+01:00",
+      "home": "as-luynes-1",
+      "away": "amboise-vb-1",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [19, 25],
+        [25, 18],
+        [25, 21],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R3-asv-poceen-as-luynes-1",
+      "leg": "R",
+      "round": 3,
+      "date": "2010-03-09T20:00:00+01:00",
+      "home": "asv-poceen",
+      "away": "as-luynes-1",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 17],
+        [19, 25],
+        [23, 25],
+        [16, 14]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R3-us-chambray-2-macs-ripault-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2010-03-09T20:00:00+01:00",
+      "home": "us-chambray-2",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [22, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R3-aspo-2-pl-paul-bert-1",
+      "leg": "R",
+      "round": 3,
+      "date": "2010-03-10T20:00:00+01:00",
+      "home": "aspo-2",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 23],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R3-amboise-vb-1-joue-vb-1",
+      "leg": "R",
+      "round": 3,
+      "date": "2010-03-10T20:00:00+01:00",
+      "home": "amboise-vb-1",
+      "away": "joue-vb-1",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [18, 25],
+        [25, 22],
+        [14, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R3-raby-volley-us-chambray-1",
+      "leg": "R",
+      "round": 3,
+      "date": "2010-03-10T20:30:00+01:00",
+      "home": "raby-volley",
+      "away": "us-chambray-1",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 23],
+        [15, 25],
+        [21, 25],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R4-pl-paul-bert-1-us-chambray-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2010-03-15T20:30:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "us-chambray-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [24, 26],
+        [25, 14],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R4-us-chambray-1-as-luynes-1",
+      "leg": "R",
+      "round": 4,
+      "date": "2010-03-16T20:00:00+01:00",
+      "home": "us-chambray-1",
+      "away": "as-luynes-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [26, 24],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R4-joue-vb-1-asv-poceen",
+      "leg": "R",
+      "round": 4,
+      "date": "2010-03-16T20:30:00+01:00",
+      "home": "joue-vb-1",
+      "away": "asv-poceen",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 12],
+        [23, 25],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R4-raby-volley-aspo-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2010-03-17T20:30:00+01:00",
+      "home": "raby-volley",
+      "away": "aspo-2",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 22],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R4-macs-ripault-2-amboise-vb-1",
+      "leg": "R",
+      "round": 4,
+      "date": "2010-03-18T19:30:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "amboise-vb-1",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [25, 11],
+        [25, 20],
+        [23, 25],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R5-asv-poceen-macs-ripault-2",
+      "leg": "R",
+      "round": 5,
+      "date": "2010-03-23T20:00:00+01:00",
+      "home": "asv-poceen",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2009-B-R5-us-chambray-2-raby-volley",
+      "leg": "R",
+      "round": 5,
+      "date": "2010-03-23T20:00:00+01:00",
+      "home": "us-chambray-2",
+      "away": "raby-volley",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [18, 25],
+        [15, 25],
+        [24, 26]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R5-aspo-2-us-chambray-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2010-03-24T20:00:00+01:00",
+      "home": "aspo-2",
+      "away": "us-chambray-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [18, 25],
+        [24, 26]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R5-amboise-vb-1-pl-paul-bert-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2010-03-24T20:00:00+01:00",
+      "home": "amboise-vb-1",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 17],
+        [26, 24],
+        [23, 25],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R5-as-luynes-1-joue-vb-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2010-03-25T20:30:00+01:00",
+      "home": "as-luynes-1",
+      "away": "joue-vb-1",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [17, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R6-pl-paul-bert-1-asv-poceen",
+      "leg": "R",
+      "round": 6,
+      "date": "2010-04-19T20:30:00+02:00",
+      "home": "pl-paul-bert-1",
+      "away": "asv-poceen",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [26, 24],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R6-us-chambray-1-joue-vb-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2010-04-20T20:00:00+02:00",
+      "home": "us-chambray-1",
+      "away": "joue-vb-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [9, 25],
+        [25, 22],
+        [15, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R6-aspo-2-us-chambray-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2010-04-21T20:00:00+02:00",
+      "home": "aspo-2",
+      "away": "us-chambray-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [28, 30],
+        [25, 16],
+        [25, 12],
+        [17, 19]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R6-raby-volley-amboise-vb-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2010-04-21T20:30:00+02:00",
+      "home": "raby-volley",
+      "away": "amboise-vb-1",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [23, 25],
+        [25, 19],
+        [25, 22],
+        [16, 14]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R6-macs-ripault-2-as-luynes-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2010-04-22T19:30:00+02:00",
+      "home": "macs-ripault-2",
+      "away": "as-luynes-1",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [22, 25],
+        [16, 25],
+        [25, 18],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R7-us-chambray-2-us-chambray-1",
+      "leg": "R",
+      "round": 7,
+      "date": "2010-04-27T20:00:00+02:00",
+      "home": "us-chambray-2",
+      "away": "us-chambray-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [18, 25],
+        [25, 21],
+        [23, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R7-asv-poceen-raby-volley",
+      "leg": "R",
+      "round": 7,
+      "date": "2010-04-27T20:00:00+02:00",
+      "home": "asv-poceen",
+      "away": "raby-volley",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 27],
+        [25, 22],
+        [20, 25],
+        [7, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R7-joue-vb-1-macs-ripault-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2010-04-27T20:30:00+02:00",
+      "home": "joue-vb-1",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 19],
+        [25, 14]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R7-amboise-vb-1-aspo-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2010-04-28T20:00:00+02:00",
+      "home": "amboise-vb-1",
+      "away": "aspo-2",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [24, 26],
+        [20, 25],
+        [25, 17],
+        [15, 7]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R7-as-luynes-1-pl-paul-bert-1",
+      "leg": "R",
+      "round": 7,
+      "date": "2010-04-29T20:30:00+02:00",
+      "home": "as-luynes-1",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [22, 25],
+        [25, 23],
+        [24, 26]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R8-pl-paul-bert-1-joue-vb-1",
+      "leg": "R",
+      "round": 8,
+      "date": "2010-05-03T20:30:00+02:00",
+      "home": "pl-paul-bert-1",
+      "away": "joue-vb-1",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [19, 25],
+        [25, 15],
+        [25, 23],
+        [15, 8]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R8-us-chambray-2-amboise-vb-1",
+      "leg": "R",
+      "round": 8,
+      "date": "2010-05-04T20:00:00+02:00",
+      "home": "us-chambray-2",
+      "away": "amboise-vb-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2009-B-R8-us-chambray-1-macs-ripault-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2010-05-04T20:00:00+02:00",
+      "home": "us-chambray-1",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [28, 26],
+        [26, 24],
+        [23, 25],
+        [25, 11]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R8-aspo-2-asv-poceen",
+      "leg": "R",
+      "round": 8,
+      "date": "2010-05-05T20:00:00+02:00",
+      "home": "aspo-2",
+      "away": "asv-poceen",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [20, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R8-raby-volley-as-luynes-1",
+      "leg": "R",
+      "round": 8,
+      "date": "2010-05-05T20:30:00+02:00",
+      "home": "raby-volley",
+      "away": "as-luynes-1",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 16],
+        [22, 25],
+        [26, 24],
+        [15, 7]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R9-asv-poceen-us-chambray-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2010-05-18T20:00:00+02:00",
+      "home": "asv-poceen",
+      "away": "us-chambray-2",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 21],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R9-joue-vb-1-raby-volley",
+      "leg": "R",
+      "round": 9,
+      "date": "2010-05-18T20:30:00+02:00",
+      "home": "joue-vb-1",
+      "away": "raby-volley",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [26, 28],
+        [24, 26],
+        [26, 24],
+        [25, 23],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R9-amboise-vb-1-us-chambray-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2010-05-19T20:00:00+02:00",
+      "home": "amboise-vb-1",
+      "away": "us-chambray-1",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 23],
+        [26, 24],
+        [18, 25],
+        [7, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R9-macs-ripault-2-pl-paul-bert-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2010-05-20T19:30:00+02:00",
+      "home": "macs-ripault-2",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 13],
+        [23, 25],
+        [21, 25],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-B-R9-as-luynes-1-aspo-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2010-05-20T20:30:00+02:00",
+      "home": "as-luynes-1",
+      "away": "aspo-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    }
+  ]
+}

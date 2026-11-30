@@ -38,7 +38,8 @@ interface ResultEntry {
   dateText: string;
   status: MatchStatus;
   sets: [number, number][];
-  forfeit: 'home' | 'away' | null;
+  score: [number, number] | null;
+  forfeit: 'home' | 'away' | 'both' | null;
 }
 
 /**
@@ -102,6 +103,7 @@ export function parsePoolPage(html: string, fetchedAt: string): ParsedPoolPage {
       venueId: entry.venueId,
       status: result.status,
       sets: result.sets,
+      score: result.score,
       postponed: isPostponed ? { rescheduled: entry.starred, requestedBy: null } : null,
       forfeit: result.forfeit,
     };
@@ -293,21 +295,26 @@ function readResults($: CheerioAPI): ResultEntry[] {
 
       const homeForfeit = $(row).children('td.forfaitEquipe').length > 0;
       const awayForfeit = $(awayRow).children('td.forfaitEquipe').length > 0;
-      if (homeForfeit && awayForfeit) {
-        throw new StructureError(`${where} : forfait des deux équipes`);
-      }
-      const forfeit = homeForfeit ? 'home' : awayForfeit ? 'away' : null;
+      const forfeit = homeForfeit && awayForfeit ? 'both' : homeForfeit ? 'home' : awayForfeit ? 'away' : null;
 
       const hasResult = status === 'played' || status === 'validated';
       if (!hasResult && sets.length > 0) {
         throw new StructureError(`${where} : sets renseignés pour un match sans résultat`);
       }
+      let score: [number, number] | null = null;
+      if (hasResult) {
+        score = [
+          toInt(cleanText($(row).children('td.score').text()), `${where} : sets gagnés`),
+          toInt(cleanText($(awayRow).children('td.score').text()), `${where} : sets gagnés`),
+        ];
+        if (score.some((n) => n < 0 || n > 3)) {
+          throw new StructureError(`${where} : nombre de sets gagnés impossible pour ${homeName} - ${awayName}`);
+        }
+      }
       if (hasResult && forfeit === null) {
         const homeWon = sets.filter(([h, a]) => h > a).length;
         const awayWon = sets.filter(([h, a]) => a > h).length;
-        const homeScore = toInt(cleanText($(row).children('td.score').text()), `${where} : sets gagnés`);
-        const awayScore = toInt(cleanText($(awayRow).children('td.score').text()), `${where} : sets gagnés`);
-        if (Math.max(homeWon, awayWon) !== 3 || homeWon === awayWon || homeWon !== homeScore || awayWon !== awayScore) {
+        if (Math.max(homeWon, awayWon) !== 3 || homeWon === awayWon || homeWon !== score![0] || awayWon !== score![1]) {
           throw new StructureError(`${where} : résultat incohérent pour ${homeName} - ${awayName}`);
         }
       }
@@ -320,6 +327,7 @@ function readResults($: CheerioAPI): ResultEntry[] {
         dateText: cleanText(dateCell.text()),
         status,
         sets,
+        score,
         forfeit,
       });
     });

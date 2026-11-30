@@ -59,7 +59,7 @@ const sides = [
             <TeamBadge team={team} />
             <span class="m-name">{team.name}</span>
           </a>
-          {match.forfeit === side && <span class="m-forfeit">forfait</span>}
+          {(match.forfeit === side || match.forfeit === 'both') && <span class="m-forfeit">forfait</span>}
           {hasResult && <span class="m-sets">{sets}</span>}
         </div>
       ))

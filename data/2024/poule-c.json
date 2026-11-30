@@ -1,0 +1,2718 @@
+{
+  "season": 2024,
+  "pool": "C",
+  "fetchedAt": "2026-11-30T17:16:36+01:00",
+  "teams": [
+    {
+      "id": "as-monts-2",
+      "name": "AS Monts 2",
+      "club": "AS Monts"
+    },
+    {
+      "id": "aspo-3",
+      "name": "ASPO 3",
+      "club": "ASPO"
+    },
+    {
+      "id": "ballan-mire-vb-1",
+      "name": "Ballan-Miré VB 1",
+      "club": "Ballan-Miré VB"
+    },
+    {
+      "id": "eso-2",
+      "name": "ESO 2",
+      "club": "ESO"
+    },
+    {
+      "id": "esvres-vb-2",
+      "name": "Esvres VB 2",
+      "club": "Esvres VB"
+    },
+    {
+      "id": "joue-vb-3",
+      "name": "Joué VB 3",
+      "club": "Joué VB"
+    },
+    {
+      "id": "macs-ripault-2",
+      "name": "MACS Ripault 2",
+      "club": "MACS Ripault"
+    },
+    {
+      "id": "mc-mettray",
+      "name": "MC Mettray",
+      "club": "MC Mettray"
+    },
+    {
+      "id": "pl-paul-bert-2",
+      "name": "PL Paul Bert 2",
+      "club": "PL Paul Bert"
+    },
+    {
+      "id": "rs-saint-cyr-2",
+      "name": "RS Saint-Cyr 2",
+      "club": "RS Saint-Cyr"
+    },
+    {
+      "id": "sas-vb-2",
+      "name": "SAS VB 2",
+      "club": "SAS VB"
+    },
+    {
+      "id": "volley-azay-club-1-2058",
+      "name": "Volley Azay Club 1 (2058)",
+      "club": "Volley Azay Club"
+    }
+  ],
+  "matches": [
+    {
+      "id": "2024-C-A1-joue-vb-3-macs-ripault-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2024-11-05T20:30:00+01:00",
+      "home": "joue-vb-3",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 17],
+        [25, 10]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A1-pl-paul-bert-2-sas-vb-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2024-11-06T20:15:00+01:00",
+      "home": "pl-paul-bert-2",
+      "away": "sas-vb-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 21],
+        [25, 14]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A1-volley-azay-club-1-2058-aspo-3",
+      "leg": "A",
+      "round": 1,
+      "date": "2024-11-06T20:15:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "aspo-3",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 23],
+        [25, 13]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A1-as-monts-2-eso-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2024-11-06T20:15:00+01:00",
+      "home": "as-monts-2",
+      "away": "eso-2",
+      "venue": "Gymnase des Hautes Varennes",
+      "venueId": 52,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 19],
+        [23, 25],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A1-esvres-vb-2-ballan-mire-vb-1",
+      "leg": "A",
+      "round": 1,
+      "date": "2024-11-07T20:45:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "ballan-mire-vb-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [19, 25],
+        [15, 25],
+        [12, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A1-mc-mettray-rs-saint-cyr-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2024-11-08T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "rs-saint-cyr-2",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [22, 25],
+        [25, 19],
+        [21, 25],
+        [16, 14]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A2-joue-vb-3-eso-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2024-11-12T20:30:00+01:00",
+      "home": "joue-vb-3",
+      "away": "eso-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 27],
+        [21, 25],
+        [14, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A2-macs-ripault-2-mc-mettray",
+      "leg": "A",
+      "round": 2,
+      "date": "2025-02-04T20:30:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "mc-mettray",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [19, 25],
+        [26, 24],
+        [22, 25],
+        [6, 15]
+      ],
+      "score": [2, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A2-volley-azay-club-1-2058-as-monts-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2024-11-13T20:15:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "as-monts-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 17],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A2-pl-paul-bert-2-rs-saint-cyr-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2024-11-13T20:15:00+01:00",
+      "home": "pl-paul-bert-2",
+      "away": "rs-saint-cyr-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 23],
+        [22, 25],
+        [25, 16],
+        [5, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A2-sas-vb-2-ballan-mire-vb-1",
+      "leg": "A",
+      "round": 2,
+      "date": "2024-11-14T20:45:00+01:00",
+      "home": "sas-vb-2",
+      "away": "ballan-mire-vb-1",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [18, 25],
+        [25, 27]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A2-esvres-vb-2-aspo-3",
+      "leg": "A",
+      "round": 2,
+      "date": "2024-11-14T20:45:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "aspo-3",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [22, 25],
+        [25, 21],
+        [25, 21],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A3-macs-ripault-2-ballan-mire-vb-1",
+      "leg": "A",
+      "round": 3,
+      "date": "2024-11-19T20:00:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "ballan-mire-vb-1",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [15, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A3-pl-paul-bert-2-joue-vb-3",
+      "leg": "A",
+      "round": 3,
+      "date": "2024-11-20T20:15:00+01:00",
+      "home": "pl-paul-bert-2",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 12],
+        [25, 21],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A3-as-monts-2-esvres-vb-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2024-11-20T20:15:00+01:00",
+      "home": "as-monts-2",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase des Hautes Varennes",
+      "venueId": 52,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [19, 25],
+        [30, 28],
+        [26, 24]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A3-eso-2-mc-mettray",
+      "leg": "A",
+      "round": 3,
+      "date": "2024-11-20T20:30:00+01:00",
+      "home": "eso-2",
+      "away": "mc-mettray",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 18],
+        [18, 25],
+        [25, 15],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A3-rs-saint-cyr-2-aspo-3",
+      "leg": "A",
+      "round": 3,
+      "date": "2024-11-20T20:45:00+01:00",
+      "home": "rs-saint-cyr-2",
+      "away": "aspo-3",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [27, 25],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A3-sas-vb-2-volley-azay-club-1-2058",
+      "leg": "A",
+      "round": 3,
+      "date": "2024-11-21T20:45:00+01:00",
+      "home": "sas-vb-2",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [21, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A4-aspo-3-joue-vb-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2024-11-26T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [22, 25],
+        [25, 21],
+        [19, 25],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A4-macs-ripault-2-esvres-vb-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2024-11-26T20:00:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [18, 25],
+        [17, 25],
+        [11, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A4-pl-paul-bert-2-as-monts-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2024-11-27T20:15:00+01:00",
+      "home": "pl-paul-bert-2",
+      "away": "as-monts-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [23, 25],
+        [25, 19],
+        [17, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A4-volley-azay-club-1-2058-mc-mettray",
+      "leg": "A",
+      "round": 4,
+      "date": "2024-11-27T20:15:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "mc-mettray",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 22],
+        [25, 5]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A4-ballan-mire-vb-1-eso-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2024-11-28T20:30:00+01:00",
+      "home": "ballan-mire-vb-1",
+      "away": "eso-2",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [16, 25],
+        [25, 11],
+        [23, 25],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A4-sas-vb-2-rs-saint-cyr-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2024-11-28T20:45:00+01:00",
+      "home": "sas-vb-2",
+      "away": "rs-saint-cyr-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [23, 25],
+        [25, 21],
+        [11, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A5-as-monts-2-sas-vb-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2024-12-04T20:15:00+01:00",
+      "home": "as-monts-2",
+      "away": "sas-vb-2",
+      "venue": "Gymnase des Hautes Varennes",
+      "venueId": 52,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [21, 25],
+        [19, 25],
+        [25, 16],
+        [15, 9]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A5-volley-azay-club-1-2058-rs-saint-cyr-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2024-12-04T20:15:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "rs-saint-cyr-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 20],
+        [32, 30],
+        [14, 25],
+        [15, 7]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A5-eso-2-macs-ripault-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2024-12-04T20:30:00+01:00",
+      "home": "eso-2",
+      "away": "macs-ripault-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 17],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A5-ballan-mire-vb-1-pl-paul-bert-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2024-12-05T20:30:00+01:00",
+      "home": "ballan-mire-vb-1",
+      "away": "pl-paul-bert-2",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [13, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A5-esvres-vb-2-joue-vb-3",
+      "leg": "A",
+      "round": 5,
+      "date": "2024-12-05T20:45:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "joue-vb-3",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [17, 25],
+        [10, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A5-mc-mettray-aspo-3",
+      "leg": "A",
+      "round": 5,
+      "date": "2024-12-06T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "aspo-3",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 21],
+        [22, 25],
+        [10, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A6-aspo-3-eso-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2024-12-10T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "eso-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 20],
+        [15, 25],
+        [8, 25],
+        [8, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A6-macs-ripault-2-as-monts-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2024-12-10T20:00:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "as-monts-2",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [9, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A6-joue-vb-3-sas-vb-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2024-12-10T20:30:00+01:00",
+      "home": "joue-vb-3",
+      "away": "sas-vb-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 13],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A6-mc-mettray-ballan-mire-vb-1",
+      "leg": "A",
+      "round": 6,
+      "date": "2024-12-10T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "ballan-mire-vb-1",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [15, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A6-volley-azay-club-1-2058-pl-paul-bert-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2024-12-11T20:15:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "pl-paul-bert-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [26, 28],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A6-rs-saint-cyr-2-esvres-vb-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2024-12-11T20:45:00+01:00",
+      "home": "rs-saint-cyr-2",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [25, 17],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A7-macs-ripault-2-pl-paul-bert-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2024-12-17T20:00:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "pl-paul-bert-2",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [17, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A7-aspo-3-as-monts-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2024-12-17T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "as-monts-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 19],
+        [22, 25],
+        [22, 25],
+        [8, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A7-volley-azay-club-1-2058-joue-vb-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2024-12-18T20:15:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 22],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A7-ballan-mire-vb-1-rs-saint-cyr-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2025-02-06T20:30:00+01:00",
+      "home": "ballan-mire-vb-1",
+      "away": "rs-saint-cyr-2",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 11],
+        [25, 22],
+        [13, 25],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A7-sas-vb-2-eso-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2024-12-19T20:45:00+01:00",
+      "home": "sas-vb-2",
+      "away": "eso-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [21, 25],
+        [26, 28]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A7-esvres-vb-2-mc-mettray",
+      "leg": "A",
+      "round": 7,
+      "date": "2024-12-19T20:45:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "mc-mettray",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [25, 15],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A8-macs-ripault-2-volley-azay-club-1-2058",
+      "leg": "A",
+      "round": 8,
+      "date": "2025-01-07T20:00:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 19],
+        [20, 25],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A8-as-monts-2-rs-saint-cyr-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2025-01-08T20:15:00+01:00",
+      "home": "as-monts-2",
+      "away": "rs-saint-cyr-2",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [18, 25],
+        [13, 25],
+        [25, 20],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A8-pl-paul-bert-2-aspo-3",
+      "leg": "A",
+      "round": 8,
+      "date": "2025-01-08T20:15:00+01:00",
+      "home": "pl-paul-bert-2",
+      "away": "aspo-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [18, 25],
+        [19, 25],
+        [25, 20],
+        [15, 9]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A8-ballan-mire-vb-1-joue-vb-3",
+      "leg": "A",
+      "round": 8,
+      "date": "2025-01-09T20:30:00+01:00",
+      "home": "ballan-mire-vb-1",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [21, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A8-esvres-vb-2-eso-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2025-01-09T20:45:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "eso-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [23, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A8-sas-vb-2-mc-mettray",
+      "leg": "A",
+      "round": 8,
+      "date": "2025-01-09T20:45:00+01:00",
+      "home": "sas-vb-2",
+      "away": "mc-mettray",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [29, 27],
+        [21, 25],
+        [18, 25],
+        [14, 16]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A9-aspo-3-macs-ripault-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2025-01-14T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 18],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A9-eso-2-pl-paul-bert-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2025-01-15T20:30:00+01:00",
+      "home": "eso-2",
+      "away": "pl-paul-bert-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [18, 25],
+        [25, 21],
+        [23, 25],
+        [7, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A9-rs-saint-cyr-2-joue-vb-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2025-01-15T20:45:00+01:00",
+      "home": "rs-saint-cyr-2",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 9],
+        [22, 25],
+        [26, 28],
+        [25, 18],
+        [17, 15]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A9-ballan-mire-vb-1-volley-azay-club-1-2058",
+      "leg": "A",
+      "round": 9,
+      "date": "2025-01-16T20:30:00+01:00",
+      "home": "ballan-mire-vb-1",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [25, 15],
+        [25, 23],
+        [19, 25],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A9-sas-vb-2-esvres-vb-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2025-01-16T20:45:00+01:00",
+      "home": "sas-vb-2",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [25, 18],
+        [19, 25],
+        [12, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A9-mc-mettray-as-monts-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2025-01-17T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "as-monts-2",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 21],
+        [14, 25],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A10-aspo-3-sas-vb-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2025-01-21T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "sas-vb-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 14],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A10-joue-vb-3-mc-mettray",
+      "leg": "A",
+      "round": 10,
+      "date": "2025-01-21T20:30:00+01:00",
+      "home": "joue-vb-3",
+      "away": "mc-mettray",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 19],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A10-volley-azay-club-1-2058-eso-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2025-01-22T20:15:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "eso-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [23, 25],
+        [22, 25],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A10-as-monts-2-ballan-mire-vb-1",
+      "leg": "A",
+      "round": 10,
+      "date": "2025-01-22T20:15:00+01:00",
+      "home": "as-monts-2",
+      "away": "ballan-mire-vb-1",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 22],
+        [24, 26],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A10-rs-saint-cyr-2-macs-ripault-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2025-01-22T20:45:00+01:00",
+      "home": "rs-saint-cyr-2",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 9],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A10-esvres-vb-2-pl-paul-bert-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2025-01-23T20:45:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "pl-paul-bert-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [20, 25],
+        [12, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A11-macs-ripault-2-sas-vb-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2025-02-18T20:00:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "sas-vb-2",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [30, 28],
+        [22, 25],
+        [25, 15],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A11-joue-vb-3-as-monts-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2025-01-28T20:30:00+01:00",
+      "home": "joue-vb-3",
+      "away": "as-monts-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [22, 25],
+        [25, 19],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A11-pl-paul-bert-2-mc-mettray",
+      "leg": "A",
+      "round": 11,
+      "date": "2025-06-10T19:30:00+02:00",
+      "home": "pl-paul-bert-2",
+      "away": "mc-mettray",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 22],
+        [22, 25],
+        [22, 25],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A11-eso-2-rs-saint-cyr-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2025-01-29T20:30:00+01:00",
+      "home": "eso-2",
+      "away": "rs-saint-cyr-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 19],
+        [12, 25],
+        [25, 16],
+        [18, 20]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A11-ballan-mire-vb-1-aspo-3",
+      "leg": "A",
+      "round": 11,
+      "date": "2025-01-30T20:30:00+01:00",
+      "home": "ballan-mire-vb-1",
+      "away": "aspo-3",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [23, 25],
+        [25, 19],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-A11-esvres-vb-2-volley-azay-club-1-2058",
+      "leg": "A",
+      "round": 11,
+      "date": "2025-01-30T20:45:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [17, 25],
+        [27, 25],
+        [26, 24],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R1-aspo-3-volley-azay-club-1-2058",
+      "leg": "R",
+      "round": 1,
+      "date": "2025-02-25T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [28, 30],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R1-macs-ripault-2-joue-vb-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2025-02-25T20:00:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "joue-vb-3",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [25, 21],
+        [13, 25],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R1-eso-2-as-monts-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2025-02-26T20:30:00+01:00",
+      "home": "eso-2",
+      "away": "as-monts-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [25, 20],
+        [20, 25],
+        [25, 23],
+        [11, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R1-rs-saint-cyr-2-mc-mettray",
+      "leg": "R",
+      "round": 1,
+      "date": "2025-02-26T20:45:00+01:00",
+      "home": "rs-saint-cyr-2",
+      "away": "mc-mettray",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 8],
+        [24, 26],
+        [25, 15],
+        [25, 10]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R1-ballan-mire-vb-1-esvres-vb-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2025-04-17T20:30:00+02:00",
+      "home": "ballan-mire-vb-1",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [25, 19],
+        [25, 17],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R1-sas-vb-2-pl-paul-bert-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2025-02-27T20:45:00+01:00",
+      "home": "sas-vb-2",
+      "away": "pl-paul-bert-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [25, 27],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R2-aspo-3-esvres-vb-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2025-03-04T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 17],
+        [27, 25]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R2-as-monts-2-volley-azay-club-1-2058",
+      "leg": "R",
+      "round": 2,
+      "date": "2025-03-05T20:15:00+01:00",
+      "home": "as-monts-2",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [28, 26],
+        [25, 23],
+        [20, 25],
+        [27, 25]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R2-eso-2-joue-vb-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2025-03-05T20:30:00+01:00",
+      "home": "eso-2",
+      "away": "joue-vb-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [25, 22],
+        [11, 25],
+        [26, 24],
+        [20, 18]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R2-rs-saint-cyr-2-pl-paul-bert-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2025-03-05T20:45:00+01:00",
+      "home": "rs-saint-cyr-2",
+      "away": "pl-paul-bert-2",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 23],
+        [18, 25],
+        [25, 11],
+        [15, 8]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R2-ballan-mire-vb-1-sas-vb-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2025-03-06T20:30:00+01:00",
+      "home": "ballan-mire-vb-1",
+      "away": "sas-vb-2",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 12],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R2-mc-mettray-macs-ripault-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2025-03-07T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [25, 21],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R3-aspo-3-rs-saint-cyr-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2025-03-11T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "rs-saint-cyr-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 18],
+        [18, 25],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R3-joue-vb-3-pl-paul-bert-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2025-04-29T20:30:00+02:00",
+      "home": "joue-vb-3",
+      "away": "pl-paul-bert-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 23],
+        [25, 21],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R3-volley-azay-club-1-2058-sas-vb-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2025-03-12T20:15:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "sas-vb-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 17],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R3-ballan-mire-vb-1-macs-ripault-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2025-03-13T20:30:00+01:00",
+      "home": "ballan-mire-vb-1",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 18],
+        [25, 14]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R3-esvres-vb-2-as-monts-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2025-03-13T20:45:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "as-monts-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [17, 25],
+        [20, 25],
+        [25, 12],
+        [15, 3]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R3-mc-mettray-eso-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2025-03-14T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "eso-2",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 22],
+        [18, 25],
+        [22, 25],
+        [7, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R4-joue-vb-3-aspo-3",
+      "leg": "R",
+      "round": 4,
+      "date": "2025-03-18T20:30:00+01:00",
+      "home": "joue-vb-3",
+      "away": "aspo-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [20, 25],
+        [23, 25],
+        [26, 28]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R4-as-monts-2-pl-paul-bert-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2025-03-19T20:15:00+01:00",
+      "home": "as-monts-2",
+      "away": "pl-paul-bert-2",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [15, 25],
+        [19, 25],
+        [17, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R4-eso-2-ballan-mire-vb-1",
+      "leg": "R",
+      "round": 4,
+      "date": "2025-03-19T20:30:00+01:00",
+      "home": "eso-2",
+      "away": "ballan-mire-vb-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [28, 26],
+        [25, 12]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R4-rs-saint-cyr-2-sas-vb-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2025-04-16T20:45:00+02:00",
+      "home": "rs-saint-cyr-2",
+      "away": "sas-vb-2",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 6],
+        [25, 19],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R4-esvres-vb-2-macs-ripault-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2025-03-20T20:45:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [19, 25],
+        [25, 22],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R4-mc-mettray-volley-azay-club-1-2058",
+      "leg": "R",
+      "round": 4,
+      "date": "2025-03-21T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [25, 23],
+        [23, 25],
+        [17, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R5-macs-ripault-2-eso-2",
+      "leg": "R",
+      "round": 5,
+      "date": "2025-03-25T20:00:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "eso-2",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 22],
+        [19, 25],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R5-aspo-3-mc-mettray",
+      "leg": "R",
+      "round": 5,
+      "date": "2025-03-25T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "mc-mettray",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [13, 25],
+        [25, 22],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R5-joue-vb-3-esvres-vb-2",
+      "leg": "R",
+      "round": 5,
+      "date": "2025-03-25T20:30:00+01:00",
+      "home": "joue-vb-3",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [20, 25],
+        [25, 13],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R5-pl-paul-bert-2-ballan-mire-vb-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2025-03-26T20:15:00+01:00",
+      "home": "pl-paul-bert-2",
+      "away": "ballan-mire-vb-1",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 19],
+        [26, 24]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R5-rs-saint-cyr-2-volley-azay-club-1-2058",
+      "leg": "R",
+      "round": 5,
+      "date": "2025-03-26T20:45:00+01:00",
+      "home": "rs-saint-cyr-2",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [26, 24],
+        [24, 26],
+        [22, 25],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R5-sas-vb-2-as-monts-2",
+      "leg": "R",
+      "round": 5,
+      "date": "2025-03-27T20:45:00+01:00",
+      "home": "sas-vb-2",
+      "away": "as-monts-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [25, 18],
+        [24, 26],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R6-pl-paul-bert-2-volley-azay-club-1-2058",
+      "leg": "R",
+      "round": 6,
+      "date": "2025-04-02T20:15:00+02:00",
+      "home": "pl-paul-bert-2",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [25, 18],
+        [25, 22],
+        [23, 25],
+        [15, 7]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R6-as-monts-2-macs-ripault-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2025-04-02T20:15:00+02:00",
+      "home": "as-monts-2",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 20],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R6-eso-2-aspo-3",
+      "leg": "R",
+      "round": 6,
+      "date": "2025-04-02T20:30:00+02:00",
+      "home": "eso-2",
+      "away": "aspo-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [25, 21],
+        [23, 25],
+        [21, 25],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R6-ballan-mire-vb-1-mc-mettray",
+      "leg": "R",
+      "round": 6,
+      "date": "2025-04-03T20:30:00+02:00",
+      "home": "ballan-mire-vb-1",
+      "away": "mc-mettray",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [14, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R6-sas-vb-2-joue-vb-3",
+      "leg": "R",
+      "round": 6,
+      "date": "2025-04-03T20:45:00+02:00",
+      "home": "sas-vb-2",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [9, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R6-esvres-vb-2-rs-saint-cyr-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2025-04-03T20:45:00+02:00",
+      "home": "esvres-vb-2",
+      "away": "rs-saint-cyr-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [22, 25],
+        [21, 25],
+        [23, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R7-joue-vb-3-volley-azay-club-1-2058",
+      "leg": "R",
+      "round": 7,
+      "date": "2025-04-22T20:30:00+02:00",
+      "home": "joue-vb-3",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 22],
+        [25, 14],
+        [25, 14]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R7-pl-paul-bert-2-macs-ripault-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2025-05-07T20:15:00+02:00",
+      "home": "pl-paul-bert-2",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 9],
+        [25, 16],
+        [25, 10]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R7-as-monts-2-aspo-3",
+      "leg": "R",
+      "round": 7,
+      "date": "2025-04-23T20:15:00+02:00",
+      "home": "as-monts-2",
+      "away": "aspo-3",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 22],
+        [16, 25],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R7-eso-2-sas-vb-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2025-06-18T20:30:00+02:00",
+      "home": "eso-2",
+      "away": "sas-vb-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 20],
+        [26, 24]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R7-rs-saint-cyr-2-ballan-mire-vb-1",
+      "leg": "R",
+      "round": 7,
+      "date": "2025-04-23T20:45:00+02:00",
+      "home": "rs-saint-cyr-2",
+      "away": "ballan-mire-vb-1",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [22, 25],
+        [25, 11],
+        [11, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R7-mc-mettray-esvres-vb-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2025-04-25T20:30:00+02:00",
+      "home": "mc-mettray",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 22],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R8-aspo-3-pl-paul-bert-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2025-05-13T20:00:00+02:00",
+      "home": "aspo-3",
+      "away": "pl-paul-bert-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 20],
+        [25, 22],
+        [25, 27],
+        [11, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R8-joue-vb-3-ballan-mire-vb-1",
+      "leg": "R",
+      "round": 8,
+      "date": "2025-05-13T20:30:00+02:00",
+      "home": "joue-vb-3",
+      "away": "ballan-mire-vb-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [20, 25],
+        [20, 25],
+        [25, 18],
+        [6, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R8-volley-azay-club-1-2058-macs-ripault-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2025-05-14T20:15:00+02:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [15, 25],
+        [25, 10],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R8-eso-2-esvres-vb-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2025-05-14T20:30:00+02:00",
+      "home": "eso-2",
+      "away": "esvres-vb-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2024-C-R8-rs-saint-cyr-2-as-monts-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2025-05-14T20:45:00+02:00",
+      "home": "rs-saint-cyr-2",
+      "away": "as-monts-2",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [30, 28],
+        [26, 24],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R8-mc-mettray-sas-vb-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2025-05-16T20:30:00+02:00",
+      "home": "mc-mettray",
+      "away": "sas-vb-2",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [26, 24],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R9-macs-ripault-2-aspo-3",
+      "leg": "R",
+      "round": 9,
+      "date": "2025-05-20T20:00:00+02:00",
+      "home": "macs-ripault-2",
+      "away": "aspo-3",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [24, 26],
+        [13, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R9-joue-vb-3-rs-saint-cyr-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2025-05-20T20:30:00+02:00",
+      "home": "joue-vb-3",
+      "away": "rs-saint-cyr-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 22],
+        [25, 21],
+        [29, 27]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R9-volley-azay-club-1-2058-ballan-mire-vb-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2025-05-21T20:15:00+02:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "ballan-mire-vb-1",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 12],
+        [25, 12]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R9-pl-paul-bert-2-eso-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2025-05-21T20:15:00+02:00",
+      "home": "pl-paul-bert-2",
+      "away": "eso-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 20],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R9-as-monts-2-mc-mettray",
+      "leg": "R",
+      "round": 9,
+      "date": "2025-05-21T20:15:00+02:00",
+      "home": "as-monts-2",
+      "away": "mc-mettray",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [25, 14],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R9-esvres-vb-2-sas-vb-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2025-05-22T20:45:00+02:00",
+      "home": "esvres-vb-2",
+      "away": "sas-vb-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 15],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R10-macs-ripault-2-rs-saint-cyr-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2025-06-03T20:00:00+02:00",
+      "home": "macs-ripault-2",
+      "away": "rs-saint-cyr-2",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [22, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R10-pl-paul-bert-2-esvres-vb-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2025-06-16T20:00:00+02:00",
+      "home": "pl-paul-bert-2",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [25, 12],
+        [25, 14]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R10-eso-2-volley-azay-club-1-2058",
+      "leg": "R",
+      "round": 10,
+      "date": "2025-06-04T20:30:00+02:00",
+      "home": "eso-2",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 20],
+        [12, 25],
+        [17, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R10-ballan-mire-vb-1-as-monts-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2025-06-05T20:30:00+02:00",
+      "home": "ballan-mire-vb-1",
+      "away": "as-monts-2",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [18, 25],
+        [25, 20],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R10-sas-vb-2-aspo-3",
+      "leg": "R",
+      "round": 10,
+      "date": "2025-06-05T20:45:00+02:00",
+      "home": "sas-vb-2",
+      "away": "aspo-3",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [18, 25],
+        [11, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R10-mc-mettray-joue-vb-3",
+      "leg": "R",
+      "round": 10,
+      "date": "2025-06-06T20:30:00+02:00",
+      "home": "mc-mettray",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [25, 21],
+        [25, 22],
+        [13, 25],
+        [15, 7]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R11-aspo-3-ballan-mire-vb-1",
+      "leg": "R",
+      "round": 11,
+      "date": "2025-06-10T20:00:00+02:00",
+      "home": "aspo-3",
+      "away": "ballan-mire-vb-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [19, 25],
+        [15, 25],
+        [25, 22],
+        [14, 16]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R11-mc-mettray-pl-paul-bert-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2025-06-10T20:30:00+02:00",
+      "home": "mc-mettray",
+      "away": "pl-paul-bert-2",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [23, 25],
+        [27, 25],
+        [16, 25],
+        [15, 8]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R11-volley-azay-club-1-2058-esvres-vb-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2025-06-11T20:15:00+02:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 9],
+        [25, 14],
+        [27, 25]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R11-as-monts-2-joue-vb-3",
+      "leg": "R",
+      "round": 11,
+      "date": "2025-06-11T20:15:00+02:00",
+      "home": "as-monts-2",
+      "away": "joue-vb-3",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [25, 23],
+        [25, 18],
+        [25, 15]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R11-rs-saint-cyr-2-eso-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2025-06-11T20:45:00+02:00",
+      "home": "rs-saint-cyr-2",
+      "away": "eso-2",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 17],
+        [28, 30],
+        [25, 12]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2024-C-R11-sas-vb-2-macs-ripault-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2025-06-12T20:45:00+02:00",
+      "home": "sas-vb-2",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [29, 31],
+        [25, 22],
+        [16, 25],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    }
+  ]
+}

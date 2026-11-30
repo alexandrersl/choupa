@@ -1,0 +1,2687 @@
+{
+  "season": 2012,
+  "pool": "D",
+  "fetchedAt": "2026-11-30T17:16:36+01:00",
+  "teams": [
+    {
+      "id": "as-montlouis-2",
+      "name": "AS Montlouis 2",
+      "club": "AS Montlouis"
+    },
+    {
+      "id": "aspo-3",
+      "name": "ASPO 3",
+      "club": "ASPO"
+    },
+    {
+      "id": "astut-2",
+      "name": "ASTUT 2",
+      "club": "ASTUT"
+    },
+    {
+      "id": "bouygues-tel-sports",
+      "name": "Bouygues Tel Sports",
+      "club": "Bouygues Tel Sports"
+    },
+    {
+      "id": "csst-1",
+      "name": "CSST 1",
+      "club": "CSST"
+    },
+    {
+      "id": "esvres-vb-3",
+      "name": "Esvres VB 3",
+      "club": "Esvres VB"
+    },
+    {
+      "id": "joue-vb-3",
+      "name": "Joué VB 3",
+      "club": "Joué VB"
+    },
+    {
+      "id": "macs-ripault-3",
+      "name": "MACS Ripault 3",
+      "club": "MACS Ripault"
+    },
+    {
+      "id": "pl-paul-bert-1",
+      "name": "PL Paul Bert 1",
+      "club": "PL Paul Bert"
+    },
+    {
+      "id": "ste-maure-vb-2",
+      "name": "Ste Maure VB 2",
+      "club": "Ste Maure VB"
+    },
+    {
+      "id": "us-chambray-4",
+      "name": "US Chambray 4",
+      "club": "US Chambray"
+    },
+    {
+      "id": "usr-3",
+      "name": "USR 3",
+      "club": "USR"
+    }
+  ],
+  "matches": [
+    {
+      "id": "2012-D-A1-aspo-3-bouygues-tel-sports",
+      "leg": "A",
+      "round": 1,
+      "date": "2012-11-13T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [19, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A1-us-chambray-4-usr-3",
+      "leg": "A",
+      "round": 1,
+      "date": "2012-11-13T20:00:00+01:00",
+      "home": "us-chambray-4",
+      "away": "usr-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [11, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A1-astut-2-macs-ripault-3",
+      "leg": "A",
+      "round": 1,
+      "date": "2012-11-14T20:15:00+01:00",
+      "home": "astut-2",
+      "away": "macs-ripault-3",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 18],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A1-as-montlouis-2-esvres-vb-3",
+      "leg": "A",
+      "round": 1,
+      "date": "2012-11-15T20:00:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 23],
+        [27, 25]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A1-csst-1-ste-maure-vb-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2012-11-15T20:00:00+01:00",
+      "home": "csst-1",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [19, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A1-joue-vb-3-pl-paul-bert-1",
+      "leg": "A",
+      "round": 1,
+      "date": "2012-11-16T20:30:00+01:00",
+      "home": "joue-vb-3",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [16, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A2-aspo-3-csst-1",
+      "leg": "A",
+      "round": 2,
+      "date": "2012-11-20T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "csst-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [19, 25],
+        [25, 22],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A2-pl-paul-bert-1-esvres-vb-3",
+      "leg": "A",
+      "round": 2,
+      "date": "2012-11-21T20:00:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [18, 25],
+        [25, 15],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A2-bouygues-tel-sports-joue-vb-3",
+      "leg": "A",
+      "round": 2,
+      "date": "2012-11-21T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [18, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A2-astut-2-us-chambray-4",
+      "leg": "A",
+      "round": 2,
+      "date": "2012-11-21T20:15:00+01:00",
+      "home": "astut-2",
+      "away": "us-chambray-4",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 15],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A2-macs-ripault-3-ste-maure-vb-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2012-11-22T19:30:00+01:00",
+      "home": "macs-ripault-3",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [13, 25],
+        [23, 25],
+        [25, 17],
+        [8, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A2-as-montlouis-2-usr-3",
+      "leg": "A",
+      "round": 2,
+      "date": "2012-11-22T20:00:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "usr-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [22, 25],
+        [25, 19],
+        [18, 25],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A3-us-chambray-4-aspo-3",
+      "leg": "A",
+      "round": 3,
+      "date": "2012-11-27T20:00:00+01:00",
+      "home": "us-chambray-4",
+      "away": "aspo-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 9],
+        [25, 17],
+        [11, 25],
+        [23, 25],
+        [8, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A3-bouygues-tel-sports-as-montlouis-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2012-11-28T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 27],
+        [25, 18],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A3-usr-3-astut-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2012-11-28T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "astut-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 13],
+        [25, 21],
+        [15, 25],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A3-csst-1-pl-paul-bert-1",
+      "leg": "A",
+      "round": 3,
+      "date": "2012-11-29T20:00:00+01:00",
+      "home": "csst-1",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [19, 25],
+        [24, 26]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A3-ste-maure-vb-2-joue-vb-3",
+      "leg": "A",
+      "round": 3,
+      "date": "2012-11-29T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "joue-vb-3",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [11, 25],
+        [11, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A3-esvres-vb-3-macs-ripault-3",
+      "leg": "A",
+      "round": 3,
+      "date": "2012-11-29T20:30:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "macs-ripault-3",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [27, 25],
+        [24, 26],
+        [22, 25],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A4-us-chambray-4-as-montlouis-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2012-12-04T20:00:00+01:00",
+      "home": "us-chambray-4",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [24, 26],
+        [25, 17],
+        [25, 21],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A4-pl-paul-bert-1-aspo-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2012-12-05T20:00:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "aspo-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 12],
+        [28, 26]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A4-bouygues-tel-sports-esvres-vb-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2012-12-05T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [21, 25],
+        [14, 25],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A4-csst-1-macs-ripault-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2012-12-06T20:00:00+01:00",
+      "home": "csst-1",
+      "away": "macs-ripault-3",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [22, 25],
+        [13, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A4-ste-maure-vb-2-astut-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2012-12-06T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "astut-2",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [20, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A4-joue-vb-3-usr-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2012-12-07T20:30:00+01:00",
+      "home": "joue-vb-3",
+      "away": "usr-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 20],
+        [23, 25],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A5-bouygues-tel-sports-pl-paul-bert-1",
+      "leg": "A",
+      "round": 5,
+      "date": "2012-12-12T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [22, 25],
+        [16, 25],
+        [23, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A5-usr-3-macs-ripault-3",
+      "leg": "A",
+      "round": 5,
+      "date": "2012-12-12T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "macs-ripault-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [10, 25],
+        [18, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A5-as-montlouis-2-aspo-3",
+      "leg": "A",
+      "round": 5,
+      "date": "2012-12-13T20:00:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "aspo-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [27, 25],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A5-csst-1-joue-vb-3",
+      "leg": "A",
+      "round": 5,
+      "date": "2012-12-13T20:00:00+01:00",
+      "home": "csst-1",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [10, 25],
+        [25, 23],
+        [17, 25],
+        [8, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A5-ste-maure-vb-2-us-chambray-4",
+      "leg": "A",
+      "round": 5,
+      "date": "2012-12-13T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "us-chambray-4",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 20],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A5-esvres-vb-3-astut-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2012-12-13T20:30:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "astut-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [25, 20],
+        [25, 21],
+        [23, 25],
+        [18, 16]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A6-aspo-3-usr-3",
+      "leg": "A",
+      "round": 6,
+      "date": "2012-12-18T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "usr-3",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 15],
+        [21, 25],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A6-joue-vb-3-us-chambray-4",
+      "leg": "A",
+      "round": 6,
+      "date": "2012-12-18T20:30:00+01:00",
+      "home": "joue-vb-3",
+      "away": "us-chambray-4",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 9],
+        [25, 14],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A6-pl-paul-bert-1-ste-maure-vb-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2012-12-19T20:00:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 21],
+        [27, 25]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A6-macs-ripault-3-bouygues-tel-sports",
+      "leg": "A",
+      "round": 6,
+      "date": "2012-12-20T19:30:00+01:00",
+      "home": "macs-ripault-3",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [0, 25],
+        [0, 25],
+        [0, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2012-D-A6-as-montlouis-2-astut-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2012-12-20T20:00:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "astut-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [17, 25],
+        [25, 14],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A6-esvres-vb-3-csst-1",
+      "leg": "A",
+      "round": 6,
+      "date": "2012-12-20T20:30:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "csst-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 23],
+        [18, 25],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A7-us-chambray-4-bouygues-tel-sports",
+      "leg": "A",
+      "round": 7,
+      "date": "2013-01-08T20:00:00+01:00",
+      "home": "us-chambray-4",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [24, 26],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A7-astut-2-pl-paul-bert-1",
+      "leg": "A",
+      "round": 7,
+      "date": "2013-02-13T20:15:00+01:00",
+      "home": "astut-2",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [21, 25],
+        [12, 25],
+        [25, 27]
+      ],
+      "score": [1, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A7-usr-3-csst-1",
+      "leg": "A",
+      "round": 7,
+      "date": "2013-01-09T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "csst-1",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [20, 25],
+        [31, 29],
+        [18, 25],
+        [8, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A7-macs-ripault-3-aspo-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2013-01-10T19:30:00+01:00",
+      "home": "macs-ripault-3",
+      "away": "aspo-3",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 12],
+        [22, 25],
+        [25, 14]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A7-ste-maure-vb-2-esvres-vb-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2013-01-22T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [23, 25],
+        [30, 28],
+        [25, 23],
+        [15, 8]
+      ],
+      "score": [3, 2],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A7-joue-vb-3-as-montlouis-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2013-01-11T20:30:00+01:00",
+      "home": "joue-vb-3",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [29, 27],
+        [25, 12],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A8-us-chambray-4-csst-1",
+      "leg": "A",
+      "round": 8,
+      "date": "2013-01-15T20:00:00+01:00",
+      "home": "us-chambray-4",
+      "away": "csst-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 15],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A8-aspo-3-ste-maure-vb-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2013-01-15T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 23],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A8-astut-2-bouygues-tel-sports",
+      "leg": "A",
+      "round": 8,
+      "date": "2013-01-16T20:15:00+01:00",
+      "home": "astut-2",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [22, 25],
+        [26, 24],
+        [21, 25],
+        [8, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A8-macs-ripault-3-joue-vb-3",
+      "leg": "A",
+      "round": 8,
+      "date": "2013-01-17T19:30:00+01:00",
+      "home": "macs-ripault-3",
+      "away": "joue-vb-3",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [23, 25],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A8-as-montlouis-2-pl-paul-bert-1",
+      "leg": "A",
+      "round": 8,
+      "date": "2013-01-17T20:00:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 18],
+        [23, 25],
+        [26, 24]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A8-esvres-vb-3-usr-3",
+      "leg": "A",
+      "round": 8,
+      "date": "2013-01-17T20:30:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "usr-3",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 17],
+        [28, 26],
+        [26, 28],
+        [15, 7]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A9-pl-paul-bert-1-macs-ripault-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2013-01-23T20:00:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "macs-ripault-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 23],
+        [25, 10]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A9-usr-3-bouygues-tel-sports",
+      "leg": "A",
+      "round": 9,
+      "date": "2013-01-23T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [23, 25],
+        [17, 25],
+        [25, 27]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A9-csst-1-astut-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2013-01-24T20:00:00+01:00",
+      "home": "csst-1",
+      "away": "astut-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 21],
+        [10, 25],
+        [19, 25],
+        [6, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A9-ste-maure-vb-2-as-montlouis-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2013-01-29T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [20, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A9-esvres-vb-3-us-chambray-4",
+      "leg": "A",
+      "round": 9,
+      "date": "2013-01-24T20:30:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "us-chambray-4",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 23],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A9-joue-vb-3-aspo-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2013-01-25T20:30:00+01:00",
+      "home": "joue-vb-3",
+      "away": "aspo-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [26, 24],
+        [22, 25],
+        [25, 11]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A10-aspo-3-astut-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2013-01-29T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "astut-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [21, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A10-pl-paul-bert-1-usr-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2013-01-30T20:00:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "usr-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 13],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A10-macs-ripault-3-us-chambray-4",
+      "leg": "A",
+      "round": 10,
+      "date": "2013-01-31T19:30:00+01:00",
+      "home": "macs-ripault-3",
+      "away": "us-chambray-4",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 12],
+        [27, 25]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A10-as-montlouis-2-csst-1",
+      "leg": "A",
+      "round": 10,
+      "date": "2013-01-31T20:00:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "csst-1",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 20],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A10-ste-maure-vb-2-bouygues-tel-sports",
+      "leg": "A",
+      "round": 10,
+      "date": "2013-02-19T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [26, 24],
+        [23, 25],
+        [25, 21],
+        [14, 16]
+      ],
+      "score": [2, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A10-esvres-vb-3-joue-vb-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2013-01-31T20:30:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "joue-vb-3",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [28, 30],
+        [27, 25],
+        [25, 19],
+        [22, 25],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A11-us-chambray-4-pl-paul-bert-1",
+      "leg": "A",
+      "round": 11,
+      "date": "2013-02-05T20:00:00+01:00",
+      "home": "us-chambray-4",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [17, 25],
+        [12, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A11-bouygues-tel-sports-csst-1",
+      "leg": "A",
+      "round": 11,
+      "date": "2013-02-06T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "csst-1",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 20],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A11-astut-2-joue-vb-3",
+      "leg": "A",
+      "round": 11,
+      "date": "2013-02-06T20:15:00+01:00",
+      "home": "astut-2",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [20, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A11-usr-3-ste-maure-vb-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2013-02-06T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [20, 25],
+        [25, 23],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A11-as-montlouis-2-macs-ripault-3",
+      "leg": "A",
+      "round": 11,
+      "date": "2013-02-07T20:00:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "macs-ripault-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 19],
+        [25, 21],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-A11-esvres-vb-3-aspo-3",
+      "leg": "A",
+      "round": 11,
+      "date": "2013-02-07T20:30:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "aspo-3",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 15],
+        [27, 25]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R1-bouygues-tel-sports-aspo-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2013-03-06T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "aspo-3",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [18, 25],
+        [27, 29],
+        [26, 24],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R1-pl-paul-bert-1-joue-vb-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2013-03-06T20:00:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 15],
+        [16, 25],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R1-usr-3-us-chambray-4",
+      "leg": "R",
+      "round": 1,
+      "date": "2013-03-06T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "us-chambray-4",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [25, 20],
+        [25, 17],
+        [14, 25],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R1-macs-ripault-3-astut-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2013-03-07T19:30:00+01:00",
+      "home": "macs-ripault-3",
+      "away": "astut-2",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [19, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R1-ste-maure-vb-2-csst-1",
+      "leg": "R",
+      "round": 1,
+      "date": "2013-03-07T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "csst-1",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [25, 20],
+        [25, 23],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R1-esvres-vb-3-as-montlouis-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2013-03-07T20:30:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [17, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R2-us-chambray-4-astut-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2013-03-12T20:00:00+01:00",
+      "home": "us-chambray-4",
+      "away": "astut-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [13, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R2-usr-3-as-montlouis-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2013-03-13T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [23, 25],
+        [26, 28]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R2-csst-1-aspo-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2013-03-14T20:00:00+01:00",
+      "home": "csst-1",
+      "away": "aspo-3",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [20, 25],
+        [23, 25],
+        [25, 21],
+        [11, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R2-ste-maure-vb-2-macs-ripault-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2013-03-14T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "macs-ripault-3",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [18, 25],
+        [18, 25],
+        [25, 20],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R2-esvres-vb-3-pl-paul-bert-1",
+      "leg": "R",
+      "round": 2,
+      "date": "2013-03-14T20:30:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 22],
+        [20, 25],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R2-joue-vb-3-bouygues-tel-sports",
+      "leg": "R",
+      "round": 2,
+      "date": "2013-03-15T20:30:00+01:00",
+      "home": "joue-vb-3",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 17],
+        [25, 13]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R3-aspo-3-us-chambray-4",
+      "leg": "R",
+      "round": 3,
+      "date": "2013-03-19T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "us-chambray-4",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [15, 25],
+        [25, 17],
+        [25, 15]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R3-pl-paul-bert-1-csst-1",
+      "leg": "R",
+      "round": 3,
+      "date": "2013-03-20T20:00:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "csst-1",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 20],
+        [25, 10]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R3-astut-2-usr-3",
+      "leg": "R",
+      "round": 3,
+      "date": "2013-03-20T20:15:00+01:00",
+      "home": "astut-2",
+      "away": "usr-3",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [16, 25],
+        [21, 25],
+        [25, 10],
+        [9, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R3-macs-ripault-3-esvres-vb-3",
+      "leg": "R",
+      "round": 3,
+      "date": "2013-03-21T19:30:00+01:00",
+      "home": "macs-ripault-3",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [14, 25],
+        [25, 20],
+        [25, 27]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R3-as-montlouis-2-bouygues-tel-sports",
+      "leg": "R",
+      "round": 3,
+      "date": "2013-03-21T20:00:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2012-D-R3-joue-vb-3-ste-maure-vb-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2013-03-22T20:30:00+01:00",
+      "home": "joue-vb-3",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 15],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R4-aspo-3-pl-paul-bert-1",
+      "leg": "R",
+      "round": 4,
+      "date": "2013-03-26T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [25, 20],
+        [23, 25],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R4-astut-2-ste-maure-vb-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2013-03-27T20:15:00+01:00",
+      "home": "astut-2",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 12],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R4-usr-3-joue-vb-3",
+      "leg": "R",
+      "round": 4,
+      "date": "2013-03-27T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "joue-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [13, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R4-macs-ripault-3-csst-1",
+      "leg": "R",
+      "round": 4,
+      "date": "2013-03-28T19:30:00+01:00",
+      "home": "macs-ripault-3",
+      "away": "csst-1",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [26, 28],
+        [25, 14],
+        [25, 21],
+        [18, 25],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R4-as-montlouis-2-us-chambray-4",
+      "leg": "R",
+      "round": 4,
+      "date": "2013-03-28T20:00:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "us-chambray-4",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 19],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R4-esvres-vb-3-bouygues-tel-sports",
+      "leg": "R",
+      "round": 4,
+      "date": "2013-03-28T20:30:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [23, 25],
+        [18, 25],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R5-aspo-3-as-montlouis-2",
+      "leg": "R",
+      "round": 5,
+      "date": "2013-04-02T20:00:00+02:00",
+      "home": "aspo-3",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [14, 25],
+        [25, 13],
+        [17, 25],
+        [9, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R5-us-chambray-4-ste-maure-vb-2",
+      "leg": "R",
+      "round": 5,
+      "date": "2013-04-02T20:00:00+02:00",
+      "home": "us-chambray-4",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [13, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R5-pl-paul-bert-1-bouygues-tel-sports",
+      "leg": "R",
+      "round": 5,
+      "date": "2013-04-03T20:00:00+02:00",
+      "home": "pl-paul-bert-1",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [16, 25],
+        [26, 28],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R5-astut-2-esvres-vb-3",
+      "leg": "R",
+      "round": 5,
+      "date": "2013-04-03T20:15:00+02:00",
+      "home": "astut-2",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 15],
+        [15, 25],
+        [23, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R5-macs-ripault-3-usr-3",
+      "leg": "R",
+      "round": 5,
+      "date": "2013-04-04T19:30:00+02:00",
+      "home": "macs-ripault-3",
+      "away": "usr-3",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 22],
+        [25, 23],
+        [26, 24]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R5-joue-vb-3-csst-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2013-04-05T20:30:00+02:00",
+      "home": "joue-vb-3",
+      "away": "csst-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 9],
+        [25, 12]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R6-us-chambray-4-joue-vb-3",
+      "leg": "R",
+      "round": 6,
+      "date": "2013-04-09T20:00:00+02:00",
+      "home": "us-chambray-4",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [11, 25],
+        [23, 25],
+        [8, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R6-bouygues-tel-sports-macs-ripault-3",
+      "leg": "R",
+      "round": 6,
+      "date": "2013-04-10T20:00:00+02:00",
+      "home": "bouygues-tel-sports",
+      "away": "macs-ripault-3",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [0, 25],
+        [0, 25],
+        [0, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2012-D-R6-astut-2-as-montlouis-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2013-04-10T20:15:00+02:00",
+      "home": "astut-2",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 14],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R6-usr-3-aspo-3",
+      "leg": "R",
+      "round": 6,
+      "date": "2013-04-10T20:30:00+02:00",
+      "home": "usr-3",
+      "away": "aspo-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [28, 30],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R6-csst-1-esvres-vb-3",
+      "leg": "R",
+      "round": 6,
+      "date": "2013-04-11T20:00:00+02:00",
+      "home": "csst-1",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [15, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R6-ste-maure-vb-2-pl-paul-bert-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2013-04-11T20:00:00+02:00",
+      "home": "ste-maure-vb-2",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [26, 24],
+        [19, 25],
+        [25, 18],
+        [6, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R7-aspo-3-macs-ripault-3",
+      "leg": "R",
+      "round": 7,
+      "date": "2013-05-14T20:00:00+02:00",
+      "home": "aspo-3",
+      "away": "macs-ripault-3",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [25, 27],
+        [25, 23],
+        [17, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R7-bouygues-tel-sports-us-chambray-4",
+      "leg": "R",
+      "round": 7,
+      "date": "2013-05-15T20:00:00+02:00",
+      "home": "bouygues-tel-sports",
+      "away": "us-chambray-4",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [22, 25],
+        [25, 16],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R7-pl-paul-bert-1-astut-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2013-05-15T20:00:00+02:00",
+      "home": "pl-paul-bert-1",
+      "away": "astut-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 17],
+        [12, 25],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R7-csst-1-usr-3",
+      "leg": "R",
+      "round": 7,
+      "date": "2013-05-16T20:00:00+02:00",
+      "home": "csst-1",
+      "away": "usr-3",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [17, 25],
+        [25, 17],
+        [24, 26]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R7-as-montlouis-2-joue-vb-3",
+      "leg": "R",
+      "round": 7,
+      "date": "2013-06-18T20:00:00+02:00",
+      "home": "as-montlouis-2",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [16, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R7-esvres-vb-3-ste-maure-vb-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2013-06-20T20:30:00+02:00",
+      "home": "esvres-vb-3",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [16, 25],
+        [25, 17],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R8-pl-paul-bert-1-as-montlouis-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2013-05-22T20:00:00+02:00",
+      "home": "pl-paul-bert-1",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 21],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R8-bouygues-tel-sports-astut-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2013-05-22T20:00:00+02:00",
+      "home": "bouygues-tel-sports",
+      "away": "astut-2",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [18, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2012-D-R8-usr-3-esvres-vb-3",
+      "leg": "R",
+      "round": 8,
+      "date": "2013-05-22T20:30:00+02:00",
+      "home": "usr-3",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 20],
+        [27, 25],
+        [18, 25],
+        [6, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R8-csst-1-us-chambray-4",
+      "leg": "R",
+      "round": 8,
+      "date": "2013-05-23T20:00:00+02:00",
+      "home": "csst-1",
+      "away": "us-chambray-4",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2012-D-R8-ste-maure-vb-2-aspo-3",
+      "leg": "R",
+      "round": 8,
+      "date": "2013-05-23T20:00:00+02:00",
+      "home": "ste-maure-vb-2",
+      "away": "aspo-3",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [24, 26],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R8-joue-vb-3-macs-ripault-3",
+      "leg": "R",
+      "round": 8,
+      "date": "2013-05-24T20:30:00+02:00",
+      "home": "joue-vb-3",
+      "away": "macs-ripault-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [15, 25],
+        [25, 12],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R9-us-chambray-4-esvres-vb-3",
+      "leg": "R",
+      "round": 9,
+      "date": "2013-05-28T20:00:00+02:00",
+      "home": "us-chambray-4",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [29, 31],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R9-aspo-3-joue-vb-3",
+      "leg": "R",
+      "round": 9,
+      "date": "2013-05-28T20:00:00+02:00",
+      "home": "aspo-3",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [19, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R9-bouygues-tel-sports-usr-3",
+      "leg": "R",
+      "round": 9,
+      "date": "2013-05-29T20:00:00+02:00",
+      "home": "bouygues-tel-sports",
+      "away": "usr-3",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [25, 22],
+        [18, 25],
+        [28, 30]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R9-astut-2-csst-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2013-06-26T20:15:00+02:00",
+      "home": "astut-2",
+      "away": "csst-1",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [0, 25],
+        [0, 25],
+        [0, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": "home"
+    },
+    {
+      "id": "2012-D-R9-macs-ripault-3-pl-paul-bert-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2013-05-30T19:30:00+02:00",
+      "home": "macs-ripault-3",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [0, 25],
+        [0, 25],
+        [0, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2012-D-R9-as-montlouis-2-ste-maure-vb-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2013-05-30T20:00:00+02:00",
+      "home": "as-montlouis-2",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [19, 25],
+        [15, 25],
+        [25, 20],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R10-us-chambray-4-macs-ripault-3",
+      "leg": "R",
+      "round": 10,
+      "date": "2013-06-04T20:00:00+02:00",
+      "home": "us-chambray-4",
+      "away": "macs-ripault-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [13, 25],
+        [25, 20],
+        [26, 24],
+        [2, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R10-bouygues-tel-sports-ste-maure-vb-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2013-06-05T20:00:00+02:00",
+      "home": "bouygues-tel-sports",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [],
+      "score": [0, 0],
+      "postponed": null,
+      "forfeit": "both"
+    },
+    {
+      "id": "2012-D-R10-astut-2-aspo-3",
+      "leg": "R",
+      "round": 10,
+      "date": "2013-06-05T20:15:00+02:00",
+      "home": "astut-2",
+      "away": "aspo-3",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [23, 25],
+        [19, 25],
+        [25, 16],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R10-usr-3-pl-paul-bert-1",
+      "leg": "R",
+      "round": 10,
+      "date": "2013-06-05T20:30:00+02:00",
+      "home": "usr-3",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [11, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R10-csst-1-as-montlouis-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2013-06-06T20:00:00+02:00",
+      "home": "csst-1",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 13],
+        [20, 25],
+        [26, 24],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R10-joue-vb-3-esvres-vb-3",
+      "leg": "R",
+      "round": 10,
+      "date": "2013-06-07T20:30:00+02:00",
+      "home": "joue-vb-3",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [20, 25],
+        [25, 22],
+        [13, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R11-aspo-3-esvres-vb-3",
+      "leg": "R",
+      "round": 11,
+      "date": "2013-06-11T20:00:00+02:00",
+      "home": "aspo-3",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [28, 26],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R11-pl-paul-bert-1-us-chambray-4",
+      "leg": "R",
+      "round": 11,
+      "date": "2013-06-12T20:00:00+02:00",
+      "home": "pl-paul-bert-1",
+      "away": "us-chambray-4",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [18, 25],
+        [20, 25],
+        [25, 16],
+        [11, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R11-macs-ripault-3-as-montlouis-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2013-06-13T19:30:00+02:00",
+      "home": "macs-ripault-3",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [0, 25],
+        [0, 25],
+        [0, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2012-D-R11-csst-1-bouygues-tel-sports",
+      "leg": "R",
+      "round": 11,
+      "date": "2013-06-13T20:00:00+02:00",
+      "home": "csst-1",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 23],
+        [18, 25],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R11-ste-maure-vb-2-usr-3",
+      "leg": "R",
+      "round": 11,
+      "date": "2013-06-13T20:00:00+02:00",
+      "home": "ste-maure-vb-2",
+      "away": "usr-3",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 12],
+        [25, 19],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-D-R11-joue-vb-3-astut-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2013-06-13T20:30:00+02:00",
+      "home": "joue-vb-3",
+      "away": "astut-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [25, 13],
+        [25, 14]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    }
+  ]
+}

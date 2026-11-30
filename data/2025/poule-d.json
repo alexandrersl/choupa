@@ -1,0 +1,2733 @@
+{
+  "season": 2025,
+  "pool": "D",
+  "fetchedAt": "2026-11-30T17:16:36+01:00",
+  "teams": [
+    {
+      "id": "as-luynes-3",
+      "name": "AS Luynes 3",
+      "club": "AS Luynes"
+    },
+    {
+      "id": "as-montlouis-2",
+      "name": "AS Montlouis 2",
+      "club": "AS Montlouis"
+    },
+    {
+      "id": "astut-1",
+      "name": "ASTUT 1",
+      "club": "ASTUT"
+    },
+    {
+      "id": "ballan-mire-vb-2",
+      "name": "Ballan-Miré VB 2",
+      "club": "Ballan-Miré VB"
+    },
+    {
+      "id": "eso-2",
+      "name": "ESO 2",
+      "club": "ESO"
+    },
+    {
+      "id": "eso-3",
+      "name": "ESO 3",
+      "club": "ESO"
+    },
+    {
+      "id": "esvres-vb-2",
+      "name": "Esvres VB 2",
+      "club": "Esvres VB"
+    },
+    {
+      "id": "esvres-vb-3",
+      "name": "Esvres VB 3",
+      "club": "Esvres VB"
+    },
+    {
+      "id": "macs-ripault-2",
+      "name": "MACS Ripault 2",
+      "club": "MACS Ripault"
+    },
+    {
+      "id": "sas-vb-2",
+      "name": "SAS VB 2",
+      "club": "SAS VB"
+    },
+    {
+      "id": "sas-vb-3",
+      "name": "SAS VB 3",
+      "club": "SAS VB"
+    },
+    {
+      "id": "usr-2",
+      "name": "USR 2",
+      "club": "USR"
+    }
+  ],
+  "matches": [
+    {
+      "id": "2025-D-A1-eso-3-astut-1",
+      "leg": "A",
+      "round": 1,
+      "date": "2025-11-05T20:30:00+01:00",
+      "home": "eso-3",
+      "away": "astut-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [22, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A1-as-montlouis-2-as-luynes-3",
+      "leg": "A",
+      "round": 1,
+      "date": "2025-11-06T20:15:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "as-luynes-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 12],
+        [25, 14]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A1-ballan-mire-vb-2-esvres-vb-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2025-11-06T20:30:00+01:00",
+      "home": "ballan-mire-vb-2",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [18, 25],
+        [23, 25],
+        [25, 20],
+        [5, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A1-esvres-vb-3-eso-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2025-11-06T20:45:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "eso-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [27, 25],
+        [27, 25]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A1-sas-vb-3-usr-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2025-11-06T20:45:00+01:00",
+      "home": "sas-vb-3",
+      "away": "usr-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [25, 21],
+        [27, 29],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A1-sas-vb-2-macs-ripault-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2025-11-06T20:45:00+01:00",
+      "home": "sas-vb-2",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 19],
+        [18, 25],
+        [23, 25],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A2-astut-1-esvres-vb-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2025-11-19T20:00:00+01:00",
+      "home": "astut-1",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 19],
+        [16, 25],
+        [25, 10]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A2-macs-ripault-2-as-luynes-3",
+      "leg": "A",
+      "round": 2,
+      "date": "2025-11-19T20:00:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "as-luynes-3",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 18],
+        [20, 25],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A2-eso-3-ballan-mire-vb-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2026-02-11T20:30:00+01:00",
+      "home": "eso-3",
+      "away": "ballan-mire-vb-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [25, 12],
+        [25, 13]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A2-as-montlouis-2-sas-vb-3",
+      "leg": "A",
+      "round": 2,
+      "date": "2025-11-20T20:15:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "sas-vb-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [20, 25],
+        [25, 19],
+        [25, 23],
+        [14, 16]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A2-sas-vb-2-eso-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2025-11-20T20:45:00+01:00",
+      "home": "sas-vb-2",
+      "away": "eso-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 19],
+        [25, 19],
+        [25, 27],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A2-usr-2-esvres-vb-3",
+      "leg": "A",
+      "round": 2,
+      "date": "2025-11-14T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [7, 25],
+        [21, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A3-eso-3-macs-ripault-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2025-11-26T20:30:00+01:00",
+      "home": "eso-3",
+      "away": "macs-ripault-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 20],
+        [12, 25],
+        [21, 25],
+        [11, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A3-eso-2-usr-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2025-11-26T20:30:00+01:00",
+      "home": "eso-2",
+      "away": "usr-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 21],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A3-as-montlouis-2-astut-1",
+      "leg": "A",
+      "round": 3,
+      "date": "2025-11-27T20:15:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "astut-1",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [17, 25],
+        [22, 25],
+        [25, 22],
+        [8, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A3-ballan-mire-vb-2-as-luynes-3",
+      "leg": "A",
+      "round": 3,
+      "date": "2025-11-27T20:30:00+01:00",
+      "home": "ballan-mire-vb-2",
+      "away": "as-luynes-3",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 10],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A3-sas-vb-3-sas-vb-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2025-11-27T20:45:00+01:00",
+      "home": "sas-vb-3",
+      "away": "sas-vb-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 19],
+        [22, 25],
+        [21, 25],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A3-esvres-vb-2-esvres-vb-3",
+      "leg": "A",
+      "round": 3,
+      "date": "2025-11-27T20:45:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 21],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A4-astut-1-esvres-vb-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2026-02-11T20:00:00+01:00",
+      "home": "astut-1",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 16],
+        [25, 13],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A4-macs-ripault-2-eso-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2025-12-03T20:00:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "eso-2",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 21],
+        [25, 10],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A4-eso-3-sas-vb-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2025-12-03T20:30:00+01:00",
+      "home": "eso-3",
+      "away": "sas-vb-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 21],
+        [23, 25],
+        [25, 15],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A4-as-montlouis-2-usr-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2025-12-04T20:15:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "usr-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 10],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A4-ballan-mire-vb-2-sas-vb-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2025-12-04T20:30:00+01:00",
+      "home": "ballan-mire-vb-2",
+      "away": "sas-vb-3",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [27, 29],
+        [8, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A4-esvres-vb-2-as-luynes-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2025-12-04T20:45:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "as-luynes-3",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 12],
+        [23, 25],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A5-astut-1-macs-ripault-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2025-12-10T20:00:00+01:00",
+      "home": "astut-1",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 15],
+        [25, 16],
+        [21, 25],
+        [15, 6]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A5-as-luynes-3-eso-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2025-12-10T20:30:00+01:00",
+      "home": "as-luynes-3",
+      "away": "eso-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [16, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A5-as-montlouis-2-eso-3",
+      "leg": "A",
+      "round": 5,
+      "date": "2025-12-11T20:15:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "eso-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [18, 25],
+        [18, 25],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A5-ballan-mire-vb-2-esvres-vb-3",
+      "leg": "A",
+      "round": 5,
+      "date": "2025-12-11T20:30:00+01:00",
+      "home": "ballan-mire-vb-2",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 23],
+        [19, 25],
+        [24, 26]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A5-esvres-vb-2-sas-vb-3",
+      "leg": "A",
+      "round": 5,
+      "date": "2025-12-11T20:45:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "sas-vb-3",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 19],
+        [25, 10],
+        [24, 26],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A5-usr-2-sas-vb-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2025-12-16T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "sas-vb-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [23, 25],
+        [25, 18],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A6-eso-2-astut-1",
+      "leg": "A",
+      "round": 6,
+      "date": "2025-12-17T20:30:00+01:00",
+      "home": "eso-2",
+      "away": "astut-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 21],
+        [25, 15],
+        [17, 25],
+        [14, 16]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A6-as-montlouis-2-sas-vb-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2025-12-18T20:15:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "sas-vb-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [24, 26],
+        [25, 22],
+        [23, 25],
+        [15, 7]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A6-sas-vb-3-macs-ripault-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2025-12-18T20:45:00+01:00",
+      "home": "sas-vb-3",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [26, 24],
+        [32, 30]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A6-esvres-vb-3-as-luynes-3",
+      "leg": "A",
+      "round": 6,
+      "date": "2025-12-18T20:45:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "as-luynes-3",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 15],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A6-esvres-vb-2-eso-3",
+      "leg": "A",
+      "round": 6,
+      "date": "2025-12-18T20:45:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "eso-3",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [15, 25],
+        [18, 25],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A6-usr-2-ballan-mire-vb-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2025-12-19T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "ballan-mire-vb-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [7, 25],
+        [25, 23],
+        [29, 27]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A7-macs-ripault-2-usr-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2026-01-07T20:00:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "usr-2",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [22, 25],
+        [28, 26],
+        [15, 25],
+        [14, 16]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A7-astut-1-ballan-mire-vb-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2026-02-18T20:00:00+01:00",
+      "home": "astut-1",
+      "away": "ballan-mire-vb-2",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 16],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A7-eso-2-eso-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2026-01-07T20:30:00+01:00",
+      "home": "eso-2",
+      "away": "eso-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [17, 25],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A7-as-luynes-3-sas-vb-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2026-01-07T20:30:00+01:00",
+      "home": "as-luynes-3",
+      "away": "sas-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [15, 25],
+        [25, 22],
+        [14, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A7-sas-vb-2-esvres-vb-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2026-01-08T20:45:00+01:00",
+      "home": "sas-vb-2",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [16, 25],
+        [22, 25],
+        [25, 17],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A7-esvres-vb-2-as-montlouis-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2026-02-12T20:45:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [26, 24],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A8-astut-1-usr-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2026-01-14T20:00:00+01:00",
+      "home": "astut-1",
+      "away": "usr-2",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 23],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A8-macs-ripault-2-esvres-vb-3",
+      "leg": "A",
+      "round": 8,
+      "date": "2026-01-14T20:00:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [17, 25],
+        [10, 25],
+        [12, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A8-eso-3-sas-vb-3",
+      "leg": "A",
+      "round": 8,
+      "date": "2026-01-14T20:30:00+01:00",
+      "home": "eso-3",
+      "away": "sas-vb-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 17],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A8-eso-2-esvres-vb-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2026-01-14T20:30:00+01:00",
+      "home": "eso-2",
+      "away": "esvres-vb-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 15],
+        [25, 12]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A8-as-montlouis-2-ballan-mire-vb-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2026-01-15T20:15:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "ballan-mire-vb-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [9, 25],
+        [25, 21],
+        [25, 27]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A8-sas-vb-2-as-luynes-3",
+      "leg": "A",
+      "round": 8,
+      "date": "2026-01-15T20:45:00+01:00",
+      "home": "sas-vb-2",
+      "away": "as-luynes-3",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [25, 23],
+        [25, 17],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A9-esvres-vb-2-usr-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2026-01-19T20:45:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "usr-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 17],
+        [25, 20],
+        [25, 15]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A9-astut-1-sas-vb-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2026-01-21T20:00:00+01:00",
+      "home": "astut-1",
+      "away": "sas-vb-2",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 27],
+        [20, 25],
+        [25, 23],
+        [18, 16]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A9-macs-ripault-2-ballan-mire-vb-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2026-01-21T20:00:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "ballan-mire-vb-2",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [23, 25],
+        [25, 17],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A9-eso-2-as-montlouis-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2026-06-10T20:30:00+02:00",
+      "home": "eso-2",
+      "away": "as-montlouis-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 16],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A9-as-luynes-3-eso-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2026-01-21T20:30:00+01:00",
+      "home": "as-luynes-3",
+      "away": "eso-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [9, 25],
+        [18, 25],
+        [10, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A9-esvres-vb-3-sas-vb-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2026-01-22T20:45:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "sas-vb-3",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [16, 25],
+        [25, 20],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A10-macs-ripault-2-as-montlouis-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2026-01-28T20:00:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 21],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A10-as-luynes-3-usr-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2026-01-28T20:30:00+01:00",
+      "home": "as-luynes-3",
+      "away": "usr-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 21],
+        [16, 25],
+        [14, 25],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A10-eso-3-esvres-vb-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2026-01-28T20:30:00+01:00",
+      "home": "eso-3",
+      "away": "esvres-vb-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 13],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A10-eso-2-ballan-mire-vb-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2026-01-28T20:30:00+01:00",
+      "home": "eso-2",
+      "away": "ballan-mire-vb-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [25, 22],
+        [25, 9]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A10-sas-vb-3-astut-1",
+      "leg": "A",
+      "round": 10,
+      "date": "2026-04-13T20:30:00+02:00",
+      "home": "sas-vb-3",
+      "away": "astut-1",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [17, 25],
+        [17, 25],
+        [14, 25]
+      ],
+      "score": [1, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A10-esvres-vb-2-sas-vb-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2026-01-29T20:45:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "sas-vb-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [18, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A11-astut-1-as-luynes-3",
+      "leg": "A",
+      "round": 11,
+      "date": "2026-02-04T20:00:00+01:00",
+      "home": "astut-1",
+      "away": "as-luynes-3",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 21],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A11-as-montlouis-2-esvres-vb-3",
+      "leg": "A",
+      "round": 11,
+      "date": "2026-02-05T20:15:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [28, 30],
+        [23, 25],
+        [13, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A11-sas-vb-3-eso-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2026-02-05T20:45:00+01:00",
+      "home": "sas-vb-3",
+      "away": "eso-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [24, 26],
+        [25, 20],
+        [14, 25],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A11-esvres-vb-2-macs-ripault-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2026-02-05T20:45:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 23],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A11-sas-vb-2-ballan-mire-vb-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2026-04-23T20:45:00+02:00",
+      "home": "sas-vb-2",
+      "away": "ballan-mire-vb-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 18],
+        [25, 10]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-A11-usr-2-eso-3",
+      "leg": "A",
+      "round": 11,
+      "date": "2026-02-06T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "eso-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [21, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R1-astut-1-eso-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2026-06-10T20:00:00+02:00",
+      "home": "astut-1",
+      "away": "eso-3",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [14, 25],
+        [12, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R1-macs-ripault-2-sas-vb-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2026-03-04T20:00:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "sas-vb-2",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 19],
+        [16, 25],
+        [22, 25],
+        [4, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R1-eso-2-esvres-vb-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2026-03-04T20:30:00+01:00",
+      "home": "eso-2",
+      "away": "esvres-vb-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 27],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R1-as-luynes-3-as-montlouis-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2026-03-04T20:30:00+01:00",
+      "home": "as-luynes-3",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [20, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R1-esvres-vb-2-ballan-mire-vb-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2026-03-05T20:45:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "ballan-mire-vb-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 21],
+        [25, 13],
+        [25, 14]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R1-usr-2-sas-vb-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2026-03-06T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "sas-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [14, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R2-esvres-vb-3-usr-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2026-03-09T20:45:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "usr-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 23],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R2-eso-2-sas-vb-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2026-03-11T20:30:00+01:00",
+      "home": "eso-2",
+      "away": "sas-vb-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 15],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R2-as-luynes-3-macs-ripault-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2026-04-22T20:45:00+02:00",
+      "home": "as-luynes-3",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [22, 25],
+        [25, 22],
+        [12, 25]
+      ],
+      "score": [1, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R2-ballan-mire-vb-2-eso-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2026-03-12T20:30:00+01:00",
+      "home": "ballan-mire-vb-2",
+      "away": "eso-3",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [16, 25],
+        [9, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R2-esvres-vb-2-astut-1",
+      "leg": "R",
+      "round": 2,
+      "date": "2026-03-12T20:45:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "astut-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [16, 25],
+        [25, 20],
+        [12, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R2-sas-vb-3-as-montlouis-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2026-03-12T20:45:00+01:00",
+      "home": "sas-vb-3",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [20, 25],
+        [25, 21],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R3-astut-1-as-montlouis-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2026-03-18T20:00:00+01:00",
+      "home": "astut-1",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [25, 14],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R3-macs-ripault-2-eso-3",
+      "leg": "R",
+      "round": 3,
+      "date": "2026-03-18T20:00:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "eso-3",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [4, 25],
+        [13, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R3-as-luynes-3-ballan-mire-vb-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2026-03-18T20:30:00+01:00",
+      "home": "as-luynes-3",
+      "away": "ballan-mire-vb-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [18, 25],
+        [23, 25],
+        [25, 21],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R3-sas-vb-2-sas-vb-3",
+      "leg": "R",
+      "round": 3,
+      "date": "2026-03-19T20:45:00+01:00",
+      "home": "sas-vb-2",
+      "away": "sas-vb-3",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [22, 25],
+        [25, 22],
+        [25, 22],
+        [15, 17]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R3-esvres-vb-3-esvres-vb-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2026-03-19T20:45:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [11, 25],
+        [20, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R3-usr-2-eso-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2026-03-24T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "eso-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 17],
+        [12, 25],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R4-eso-2-macs-ripault-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2026-03-25T20:30:00+01:00",
+      "home": "eso-2",
+      "away": "macs-ripault-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 20],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R4-as-luynes-3-esvres-vb-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2026-04-15T20:30:00+02:00",
+      "home": "as-luynes-3",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 21],
+        [13, 25],
+        [26, 28],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R4-sas-vb-2-eso-3",
+      "leg": "R",
+      "round": 4,
+      "date": "2026-03-26T20:45:00+01:00",
+      "home": "sas-vb-2",
+      "away": "eso-3",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [23, 25],
+        [26, 28]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R4-esvres-vb-3-astut-1",
+      "leg": "R",
+      "round": 4,
+      "date": "2026-03-26T20:45:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "astut-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [18, 25],
+        [28, 26],
+        [17, 25],
+        [15, 17]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R4-sas-vb-3-ballan-mire-vb-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2026-03-26T20:45:00+01:00",
+      "home": "sas-vb-3",
+      "away": "ballan-mire-vb-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [15, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R4-usr-2-as-montlouis-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2026-03-27T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 17],
+        [25, 12]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R5-macs-ripault-2-astut-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2026-04-01T20:00:00+02:00",
+      "home": "macs-ripault-2",
+      "away": "astut-1",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [23, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R5-eso-3-as-montlouis-2",
+      "leg": "R",
+      "round": 5,
+      "date": "2026-04-15T20:30:00+02:00",
+      "home": "eso-3",
+      "away": "as-montlouis-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 10],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R5-eso-2-as-luynes-3",
+      "leg": "R",
+      "round": 5,
+      "date": "2026-04-01T20:30:00+02:00",
+      "home": "eso-2",
+      "away": "as-luynes-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 22],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R5-sas-vb-2-usr-2",
+      "leg": "R",
+      "round": 5,
+      "date": "2026-04-02T20:45:00+02:00",
+      "home": "sas-vb-2",
+      "away": "usr-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [25, 20],
+        [22, 25],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R5-sas-vb-3-esvres-vb-2",
+      "leg": "R",
+      "round": 5,
+      "date": "2026-04-02T20:45:00+02:00",
+      "home": "sas-vb-3",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [8, 25],
+        [9, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R5-esvres-vb-3-ballan-mire-vb-2",
+      "leg": "R",
+      "round": 5,
+      "date": "2026-04-02T20:45:00+02:00",
+      "home": "esvres-vb-3",
+      "away": "ballan-mire-vb-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 27],
+        [25, 11],
+        [25, 10]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R6-macs-ripault-2-sas-vb-3",
+      "leg": "R",
+      "round": 6,
+      "date": "2026-04-08T20:00:00+02:00",
+      "home": "macs-ripault-2",
+      "away": "sas-vb-3",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 21],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R6-astut-1-eso-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2026-04-08T20:00:00+02:00",
+      "home": "astut-1",
+      "away": "eso-2",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 18],
+        [24, 26],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R6-as-luynes-3-esvres-vb-3",
+      "leg": "R",
+      "round": 6,
+      "date": "2026-04-08T20:30:00+02:00",
+      "home": "as-luynes-3",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [14, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R6-eso-3-esvres-vb-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2026-04-08T20:30:00+02:00",
+      "home": "eso-3",
+      "away": "esvres-vb-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 21],
+        [25, 14]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R6-ballan-mire-vb-2-usr-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2026-04-09T20:30:00+02:00",
+      "home": "ballan-mire-vb-2",
+      "away": "usr-2",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [14, 25],
+        [21, 25],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R6-sas-vb-2-as-montlouis-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2026-06-18T20:45:00+02:00",
+      "home": "sas-vb-2",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [17, 25],
+        [25, 17],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R7-usr-2-macs-ripault-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2026-04-28T20:30:00+02:00",
+      "home": "usr-2",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 15],
+        [20, 25],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R7-eso-3-eso-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2026-04-29T20:30:00+02:00",
+      "home": "eso-3",
+      "away": "eso-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [25, 14],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R7-as-montlouis-2-esvres-vb-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2026-04-30T20:15:00+02:00",
+      "home": "as-montlouis-2",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [11, 25],
+        [25, 18],
+        [17, 25],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R7-ballan-mire-vb-2-astut-1",
+      "leg": "R",
+      "round": 7,
+      "date": "2026-04-30T20:30:00+02:00",
+      "home": "ballan-mire-vb-2",
+      "away": "astut-1",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [23, 25],
+        [8, 25],
+        [25, 21],
+        [16, 14]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R7-esvres-vb-3-sas-vb-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2026-05-11T20:45:00+02:00",
+      "home": "esvres-vb-3",
+      "away": "sas-vb-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 20],
+        [19, 25],
+        [18, 25],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R7-sas-vb-3-as-luynes-3",
+      "leg": "R",
+      "round": 7,
+      "date": "2026-04-30T20:45:00+02:00",
+      "home": "sas-vb-3",
+      "away": "as-luynes-3",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 20],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R8-usr-2-astut-1",
+      "leg": "R",
+      "round": 8,
+      "date": "2026-05-05T20:30:00+02:00",
+      "home": "usr-2",
+      "away": "astut-1",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [25, 22],
+        [20, 25],
+        [19, 25],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R8-as-luynes-3-sas-vb-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2026-05-06T20:30:00+02:00",
+      "home": "as-luynes-3",
+      "away": "sas-vb-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [16, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R8-ballan-mire-vb-2-as-montlouis-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2026-05-07T20:30:00+02:00",
+      "home": "ballan-mire-vb-2",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [23, 25],
+        [24, 26],
+        [25, 10],
+        [15, 9]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R8-sas-vb-3-eso-3",
+      "leg": "R",
+      "round": 8,
+      "date": "2026-06-11T20:45:00+02:00",
+      "home": "sas-vb-3",
+      "away": "eso-3",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [4, 25],
+        [10, 25],
+        [10, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R8-esvres-vb-2-eso-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2026-05-07T20:45:00+02:00",
+      "home": "esvres-vb-2",
+      "away": "eso-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 27],
+        [28, 26],
+        [11, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R8-esvres-vb-3-macs-ripault-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2026-06-11T20:45:00+02:00",
+      "home": "esvres-vb-3",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [22, 25],
+        [25, 20],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R9-eso-3-as-luynes-3",
+      "leg": "R",
+      "round": 9,
+      "date": "2026-05-20T20:30:00+02:00",
+      "home": "eso-3",
+      "away": "as-luynes-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 17],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R9-as-montlouis-2-eso-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2026-05-21T20:15:00+02:00",
+      "home": "as-montlouis-2",
+      "away": "eso-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [23, 25],
+        [25, 18],
+        [23, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R9-ballan-mire-vb-2-macs-ripault-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2026-05-21T20:30:00+02:00",
+      "home": "ballan-mire-vb-2",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [18, 25],
+        [25, 17],
+        [25, 23],
+        [9, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R9-sas-vb-2-astut-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2026-05-21T20:45:00+02:00",
+      "home": "sas-vb-2",
+      "away": "astut-1",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [19, 25],
+        [10, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R9-sas-vb-3-esvres-vb-3",
+      "leg": "R",
+      "round": 9,
+      "date": "2026-05-21T20:45:00+02:00",
+      "home": "sas-vb-3",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [17, 25],
+        [24, 26],
+        [25, 21],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R9-usr-2-esvres-vb-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2026-05-22T20:30:00+02:00",
+      "home": "usr-2",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [23, 25],
+        [25, 18],
+        [25, 23],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R10-astut-1-sas-vb-3",
+      "leg": "R",
+      "round": 10,
+      "date": "2026-05-27T20:00:00+02:00",
+      "home": "astut-1",
+      "away": "sas-vb-3",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 19],
+        [25, 13]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R10-as-montlouis-2-macs-ripault-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2026-05-28T20:15:00+02:00",
+      "home": "as-montlouis-2",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 23],
+        [25, 13]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R10-ballan-mire-vb-2-eso-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2026-05-28T20:30:00+02:00",
+      "home": "ballan-mire-vb-2",
+      "away": "eso-2",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [23, 25],
+        [25, 21],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R10-sas-vb-2-esvres-vb-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2026-05-28T20:45:00+02:00",
+      "home": "sas-vb-2",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [21, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R10-esvres-vb-3-eso-3",
+      "leg": "R",
+      "round": 10,
+      "date": "2026-05-28T20:45:00+02:00",
+      "home": "esvres-vb-3",
+      "away": "eso-3",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [22, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R10-usr-2-as-luynes-3",
+      "leg": "R",
+      "round": 10,
+      "date": "2026-05-29T20:30:00+02:00",
+      "home": "usr-2",
+      "away": "as-luynes-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [25, 10],
+        [24, 26],
+        [17, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R11-macs-ripault-2-esvres-vb-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2026-06-03T20:00:00+02:00",
+      "home": "macs-ripault-2",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 11],
+        [23, 25],
+        [17, 25],
+        [15, 17]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R11-eso-2-sas-vb-3",
+      "leg": "R",
+      "round": 11,
+      "date": "2026-06-03T20:30:00+02:00",
+      "home": "eso-2",
+      "away": "sas-vb-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 10],
+        [14, 25],
+        [25, 21],
+        [16, 14]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R11-eso-3-usr-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2026-06-03T20:30:00+02:00",
+      "home": "eso-3",
+      "away": "usr-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 10],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R11-as-luynes-3-astut-1",
+      "leg": "R",
+      "round": 11,
+      "date": "2026-06-03T20:30:00+02:00",
+      "home": "as-luynes-3",
+      "away": "astut-1",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [15, 25],
+        [17, 25],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R11-ballan-mire-vb-2-sas-vb-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2026-06-04T20:30:00+02:00",
+      "home": "ballan-mire-vb-2",
+      "away": "sas-vb-2",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [25, 19],
+        [22, 25],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-D-R11-esvres-vb-3-as-montlouis-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2026-06-04T20:45:00+02:00",
+      "home": "esvres-vb-3",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 15],
+        [26, 24],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    }
+  ]
+}

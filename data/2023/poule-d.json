@@ -1,0 +1,2272 @@
+{
+  "season": 2023,
+  "pool": "D",
+  "fetchedAt": "2026-11-30T17:16:36+01:00",
+  "teams": [
+    {
+      "id": "as-luynes-3",
+      "name": "AS Luynes 3",
+      "club": "AS Luynes"
+    },
+    {
+      "id": "as-luynes-4",
+      "name": "AS Luynes 4",
+      "club": "AS Luynes"
+    },
+    {
+      "id": "as-montlouis-2",
+      "name": "AS Montlouis 2",
+      "club": "AS Montlouis"
+    },
+    {
+      "id": "eso-2",
+      "name": "ESO 2",
+      "club": "ESO"
+    },
+    {
+      "id": "eso-3",
+      "name": "ESO 3",
+      "club": "ESO"
+    },
+    {
+      "id": "esvres-vb-3",
+      "name": "Esvres VB 3",
+      "club": "Esvres VB"
+    },
+    {
+      "id": "mc-mettray",
+      "name": "MC Mettray",
+      "club": "MC Mettray"
+    },
+    {
+      "id": "nppvb-1",
+      "name": "NPPVB 1",
+      "club": "NPPVB"
+    },
+    {
+      "id": "pl-paul-bert-3",
+      "name": "PL Paul Bert 3",
+      "club": "PL Paul Bert"
+    },
+    {
+      "id": "useab-3",
+      "name": "USEAB 3",
+      "club": "USEAB"
+    },
+    {
+      "id": "usr-2",
+      "name": "USR 2",
+      "club": "USR"
+    }
+  ],
+  "matches": [
+    {
+      "id": "2023-D-A1-nppvb-1-pl-paul-bert-3",
+      "leg": "A",
+      "round": 1,
+      "date": "2023-11-06T20:00:00+01:00",
+      "home": "nppvb-1",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase Marine Cotereau",
+      "venueId": 50,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 22],
+        [22, 25],
+        [21, 25],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A1-eso-2-eso-3",
+      "leg": "A",
+      "round": 1,
+      "date": "2023-11-08T20:30:00+01:00",
+      "home": "eso-2",
+      "away": "eso-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 8],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A1-as-luynes-3-usr-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2023-11-08T20:45:00+01:00",
+      "home": "as-luynes-3",
+      "away": "usr-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [24, 26],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A1-useab-3-mc-mettray",
+      "leg": "A",
+      "round": 1,
+      "date": "2023-11-08T21:00:00+01:00",
+      "home": "useab-3",
+      "away": "mc-mettray",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 18],
+        [19, 25],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A1-as-luynes-4-as-montlouis-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2023-11-09T20:00:00+01:00",
+      "home": "as-luynes-4",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 19],
+        [29, 27]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A2-eso-2-pl-paul-bert-3",
+      "leg": "A",
+      "round": 2,
+      "date": "2023-11-15T20:30:00+01:00",
+      "home": "eso-2",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [19, 25],
+        [25, 10],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A2-useab-3-nppvb-1",
+      "leg": "A",
+      "round": 2,
+      "date": "2023-11-15T21:00:00+01:00",
+      "home": "useab-3",
+      "away": "nppvb-1",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [24, 26],
+        [22, 25],
+        [25, 18],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A2-as-luynes-4-eso-3",
+      "leg": "A",
+      "round": 2,
+      "date": "2023-11-16T20:00:00+01:00",
+      "home": "as-luynes-4",
+      "away": "eso-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 19],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A2-esvres-vb-3-as-luynes-3",
+      "leg": "A",
+      "round": 2,
+      "date": "2023-11-16T20:45:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "as-luynes-3",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 13],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A2-mc-mettray-as-montlouis-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2023-11-17T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 21],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A3-pl-paul-bert-3-eso-3",
+      "leg": "A",
+      "round": 3,
+      "date": "2023-11-22T20:30:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "eso-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [22, 25],
+        [28, 26],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A3-as-luynes-3-eso-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2023-11-22T20:45:00+01:00",
+      "home": "as-luynes-3",
+      "away": "eso-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [25, 22],
+        [18, 25],
+        [26, 28]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A3-as-luynes-4-nppvb-1",
+      "leg": "A",
+      "round": 3,
+      "date": "2023-11-23T20:00:00+01:00",
+      "home": "as-luynes-4",
+      "away": "nppvb-1",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 12],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A3-esvres-vb-3-useab-3",
+      "leg": "A",
+      "round": 3,
+      "date": "2023-11-23T20:45:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "useab-3",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 15],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A3-mc-mettray-usr-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2023-11-24T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "usr-2",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [19, 25],
+        [25, 13],
+        [17, 25],
+        [18, 16]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A4-nppvb-1-usr-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2023-11-27T20:00:00+01:00",
+      "home": "nppvb-1",
+      "away": "usr-2",
+      "venue": "Gymnase Marine Cotereau",
+      "venueId": 50,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 23],
+        [21, 25],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A4-eso-3-as-montlouis-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2023-11-29T20:30:00+01:00",
+      "home": "eso-3",
+      "away": "as-montlouis-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [16, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A4-useab-3-pl-paul-bert-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2023-11-29T21:00:00+01:00",
+      "home": "useab-3",
+      "away": "pl-paul-bert-3",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [18, 25],
+        [25, 23],
+        [25, 14]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A4-esvres-vb-3-eso-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2023-11-30T20:45:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "eso-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [20, 25],
+        [25, 22],
+        [13, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A4-mc-mettray-as-luynes-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2023-12-01T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "as-luynes-3",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 15],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A5-nppvb-1-as-luynes-3",
+      "leg": "A",
+      "round": 5,
+      "date": "2023-12-04T20:00:00+01:00",
+      "home": "nppvb-1",
+      "away": "as-luynes-3",
+      "venue": "Gymnase Marine Cotereau",
+      "venueId": 50,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [20, 25],
+        [25, 21],
+        [25, 20],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A5-pl-paul-bert-3-as-luynes-4",
+      "leg": "A",
+      "round": 5,
+      "date": "2023-12-06T20:30:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "as-luynes-4",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [21, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A5-eso-2-usr-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2023-12-06T20:30:00+01:00",
+      "home": "eso-2",
+      "away": "usr-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 18],
+        [18, 25],
+        [25, 17],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A5-esvres-vb-3-as-montlouis-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2024-02-08T20:45:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [25, 23],
+        [26, 28],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A5-mc-mettray-eso-3",
+      "leg": "A",
+      "round": 5,
+      "date": "2023-12-08T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "eso-3",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 19],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A6-nppvb-1-as-montlouis-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2024-02-05T20:00:00+01:00",
+      "home": "nppvb-1",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Marine Cotereau",
+      "venueId": 50,
+      "status": "validated",
+      "sets": [
+        [11, 25],
+        [20, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A6-mc-mettray-eso-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2023-12-12T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "eso-2",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [24, 26],
+        [13, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A6-pl-paul-bert-3-usr-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2023-12-13T20:30:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "usr-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 23],
+        [14, 25],
+        [24, 26]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A6-eso-3-esvres-vb-3",
+      "leg": "A",
+      "round": 6,
+      "date": "2023-12-13T20:30:00+01:00",
+      "home": "eso-3",
+      "away": "esvres-vb-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [11, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A6-as-luynes-4-useab-3",
+      "leg": "A",
+      "round": 6,
+      "date": "2023-12-14T20:00:00+01:00",
+      "home": "as-luynes-4",
+      "away": "useab-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [24, 26],
+        [25, 21],
+        [25, 14]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A7-nppvb-1-mc-mettray",
+      "leg": "A",
+      "round": 7,
+      "date": "2023-12-18T20:00:00+01:00",
+      "home": "nppvb-1",
+      "away": "mc-mettray",
+      "venue": "Gymnase Marine Cotereau",
+      "venueId": 50,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [16, 25],
+        [13, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A7-eso-2-as-luynes-4",
+      "leg": "A",
+      "round": 7,
+      "date": "2024-02-07T20:30:00+01:00",
+      "home": "eso-2",
+      "away": "as-luynes-4",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [10, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A7-useab-3-as-luynes-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2023-12-20T21:00:00+01:00",
+      "home": "useab-3",
+      "away": "as-luynes-3",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [19, 25],
+        [11, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A7-as-montlouis-2-pl-paul-bert-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2023-12-21T20:15:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [18, 25],
+        [25, 17],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A7-esvres-vb-3-usr-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2023-12-21T20:45:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "usr-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [23, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A8-esvres-vb-3-pl-paul-bert-3",
+      "leg": "A",
+      "round": 8,
+      "date": "2024-01-29T20:45:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [12, 25],
+        [14, 25],
+        [25, 23],
+        [8, 15]
+      ],
+      "score": [2, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A8-eso-2-as-montlouis-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2024-01-10T20:30:00+01:00",
+      "home": "eso-2",
+      "away": "as-montlouis-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 16],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A8-as-luynes-3-eso-3",
+      "leg": "A",
+      "round": 8,
+      "date": "2024-01-10T20:45:00+01:00",
+      "home": "as-luynes-3",
+      "away": "eso-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 7],
+        [25, 11],
+        [25, 5]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A8-useab-3-usr-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2024-01-10T21:00:00+01:00",
+      "home": "useab-3",
+      "away": "usr-2",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [25, 22],
+        [16, 25],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A8-mc-mettray-as-luynes-4",
+      "leg": "A",
+      "round": 8,
+      "date": "2024-01-12T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "as-luynes-4",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [20, 25],
+        [25, 22],
+        [25, 23],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A9-pl-paul-bert-3-as-luynes-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2024-01-17T20:30:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "as-luynes-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 8],
+        [25, 14],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A9-eso-2-nppvb-1",
+      "leg": "A",
+      "round": 9,
+      "date": "2024-01-17T20:30:00+01:00",
+      "home": "eso-2",
+      "away": "nppvb-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 20],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A9-useab-3-eso-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2024-03-06T21:00:00+01:00",
+      "home": "useab-3",
+      "away": "eso-3",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 18],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A9-as-montlouis-2-usr-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2024-01-18T20:15:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "usr-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [23, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A9-esvres-vb-3-as-luynes-4",
+      "leg": "A",
+      "round": 9,
+      "date": "2024-02-12T20:45:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "as-luynes-4",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [26, 28],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A10-nppvb-1-esvres-vb-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2024-01-22T20:00:00+01:00",
+      "home": "nppvb-1",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Marine Cotereau",
+      "venueId": 50,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 14],
+        [23, 25],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A10-eso-3-usr-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2024-01-24T20:30:00+01:00",
+      "home": "eso-3",
+      "away": "usr-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [18, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A10-pl-paul-bert-3-mc-mettray",
+      "leg": "A",
+      "round": 10,
+      "date": "2024-01-24T20:30:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "mc-mettray",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [25, 16],
+        [16, 25],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A10-as-luynes-4-as-luynes-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2024-01-25T20:00:00+01:00",
+      "home": "as-luynes-4",
+      "away": "as-luynes-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 22],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A10-as-montlouis-2-useab-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2024-01-25T20:15:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "useab-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [15, 25],
+        [22, 25],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A11-eso-3-nppvb-1",
+      "leg": "A",
+      "round": 11,
+      "date": "2024-01-31T20:30:00+01:00",
+      "home": "eso-3",
+      "away": "nppvb-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [23, 25],
+        [25, 10],
+        [25, 20],
+        [14, 16]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A11-useab-3-eso-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2024-01-31T21:00:00+01:00",
+      "home": "useab-3",
+      "away": "eso-2",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [27, 25],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A11-as-luynes-4-usr-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2024-02-01T20:00:00+01:00",
+      "home": "as-luynes-4",
+      "away": "usr-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 18],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A11-as-montlouis-2-as-luynes-3",
+      "leg": "A",
+      "round": 11,
+      "date": "2024-02-01T20:15:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "as-luynes-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 18],
+        [21, 25],
+        [25, 18],
+        [17, 15]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-A11-mc-mettray-esvres-vb-3",
+      "leg": "A",
+      "round": 11,
+      "date": "2024-03-15T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 14],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R1-usr-2-as-luynes-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2024-02-13T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "as-luynes-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 6],
+        [25, 8],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R1-eso-3-eso-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2024-02-14T20:30:00+01:00",
+      "home": "eso-3",
+      "away": "eso-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [20, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R1-pl-paul-bert-3-nppvb-1",
+      "leg": "R",
+      "round": 1,
+      "date": "2024-03-13T20:30:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "nppvb-1",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [20, 25],
+        [25, 21],
+        [25, 16],
+        [14, 16]
+      ],
+      "score": [2, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R1-as-montlouis-2-as-luynes-4",
+      "leg": "R",
+      "round": 1,
+      "date": "2024-02-15T20:15:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "as-luynes-4",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [19, 25],
+        [25, 21],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R1-mc-mettray-useab-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2024-02-16T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "useab-3",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [25, 9],
+        [25, 9],
+        [17, 25],
+        [25, 13]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R2-nppvb-1-useab-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2024-02-19T20:00:00+01:00",
+      "home": "nppvb-1",
+      "away": "useab-3",
+      "venue": "Gymnase Marine Cotereau",
+      "venueId": 50,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [13, 25],
+        [15, 25],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R2-eso-3-as-luynes-4",
+      "leg": "R",
+      "round": 2,
+      "date": "2024-02-21T20:30:00+01:00",
+      "home": "eso-3",
+      "away": "as-luynes-4",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [25, 19],
+        [15, 25],
+        [23, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R2-pl-paul-bert-3-eso-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2024-02-21T20:30:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "eso-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 23],
+        [8, 25],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R2-as-luynes-3-esvres-vb-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2024-02-21T20:45:00+01:00",
+      "home": "as-luynes-3",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 21],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R2-as-montlouis-2-mc-mettray",
+      "leg": "R",
+      "round": 2,
+      "date": "2024-02-22T20:15:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "mc-mettray",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 20],
+        [24, 26],
+        [14, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R3-nppvb-1-as-luynes-4",
+      "leg": "R",
+      "round": 3,
+      "date": "2024-03-18T20:00:00+01:00",
+      "home": "nppvb-1",
+      "away": "as-luynes-4",
+      "venue": "Gymnase Marine Cotereau",
+      "venueId": 50,
+      "status": "validated",
+      "sets": [
+        [5, 25],
+        [17, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R3-usr-2-mc-mettray",
+      "leg": "R",
+      "round": 3,
+      "date": "2024-03-19T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "mc-mettray",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 17],
+        [8, 25],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R3-eso-2-as-luynes-3",
+      "leg": "R",
+      "round": 3,
+      "date": "2024-03-20T20:30:00+01:00",
+      "home": "eso-2",
+      "away": "as-luynes-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 17],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R3-eso-3-pl-paul-bert-3",
+      "leg": "R",
+      "round": 3,
+      "date": "2024-03-20T20:30:00+01:00",
+      "home": "eso-3",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [14, 25],
+        [25, 20],
+        [27, 25],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R3-useab-3-esvres-vb-3",
+      "leg": "R",
+      "round": 3,
+      "date": "2024-03-20T21:00:00+01:00",
+      "home": "useab-3",
+      "away": "esvres-vb-3",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [25, 15],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R4-usr-2-nppvb-1",
+      "leg": "R",
+      "round": 4,
+      "date": "2024-03-26T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "nppvb-1",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [18, 25],
+        [25, 17],
+        [19, 25],
+        [15, 8]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R4-pl-paul-bert-3-useab-3",
+      "leg": "R",
+      "round": 4,
+      "date": "2024-03-27T20:30:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "useab-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 20],
+        [22, 25],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R4-eso-2-esvres-vb-3",
+      "leg": "R",
+      "round": 4,
+      "date": "2024-03-27T20:30:00+01:00",
+      "home": "eso-2",
+      "away": "esvres-vb-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [16, 25],
+        [25, 22],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R4-as-luynes-3-mc-mettray",
+      "leg": "R",
+      "round": 4,
+      "date": "2024-03-27T20:45:00+01:00",
+      "home": "as-luynes-3",
+      "away": "mc-mettray",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [13, 25],
+        [12, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R4-as-montlouis-2-eso-3",
+      "leg": "R",
+      "round": 4,
+      "date": "2024-03-28T20:15:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "eso-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 23],
+        [13, 25],
+        [19, 25],
+        [15, 9]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R5-usr-2-eso-2",
+      "leg": "R",
+      "round": 5,
+      "date": "2024-06-11T20:30:00+02:00",
+      "home": "usr-2",
+      "away": "eso-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [25, 23],
+        [21, 25],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R5-eso-3-mc-mettray",
+      "leg": "R",
+      "round": 5,
+      "date": "2024-04-03T20:30:00+02:00",
+      "home": "eso-3",
+      "away": "mc-mettray",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 20],
+        [18, 25],
+        [13, 25],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R5-as-luynes-3-nppvb-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2024-04-03T20:45:00+02:00",
+      "home": "as-luynes-3",
+      "away": "nppvb-1",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 22],
+        [25, 21],
+        [27, 25]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R5-as-luynes-4-pl-paul-bert-3",
+      "leg": "R",
+      "round": 5,
+      "date": "2024-04-04T20:00:00+02:00",
+      "home": "as-luynes-4",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 16],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R5-as-montlouis-2-esvres-vb-3",
+      "leg": "R",
+      "round": 5,
+      "date": "2024-04-04T20:15:00+02:00",
+      "home": "as-montlouis-2",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 20],
+        [19, 25],
+        [25, 13],
+        [16, 14]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R6-usr-2-pl-paul-bert-3",
+      "leg": "R",
+      "round": 6,
+      "date": "2024-04-09T20:30:00+02:00",
+      "home": "usr-2",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 16],
+        [25, 21],
+        [24, 26],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R6-eso-2-mc-mettray",
+      "leg": "R",
+      "round": 6,
+      "date": "2024-04-10T20:30:00+02:00",
+      "home": "eso-2",
+      "away": "mc-mettray",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [21, 25],
+        [25, 21],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R6-useab-3-as-luynes-4",
+      "leg": "R",
+      "round": 6,
+      "date": "2024-04-10T21:00:00+02:00",
+      "home": "useab-3",
+      "away": "as-luynes-4",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 17],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R6-as-montlouis-2-nppvb-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2024-04-11T20:15:00+02:00",
+      "home": "as-montlouis-2",
+      "away": "nppvb-1",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [14, 25],
+        [27, 25],
+        [20, 25],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R6-esvres-vb-3-eso-3",
+      "leg": "R",
+      "round": 6,
+      "date": "2024-04-11T20:45:00+02:00",
+      "home": "esvres-vb-3",
+      "away": "eso-3",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 20],
+        [25, 21],
+        [23, 25],
+        [16, 14]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R7-usr-2-esvres-vb-3",
+      "leg": "R",
+      "round": 7,
+      "date": "2024-04-16T20:30:00+02:00",
+      "home": "usr-2",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [22, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R7-pl-paul-bert-3-as-montlouis-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2024-04-17T20:30:00+02:00",
+      "home": "pl-paul-bert-3",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [13, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R7-as-luynes-3-useab-3",
+      "leg": "R",
+      "round": 7,
+      "date": "2024-04-17T20:45:00+02:00",
+      "home": "as-luynes-3",
+      "away": "useab-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [28, 30],
+        [16, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R7-as-luynes-4-eso-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2024-04-18T20:00:00+02:00",
+      "home": "as-luynes-4",
+      "away": "eso-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 20],
+        [14, 25],
+        [18, 25],
+        [8, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R7-mc-mettray-nppvb-1",
+      "leg": "R",
+      "round": 7,
+      "date": "2024-06-04T20:30:00+02:00",
+      "home": "mc-mettray",
+      "away": "nppvb-1",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [25, 8],
+        [25, 22],
+        [16, 25],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R8-usr-2-useab-3",
+      "leg": "R",
+      "round": 8,
+      "date": "2024-05-14T20:30:00+02:00",
+      "home": "usr-2",
+      "away": "useab-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [31, 29],
+        [14, 25],
+        [21, 25],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R8-pl-paul-bert-3-esvres-vb-3",
+      "leg": "R",
+      "round": 8,
+      "date": "2024-06-19T20:30:00+02:00",
+      "home": "pl-paul-bert-3",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [18, 25],
+        [25, 16],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R8-eso-3-as-luynes-3",
+      "leg": "R",
+      "round": 8,
+      "date": "2024-05-15T20:30:00+02:00",
+      "home": "eso-3",
+      "away": "as-luynes-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 23],
+        [24, 26],
+        [25, 9],
+        [17, 15]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R8-as-luynes-4-mc-mettray",
+      "leg": "R",
+      "round": 8,
+      "date": "2024-05-16T20:00:00+02:00",
+      "home": "as-luynes-4",
+      "away": "mc-mettray",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 21],
+        [25, 12]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R8-as-montlouis-2-eso-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2024-05-16T20:15:00+02:00",
+      "home": "as-montlouis-2",
+      "away": "eso-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [8, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R9-nppvb-1-eso-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2024-05-20T20:00:00+02:00",
+      "home": "nppvb-1",
+      "away": "eso-2",
+      "venue": "Gymnase Marine Cotereau",
+      "venueId": 50,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [15, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R9-usr-2-as-montlouis-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2024-05-21T20:30:00+02:00",
+      "home": "usr-2",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [21, 25],
+        [17, 25],
+        [23, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R9-eso-3-useab-3",
+      "leg": "R",
+      "round": 9,
+      "date": "2024-05-22T20:30:00+02:00",
+      "home": "eso-3",
+      "away": "useab-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [16, 25],
+        [25, 22],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R9-as-luynes-3-pl-paul-bert-3",
+      "leg": "R",
+      "round": 9,
+      "date": "2024-05-22T20:45:00+02:00",
+      "home": "as-luynes-3",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [11, 25],
+        [20, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R9-as-luynes-4-esvres-vb-3",
+      "leg": "R",
+      "round": 9,
+      "date": "2024-05-23T20:00:00+02:00",
+      "home": "as-luynes-4",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [25, 18],
+        [20, 25],
+        [25, 14]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R10-usr-2-eso-3",
+      "leg": "R",
+      "round": 10,
+      "date": "2024-05-28T20:30:00+02:00",
+      "home": "usr-2",
+      "away": "eso-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 23],
+        [18, 25],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R10-as-luynes-3-as-luynes-4",
+      "leg": "R",
+      "round": 10,
+      "date": "2024-05-29T20:45:00+02:00",
+      "home": "as-luynes-3",
+      "away": "as-luynes-4",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [19, 25],
+        [25, 23],
+        [16, 25],
+        [15, 17]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R10-useab-3-as-montlouis-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2024-05-29T21:00:00+02:00",
+      "home": "useab-3",
+      "away": "as-montlouis-2",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 8],
+        [29, 27],
+        [25, 9]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R10-esvres-vb-3-nppvb-1",
+      "leg": "R",
+      "round": 10,
+      "date": "2024-05-30T20:45:00+02:00",
+      "home": "esvres-vb-3",
+      "away": "nppvb-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [13, 25],
+        [27, 25],
+        [25, 17],
+        [16, 14]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R10-mc-mettray-pl-paul-bert-3",
+      "leg": "R",
+      "round": 10,
+      "date": "2024-05-31T20:30:00+02:00",
+      "home": "mc-mettray",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [26, 24],
+        [25, 17],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R11-nppvb-1-eso-3",
+      "leg": "R",
+      "round": 11,
+      "date": "2024-06-03T20:00:00+02:00",
+      "home": "nppvb-1",
+      "away": "eso-3",
+      "venue": "Gymnase Marine Cotereau",
+      "venueId": 50,
+      "status": "validated",
+      "sets": [
+        [8, 25],
+        [24, 26],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R11-usr-2-as-luynes-4",
+      "leg": "R",
+      "round": 11,
+      "date": "2024-06-04T20:30:00+02:00",
+      "home": "usr-2",
+      "away": "as-luynes-4",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [30, 28],
+        [13, 25],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R11-eso-2-useab-3",
+      "leg": "R",
+      "round": 11,
+      "date": "2024-06-05T20:30:00+02:00",
+      "home": "eso-2",
+      "away": "useab-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [18, 25],
+        [25, 20],
+        [25, 13]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R11-as-luynes-3-as-montlouis-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2024-06-05T20:45:00+02:00",
+      "home": "as-luynes-3",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 21],
+        [12, 25],
+        [25, 23],
+        [8, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-D-R11-esvres-vb-3-mc-mettray",
+      "leg": "R",
+      "round": 11,
+      "date": "2024-06-06T20:45:00+02:00",
+      "home": "esvres-vb-3",
+      "away": "mc-mettray",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [20, 25],
+        [21, 25],
+        [25, 14],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    }
+  ]
+}

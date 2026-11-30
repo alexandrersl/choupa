@@ -1,0 +1,2243 @@
+{
+  "season": 2009,
+  "pool": "D",
+  "fetchedAt": "2026-11-30T17:16:36+01:00",
+  "teams": [
+    {
+      "id": "as-luynes-2",
+      "name": "AS Luynes 2",
+      "club": "AS Luynes"
+    },
+    {
+      "id": "as-montlouis-2",
+      "name": "AS Montlouis 2",
+      "club": "AS Montlouis"
+    },
+    {
+      "id": "as-monts-2",
+      "name": "AS Monts 2",
+      "club": "AS Monts"
+    },
+    {
+      "id": "aspo-3",
+      "name": "ASPO 3",
+      "club": "ASPO"
+    },
+    {
+      "id": "blere-vb-2",
+      "name": "Bléré VB 2",
+      "club": "Bléré VB"
+    },
+    {
+      "id": "eso-3",
+      "name": "ESO 3",
+      "club": "ESO"
+    },
+    {
+      "id": "macs-ripault-3",
+      "name": "MACS Ripault 3",
+      "club": "MACS Ripault"
+    },
+    {
+      "id": "ste-maure-vb-2",
+      "name": "Ste Maure VB 2",
+      "club": "Ste Maure VB"
+    },
+    {
+      "id": "us-chambray-3",
+      "name": "US Chambray 3",
+      "club": "US Chambray"
+    },
+    {
+      "id": "us-chambray-4",
+      "name": "US Chambray 4",
+      "club": "US Chambray"
+    },
+    {
+      "id": "usr-2",
+      "name": "USR 2",
+      "club": "USR"
+    }
+  ],
+  "matches": [
+    {
+      "id": "2009-D-A1-us-chambray-3-blere-vb-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2009-11-17T20:00:00+01:00",
+      "home": "us-chambray-3",
+      "away": "blere-vb-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [30, 28],
+        [26, 24],
+        [19, 25],
+        [15, 7]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A1-aspo-3-as-montlouis-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2009-11-17T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [14, 25],
+        [28, 26],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A1-usr-2-us-chambray-4",
+      "leg": "A",
+      "round": 1,
+      "date": "2009-11-18T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "us-chambray-4",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 12],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A1-as-luynes-2-macs-ripault-3",
+      "leg": "A",
+      "round": 1,
+      "date": "2009-11-19T20:00:00+01:00",
+      "home": "as-luynes-2",
+      "away": "macs-ripault-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [30, 28],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A1-as-monts-2-eso-3",
+      "leg": "A",
+      "round": 1,
+      "date": "2009-11-20T20:30:00+01:00",
+      "home": "as-monts-2",
+      "away": "eso-3",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 12],
+        [32, 34],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A2-us-chambray-4-ste-maure-vb-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2009-11-24T20:00:00+01:00",
+      "home": "us-chambray-4",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 18],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A2-eso-3-as-luynes-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2009-11-25T20:00:00+01:00",
+      "home": "eso-3",
+      "away": "as-luynes-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 23],
+        [26, 28],
+        [23, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A2-usr-2-aspo-3",
+      "leg": "A",
+      "round": 2,
+      "date": "2009-11-25T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "aspo-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 8],
+        [24, 26],
+        [25, 21],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A2-macs-ripault-3-as-montlouis-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2009-11-26T19:30:00+01:00",
+      "home": "macs-ripault-3",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 11],
+        [25, 22],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A2-blere-vb-2-as-monts-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2009-11-26T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "as-monts-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [23, 25],
+        [25, 7],
+        [28, 30],
+        [15, 9]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A3-us-chambray-3-eso-3",
+      "leg": "A",
+      "round": 3,
+      "date": "2009-12-01T20:00:00+01:00",
+      "home": "us-chambray-3",
+      "away": "eso-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [27, 25],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A3-aspo-3-us-chambray-4",
+      "leg": "A",
+      "round": 3,
+      "date": "2009-12-01T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "us-chambray-4",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [22, 25],
+        [25, 20],
+        [23, 25],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A3-ste-maure-vb-2-macs-ripault-3",
+      "leg": "A",
+      "round": 3,
+      "date": "2009-12-01T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "macs-ripault-3",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [23, 25],
+        [25, 21],
+        [19, 25],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A3-as-montlouis-2-blere-vb-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2009-12-01T20:30:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "blere-vb-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [19, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A3-as-monts-2-as-luynes-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2009-12-04T20:30:00+01:00",
+      "home": "as-monts-2",
+      "away": "as-luynes-2",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 19],
+        [25, 22],
+        [16, 25],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A4-usr-2-ste-maure-vb-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2009-12-07T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 13],
+        [25, 14]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A4-us-chambray-4-as-montlouis-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2009-12-08T20:00:00+01:00",
+      "home": "us-chambray-4",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [21, 25],
+        [22, 25],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A4-eso-3-macs-ripault-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2009-12-09T20:00:00+01:00",
+      "home": "eso-3",
+      "away": "macs-ripault-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [15, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A4-as-luynes-2-aspo-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2009-12-10T20:00:00+01:00",
+      "home": "as-luynes-2",
+      "away": "aspo-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 16],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A4-as-monts-2-us-chambray-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2009-12-11T20:30:00+01:00",
+      "home": "as-monts-2",
+      "away": "us-chambray-3",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [23, 25],
+        [26, 24],
+        [23, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A5-us-chambray-3-usr-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2009-12-15T20:00:00+01:00",
+      "home": "us-chambray-3",
+      "away": "usr-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 16],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A5-aspo-3-eso-3",
+      "leg": "A",
+      "round": 5,
+      "date": "2009-12-15T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "eso-3",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 18],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A5-ste-maure-vb-2-as-luynes-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2009-12-15T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "as-luynes-2",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [19, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A5-as-montlouis-2-as-monts-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2009-12-15T20:30:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "as-monts-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 22],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A5-macs-ripault-3-blere-vb-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2009-12-17T19:30:00+01:00",
+      "home": "macs-ripault-3",
+      "away": "blere-vb-2",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [20, 25],
+        [19, 25],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A6-us-chambray-3-as-montlouis-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2010-01-05T20:00:00+01:00",
+      "home": "us-chambray-3",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [25, 10],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A6-ste-maure-vb-2-aspo-3",
+      "leg": "A",
+      "round": 6,
+      "date": "2010-01-05T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "aspo-3",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [18, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A6-as-luynes-2-us-chambray-4",
+      "leg": "A",
+      "round": 6,
+      "date": "2010-01-07T20:00:00+01:00",
+      "home": "as-luynes-2",
+      "away": "us-chambray-4",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [11, 25],
+        [15, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A6-blere-vb-2-eso-3",
+      "leg": "A",
+      "round": 6,
+      "date": "2010-01-07T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "eso-3",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [25, 14],
+        [25, 20],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A6-as-monts-2-usr-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2010-01-08T20:30:00+01:00",
+      "home": "as-monts-2",
+      "away": "usr-2",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 27],
+        [26, 24],
+        [17, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A7-us-chambray-4-eso-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2010-01-11T20:00:00+01:00",
+      "home": "us-chambray-4",
+      "away": "eso-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [20, 25],
+        [25, 18],
+        [26, 24],
+        [6, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A7-us-chambray-3-macs-ripault-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2010-01-12T20:00:00+01:00",
+      "home": "us-chambray-3",
+      "away": "macs-ripault-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [22, 25],
+        [25, 15],
+        [25, 15],
+        [15, 5]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A7-aspo-3-blere-vb-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2010-01-12T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "blere-vb-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [13, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A7-usr-2-as-luynes-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2010-01-13T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "as-luynes-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 8],
+        [25, 20],
+        [25, 7]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A7-as-monts-2-ste-maure-vb-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2010-01-15T20:30:00+01:00",
+      "home": "as-monts-2",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 20],
+        [26, 24]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A8-us-chambray-3-aspo-3",
+      "leg": "A",
+      "round": 8,
+      "date": "2010-01-19T20:00:00+01:00",
+      "home": "us-chambray-3",
+      "away": "aspo-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [29, 27],
+        [25, 21],
+        [25, 13]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A8-us-chambray-4-blere-vb-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2010-01-19T20:00:00+01:00",
+      "home": "us-chambray-4",
+      "away": "blere-vb-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [22, 25],
+        [25, 21],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A8-ste-maure-vb-2-eso-3",
+      "leg": "A",
+      "round": 8,
+      "date": "2010-01-19T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "eso-3",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 14],
+        [17, 25],
+        [25, 12],
+        [15, 8]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A8-as-montlouis-2-usr-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2010-01-19T20:30:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "usr-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [10, 25],
+        [20, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A8-macs-ripault-3-as-monts-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2010-01-21T19:30:00+01:00",
+      "home": "macs-ripault-3",
+      "away": "as-monts-2",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [17, 25],
+        [25, 22],
+        [21, 25],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A9-as-montlouis-2-eso-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2010-01-26T20:30:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "eso-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 14],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A9-usr-2-macs-ripault-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2010-01-27T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "macs-ripault-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [26, 28],
+        [25, 22],
+        [25, 10],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A9-as-luynes-2-us-chambray-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2010-01-28T20:00:00+01:00",
+      "home": "as-luynes-2",
+      "away": "us-chambray-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 23],
+        [14, 25],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A9-blere-vb-2-ste-maure-vb-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2010-01-28T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [20, 25],
+        [25, 13],
+        [23, 25],
+        [15, 5]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A9-as-monts-2-us-chambray-4",
+      "leg": "A",
+      "round": 9,
+      "date": "2010-01-29T20:30:00+01:00",
+      "home": "as-monts-2",
+      "away": "us-chambray-4",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [9, 25],
+        [25, 22],
+        [21, 25],
+        [25, 20],
+        [11, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A10-us-chambray-4-us-chambray-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2010-02-02T20:00:00+01:00",
+      "home": "us-chambray-4",
+      "away": "us-chambray-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [29, 27],
+        [24, 26],
+        [22, 25],
+        [8, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A10-ste-maure-vb-2-as-montlouis-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2010-02-02T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [31, 29],
+        [25, 14],
+        [17, 25],
+        [24, 26],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A10-eso-3-usr-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2010-02-03T20:00:00+01:00",
+      "home": "eso-3",
+      "away": "usr-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [11, 25],
+        [20, 25],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A10-macs-ripault-3-aspo-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2010-02-04T19:30:00+01:00",
+      "home": "macs-ripault-3",
+      "away": "aspo-3",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [17, 25],
+        [25, 18],
+        [22, 25],
+        [17, 15]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2009-D-A10-blere-vb-2-as-luynes-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2010-02-04T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "as-luynes-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 8],
+        [25, 12]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A11-us-chambray-3-ste-maure-vb-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2010-02-09T20:00:00+01:00",
+      "home": "us-chambray-3",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [28, 26],
+        [25, 23],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A11-as-montlouis-2-as-luynes-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2010-02-09T20:30:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "as-luynes-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [26, 24],
+        [25, 19],
+        [19, 25],
+        [8, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A11-usr-2-blere-vb-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2010-02-10T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "blere-vb-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 9],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A11-macs-ripault-3-us-chambray-4",
+      "leg": "A",
+      "round": 11,
+      "date": "2010-02-11T19:30:00+01:00",
+      "home": "macs-ripault-3",
+      "away": "us-chambray-4",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 12],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-A11-as-monts-2-aspo-3",
+      "leg": "A",
+      "round": 11,
+      "date": "2010-02-12T20:30:00+01:00",
+      "home": "as-monts-2",
+      "away": "aspo-3",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [15, 25],
+        [20, 25],
+        [25, 13],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R1-us-chambray-4-usr-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2010-02-23T20:00:00+01:00",
+      "home": "us-chambray-4",
+      "away": "usr-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [10, 25],
+        [9, 25],
+        [8, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R1-as-montlouis-2-aspo-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2010-02-23T20:30:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "aspo-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [24, 26],
+        [18, 25],
+        [15, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R1-eso-3-as-monts-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2010-02-24T20:00:00+01:00",
+      "home": "eso-3",
+      "away": "as-monts-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [20, 25],
+        [25, 23],
+        [25, 9],
+        [7, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R1-macs-ripault-3-as-luynes-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2010-02-25T19:30:00+01:00",
+      "home": "macs-ripault-3",
+      "away": "as-luynes-2",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 22],
+        [25, 27],
+        [18, 25],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R1-blere-vb-2-us-chambray-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2010-02-25T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "us-chambray-3",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 16],
+        [25, 27],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R2-aspo-3-usr-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2010-03-02T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "usr-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [16, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R2-as-montlouis-2-macs-ripault-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2010-03-02T20:30:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "macs-ripault-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [15, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R2-as-luynes-2-eso-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2010-03-03T20:00:00+01:00",
+      "home": "as-luynes-2",
+      "away": "eso-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 20],
+        [30, 28],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R2-as-monts-2-blere-vb-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2010-03-03T20:30:00+01:00",
+      "home": "as-monts-2",
+      "away": "blere-vb-2",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [18, 25],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R2-ste-maure-vb-2-us-chambray-4",
+      "leg": "R",
+      "round": 2,
+      "date": "2010-03-04T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "us-chambray-4",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 15],
+        [23, 25],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R3-us-chambray-4-aspo-3",
+      "leg": "R",
+      "round": 3,
+      "date": "2010-03-09T20:00:00+01:00",
+      "home": "us-chambray-4",
+      "away": "aspo-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [16, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R3-eso-3-us-chambray-3",
+      "leg": "R",
+      "round": 3,
+      "date": "2010-03-10T20:00:00+01:00",
+      "home": "eso-3",
+      "away": "us-chambray-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [18, 25],
+        [27, 29]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R3-as-luynes-2-as-monts-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2010-03-10T20:00:00+01:00",
+      "home": "as-luynes-2",
+      "away": "as-monts-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 22],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R3-macs-ripault-3-ste-maure-vb-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2010-03-11T19:30:00+01:00",
+      "home": "macs-ripault-3",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 18],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R3-blere-vb-2-as-montlouis-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2010-03-11T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 16],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R4-aspo-3-as-luynes-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2010-03-16T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "as-luynes-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [17, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R4-us-chambray-3-as-monts-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2010-03-16T20:00:00+01:00",
+      "home": "us-chambray-3",
+      "away": "as-monts-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 23],
+        [25, 15],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R4-as-montlouis-2-us-chambray-4",
+      "leg": "R",
+      "round": 4,
+      "date": "2010-03-16T20:30:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "us-chambray-4",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 14],
+        [18, 25],
+        [26, 24]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R4-macs-ripault-3-eso-3",
+      "leg": "R",
+      "round": 4,
+      "date": "2010-03-18T19:30:00+01:00",
+      "home": "macs-ripault-3",
+      "away": "eso-3",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 21],
+        [25, 19],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R4-ste-maure-vb-2-usr-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2010-03-18T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "usr-2",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [18, 25],
+        [13, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R5-eso-3-aspo-3",
+      "leg": "R",
+      "round": 5,
+      "date": "2010-03-24T20:00:00+01:00",
+      "home": "eso-3",
+      "away": "aspo-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 8],
+        [26, 24],
+        [22, 25],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R5-as-luynes-2-ste-maure-vb-2",
+      "leg": "R",
+      "round": 5,
+      "date": "2010-03-24T20:00:00+01:00",
+      "home": "as-luynes-2",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [19, 25],
+        [25, 22],
+        [25, 17],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R5-as-monts-2-as-montlouis-2",
+      "leg": "R",
+      "round": 5,
+      "date": "2010-03-24T20:30:00+01:00",
+      "home": "as-monts-2",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [20, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R5-usr-2-us-chambray-3",
+      "leg": "R",
+      "round": 5,
+      "date": "2010-03-25T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "us-chambray-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 14],
+        [23, 25],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R5-blere-vb-2-macs-ripault-3",
+      "leg": "R",
+      "round": 5,
+      "date": "2010-03-25T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "macs-ripault-3",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [23, 25],
+        [19, 25],
+        [25, 18],
+        [15, 17]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R6-us-chambray-4-as-luynes-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2010-04-20T20:00:00+02:00",
+      "home": "us-chambray-4",
+      "away": "as-luynes-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [15, 25],
+        [18, 25],
+        [26, 24],
+        [20, 18]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R6-aspo-3-ste-maure-vb-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2010-04-20T20:00:00+02:00",
+      "home": "aspo-3",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [26, 28],
+        [19, 25],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R6-as-montlouis-2-us-chambray-3",
+      "leg": "R",
+      "round": 6,
+      "date": "2010-04-20T20:30:00+02:00",
+      "home": "as-montlouis-2",
+      "away": "us-chambray-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [22, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R6-eso-3-blere-vb-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2010-04-21T20:00:00+02:00",
+      "home": "eso-3",
+      "away": "blere-vb-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [14, 25],
+        [25, 18],
+        [23, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R6-usr-2-as-monts-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2010-04-22T20:30:00+02:00",
+      "home": "usr-2",
+      "away": "as-monts-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 21],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R7-eso-3-us-chambray-4",
+      "leg": "R",
+      "round": 7,
+      "date": "2010-04-28T20:00:00+02:00",
+      "home": "eso-3",
+      "away": "us-chambray-4",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 15],
+        [18, 25],
+        [25, 13]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R7-as-luynes-2-usr-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2010-04-28T20:00:00+02:00",
+      "home": "as-luynes-2",
+      "away": "usr-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [18, 25],
+        [30, 28],
+        [25, 27]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R7-macs-ripault-3-us-chambray-3",
+      "leg": "R",
+      "round": 7,
+      "date": "2010-04-29T19:30:00+02:00",
+      "home": "macs-ripault-3",
+      "away": "us-chambray-3",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [19, 25],
+        [25, 19],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R7-ste-maure-vb-2-as-monts-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2010-04-29T20:00:00+02:00",
+      "home": "ste-maure-vb-2",
+      "away": "as-monts-2",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [25, 13],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R7-blere-vb-2-aspo-3",
+      "leg": "R",
+      "round": 7,
+      "date": "2010-04-29T20:30:00+02:00",
+      "home": "blere-vb-2",
+      "away": "aspo-3",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 14],
+        [25, 17],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R8-aspo-3-us-chambray-3",
+      "leg": "R",
+      "round": 8,
+      "date": "2010-05-04T20:00:00+02:00",
+      "home": "aspo-3",
+      "away": "us-chambray-3",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [32, 30],
+        [15, 25],
+        [10, 25],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R8-eso-3-ste-maure-vb-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2010-05-05T20:00:00+02:00",
+      "home": "eso-3",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [12, 25],
+        [25, 21],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R8-as-monts-2-macs-ripault-3",
+      "leg": "R",
+      "round": 8,
+      "date": "2010-05-05T20:30:00+02:00",
+      "home": "as-monts-2",
+      "away": "macs-ripault-3",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [20, 25],
+        [18, 25],
+        [25, 16],
+        [16, 14]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R8-blere-vb-2-us-chambray-4",
+      "leg": "R",
+      "round": 8,
+      "date": "2010-05-06T20:30:00+02:00",
+      "home": "blere-vb-2",
+      "away": "us-chambray-4",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 12],
+        [25, 14]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R8-usr-2-as-montlouis-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2010-05-06T20:30:00+02:00",
+      "home": "usr-2",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [25, 18],
+        [25, 23],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R9-us-chambray-3-as-luynes-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2010-05-18T20:00:00+02:00",
+      "home": "us-chambray-3",
+      "away": "as-luynes-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 15],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R9-us-chambray-4-as-monts-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2010-05-18T20:00:00+02:00",
+      "home": "us-chambray-4",
+      "away": "as-monts-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [13, 25],
+        [26, 28],
+        [25, 19],
+        [8, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R9-eso-3-as-montlouis-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2010-05-19T20:00:00+02:00",
+      "home": "eso-3",
+      "away": "as-montlouis-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [18, 25],
+        [25, 14],
+        [25, 15]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2009-D-R9-macs-ripault-3-usr-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2010-05-20T19:30:00+02:00",
+      "home": "macs-ripault-3",
+      "away": "usr-2",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [22, 25],
+        [25, 21],
+        [25, 17],
+        [27, 25]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R9-ste-maure-vb-2-blere-vb-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2010-05-20T20:00:00+02:00",
+      "home": "ste-maure-vb-2",
+      "away": "blere-vb-2",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [18, 25],
+        [10, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R10-us-chambray-3-us-chambray-4",
+      "leg": "R",
+      "round": 10,
+      "date": "2010-05-25T20:00:00+02:00",
+      "home": "us-chambray-3",
+      "away": "us-chambray-4",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 19],
+        [25, 15],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R10-aspo-3-macs-ripault-3",
+      "leg": "R",
+      "round": 10,
+      "date": "2010-05-25T20:00:00+02:00",
+      "home": "aspo-3",
+      "away": "macs-ripault-3",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [11, 25],
+        [16, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R10-as-montlouis-2-ste-maure-vb-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2010-05-25T20:30:00+02:00",
+      "home": "as-montlouis-2",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [26, 24],
+        [23, 25],
+        [25, 13]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R10-as-luynes-2-blere-vb-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2010-05-26T20:00:00+02:00",
+      "home": "as-luynes-2",
+      "away": "blere-vb-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [18, 25],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R10-usr-2-eso-3",
+      "leg": "R",
+      "round": 10,
+      "date": "2010-05-27T20:30:00+02:00",
+      "home": "usr-2",
+      "away": "eso-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 7],
+        [25, 13],
+        [25, 9]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R11-aspo-3-as-monts-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2010-06-01T20:00:00+02:00",
+      "home": "aspo-3",
+      "away": "as-monts-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [18, 25],
+        [25, 19],
+        [20, 25],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R11-us-chambray-4-macs-ripault-3",
+      "leg": "R",
+      "round": 11,
+      "date": "2010-06-01T20:00:00+02:00",
+      "home": "us-chambray-4",
+      "away": "macs-ripault-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [26, 24],
+        [17, 25],
+        [18, 25],
+        [9, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R11-as-luynes-2-as-montlouis-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2010-06-02T20:00:00+02:00",
+      "home": "as-luynes-2",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [17, 25],
+        [22, 25],
+        [25, 19],
+        [15, 8]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R11-ste-maure-vb-2-us-chambray-3",
+      "leg": "R",
+      "round": 11,
+      "date": "2010-06-03T20:00:00+02:00",
+      "home": "ste-maure-vb-2",
+      "away": "us-chambray-3",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [10, 25],
+        [16, 25],
+        [8, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-D-R11-blere-vb-2-usr-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2010-06-03T20:30:00+02:00",
+      "home": "blere-vb-2",
+      "away": "usr-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [20, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    }
+  ]
+}

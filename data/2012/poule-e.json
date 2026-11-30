@@ -1,0 +1,2228 @@
+{
+  "season": 2012,
+  "pool": "E",
+  "fetchedAt": "2026-11-30T17:16:36+01:00",
+  "teams": [
+    {
+      "id": "arcf-1",
+      "name": "ARCF 1",
+      "club": "ARCF"
+    },
+    {
+      "id": "arcf-2",
+      "name": "ARCF 2",
+      "club": "ARCF"
+    },
+    {
+      "id": "blere-vb-3",
+      "name": "Bléré VB 3",
+      "club": "Bléré VB"
+    },
+    {
+      "id": "csa-ba-705-2",
+      "name": "CSA BA 705 2",
+      "club": "CSA BA 705"
+    },
+    {
+      "id": "es-nouzilly-2",
+      "name": "ES Nouzilly 2",
+      "club": "ES Nouzilly"
+    },
+    {
+      "id": "rs-saint-cyr-2",
+      "name": "RS Saint-Cyr 2",
+      "club": "RS Saint-Cyr"
+    },
+    {
+      "id": "sas-vb-1",
+      "name": "SAS VB 1",
+      "club": "SAS VB"
+    },
+    {
+      "id": "us-chambray-5",
+      "name": "US Chambray 5",
+      "club": "US Chambray"
+    },
+    {
+      "id": "useab-3",
+      "name": "USEAB 3",
+      "club": "USEAB"
+    },
+    {
+      "id": "villeperdue",
+      "name": "Villeperdue",
+      "club": "Villeperdue"
+    },
+    {
+      "id": "volley-azay-club-2-2058",
+      "name": "Volley Azay Club 2 (2058)",
+      "club": "Volley Azay Club"
+    }
+  ],
+  "matches": [
+    {
+      "id": "2012-E-A1-useab-3-arcf-1",
+      "leg": "A",
+      "round": 1,
+      "date": "2012-11-12T20:00:00+01:00",
+      "home": "useab-3",
+      "away": "arcf-1",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [21, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A1-us-chambray-5-blere-vb-3",
+      "leg": "A",
+      "round": 1,
+      "date": "2012-11-13T20:00:00+01:00",
+      "home": "us-chambray-5",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [35, 33],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A1-volley-azay-club-2-2058-csa-ba-705-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2012-11-14T20:00:00+01:00",
+      "home": "volley-azay-club-2-2058",
+      "away": "csa-ba-705-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [25, 19],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A1-sas-vb-1-rs-saint-cyr-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2012-11-14T20:30:00+01:00",
+      "home": "sas-vb-1",
+      "away": "rs-saint-cyr-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 20],
+        [25, 6]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A1-villeperdue-arcf-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2012-11-15T20:30:00+01:00",
+      "home": "villeperdue",
+      "away": "arcf-2",
+      "venue": "Gymnase municipal",
+      "venueId": 26,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [11, 25],
+        [12, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A2-useab-3-volley-azay-club-2-2058",
+      "leg": "A",
+      "round": 2,
+      "date": "2012-11-19T20:00:00+01:00",
+      "home": "useab-3",
+      "away": "volley-azay-club-2-2058",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [19, 25],
+        [18, 25],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A2-rs-saint-cyr-2-blere-vb-3",
+      "leg": "A",
+      "round": 2,
+      "date": "2012-11-19T20:30:00+01:00",
+      "home": "rs-saint-cyr-2",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [20, 25],
+        [20, 25],
+        [25, 8],
+        [15, 4]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A2-sas-vb-1-csa-ba-705-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2012-11-21T20:30:00+01:00",
+      "home": "sas-vb-1",
+      "away": "csa-ba-705-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 9],
+        [25, 9]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A2-villeperdue-es-nouzilly-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2012-11-22T20:30:00+01:00",
+      "home": "villeperdue",
+      "away": "es-nouzilly-2",
+      "venue": "Gymnase municipal",
+      "venueId": 26,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [15, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A2-arcf-2-arcf-1",
+      "leg": "A",
+      "round": 2,
+      "date": "2012-12-14T20:30:00+01:00",
+      "home": "arcf-2",
+      "away": "arcf-1",
+      "venue": "Gymnase de la Rabière",
+      "venueId": 32,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [25, 22],
+        [16, 25],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A3-rs-saint-cyr-2-villeperdue",
+      "leg": "A",
+      "round": 3,
+      "date": "2012-11-26T20:30:00+01:00",
+      "home": "rs-saint-cyr-2",
+      "away": "villeperdue",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [21, 25],
+        [25, 18],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A3-volley-azay-club-2-2058-arcf-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2012-11-28T20:00:00+01:00",
+      "home": "volley-azay-club-2-2058",
+      "away": "arcf-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [20, 25],
+        [17, 25],
+        [27, 29]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A3-sas-vb-1-us-chambray-5",
+      "leg": "A",
+      "round": 3,
+      "date": "2012-11-28T20:30:00+01:00",
+      "home": "sas-vb-1",
+      "away": "us-chambray-5",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 12],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A3-es-nouzilly-2-useab-3",
+      "leg": "A",
+      "round": 3,
+      "date": "2012-11-28T20:30:00+01:00",
+      "home": "es-nouzilly-2",
+      "away": "useab-3",
+      "venue": "Gymnase municipal",
+      "venueId": 30,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 18],
+        [25, 13]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A3-blere-vb-3-arcf-1",
+      "leg": "A",
+      "round": 3,
+      "date": "2012-11-29T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "arcf-1",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [16, 25],
+        [9, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A4-useab-3-sas-vb-1",
+      "leg": "A",
+      "round": 4,
+      "date": "2012-12-03T20:00:00+01:00",
+      "home": "useab-3",
+      "away": "sas-vb-1",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [8, 25],
+        [17, 25],
+        [12, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A4-es-nouzilly-2-us-chambray-5",
+      "leg": "A",
+      "round": 4,
+      "date": "2012-12-05T20:30:00+01:00",
+      "home": "es-nouzilly-2",
+      "away": "us-chambray-5",
+      "venue": "Gymnase municipal",
+      "venueId": 30,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [20, 25],
+        [25, 22],
+        [24, 26],
+        [15, 6]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A4-csa-ba-705-2-blere-vb-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2012-12-06T20:00:00+01:00",
+      "home": "csa-ba-705-2",
+      "away": "blere-vb-3",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 12],
+        [21, 25],
+        [17, 25],
+        [15, 9]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A4-villeperdue-volley-azay-club-2-2058",
+      "leg": "A",
+      "round": 4,
+      "date": "2012-12-06T20:30:00+01:00",
+      "home": "villeperdue",
+      "away": "volley-azay-club-2-2058",
+      "venue": "Gymnase municipal",
+      "venueId": 26,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [25, 22],
+        [26, 28],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A4-arcf-1-rs-saint-cyr-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2012-12-07T20:30:00+01:00",
+      "home": "arcf-1",
+      "away": "rs-saint-cyr-2",
+      "venue": "Gymnase de la Rabière",
+      "venueId": 32,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [26, 24],
+        [25, 14]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A5-useab-3-csa-ba-705-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2012-12-10T20:00:00+01:00",
+      "home": "useab-3",
+      "away": "csa-ba-705-2",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 14],
+        [25, 19],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A5-us-chambray-5-villeperdue",
+      "leg": "A",
+      "round": 5,
+      "date": "2012-12-11T20:00:00+01:00",
+      "home": "us-chambray-5",
+      "away": "villeperdue",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 17],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A5-volley-azay-club-2-2058-arcf-1",
+      "leg": "A",
+      "round": 5,
+      "date": "2012-12-12T20:00:00+01:00",
+      "home": "volley-azay-club-2-2058",
+      "away": "arcf-1",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [15, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A5-es-nouzilly-2-arcf-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2012-12-12T20:30:00+01:00",
+      "home": "es-nouzilly-2",
+      "away": "arcf-2",
+      "venue": "Gymnase municipal",
+      "venueId": 30,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [21, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A5-blere-vb-3-sas-vb-1",
+      "leg": "A",
+      "round": 5,
+      "date": "2012-12-13T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "sas-vb-1",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [14, 25],
+        [12, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A6-us-chambray-5-rs-saint-cyr-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2012-12-18T20:00:00+01:00",
+      "home": "us-chambray-5",
+      "away": "rs-saint-cyr-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [25, 21],
+        [19, 25],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A6-sas-vb-1-es-nouzilly-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2012-12-19T20:30:00+01:00",
+      "home": "sas-vb-1",
+      "away": "es-nouzilly-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [25, 13],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A6-csa-ba-705-2-arcf-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2012-12-20T20:00:00+01:00",
+      "home": "csa-ba-705-2",
+      "away": "arcf-2",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [11, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A6-villeperdue-arcf-1",
+      "leg": "A",
+      "round": 6,
+      "date": "2012-12-20T20:30:00+01:00",
+      "home": "villeperdue",
+      "away": "arcf-1",
+      "venue": "Gymnase municipal",
+      "venueId": 26,
+      "status": "validated",
+      "sets": [
+        [11, 25],
+        [7, 25],
+        [8, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A6-blere-vb-3-useab-3",
+      "leg": "A",
+      "round": 6,
+      "date": "2012-12-20T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "useab-3",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [25, 22],
+        [17, 25],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A7-csa-ba-705-2-rs-saint-cyr-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2013-01-10T20:00:00+01:00",
+      "home": "csa-ba-705-2",
+      "away": "rs-saint-cyr-2",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [22, 25],
+        [10, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A7-blere-vb-3-volley-azay-club-2-2058",
+      "leg": "A",
+      "round": 7,
+      "date": "2013-01-10T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "volley-azay-club-2-2058",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [13, 25],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A7-villeperdue-useab-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2013-01-10T20:30:00+01:00",
+      "home": "villeperdue",
+      "away": "useab-3",
+      "venue": "Gymnase municipal",
+      "venueId": 26,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 23],
+        [26, 24],
+        [24, 26],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A7-arcf-1-es-nouzilly-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2013-01-11T20:30:00+01:00",
+      "home": "arcf-1",
+      "away": "es-nouzilly-2",
+      "venue": "Gymnase de la Rabière",
+      "venueId": 32,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 10],
+        [25, 14]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A7-arcf-2-us-chambray-5",
+      "leg": "A",
+      "round": 7,
+      "date": "2013-01-11T20:30:00+01:00",
+      "home": "arcf-2",
+      "away": "us-chambray-5",
+      "venue": "Gymnase de la Rabière",
+      "venueId": 32,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 22],
+        [25, 12]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A8-volley-azay-club-2-2058-rs-saint-cyr-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2013-01-16T20:00:00+01:00",
+      "home": "volley-azay-club-2-2058",
+      "away": "rs-saint-cyr-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [19, 25],
+        [15, 25],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A8-es-nouzilly-2-csa-ba-705-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2013-01-16T20:30:00+01:00",
+      "home": "es-nouzilly-2",
+      "away": "csa-ba-705-2",
+      "venue": "Gymnase municipal",
+      "venueId": 30,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 11],
+        [22, 25],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A8-blere-vb-3-villeperdue",
+      "leg": "A",
+      "round": 8,
+      "date": "2013-01-17T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "villeperdue",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [25, 13],
+        [19, 25],
+        [16, 25],
+        [6, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A8-arcf-1-us-chambray-5",
+      "leg": "A",
+      "round": 8,
+      "date": "2013-02-22T20:30:00+01:00",
+      "home": "arcf-1",
+      "away": "us-chambray-5",
+      "venue": "Gymnase de la Rabière",
+      "venueId": 32,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [23, 25],
+        [25, 16],
+        [25, 14]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A8-arcf-2-sas-vb-1",
+      "leg": "A",
+      "round": 8,
+      "date": "2013-03-29T20:30:00+01:00",
+      "home": "arcf-2",
+      "away": "sas-vb-1",
+      "venue": "Gymnase de la Rabière",
+      "venueId": 32,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [13, 25],
+        [18, 25],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A9-rs-saint-cyr-2-arcf-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2013-01-21T20:30:00+01:00",
+      "home": "rs-saint-cyr-2",
+      "away": "arcf-2",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [15, 25],
+        [25, 21],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A9-us-chambray-5-useab-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2013-01-22T20:00:00+01:00",
+      "home": "us-chambray-5",
+      "away": "useab-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 21],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A9-es-nouzilly-2-blere-vb-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2013-01-23T20:30:00+01:00",
+      "home": "es-nouzilly-2",
+      "away": "blere-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 30,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 12],
+        [25, 10]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A9-sas-vb-1-volley-azay-club-2-2058",
+      "leg": "A",
+      "round": 9,
+      "date": "2013-01-23T20:30:00+01:00",
+      "home": "sas-vb-1",
+      "away": "volley-azay-club-2-2058",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 17],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A9-csa-ba-705-2-arcf-1",
+      "leg": "A",
+      "round": 9,
+      "date": "2013-01-24T20:00:00+01:00",
+      "home": "csa-ba-705-2",
+      "away": "arcf-1",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [9, 25],
+        [10, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A10-useab-3-rs-saint-cyr-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2013-01-28T20:00:00+01:00",
+      "home": "useab-3",
+      "away": "rs-saint-cyr-2",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [0, 25],
+        [0, 25],
+        [0, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2012-E-A10-us-chambray-5-csa-ba-705-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2013-01-29T20:00:00+01:00",
+      "home": "us-chambray-5",
+      "away": "csa-ba-705-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 20],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A10-volley-azay-club-2-2058-es-nouzilly-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2013-02-20T20:00:00+01:00",
+      "home": "volley-azay-club-2-2058",
+      "away": "es-nouzilly-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [21, 25],
+        [25, 18],
+        [15, 25],
+        [14, 16]
+      ],
+      "score": [2, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A10-sas-vb-1-villeperdue",
+      "leg": "A",
+      "round": 10,
+      "date": "2013-01-30T20:30:00+01:00",
+      "home": "sas-vb-1",
+      "away": "villeperdue",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [25, 7],
+        [25, 13]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A10-arcf-2-blere-vb-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2013-02-01T20:30:00+01:00",
+      "home": "arcf-2",
+      "away": "blere-vb-3",
+      "venue": "Gymnase de la Rabière",
+      "venueId": 32,
+      "status": "validated",
+      "sets": [
+        [25, 5],
+        [25, 12],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A11-rs-saint-cyr-2-es-nouzilly-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2013-02-04T20:30:00+01:00",
+      "home": "rs-saint-cyr-2",
+      "away": "es-nouzilly-2",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [23, 25],
+        [25, 22],
+        [28, 30],
+        [16, 14]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A11-volley-azay-club-2-2058-us-chambray-5",
+      "leg": "A",
+      "round": 11,
+      "date": "2013-02-06T20:00:00+01:00",
+      "home": "volley-azay-club-2-2058",
+      "away": "us-chambray-5",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 22],
+        [15, 25],
+        [18, 25],
+        [15, 6]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A11-csa-ba-705-2-villeperdue",
+      "leg": "A",
+      "round": 11,
+      "date": "2013-02-07T20:00:00+01:00",
+      "home": "csa-ba-705-2",
+      "away": "villeperdue",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [22, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A11-arcf-1-sas-vb-1",
+      "leg": "A",
+      "round": 11,
+      "date": "2013-02-08T20:30:00+01:00",
+      "home": "arcf-1",
+      "away": "sas-vb-1",
+      "venue": "Gymnase de la Rabière",
+      "venueId": 32,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [13, 25],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-A11-arcf-2-useab-3",
+      "leg": "A",
+      "round": 11,
+      "date": "2013-02-08T20:30:00+01:00",
+      "home": "arcf-2",
+      "away": "useab-3",
+      "venue": "Gymnase de la Rabière",
+      "venueId": 32,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 19],
+        [25, 8]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R1-rs-saint-cyr-2-sas-vb-1",
+      "leg": "R",
+      "round": 1,
+      "date": "2013-03-04T20:30:00+01:00",
+      "home": "rs-saint-cyr-2",
+      "away": "sas-vb-1",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 16],
+        [9, 25],
+        [24, 26]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R1-csa-ba-705-2-volley-azay-club-2-2058",
+      "leg": "R",
+      "round": 1,
+      "date": "2013-03-07T20:00:00+01:00",
+      "home": "csa-ba-705-2",
+      "away": "volley-azay-club-2-2058",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [17, 25],
+        [11, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R1-blere-vb-3-us-chambray-5",
+      "leg": "R",
+      "round": 1,
+      "date": "2013-03-07T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "us-chambray-5",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [14, 25],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R1-arcf-2-villeperdue",
+      "leg": "R",
+      "round": 1,
+      "date": "2013-03-08T20:30:00+01:00",
+      "home": "arcf-2",
+      "away": "villeperdue",
+      "venue": "Gymnase de la Rabière",
+      "venueId": 32,
+      "status": "validated",
+      "sets": [
+        [25, 8],
+        [25, 19],
+        [25, 7]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R1-arcf-1-useab-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2013-03-08T20:30:00+01:00",
+      "home": "arcf-1",
+      "away": "useab-3",
+      "venue": "Gymnase de la Rabière",
+      "venueId": 32,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 12],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R2-volley-azay-club-2-2058-useab-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2013-03-13T20:00:00+01:00",
+      "home": "volley-azay-club-2-2058",
+      "away": "useab-3",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 12],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R2-es-nouzilly-2-villeperdue",
+      "leg": "R",
+      "round": 2,
+      "date": "2013-03-13T20:30:00+01:00",
+      "home": "es-nouzilly-2",
+      "away": "villeperdue",
+      "venue": "Gymnase municipal",
+      "venueId": 30,
+      "status": "validated",
+      "sets": [
+        [25, 4],
+        [25, 19],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R2-csa-ba-705-2-sas-vb-1",
+      "leg": "R",
+      "round": 2,
+      "date": "2013-03-14T20:00:00+01:00",
+      "home": "csa-ba-705-2",
+      "away": "sas-vb-1",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [10, 25],
+        [10, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R2-blere-vb-3-rs-saint-cyr-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2013-03-14T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "rs-saint-cyr-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [23, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R2-arcf-1-arcf-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2013-03-15T20:30:00+01:00",
+      "home": "arcf-1",
+      "away": "arcf-2",
+      "venue": "Gymnase de la Rabière",
+      "venueId": 32,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [18, 25],
+        [25, 17],
+        [23, 25],
+        [16, 14]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R3-useab-3-es-nouzilly-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2013-03-18T20:00:00+01:00",
+      "home": "useab-3",
+      "away": "es-nouzilly-2",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [11, 25],
+        [13, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R3-us-chambray-5-sas-vb-1",
+      "leg": "R",
+      "round": 3,
+      "date": "2013-03-19T20:00:00+01:00",
+      "home": "us-chambray-5",
+      "away": "sas-vb-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [12, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R3-villeperdue-rs-saint-cyr-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2013-03-21T20:30:00+01:00",
+      "home": "villeperdue",
+      "away": "rs-saint-cyr-2",
+      "venue": "Gymnase municipal",
+      "venueId": 26,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [9, 25],
+        [12, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R3-arcf-2-volley-azay-club-2-2058",
+      "leg": "R",
+      "round": 3,
+      "date": "2013-03-22T20:30:00+01:00",
+      "home": "arcf-2",
+      "away": "volley-azay-club-2-2058",
+      "venue": "Gymnase de la Rabière",
+      "venueId": 32,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 20],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R3-arcf-1-blere-vb-3",
+      "leg": "R",
+      "round": 3,
+      "date": "2013-03-22T20:30:00+01:00",
+      "home": "arcf-1",
+      "away": "blere-vb-3",
+      "venue": "Gymnase de la Rabière",
+      "venueId": 32,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 17],
+        [25, 12],
+        [25, 11]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R4-rs-saint-cyr-2-arcf-1",
+      "leg": "R",
+      "round": 4,
+      "date": "2013-03-25T20:30:00+01:00",
+      "home": "rs-saint-cyr-2",
+      "away": "arcf-1",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [10, 25],
+        [25, 23],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R4-us-chambray-5-es-nouzilly-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2013-03-26T20:00:00+01:00",
+      "home": "us-chambray-5",
+      "away": "es-nouzilly-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [23, 25],
+        [8, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R4-volley-azay-club-2-2058-villeperdue",
+      "leg": "R",
+      "round": 4,
+      "date": "2013-03-27T20:00:00+01:00",
+      "home": "volley-azay-club-2-2058",
+      "away": "villeperdue",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 9],
+        [25, 13],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R4-sas-vb-1-useab-3",
+      "leg": "R",
+      "round": 4,
+      "date": "2013-03-27T20:30:00+01:00",
+      "home": "sas-vb-1",
+      "away": "useab-3",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 5],
+        [25, 11],
+        [25, 12]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R4-blere-vb-3-csa-ba-705-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2013-03-28T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "csa-ba-705-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [22, 25],
+        [25, 14],
+        [32, 30]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R5-sas-vb-1-blere-vb-3",
+      "leg": "R",
+      "round": 5,
+      "date": "2013-04-03T20:30:00+02:00",
+      "home": "sas-vb-1",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 14],
+        [25, 12]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R5-csa-ba-705-2-useab-3",
+      "leg": "R",
+      "round": 5,
+      "date": "2013-04-04T20:00:00+02:00",
+      "home": "csa-ba-705-2",
+      "away": "useab-3",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 22],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R5-villeperdue-us-chambray-5",
+      "leg": "R",
+      "round": 5,
+      "date": "2013-04-04T20:30:00+02:00",
+      "home": "villeperdue",
+      "away": "us-chambray-5",
+      "venue": "Gymnase municipal",
+      "venueId": 26,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [22, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R5-arcf-2-es-nouzilly-2",
+      "leg": "R",
+      "round": 5,
+      "date": "2013-05-24T20:30:00+02:00",
+      "home": "arcf-2",
+      "away": "es-nouzilly-2",
+      "venue": "Gymnase de la Rabière",
+      "venueId": 32,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 14],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R5-arcf-1-volley-azay-club-2-2058",
+      "leg": "R",
+      "round": 5,
+      "date": "2013-04-05T20:30:00+02:00",
+      "home": "arcf-1",
+      "away": "volley-azay-club-2-2058",
+      "venue": "Gymnase de la Rabière",
+      "venueId": 32,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 20],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R6-useab-3-blere-vb-3",
+      "leg": "R",
+      "round": 6,
+      "date": "2013-04-08T20:00:00+02:00",
+      "home": "useab-3",
+      "away": "blere-vb-3",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [19, 25],
+        [25, 12],
+        [25, 13]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R6-rs-saint-cyr-2-us-chambray-5",
+      "leg": "R",
+      "round": 6,
+      "date": "2013-04-08T20:30:00+02:00",
+      "home": "rs-saint-cyr-2",
+      "away": "us-chambray-5",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [17, 25],
+        [20, 25],
+        [25, 17],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R6-es-nouzilly-2-sas-vb-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2013-04-10T20:30:00+02:00",
+      "home": "es-nouzilly-2",
+      "away": "sas-vb-1",
+      "venue": "Gymnase municipal",
+      "venueId": 30,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [8, 25],
+        [8, 25],
+        [13, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R6-arcf-2-csa-ba-705-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2013-04-12T20:30:00+02:00",
+      "home": "arcf-2",
+      "away": "csa-ba-705-2",
+      "venue": "Gymnase de la Rabière",
+      "venueId": 32,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [25, 10],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R6-arcf-1-villeperdue",
+      "leg": "R",
+      "round": 6,
+      "date": "2013-04-12T20:30:00+02:00",
+      "home": "arcf-1",
+      "away": "villeperdue",
+      "venue": "Gymnase de la Rabière",
+      "venueId": 32,
+      "status": "validated",
+      "sets": [
+        [25, 3],
+        [25, 8],
+        [25, 9]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R7-useab-3-villeperdue",
+      "leg": "R",
+      "round": 7,
+      "date": "2013-05-13T20:00:00+02:00",
+      "home": "useab-3",
+      "away": "villeperdue",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [19, 25],
+        [25, 20],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R7-rs-saint-cyr-2-csa-ba-705-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2013-05-13T20:30:00+02:00",
+      "home": "rs-saint-cyr-2",
+      "away": "csa-ba-705-2",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [21, 25],
+        [25, 11],
+        [25, 10]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R7-us-chambray-5-arcf-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2013-05-14T20:00:00+02:00",
+      "home": "us-chambray-5",
+      "away": "arcf-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [23, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R7-volley-azay-club-2-2058-blere-vb-3",
+      "leg": "R",
+      "round": 7,
+      "date": "2013-05-15T20:00:00+02:00",
+      "home": "volley-azay-club-2-2058",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 15],
+        [21, 25],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R7-es-nouzilly-2-arcf-1",
+      "leg": "R",
+      "round": 7,
+      "date": "2013-05-15T20:30:00+02:00",
+      "home": "es-nouzilly-2",
+      "away": "arcf-1",
+      "venue": "Gymnase municipal",
+      "venueId": 30,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [15, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R8-rs-saint-cyr-2-volley-azay-club-2-2058",
+      "leg": "R",
+      "round": 8,
+      "date": "2013-05-20T20:30:00+02:00",
+      "home": "rs-saint-cyr-2",
+      "away": "volley-azay-club-2-2058",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 20],
+        [27, 25],
+        [19, 25],
+        [16, 14]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R8-us-chambray-5-arcf-1",
+      "leg": "R",
+      "round": 8,
+      "date": "2013-05-21T20:00:00+02:00",
+      "home": "us-chambray-5",
+      "away": "arcf-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [25, 19],
+        [18, 25],
+        [25, 22],
+        [15, 9]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R8-sas-vb-1-arcf-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2013-05-22T20:30:00+02:00",
+      "home": "sas-vb-1",
+      "away": "arcf-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 20],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R8-csa-ba-705-2-es-nouzilly-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2013-05-23T20:00:00+02:00",
+      "home": "csa-ba-705-2",
+      "away": "es-nouzilly-2",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [18, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R8-villeperdue-blere-vb-3",
+      "leg": "R",
+      "round": 8,
+      "date": "2013-05-23T20:30:00+02:00",
+      "home": "villeperdue",
+      "away": "blere-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 26,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [26, 24],
+        [12, 25],
+        [22, 25],
+        [15, 4]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R9-useab-3-us-chambray-5",
+      "leg": "R",
+      "round": 9,
+      "date": "2013-05-27T20:00:00+02:00",
+      "home": "useab-3",
+      "away": "us-chambray-5",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [26, 28],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R9-volley-azay-club-2-2058-sas-vb-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2013-05-29T20:00:00+02:00",
+      "home": "volley-azay-club-2-2058",
+      "away": "sas-vb-1",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [9, 25],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R9-blere-vb-3-es-nouzilly-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2013-05-30T20:30:00+02:00",
+      "home": "blere-vb-3",
+      "away": "es-nouzilly-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [10, 25],
+        [16, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R9-arcf-2-rs-saint-cyr-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2013-05-31T20:30:00+02:00",
+      "home": "arcf-2",
+      "away": "rs-saint-cyr-2",
+      "venue": "Gymnase de la Rabière",
+      "venueId": 32,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 15],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R9-arcf-1-csa-ba-705-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2013-05-31T20:30:00+02:00",
+      "home": "arcf-1",
+      "away": "csa-ba-705-2",
+      "venue": "Gymnase de la Rabière",
+      "venueId": 32,
+      "status": "validated",
+      "sets": [
+        [0, 25],
+        [0, 25],
+        [0, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2012-E-R10-rs-saint-cyr-2-useab-3",
+      "leg": "R",
+      "round": 10,
+      "date": "2013-06-03T20:30:00+02:00",
+      "home": "rs-saint-cyr-2",
+      "away": "useab-3",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 16],
+        [26, 24]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R10-es-nouzilly-2-volley-azay-club-2-2058",
+      "leg": "R",
+      "round": 10,
+      "date": "2013-06-19T20:30:00+02:00",
+      "home": "es-nouzilly-2",
+      "away": "volley-azay-club-2-2058",
+      "venue": "Gymnase municipal",
+      "venueId": 30,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 20],
+        [31, 33],
+        [19, 25],
+        [14, 16]
+      ],
+      "score": [2, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R10-csa-ba-705-2-us-chambray-5",
+      "leg": "R",
+      "round": 10,
+      "date": "2013-06-06T20:00:00+02:00",
+      "home": "csa-ba-705-2",
+      "away": "us-chambray-5",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 16],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R10-villeperdue-sas-vb-1",
+      "leg": "R",
+      "round": 10,
+      "date": "2013-06-06T20:30:00+02:00",
+      "home": "villeperdue",
+      "away": "sas-vb-1",
+      "venue": "Gymnase municipal",
+      "venueId": 26,
+      "status": "validated",
+      "sets": [
+        [7, 25],
+        [10, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R10-blere-vb-3-arcf-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2013-06-06T20:30:00+02:00",
+      "home": "blere-vb-3",
+      "away": "arcf-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [15, 25],
+        [10, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R11-useab-3-arcf-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2013-06-10T20:00:00+02:00",
+      "home": "useab-3",
+      "away": "arcf-2",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [20, 25],
+        [9, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R11-us-chambray-5-volley-azay-club-2-2058",
+      "leg": "R",
+      "round": 11,
+      "date": "2013-06-18T20:00:00+02:00",
+      "home": "us-chambray-5",
+      "away": "volley-azay-club-2-2058",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 20],
+        [21, 25],
+        [25, 20],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R11-sas-vb-1-arcf-1",
+      "leg": "R",
+      "round": 11,
+      "date": "2013-06-12T20:30:00+02:00",
+      "home": "sas-vb-1",
+      "away": "arcf-1",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 18],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R11-es-nouzilly-2-rs-saint-cyr-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2013-06-12T20:30:00+02:00",
+      "home": "es-nouzilly-2",
+      "away": "rs-saint-cyr-2",
+      "venue": "Gymnase municipal",
+      "venueId": 30,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 19],
+        [26, 24]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-E-R11-villeperdue-csa-ba-705-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2013-06-13T20:30:00+02:00",
+      "home": "villeperdue",
+      "away": "csa-ba-705-2",
+      "venue": "Gymnase municipal",
+      "venueId": 26,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [25, 20],
+        [25, 22],
+        [27, 25]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    }
+  ]
+}

@@ -1,0 +1,2263 @@
+{
+  "season": 2015,
+  "pool": "D",
+  "fetchedAt": "2026-11-30T17:16:36+01:00",
+  "teams": [
+    {
+      "id": "amboise-vb-2",
+      "name": "Amboise VB 2",
+      "club": "Amboise VB"
+    },
+    {
+      "id": "as-montlouis-1",
+      "name": "AS Montlouis 1",
+      "club": "AS Montlouis"
+    },
+    {
+      "id": "as-montlouis-2",
+      "name": "AS Montlouis 2",
+      "club": "AS Montlouis"
+    },
+    {
+      "id": "aspo-3",
+      "name": "ASPO 3",
+      "club": "ASPO"
+    },
+    {
+      "id": "csa-ba-705-2",
+      "name": "CSA BA 705 2",
+      "club": "CSA BA 705"
+    },
+    {
+      "id": "esvres-vb-3",
+      "name": "Esvres VB 3",
+      "club": "Esvres VB"
+    },
+    {
+      "id": "joue-vb-4",
+      "name": "Joué VB 4",
+      "club": "Joué VB"
+    },
+    {
+      "id": "sas-vb-2",
+      "name": "SAS VB 2",
+      "club": "SAS VB"
+    },
+    {
+      "id": "ste-maure-vb-2",
+      "name": "Ste Maure VB 2",
+      "club": "Ste Maure VB"
+    },
+    {
+      "id": "us-chambray-3",
+      "name": "US Chambray 3",
+      "club": "US Chambray"
+    },
+    {
+      "id": "us-chambray-4",
+      "name": "US Chambray 4",
+      "club": "US Chambray"
+    }
+  ],
+  "matches": [
+    {
+      "id": "2015-D-A1-us-chambray-3-amboise-vb-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2015-11-03T20:00:00+01:00",
+      "home": "us-chambray-3",
+      "away": "amboise-vb-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [29, 27],
+        [15, 25],
+        [16, 25],
+        [25, 23],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A1-ste-maure-vb-2-us-chambray-4",
+      "leg": "A",
+      "round": 1,
+      "date": "2015-11-05T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "us-chambray-4",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [14, 25],
+        [25, 21],
+        [23, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A1-aspo-3-as-montlouis-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2015-11-05T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [21, 25],
+        [23, 25],
+        [25, 19],
+        [16, 14]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A1-csa-ba-705-2-sas-vb-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2015-11-05T20:00:00+01:00",
+      "home": "csa-ba-705-2",
+      "away": "sas-vb-2",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [17, 25],
+        [25, 17],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A1-joue-vb-4-esvres-vb-3",
+      "leg": "A",
+      "round": 1,
+      "date": "2015-11-06T20:30:00+01:00",
+      "home": "joue-vb-4",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [14, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A2-us-chambray-3-aspo-3",
+      "leg": "A",
+      "round": 2,
+      "date": "2015-11-17T20:00:00+01:00",
+      "home": "us-chambray-3",
+      "away": "aspo-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 21],
+        [27, 25],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A2-csa-ba-705-2-us-chambray-4",
+      "leg": "A",
+      "round": 2,
+      "date": "2015-11-19T20:00:00+01:00",
+      "home": "csa-ba-705-2",
+      "away": "us-chambray-4",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 18],
+        [17, 25],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A2-ste-maure-vb-2-esvres-vb-3",
+      "leg": "A",
+      "round": 2,
+      "date": "2015-11-19T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [5, 25],
+        [16, 25],
+        [17, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A2-amboise-vb-2-sas-vb-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2015-11-20T20:00:00+01:00",
+      "home": "amboise-vb-2",
+      "away": "sas-vb-2",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [20, 25],
+        [16, 25],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A2-joue-vb-4-as-montlouis-1",
+      "leg": "A",
+      "round": 2,
+      "date": "2015-11-20T20:30:00+01:00",
+      "home": "joue-vb-4",
+      "away": "as-montlouis-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [22, 25],
+        [13, 25],
+        [25, 18],
+        [7, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A3-us-chambray-3-joue-vb-4",
+      "leg": "A",
+      "round": 3,
+      "date": "2015-11-24T20:00:00+01:00",
+      "home": "us-chambray-3",
+      "away": "joue-vb-4",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 16],
+        [25, 16],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A3-us-chambray-4-amboise-vb-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2015-11-24T20:00:00+01:00",
+      "home": "us-chambray-4",
+      "away": "amboise-vb-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [9, 25],
+        [9, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A3-as-montlouis-2-esvres-vb-3",
+      "leg": "A",
+      "round": 3,
+      "date": "2015-11-24T20:30:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [21, 25],
+        [16, 25],
+        [25, 23],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A3-aspo-3-ste-maure-vb-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2015-11-26T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 9],
+        [25, 13],
+        [26, 24]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A3-csa-ba-705-2-as-montlouis-1",
+      "leg": "A",
+      "round": 3,
+      "date": "2015-11-26T20:00:00+01:00",
+      "home": "csa-ba-705-2",
+      "away": "as-montlouis-1",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [11, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A4-us-chambray-3-ste-maure-vb-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2015-12-01T20:00:00+01:00",
+      "home": "us-chambray-3",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 10],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A4-as-montlouis-2-as-montlouis-1",
+      "leg": "A",
+      "round": 4,
+      "date": "2015-12-01T20:30:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "as-montlouis-1",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 22],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A4-csa-ba-705-2-aspo-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2015-12-03T20:00:00+01:00",
+      "home": "csa-ba-705-2",
+      "away": "aspo-3",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [10, 25],
+        [11, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A4-sas-vb-2-joue-vb-4",
+      "leg": "A",
+      "round": 4,
+      "date": "2015-12-03T20:15:00+01:00",
+      "home": "sas-vb-2",
+      "away": "joue-vb-4",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 17],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A4-esvres-vb-3-us-chambray-4",
+      "leg": "A",
+      "round": 4,
+      "date": "2015-12-03T20:30:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "us-chambray-4",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 20],
+        [25, 9]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A5-ste-maure-vb-2-as-montlouis-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2015-12-10T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [17, 25],
+        [25, 22],
+        [26, 24]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A5-sas-vb-2-us-chambray-4",
+      "leg": "A",
+      "round": 5,
+      "date": "2015-12-10T20:15:00+01:00",
+      "home": "sas-vb-2",
+      "away": "us-chambray-4",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [25, 20],
+        [19, 25],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A5-as-montlouis-1-us-chambray-3",
+      "leg": "A",
+      "round": 5,
+      "date": "2015-12-10T20:30:00+01:00",
+      "home": "as-montlouis-1",
+      "away": "us-chambray-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [25, 18],
+        [19, 25],
+        [25, 18],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A5-esvres-vb-3-aspo-3",
+      "leg": "A",
+      "round": 5,
+      "date": "2015-12-10T20:30:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "aspo-3",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [17, 25],
+        [25, 27]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A5-joue-vb-4-amboise-vb-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2015-12-11T20:30:00+01:00",
+      "home": "joue-vb-4",
+      "away": "amboise-vb-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [21, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A6-as-montlouis-2-us-chambray-3",
+      "leg": "A",
+      "round": 6,
+      "date": "2015-12-15T20:30:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "us-chambray-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 20],
+        [15, 25],
+        [14, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A6-aspo-3-joue-vb-4",
+      "leg": "A",
+      "round": 6,
+      "date": "2015-12-17T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "joue-vb-4",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 22],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A6-ste-maure-vb-2-amboise-vb-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2015-12-17T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "amboise-vb-2",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [16, 25],
+        [29, 27],
+        [20, 25],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A6-sas-vb-2-as-montlouis-1",
+      "leg": "A",
+      "round": 6,
+      "date": "2015-12-17T20:15:00+01:00",
+      "home": "sas-vb-2",
+      "away": "as-montlouis-1",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [16, 25],
+        [25, 12],
+        [11, 25],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A6-esvres-vb-3-csa-ba-705-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2015-12-17T20:30:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "csa-ba-705-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 20],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A7-us-chambray-4-us-chambray-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2016-01-05T20:00:00+01:00",
+      "home": "us-chambray-4",
+      "away": "us-chambray-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [17, 25],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A7-as-montlouis-2-amboise-vb-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2016-01-05T20:30:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "amboise-vb-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 19],
+        [23, 25],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A7-ste-maure-vb-2-csa-ba-705-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2016-01-05T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "csa-ba-705-2",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 18],
+        [25, 11]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A7-aspo-3-as-montlouis-1",
+      "leg": "A",
+      "round": 7,
+      "date": "2016-02-25T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "as-montlouis-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [25, 18],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A7-esvres-vb-3-sas-vb-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2016-01-07T20:30:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "sas-vb-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 27],
+        [25, 16],
+        [18, 25],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A8-ste-maure-vb-2-joue-vb-4",
+      "leg": "A",
+      "round": 8,
+      "date": "2016-01-14T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "joue-vb-4",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 9],
+        [22, 25],
+        [25, 23],
+        [30, 32],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A8-csa-ba-705-2-amboise-vb-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2016-01-14T20:00:00+01:00",
+      "home": "csa-ba-705-2",
+      "away": "amboise-vb-2",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [21, 25],
+        [26, 28]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A8-aspo-3-us-chambray-4",
+      "leg": "A",
+      "round": 8,
+      "date": "2016-01-14T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "us-chambray-4",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 18],
+        [25, 14],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A8-sas-vb-2-as-montlouis-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2016-01-14T20:15:00+01:00",
+      "home": "sas-vb-2",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [21, 25],
+        [25, 14],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A8-as-montlouis-1-esvres-vb-3",
+      "leg": "A",
+      "round": 8,
+      "date": "2016-01-14T20:30:00+01:00",
+      "home": "as-montlouis-1",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 20],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A9-us-chambray-3-esvres-vb-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2016-01-19T20:00:00+01:00",
+      "home": "us-chambray-3",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [30, 32],
+        [25, 17],
+        [26, 24]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A9-csa-ba-705-2-as-montlouis-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2016-01-21T20:00:00+01:00",
+      "home": "csa-ba-705-2",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [17, 25],
+        [26, 28]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A9-aspo-3-sas-vb-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2016-01-21T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "sas-vb-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 22],
+        [25, 17],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A9-as-montlouis-1-amboise-vb-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2016-01-21T20:30:00+01:00",
+      "home": "as-montlouis-1",
+      "away": "amboise-vb-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 20],
+        [23, 25],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A9-joue-vb-4-us-chambray-4",
+      "leg": "A",
+      "round": 9,
+      "date": "2016-01-22T20:30:00+01:00",
+      "home": "joue-vb-4",
+      "away": "us-chambray-4",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 21],
+        [22, 25],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A10-us-chambray-4-as-montlouis-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2016-01-26T20:00:00+01:00",
+      "home": "us-chambray-4",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [19, 25],
+        [25, 14],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A10-csa-ba-705-2-joue-vb-4",
+      "leg": "A",
+      "round": 10,
+      "date": "2016-01-28T20:00:00+01:00",
+      "home": "csa-ba-705-2",
+      "away": "joue-vb-4",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [20, 25],
+        [24, 26],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A10-sas-vb-2-us-chambray-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2016-01-28T20:15:00+01:00",
+      "home": "sas-vb-2",
+      "away": "us-chambray-3",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [22, 25],
+        [25, 17],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A10-as-montlouis-1-ste-maure-vb-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2016-01-28T20:30:00+01:00",
+      "home": "as-montlouis-1",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 17],
+        [25, 17],
+        [18, 25],
+        [15, 9]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A10-amboise-vb-2-aspo-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2016-01-29T20:00:00+01:00",
+      "home": "amboise-vb-2",
+      "away": "aspo-3",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 27],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A11-us-chambray-3-csa-ba-705-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2016-02-02T20:00:00+01:00",
+      "home": "us-chambray-3",
+      "away": "csa-ba-705-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 18],
+        [25, 14]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A11-sas-vb-2-ste-maure-vb-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2016-02-04T20:15:00+01:00",
+      "home": "sas-vb-2",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 14],
+        [29, 31],
+        [25, 14]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A11-as-montlouis-1-us-chambray-4",
+      "leg": "A",
+      "round": 11,
+      "date": "2016-02-04T20:30:00+01:00",
+      "home": "as-montlouis-1",
+      "away": "us-chambray-4",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [15, 25],
+        [25, 23],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-A11-amboise-vb-2-esvres-vb-3",
+      "leg": "A",
+      "round": 11,
+      "date": "2016-02-05T20:00:00+01:00",
+      "home": "amboise-vb-2",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2015-D-A11-joue-vb-4-as-montlouis-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2016-02-05T20:30:00+01:00",
+      "home": "joue-vb-4",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [21, 25],
+        [33, 31],
+        [21, 25],
+        [16, 14]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R1-us-chambray-4-ste-maure-vb-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2016-03-01T20:00:00+01:00",
+      "home": "us-chambray-4",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 17],
+        [14, 25],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R1-as-montlouis-2-aspo-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2016-03-01T20:30:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "aspo-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [20, 25],
+        [25, 19],
+        [11, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R1-sas-vb-2-csa-ba-705-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2016-03-03T20:15:00+01:00",
+      "home": "sas-vb-2",
+      "away": "csa-ba-705-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2015-D-R1-esvres-vb-3-joue-vb-4",
+      "leg": "R",
+      "round": 1,
+      "date": "2016-03-03T20:30:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "joue-vb-4",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 9],
+        [22, 25],
+        [23, 25],
+        [25, 19],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R1-amboise-vb-2-us-chambray-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2016-06-10T20:00:00+02:00",
+      "home": "amboise-vb-2",
+      "away": "us-chambray-3",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 18],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R2-us-chambray-4-csa-ba-705-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2016-03-08T20:00:00+01:00",
+      "home": "us-chambray-4",
+      "away": "csa-ba-705-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [25, 22],
+        [25, 22],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R2-aspo-3-us-chambray-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2016-03-10T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "us-chambray-3",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 12],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R2-sas-vb-2-amboise-vb-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2016-03-10T20:15:00+01:00",
+      "home": "sas-vb-2",
+      "away": "amboise-vb-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [23, 25],
+        [23, 25],
+        [15, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R2-as-montlouis-1-joue-vb-4",
+      "leg": "R",
+      "round": 2,
+      "date": "2016-03-10T20:30:00+01:00",
+      "home": "as-montlouis-1",
+      "away": "joue-vb-4",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [17, 25],
+        [25, 16],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R2-esvres-vb-3-ste-maure-vb-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2016-03-10T20:30:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [20, 25],
+        [27, 29]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R3-ste-maure-vb-2-aspo-3",
+      "leg": "R",
+      "round": 3,
+      "date": "2016-03-17T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "aspo-3",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [17, 25],
+        [24, 26]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R3-esvres-vb-3-as-montlouis-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2016-03-17T20:30:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 18],
+        [25, 19],
+        [25, 14]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R3-as-montlouis-1-csa-ba-705-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2016-03-31T20:30:00+02:00",
+      "home": "as-montlouis-1",
+      "away": "csa-ba-705-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 14],
+        [17, 25],
+        [26, 24]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R3-amboise-vb-2-us-chambray-4",
+      "leg": "R",
+      "round": 3,
+      "date": "2016-03-18T20:00:00+01:00",
+      "home": "amboise-vb-2",
+      "away": "us-chambray-4",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 16],
+        [23, 25],
+        [25, 12]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R3-joue-vb-4-us-chambray-3",
+      "leg": "R",
+      "round": 3,
+      "date": "2016-03-18T20:30:00+01:00",
+      "home": "joue-vb-4",
+      "away": "us-chambray-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [25, 18],
+        [15, 25],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R4-us-chambray-4-esvres-vb-3",
+      "leg": "R",
+      "round": 4,
+      "date": "2016-03-22T20:00:00+01:00",
+      "home": "us-chambray-4",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [25, 21],
+        [25, 14],
+        [25, 15]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R4-ste-maure-vb-2-us-chambray-3",
+      "leg": "R",
+      "round": 4,
+      "date": "2016-03-24T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "us-chambray-3",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [22, 25],
+        [25, 21],
+        [25, 22],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R4-aspo-3-csa-ba-705-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2016-03-24T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "csa-ba-705-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [25, 19],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R4-as-montlouis-1-as-montlouis-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2016-03-24T20:30:00+01:00",
+      "home": "as-montlouis-1",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [17, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R4-joue-vb-4-sas-vb-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2016-03-25T20:30:00+01:00",
+      "home": "joue-vb-4",
+      "away": "sas-vb-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 17],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R5-us-chambray-3-as-montlouis-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2016-03-29T20:00:00+02:00",
+      "home": "us-chambray-3",
+      "away": "as-montlouis-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [11, 25],
+        [25, 21],
+        [25, 14],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R5-us-chambray-4-sas-vb-2",
+      "leg": "R",
+      "round": 5,
+      "date": "2016-03-29T20:00:00+02:00",
+      "home": "us-chambray-4",
+      "away": "sas-vb-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 16],
+        [26, 24],
+        [18, 25],
+        [17, 19]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R5-as-montlouis-2-ste-maure-vb-2",
+      "leg": "R",
+      "round": 5,
+      "date": "2016-03-29T20:30:00+02:00",
+      "home": "as-montlouis-2",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [17, 25],
+        [25, 22],
+        [21, 25],
+        [9, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R5-aspo-3-esvres-vb-3",
+      "leg": "R",
+      "round": 5,
+      "date": "2016-03-31T20:00:00+02:00",
+      "home": "aspo-3",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 19],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R5-amboise-vb-2-joue-vb-4",
+      "leg": "R",
+      "round": 5,
+      "date": "2016-04-01T20:00:00+02:00",
+      "home": "amboise-vb-2",
+      "away": "joue-vb-4",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 23],
+        [29, 27]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R6-us-chambray-3-as-montlouis-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2016-04-19T20:00:00+02:00",
+      "home": "us-chambray-3",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [25, 16],
+        [26, 24],
+        [19, 25],
+        [9, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R6-csa-ba-705-2-esvres-vb-3",
+      "leg": "R",
+      "round": 6,
+      "date": "2016-04-21T20:00:00+02:00",
+      "home": "csa-ba-705-2",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 22],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R6-as-montlouis-1-sas-vb-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2016-04-21T20:30:00+02:00",
+      "home": "as-montlouis-1",
+      "away": "sas-vb-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [16, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R6-amboise-vb-2-ste-maure-vb-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2016-04-22T20:00:00+02:00",
+      "home": "amboise-vb-2",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 15],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R6-joue-vb-4-aspo-3",
+      "leg": "R",
+      "round": 6,
+      "date": "2016-04-29T20:30:00+02:00",
+      "home": "joue-vb-4",
+      "away": "aspo-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [11, 25],
+        [25, 23],
+        [14, 25],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R7-us-chambray-3-us-chambray-4",
+      "leg": "R",
+      "round": 7,
+      "date": "2016-04-26T20:00:00+02:00",
+      "home": "us-chambray-3",
+      "away": "us-chambray-4",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 8],
+        [25, 14],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R7-csa-ba-705-2-ste-maure-vb-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2016-04-28T20:00:00+02:00",
+      "home": "csa-ba-705-2",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [30, 28],
+        [26, 24]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R7-sas-vb-2-esvres-vb-3",
+      "leg": "R",
+      "round": 7,
+      "date": "2016-04-28T20:15:00+02:00",
+      "home": "sas-vb-2",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [18, 25],
+        [25, 19],
+        [25, 22],
+        [16, 14]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R7-as-montlouis-1-aspo-3",
+      "leg": "R",
+      "round": 7,
+      "date": "2016-04-28T20:30:00+02:00",
+      "home": "as-montlouis-1",
+      "away": "aspo-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [13, 25],
+        [25, 23],
+        [15, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R7-amboise-vb-2-as-montlouis-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2016-06-15T20:00:00+02:00",
+      "home": "amboise-vb-2",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 21],
+        [30, 28]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R8-us-chambray-4-aspo-3",
+      "leg": "R",
+      "round": 8,
+      "date": "2016-05-10T20:00:00+02:00",
+      "home": "us-chambray-4",
+      "away": "aspo-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [21, 25],
+        [21, 25],
+        [14, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R8-as-montlouis-2-sas-vb-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2016-05-10T20:30:00+02:00",
+      "home": "as-montlouis-2",
+      "away": "sas-vb-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [27, 29],
+        [25, 23],
+        [25, 19],
+        [30, 28]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R8-esvres-vb-3-as-montlouis-1",
+      "leg": "R",
+      "round": 8,
+      "date": "2016-06-09T20:30:00+02:00",
+      "home": "esvres-vb-3",
+      "away": "as-montlouis-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 17],
+        [20, 25],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R8-amboise-vb-2-csa-ba-705-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2016-05-13T20:00:00+02:00",
+      "home": "amboise-vb-2",
+      "away": "csa-ba-705-2",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2015-D-R8-joue-vb-4-ste-maure-vb-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2016-05-13T20:30:00+02:00",
+      "home": "joue-vb-4",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2015-D-R9-us-chambray-4-joue-vb-4",
+      "leg": "R",
+      "round": 9,
+      "date": "2016-05-17T20:00:00+02:00",
+      "home": "us-chambray-4",
+      "away": "joue-vb-4",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [17, 25],
+        [25, 14],
+        [25, 22],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R9-as-montlouis-2-csa-ba-705-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2016-05-17T20:30:00+02:00",
+      "home": "as-montlouis-2",
+      "away": "csa-ba-705-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 14],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R9-sas-vb-2-aspo-3",
+      "leg": "R",
+      "round": 9,
+      "date": "2016-05-19T20:15:00+02:00",
+      "home": "sas-vb-2",
+      "away": "aspo-3",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 20],
+        [19, 25],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R9-esvres-vb-3-us-chambray-3",
+      "leg": "R",
+      "round": 9,
+      "date": "2016-05-19T20:30:00+02:00",
+      "home": "esvres-vb-3",
+      "away": "us-chambray-3",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [23, 25],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R9-amboise-vb-2-as-montlouis-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2016-05-20T20:00:00+02:00",
+      "home": "amboise-vb-2",
+      "away": "as-montlouis-1",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [20, 25],
+        [25, 15],
+        [25, 12]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R10-us-chambray-3-sas-vb-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2016-05-24T20:00:00+02:00",
+      "home": "us-chambray-3",
+      "away": "sas-vb-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [26, 28],
+        [21, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R10-as-montlouis-2-us-chambray-4",
+      "leg": "R",
+      "round": 10,
+      "date": "2016-05-24T20:30:00+02:00",
+      "home": "as-montlouis-2",
+      "away": "us-chambray-4",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 22],
+        [25, 13]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R10-ste-maure-vb-2-as-montlouis-1",
+      "leg": "R",
+      "round": 10,
+      "date": "2016-06-16T20:00:00+02:00",
+      "home": "ste-maure-vb-2",
+      "away": "as-montlouis-1",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [15, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R10-aspo-3-amboise-vb-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2016-05-26T20:00:00+02:00",
+      "home": "aspo-3",
+      "away": "amboise-vb-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [23, 25],
+        [27, 25],
+        [17, 25],
+        [14, 16]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R10-joue-vb-4-csa-ba-705-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2016-05-27T20:30:00+02:00",
+      "home": "joue-vb-4",
+      "away": "csa-ba-705-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2015-D-R11-us-chambray-4-as-montlouis-1",
+      "leg": "R",
+      "round": 11,
+      "date": "2016-05-31T20:00:00+02:00",
+      "home": "us-chambray-4",
+      "away": "as-montlouis-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [27, 25],
+        [17, 25],
+        [12, 25],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R11-as-montlouis-2-joue-vb-4",
+      "leg": "R",
+      "round": 11,
+      "date": "2016-05-31T20:30:00+02:00",
+      "home": "as-montlouis-2",
+      "away": "joue-vb-4",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [25, 23],
+        [25, 17],
+        [10, 25],
+        [11, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R11-csa-ba-705-2-us-chambray-3",
+      "leg": "R",
+      "round": 11,
+      "date": "2016-06-02T20:00:00+02:00",
+      "home": "csa-ba-705-2",
+      "away": "us-chambray-3",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 23],
+        [17, 25],
+        [12, 25],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R11-ste-maure-vb-2-sas-vb-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2016-06-02T20:00:00+02:00",
+      "home": "ste-maure-vb-2",
+      "away": "sas-vb-2",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [9, 25],
+        [17, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-D-R11-esvres-vb-3-amboise-vb-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2016-06-02T20:30:00+02:00",
+      "home": "esvres-vb-3",
+      "away": "amboise-vb-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 22],
+        [19, 25],
+        [13, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    }
+  ]
+}

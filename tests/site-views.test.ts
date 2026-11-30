@@ -107,10 +107,12 @@ describe('team page', () => {
     expect(view.next?.match.id).not.toBe('2026-E-A2-nppvb-3-useab-4');
   });
 
-  it('gives the win to the opponent of a forfeiting team', () => {
-    const match = { ...poolE.matches[0]!, status: 'validated' as const, sets: [[25, 10], [25, 10], [25, 10]] as [number, number][] };
+  it('follows the published score and forfeits to find the winner', () => {
+    const match = { ...poolE.matches[0]!, status: 'validated' as const, sets: [[25, 10], [25, 10], [25, 10]] as [number, number][], score: [3, 0] as [number, number] };
     expect(winnerOf(match)).toBe('home');
-    expect(winnerOf({ ...match, forfeit: 'home' })).toBe('away');
+    expect(winnerOf({ ...match, forfeit: 'home', score: [0, 3] })).toBe('away');
+    expect(winnerOf({ ...match, forfeit: 'home' })).toBeNull();
+    expect(winnerOf({ ...match, forfeit: 'both', score: [0, 0] })).toBeNull();
   });
 });
 

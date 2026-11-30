@@ -1,0 +1,2234 @@
+{
+  "season": 2014,
+  "pool": "F",
+  "fetchedAt": "2026-11-30T17:16:36+01:00",
+  "teams": [
+    {
+      "id": "amboise-vb-5",
+      "name": "Amboise VB 5",
+      "club": "Amboise VB"
+    },
+    {
+      "id": "as-luynes-3",
+      "name": "AS Luynes 3",
+      "club": "AS Luynes"
+    },
+    {
+      "id": "as-luynes-4",
+      "name": "AS Luynes 4",
+      "club": "AS Luynes"
+    },
+    {
+      "id": "blere-vb-3",
+      "name": "Bléré VB 3",
+      "club": "Bléré VB"
+    },
+    {
+      "id": "bouygues-tel-sports",
+      "name": "Bouygues Tel Sports",
+      "club": "Bouygues Tel Sports"
+    },
+    {
+      "id": "eso-4",
+      "name": "ESO 4",
+      "club": "ESO"
+    },
+    {
+      "id": "gazelec-2",
+      "name": "Gazélec 2",
+      "club": "Gazélec"
+    },
+    {
+      "id": "mc-mettray",
+      "name": "MC Mettray",
+      "club": "MC Mettray"
+    },
+    {
+      "id": "pl-paul-bert-2",
+      "name": "PL Paul Bert 2",
+      "club": "PL Paul Bert"
+    },
+    {
+      "id": "pl-paul-bert-3",
+      "name": "PL Paul Bert 3",
+      "club": "PL Paul Bert"
+    },
+    {
+      "id": "usr-3",
+      "name": "USR 3",
+      "club": "USR"
+    }
+  ],
+  "matches": [
+    {
+      "id": "2014-F-A1-gazelec-2-blere-vb-3",
+      "leg": "A",
+      "round": 1,
+      "date": "2014-11-05T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "blere-vb-3",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 12],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2014-F-A1-usr-3-amboise-vb-5",
+      "leg": "A",
+      "round": 1,
+      "date": "2014-11-05T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "amboise-vb-5",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [21, 25],
+        [25, 7],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A1-as-luynes-4-pl-paul-bert-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2014-11-05T20:30:00+01:00",
+      "home": "as-luynes-4",
+      "away": "pl-paul-bert-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 23],
+        [10, 25],
+        [17, 25],
+        [6, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A1-eso-4-pl-paul-bert-3",
+      "leg": "A",
+      "round": 1,
+      "date": "2014-11-05T21:00:00+01:00",
+      "home": "eso-4",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [25, 13],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A1-as-luynes-3-bouygues-tel-sports",
+      "leg": "A",
+      "round": 1,
+      "date": "2014-11-06T20:00:00+01:00",
+      "home": "as-luynes-3",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 16],
+        [25, 19],
+        [20, 25],
+        [9, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A2-mc-mettray-amboise-vb-5",
+      "leg": "A",
+      "round": 2,
+      "date": "2014-11-18T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "amboise-vb-5",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 18],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A2-pl-paul-bert-2-pl-paul-bert-3",
+      "leg": "A",
+      "round": 2,
+      "date": "2014-11-19T20:00:00+01:00",
+      "home": "pl-paul-bert-2",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 20],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A2-gazelec-2-eso-4",
+      "leg": "A",
+      "round": 2,
+      "date": "2014-11-19T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "eso-4",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 15],
+        [25, 27],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A2-usr-3-bouygues-tel-sports",
+      "leg": "A",
+      "round": 2,
+      "date": "2014-11-19T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 17],
+        [22, 25],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A2-as-luynes-3-blere-vb-3",
+      "leg": "A",
+      "round": 2,
+      "date": "2014-11-20T20:00:00+01:00",
+      "home": "as-luynes-3",
+      "away": "blere-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 20],
+        [25, 10]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A3-mc-mettray-gazelec-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2014-11-25T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "gazelec-2",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [27, 25],
+        [22, 25],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A3-bouygues-tel-sports-eso-4",
+      "leg": "A",
+      "round": 3,
+      "date": "2014-11-26T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "eso-4",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [12, 25],
+        [25, 21],
+        [25, 17],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A3-pl-paul-bert-2-as-luynes-3",
+      "leg": "A",
+      "round": 3,
+      "date": "2014-11-26T20:00:00+01:00",
+      "home": "pl-paul-bert-2",
+      "away": "as-luynes-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 12],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A3-pl-paul-bert-3-usr-3",
+      "leg": "A",
+      "round": 3,
+      "date": "2014-11-26T20:00:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "usr-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [18, 25],
+        [25, 22],
+        [25, 21],
+        [16, 14]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A3-amboise-vb-5-as-luynes-4",
+      "leg": "A",
+      "round": 3,
+      "date": "2014-11-28T20:00:00+01:00",
+      "home": "amboise-vb-5",
+      "away": "as-luynes-4",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [10, 25],
+        [14, 25],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A4-mc-mettray-eso-4",
+      "leg": "A",
+      "round": 4,
+      "date": "2014-12-02T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "eso-4",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [25, 16],
+        [25, 27],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A4-pl-paul-bert-2-gazelec-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2014-12-03T20:00:00+01:00",
+      "home": "pl-paul-bert-2",
+      "away": "gazelec-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 11],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A4-pl-paul-bert-3-bouygues-tel-sports",
+      "leg": "A",
+      "round": 4,
+      "date": "2014-12-03T20:00:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [19, 25],
+        [25, 22],
+        [26, 28],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2014-F-A4-usr-3-as-luynes-4",
+      "leg": "A",
+      "round": 4,
+      "date": "2014-12-03T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "as-luynes-4",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [21, 25],
+        [25, 21],
+        [11, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A4-blere-vb-3-amboise-vb-5",
+      "leg": "A",
+      "round": 4,
+      "date": "2014-12-04T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "amboise-vb-5",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [17, 25],
+        [23, 25],
+        [25, 18],
+        [15, 9]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A5-mc-mettray-as-luynes-3",
+      "leg": "A",
+      "round": 5,
+      "date": "2014-12-09T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "as-luynes-3",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 19],
+        [25, 18],
+        [13, 25],
+        [15, 7]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A5-bouygues-tel-sports-amboise-vb-5",
+      "leg": "A",
+      "round": 5,
+      "date": "2014-12-10T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "amboise-vb-5",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 22],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2014-F-A5-eso-4-pl-paul-bert-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2014-12-10T20:30:00+01:00",
+      "home": "eso-4",
+      "away": "pl-paul-bert-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [12, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A5-gazelec-2-pl-paul-bert-3",
+      "leg": "A",
+      "round": 5,
+      "date": "2014-12-10T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "pl-paul-bert-3",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 23],
+        [24, 26],
+        [25, 15]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A5-blere-vb-3-as-luynes-4",
+      "leg": "A",
+      "round": 5,
+      "date": "2014-12-11T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "as-luynes-4",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [15, 25],
+        [12, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A6-mc-mettray-pl-paul-bert-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2014-12-16T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "pl-paul-bert-2",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 22],
+        [16, 25],
+        [25, 22],
+        [7, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A6-bouygues-tel-sports-gazelec-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2014-12-17T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "gazelec-2",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [19, 25],
+        [15, 25],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A6-as-luynes-4-as-luynes-3",
+      "leg": "A",
+      "round": 6,
+      "date": "2014-12-17T20:30:00+01:00",
+      "home": "as-luynes-4",
+      "away": "as-luynes-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 20],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A6-blere-vb-3-usr-3",
+      "leg": "A",
+      "round": 6,
+      "date": "2014-12-18T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "usr-3",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [16, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A6-amboise-vb-5-pl-paul-bert-3",
+      "leg": "A",
+      "round": 6,
+      "date": "2014-12-19T20:00:00+01:00",
+      "home": "amboise-vb-5",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [24, 26],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A7-mc-mettray-pl-paul-bert-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2015-01-06T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [18, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A7-usr-3-pl-paul-bert-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2015-01-07T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "pl-paul-bert-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [10, 25],
+        [13, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A7-as-luynes-4-bouygues-tel-sports",
+      "leg": "A",
+      "round": 7,
+      "date": "2015-01-07T20:30:00+01:00",
+      "home": "as-luynes-4",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 6],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A7-as-luynes-3-amboise-vb-5",
+      "leg": "A",
+      "round": 7,
+      "date": "2015-01-08T20:00:00+01:00",
+      "home": "as-luynes-3",
+      "away": "amboise-vb-5",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 17],
+        [25, 14]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A7-blere-vb-3-eso-4",
+      "leg": "A",
+      "round": 7,
+      "date": "2015-02-12T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "eso-4",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [23, 25],
+        [25, 20],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A8-bouygues-tel-sports-blere-vb-3",
+      "leg": "A",
+      "round": 8,
+      "date": "2015-01-14T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2014-F-A8-pl-paul-bert-3-as-luynes-4",
+      "leg": "A",
+      "round": 8,
+      "date": "2015-01-14T20:00:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "as-luynes-4",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [18, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A8-usr-3-mc-mettray",
+      "leg": "A",
+      "round": 8,
+      "date": "2015-01-14T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "mc-mettray",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [10, 25],
+        [26, 24],
+        [25, 22],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A8-gazelec-2-as-luynes-3",
+      "leg": "A",
+      "round": 8,
+      "date": "2015-01-14T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "as-luynes-3",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 21],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A8-eso-4-amboise-vb-5",
+      "leg": "A",
+      "round": 8,
+      "date": "2015-01-14T20:30:00+01:00",
+      "home": "eso-4",
+      "away": "amboise-vb-5",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 13],
+        [24, 26],
+        [25, 15],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A9-pl-paul-bert-2-bouygues-tel-sports",
+      "leg": "A",
+      "round": 9,
+      "date": "2015-01-21T20:00:00+01:00",
+      "home": "pl-paul-bert-2",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 16],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A9-eso-4-as-luynes-4",
+      "leg": "A",
+      "round": 9,
+      "date": "2015-01-21T20:30:00+01:00",
+      "home": "eso-4",
+      "away": "as-luynes-4",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [23, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A9-as-luynes-3-usr-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2015-01-22T20:00:00+01:00",
+      "home": "as-luynes-3",
+      "away": "usr-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 18],
+        [15, 25],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A9-blere-vb-3-mc-mettray",
+      "leg": "A",
+      "round": 9,
+      "date": "2015-06-11T20:30:00+02:00",
+      "home": "blere-vb-3",
+      "away": "mc-mettray",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [16, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A9-amboise-vb-5-gazelec-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2015-01-23T20:00:00+01:00",
+      "home": "amboise-vb-5",
+      "away": "gazelec-2",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [9, 25],
+        [18, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A10-bouygues-tel-sports-mc-mettray",
+      "leg": "A",
+      "round": 10,
+      "date": "2015-01-28T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "mc-mettray",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 16],
+        [21, 25],
+        [19, 25],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A10-pl-paul-bert-2-blere-vb-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2015-01-28T20:00:00+01:00",
+      "home": "pl-paul-bert-2",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 9],
+        [25, 10],
+        [25, 11]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A10-pl-paul-bert-3-as-luynes-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2015-01-28T20:00:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "as-luynes-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 23],
+        [25, 22],
+        [7, 25],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A10-gazelec-2-as-luynes-4",
+      "leg": "A",
+      "round": 10,
+      "date": "2015-01-28T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "as-luynes-4",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [4, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A10-eso-4-usr-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2015-01-28T21:00:00+01:00",
+      "home": "eso-4",
+      "away": "usr-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [19, 25],
+        [25, 18],
+        [4, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A11-as-luynes-4-mc-mettray",
+      "leg": "A",
+      "round": 11,
+      "date": "2015-02-04T20:30:00+01:00",
+      "home": "as-luynes-4",
+      "away": "mc-mettray",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 22],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A11-gazelec-2-usr-3",
+      "leg": "A",
+      "round": 11,
+      "date": "2015-02-04T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "usr-3",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [12, 25],
+        [12, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A11-as-luynes-3-eso-4",
+      "leg": "A",
+      "round": 11,
+      "date": "2015-02-05T20:00:00+01:00",
+      "home": "as-luynes-3",
+      "away": "eso-4",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 21],
+        [21, 25],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A11-blere-vb-3-pl-paul-bert-3",
+      "leg": "A",
+      "round": 11,
+      "date": "2015-02-05T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [17, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-A11-amboise-vb-5-pl-paul-bert-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2015-02-06T20:00:00+01:00",
+      "home": "amboise-vb-5",
+      "away": "pl-paul-bert-2",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [10, 25],
+        [9, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R1-pl-paul-bert-2-as-luynes-4",
+      "leg": "R",
+      "round": 1,
+      "date": "2015-02-18T20:00:00+01:00",
+      "home": "pl-paul-bert-2",
+      "away": "as-luynes-4",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [20, 25],
+        [25, 20],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R1-bouygues-tel-sports-as-luynes-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2015-02-18T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "as-luynes-3",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 21],
+        [23, 25],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R1-pl-paul-bert-3-eso-4",
+      "leg": "R",
+      "round": 1,
+      "date": "2015-02-18T20:00:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "eso-4",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 8],
+        [21, 25],
+        [25, 22],
+        [16, 18]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R1-blere-vb-3-gazelec-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2015-02-19T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "gazelec-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [26, 28],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R1-amboise-vb-5-usr-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2015-02-20T20:00:00+01:00",
+      "home": "amboise-vb-5",
+      "away": "usr-3",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [11, 25],
+        [4, 25],
+        [10, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R2-bouygues-tel-sports-usr-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2015-03-11T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "usr-3",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [16, 25],
+        [25, 23],
+        [15, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R2-pl-paul-bert-3-pl-paul-bert-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2015-03-11T20:00:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "pl-paul-bert-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 21],
+        [15, 25],
+        [17, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R2-eso-4-gazelec-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2015-03-11T21:00:00+01:00",
+      "home": "eso-4",
+      "away": "gazelec-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [23, 25],
+        [25, 13],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R2-blere-vb-3-as-luynes-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2015-03-12T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "as-luynes-3",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [15, 25],
+        [25, 22],
+        [25, 23],
+        [7, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R2-amboise-vb-5-mc-mettray",
+      "leg": "R",
+      "round": 2,
+      "date": "2015-03-13T20:00:00+01:00",
+      "home": "amboise-vb-5",
+      "away": "mc-mettray",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [19, 25],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R3-gazelec-2-mc-mettray",
+      "leg": "R",
+      "round": 3,
+      "date": "2015-03-18T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "mc-mettray",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 23],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R3-as-luynes-4-amboise-vb-5",
+      "leg": "R",
+      "round": 3,
+      "date": "2015-03-18T20:30:00+01:00",
+      "home": "as-luynes-4",
+      "away": "amboise-vb-5",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 7],
+        [25, 11]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R3-usr-3-pl-paul-bert-3",
+      "leg": "R",
+      "round": 3,
+      "date": "2015-03-18T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [26, 28],
+        [25, 13],
+        [20, 25],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R3-eso-4-bouygues-tel-sports",
+      "leg": "R",
+      "round": 3,
+      "date": "2015-03-18T21:00:00+01:00",
+      "home": "eso-4",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 22],
+        [18, 25],
+        [25, 22],
+        [11, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R3-as-luynes-3-pl-paul-bert-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2015-03-19T20:00:00+01:00",
+      "home": "as-luynes-3",
+      "away": "pl-paul-bert-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [20, 25],
+        [25, 27]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R4-bouygues-tel-sports-pl-paul-bert-3",
+      "leg": "R",
+      "round": 4,
+      "date": "2015-03-25T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 18],
+        [15, 25],
+        [25, 27],
+        [16, 14]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R4-as-luynes-4-usr-3",
+      "leg": "R",
+      "round": 4,
+      "date": "2015-03-25T20:30:00+01:00",
+      "home": "as-luynes-4",
+      "away": "usr-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 21],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R4-gazelec-2-pl-paul-bert-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2015-03-25T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "pl-paul-bert-2",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [15, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R4-eso-4-mc-mettray",
+      "leg": "R",
+      "round": 4,
+      "date": "2015-03-25T21:00:00+01:00",
+      "home": "eso-4",
+      "away": "mc-mettray",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [24, 26],
+        [25, 9],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R4-amboise-vb-5-blere-vb-3",
+      "leg": "R",
+      "round": 4,
+      "date": "2015-03-27T20:00:00+01:00",
+      "home": "amboise-vb-5",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [23, 25],
+        [25, 20],
+        [8, 25],
+        [9, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R5-pl-paul-bert-2-eso-4",
+      "leg": "R",
+      "round": 5,
+      "date": "2015-04-01T20:00:00+02:00",
+      "home": "pl-paul-bert-2",
+      "away": "eso-4",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 23],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R5-pl-paul-bert-3-gazelec-2",
+      "leg": "R",
+      "round": 5,
+      "date": "2015-04-01T20:00:00+02:00",
+      "home": "pl-paul-bert-3",
+      "away": "gazelec-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [21, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R5-as-luynes-4-blere-vb-3",
+      "leg": "R",
+      "round": 5,
+      "date": "2015-04-01T20:30:00+02:00",
+      "home": "as-luynes-4",
+      "away": "blere-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 18],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R5-as-luynes-3-mc-mettray",
+      "leg": "R",
+      "round": 5,
+      "date": "2015-04-02T20:00:00+02:00",
+      "home": "as-luynes-3",
+      "away": "mc-mettray",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 21],
+        [21, 25],
+        [23, 25],
+        [14, 16]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R5-amboise-vb-5-bouygues-tel-sports",
+      "leg": "R",
+      "round": 5,
+      "date": "2015-04-03T20:00:00+02:00",
+      "home": "amboise-vb-5",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [9, 25],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R6-pl-paul-bert-2-mc-mettray",
+      "leg": "R",
+      "round": 6,
+      "date": "2015-04-08T20:00:00+02:00",
+      "home": "pl-paul-bert-2",
+      "away": "mc-mettray",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 18],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R6-pl-paul-bert-3-amboise-vb-5",
+      "leg": "R",
+      "round": 6,
+      "date": "2015-04-08T20:00:00+02:00",
+      "home": "pl-paul-bert-3",
+      "away": "amboise-vb-5",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [25, 11],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R6-gazelec-2-bouygues-tel-sports",
+      "leg": "R",
+      "round": 6,
+      "date": "2015-04-08T20:30:00+02:00",
+      "home": "gazelec-2",
+      "away": "bouygues-tel-sports",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [26, 24],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R6-usr-3-blere-vb-3",
+      "leg": "R",
+      "round": 6,
+      "date": "2015-04-08T20:30:00+02:00",
+      "home": "usr-3",
+      "away": "blere-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 13],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R6-as-luynes-3-as-luynes-4",
+      "leg": "R",
+      "round": 6,
+      "date": "2015-04-09T20:00:00+02:00",
+      "home": "as-luynes-3",
+      "away": "as-luynes-4",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [17, 25],
+        [25, 22],
+        [12, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R7-pl-paul-bert-2-usr-3",
+      "leg": "R",
+      "round": 7,
+      "date": "2015-04-15T20:00:00+02:00",
+      "home": "pl-paul-bert-2",
+      "away": "usr-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 19],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R7-bouygues-tel-sports-as-luynes-4",
+      "leg": "R",
+      "round": 7,
+      "date": "2015-04-15T20:00:00+02:00",
+      "home": "bouygues-tel-sports",
+      "away": "as-luynes-4",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [15, 25],
+        [14, 25],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R7-pl-paul-bert-3-mc-mettray",
+      "leg": "R",
+      "round": 7,
+      "date": "2015-04-15T20:00:00+02:00",
+      "home": "pl-paul-bert-3",
+      "away": "mc-mettray",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 21],
+        [22, 25],
+        [27, 25],
+        [15, 9]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R7-eso-4-blere-vb-3",
+      "leg": "R",
+      "round": 7,
+      "date": "2015-04-15T20:30:00+02:00",
+      "home": "eso-4",
+      "away": "blere-vb-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 11],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R7-amboise-vb-5-as-luynes-3",
+      "leg": "R",
+      "round": 7,
+      "date": "2015-04-17T20:00:00+02:00",
+      "home": "amboise-vb-5",
+      "away": "as-luynes-3",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [10, 25],
+        [25, 23],
+        [13, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R8-mc-mettray-usr-3",
+      "leg": "R",
+      "round": 8,
+      "date": "2015-04-21T20:30:00+02:00",
+      "home": "mc-mettray",
+      "away": "usr-3",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 18],
+        [25, 22],
+        [21, 25],
+        [15, 6]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R8-as-luynes-4-pl-paul-bert-3",
+      "leg": "R",
+      "round": 8,
+      "date": "2015-04-22T20:30:00+02:00",
+      "home": "as-luynes-4",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 19],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R8-as-luynes-3-gazelec-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2015-04-23T20:00:00+02:00",
+      "home": "as-luynes-3",
+      "away": "gazelec-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [16, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R8-blere-vb-3-bouygues-tel-sports",
+      "leg": "R",
+      "round": 8,
+      "date": "2015-04-23T20:30:00+02:00",
+      "home": "blere-vb-3",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [25, 21],
+        [25, 20],
+        [17, 25],
+        [16, 14]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R8-amboise-vb-5-eso-4",
+      "leg": "R",
+      "round": 8,
+      "date": "2015-04-24T20:00:00+02:00",
+      "home": "amboise-vb-5",
+      "away": "eso-4",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [4, 25],
+        [10, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R9-mc-mettray-blere-vb-3",
+      "leg": "R",
+      "round": 9,
+      "date": "2015-05-19T20:30:00+02:00",
+      "home": "mc-mettray",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 15],
+        [24, 26],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R9-bouygues-tel-sports-pl-paul-bert-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2015-05-20T20:00:00+02:00",
+      "home": "bouygues-tel-sports",
+      "away": "pl-paul-bert-2",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [12, 25],
+        [25, 23],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R9-as-luynes-4-eso-4",
+      "leg": "R",
+      "round": 9,
+      "date": "2015-05-20T20:30:00+02:00",
+      "home": "as-luynes-4",
+      "away": "eso-4",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 14],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R9-usr-3-as-luynes-3",
+      "leg": "R",
+      "round": 9,
+      "date": "2015-05-20T20:30:00+02:00",
+      "home": "usr-3",
+      "away": "as-luynes-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [22, 25],
+        [25, 23],
+        [25, 18],
+        [15, 4]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R9-gazelec-2-amboise-vb-5",
+      "leg": "R",
+      "round": 9,
+      "date": "2015-05-20T20:30:00+02:00",
+      "home": "gazelec-2",
+      "away": "amboise-vb-5",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [25, 21],
+        [25, 9]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R10-mc-mettray-bouygues-tel-sports",
+      "leg": "R",
+      "round": 10,
+      "date": "2015-05-26T20:30:00+02:00",
+      "home": "mc-mettray",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [25, 15],
+        [25, 14]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R10-usr-3-eso-4",
+      "leg": "R",
+      "round": 10,
+      "date": "2015-05-27T20:30:00+02:00",
+      "home": "usr-3",
+      "away": "eso-4",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [26, 24],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R10-as-luynes-4-gazelec-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2015-05-27T20:30:00+02:00",
+      "home": "as-luynes-4",
+      "away": "gazelec-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 16],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R10-as-luynes-3-pl-paul-bert-3",
+      "leg": "R",
+      "round": 10,
+      "date": "2015-06-11T20:00:00+02:00",
+      "home": "as-luynes-3",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [18, 25],
+        [25, 19],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R10-blere-vb-3-pl-paul-bert-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2015-05-28T20:30:00+02:00",
+      "home": "blere-vb-3",
+      "away": "pl-paul-bert-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [18, 25],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R11-mc-mettray-as-luynes-4",
+      "leg": "R",
+      "round": 11,
+      "date": "2015-06-02T20:30:00+02:00",
+      "home": "mc-mettray",
+      "away": "as-luynes-4",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [14, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R11-pl-paul-bert-2-amboise-vb-5",
+      "leg": "R",
+      "round": 11,
+      "date": "2015-06-03T20:00:00+02:00",
+      "home": "pl-paul-bert-2",
+      "away": "amboise-vb-5",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 4],
+        [25, 12]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R11-pl-paul-bert-3-blere-vb-3",
+      "leg": "R",
+      "round": 11,
+      "date": "2015-06-03T20:00:00+02:00",
+      "home": "pl-paul-bert-3",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [23, 25],
+        [25, 17],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R11-eso-4-as-luynes-3",
+      "leg": "R",
+      "round": 11,
+      "date": "2015-06-03T20:30:00+02:00",
+      "home": "eso-4",
+      "away": "as-luynes-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [22, 25],
+        [20, 25],
+        [25, 15],
+        [15, 5]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2014-F-R11-usr-3-gazelec-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2015-06-03T20:30:00+02:00",
+      "home": "usr-3",
+      "away": "gazelec-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [26, 28],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    }
+  ]
+}

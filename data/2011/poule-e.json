@@ -1,0 +1,1837 @@
+{
+  "season": 2011,
+  "pool": "E",
+  "fetchedAt": "2026-11-30T17:16:36+01:00",
+  "teams": [
+    {
+      "id": "as-montlouis-2",
+      "name": "AS Montlouis 2",
+      "club": "AS Montlouis"
+    },
+    {
+      "id": "astut-2",
+      "name": "ASTUT 2",
+      "club": "ASTUT"
+    },
+    {
+      "id": "blere-vb-3",
+      "name": "Bléré VB 3",
+      "club": "Bléré VB"
+    },
+    {
+      "id": "bouygues-tel-sports",
+      "name": "Bouygues Tel Sports",
+      "club": "Bouygues Tel Sports"
+    },
+    {
+      "id": "csst-1",
+      "name": "CSST 1",
+      "club": "CSST"
+    },
+    {
+      "id": "joue-vb-3",
+      "name": "Joué VB 3",
+      "club": "Joué VB"
+    },
+    {
+      "id": "us-chambray-4",
+      "name": "US Chambray 4",
+      "club": "US Chambray"
+    },
+    {
+      "id": "us-chambray-5",
+      "name": "US Chambray 5",
+      "club": "US Chambray"
+    },
+    {
+      "id": "usr-3",
+      "name": "USR 3",
+      "club": "USR"
+    },
+    {
+      "id": "villeperdue",
+      "name": "Villeperdue",
+      "club": "Villeperdue"
+    }
+  ],
+  "matches": [
+    {
+      "id": "2011-E-A1-us-chambray-5-us-chambray-4",
+      "leg": "A",
+      "round": 1,
+      "date": "2011-11-15T20:00:00+01:00",
+      "home": "us-chambray-5",
+      "away": "us-chambray-4",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [14, 25],
+        [24, 26]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A1-bouygues-tel-sports-csst-1",
+      "leg": "A",
+      "round": 1,
+      "date": "2011-11-16T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "csst-1",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [22, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A1-usr-3-as-montlouis-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2011-11-16T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 16],
+        [25, 14],
+        [26, 24]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A1-villeperdue-blere-vb-3",
+      "leg": "A",
+      "round": 1,
+      "date": "2011-11-17T20:30:00+01:00",
+      "home": "villeperdue",
+      "away": "blere-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 26,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 22],
+        [19, 25],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A2-us-chambray-4-as-montlouis-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2011-11-22T20:00:00+01:00",
+      "home": "us-chambray-4",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 23],
+        [10, 25],
+        [12, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A2-csst-1-usr-3",
+      "leg": "A",
+      "round": 2,
+      "date": "2011-11-24T19:30:00+01:00",
+      "home": "csst-1",
+      "away": "usr-3",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [21, 25],
+        [23, 25],
+        [25, 23],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A2-blere-vb-3-astut-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2011-11-24T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "astut-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [13, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A2-joue-vb-3-villeperdue",
+      "leg": "A",
+      "round": 2,
+      "date": "2011-11-25T20:30:00+01:00",
+      "home": "joue-vb-3",
+      "away": "villeperdue",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 22],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A3-us-chambray-4-villeperdue",
+      "leg": "A",
+      "round": 3,
+      "date": "2011-11-29T20:00:00+01:00",
+      "home": "us-chambray-4",
+      "away": "villeperdue",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 7],
+        [25, 14],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A3-bouygues-tel-sports-as-montlouis-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2011-11-30T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [15, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A3-astut-2-us-chambray-5",
+      "leg": "A",
+      "round": 3,
+      "date": "2011-11-30T20:15:00+01:00",
+      "home": "astut-2",
+      "away": "us-chambray-5",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [25, 12],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A3-usr-3-blere-vb-3",
+      "leg": "A",
+      "round": 3,
+      "date": "2011-11-30T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "blere-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 7],
+        [25, 14],
+        [25, 13]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A3-csst-1-joue-vb-3",
+      "leg": "A",
+      "round": 3,
+      "date": "2011-12-01T19:30:00+01:00",
+      "home": "csst-1",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 19],
+        [8, 25],
+        [17, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A4-us-chambray-5-joue-vb-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2011-12-06T20:00:00+01:00",
+      "home": "us-chambray-5",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [10, 25],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A4-csst-1-us-chambray-4",
+      "leg": "A",
+      "round": 4,
+      "date": "2011-12-08T19:30:00+01:00",
+      "home": "csst-1",
+      "away": "us-chambray-4",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [28, 26],
+        [25, 21],
+        [8, 25],
+        [25, 9]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A4-as-montlouis-2-astut-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2011-12-08T20:00:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "astut-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 27],
+        [25, 22],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A4-villeperdue-bouygues-tel-sports",
+      "leg": "A",
+      "round": 4,
+      "date": "2011-12-08T20:30:00+01:00",
+      "home": "villeperdue",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase municipal",
+      "venueId": 26,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [25, 21],
+        [19, 25],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A5-us-chambray-5-villeperdue",
+      "leg": "A",
+      "round": 5,
+      "date": "2011-12-13T20:00:00+01:00",
+      "home": "us-chambray-5",
+      "away": "villeperdue",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [25, 21],
+        [15, 25],
+        [25, 14],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A5-astut-2-bouygues-tel-sports",
+      "leg": "A",
+      "round": 5,
+      "date": "2011-12-14T20:15:00+01:00",
+      "home": "astut-2",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [26, 24],
+        [23, 25],
+        [25, 9]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A5-usr-3-us-chambray-4",
+      "leg": "A",
+      "round": 5,
+      "date": "2011-12-14T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "us-chambray-4",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [26, 28],
+        [20, 25],
+        [25, 19],
+        [23, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A5-joue-vb-3-blere-vb-3",
+      "leg": "A",
+      "round": 5,
+      "date": "2011-12-16T20:30:00+01:00",
+      "home": "joue-vb-3",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 20],
+        [25, 14]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A6-csst-1-blere-vb-3",
+      "leg": "A",
+      "round": 6,
+      "date": "2012-01-05T19:30:00+01:00",
+      "home": "csst-1",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [24, 26],
+        [25, 20],
+        [28, 26]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A6-as-montlouis-2-us-chambray-5",
+      "leg": "A",
+      "round": 6,
+      "date": "2012-01-05T20:00:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "us-chambray-5",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [25, 17],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A6-villeperdue-astut-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2012-01-05T20:30:00+01:00",
+      "home": "villeperdue",
+      "away": "astut-2",
+      "venue": "Gymnase municipal",
+      "venueId": 26,
+      "status": "validated",
+      "sets": [
+        [10, 25],
+        [12, 25],
+        [24, 26]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A6-joue-vb-3-usr-3",
+      "leg": "A",
+      "round": 6,
+      "date": "2012-01-06T20:30:00+01:00",
+      "home": "joue-vb-3",
+      "away": "usr-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 18],
+        [25, 21],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A7-us-chambray-4-bouygues-tel-sports",
+      "leg": "A",
+      "round": 7,
+      "date": "2012-01-10T20:00:00+01:00",
+      "home": "us-chambray-4",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [17, 25],
+        [25, 18],
+        [9, 25],
+        [11, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A7-as-montlouis-2-csst-1",
+      "leg": "A",
+      "round": 7,
+      "date": "2012-01-12T20:00:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "csst-1",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 20],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A7-blere-vb-3-us-chambray-5",
+      "leg": "A",
+      "round": 7,
+      "date": "2012-01-12T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "us-chambray-5",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [22, 25],
+        [25, 22],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A7-joue-vb-3-astut-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2012-01-13T20:30:00+01:00",
+      "home": "joue-vb-3",
+      "away": "astut-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 11],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A8-astut-2-us-chambray-4",
+      "leg": "A",
+      "round": 8,
+      "date": "2012-01-18T20:15:00+01:00",
+      "home": "astut-2",
+      "away": "us-chambray-4",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [30, 28],
+        [14, 25],
+        [25, 10],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A8-usr-3-us-chambray-5",
+      "leg": "A",
+      "round": 8,
+      "date": "2012-01-18T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "us-chambray-5",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 10],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A8-as-montlouis-2-villeperdue",
+      "leg": "A",
+      "round": 8,
+      "date": "2012-01-19T20:00:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "villeperdue",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [25, 23],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A8-blere-vb-3-bouygues-tel-sports",
+      "leg": "A",
+      "round": 8,
+      "date": "2012-01-19T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [16, 25],
+        [25, 22],
+        [15, 25],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A9-us-chambray-4-joue-vb-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2012-01-24T20:00:00+01:00",
+      "home": "us-chambray-4",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [10, 25],
+        [17, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A9-bouygues-tel-sports-usr-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2012-01-25T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "usr-3",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [10, 25],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A9-csst-1-astut-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2012-01-26T19:30:00+01:00",
+      "home": "csst-1",
+      "away": "astut-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [14, 25],
+        [22, 25],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A9-as-montlouis-2-blere-vb-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2012-01-26T20:00:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 8],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A10-bouygues-tel-sports-joue-vb-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2012-02-01T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [8, 25],
+        [18, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A10-csst-1-us-chambray-5",
+      "leg": "A",
+      "round": 10,
+      "date": "2012-02-02T19:30:00+01:00",
+      "home": "csst-1",
+      "away": "us-chambray-5",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 11],
+        [27, 25]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A10-villeperdue-usr-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2012-02-02T20:30:00+01:00",
+      "home": "villeperdue",
+      "away": "usr-3",
+      "venue": "Gymnase municipal",
+      "venueId": 26,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [25, 16],
+        [23, 25],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A10-blere-vb-3-us-chambray-4",
+      "leg": "A",
+      "round": 10,
+      "date": "2012-02-02T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "us-chambray-4",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [25, 18],
+        [9, 25],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A11-bouygues-tel-sports-us-chambray-5",
+      "leg": "A",
+      "round": 11,
+      "date": "2012-02-08T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "us-chambray-5",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [21, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A11-astut-2-usr-3",
+      "leg": "A",
+      "round": 11,
+      "date": "2012-02-08T20:15:00+01:00",
+      "home": "astut-2",
+      "away": "usr-3",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [14, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A11-csst-1-villeperdue",
+      "leg": "A",
+      "round": 11,
+      "date": "2012-02-16T19:30:00+01:00",
+      "home": "csst-1",
+      "away": "villeperdue",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [30, 32],
+        [23, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-A11-as-montlouis-2-joue-vb-3",
+      "leg": "A",
+      "round": 11,
+      "date": "2012-02-09T20:00:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [13, 25],
+        [20, 25],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R1-us-chambray-4-us-chambray-5",
+      "leg": "R",
+      "round": 1,
+      "date": "2012-02-21T20:00:00+01:00",
+      "home": "us-chambray-4",
+      "away": "us-chambray-5",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 10],
+        [25, 12],
+        [26, 24]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R1-csst-1-bouygues-tel-sports",
+      "leg": "R",
+      "round": 1,
+      "date": "2012-02-23T19:30:00+01:00",
+      "home": "csst-1",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [25, 19],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R1-as-montlouis-2-usr-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2012-02-23T20:00:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "usr-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [25, 21],
+        [18, 25],
+        [25, 13],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R1-blere-vb-3-villeperdue",
+      "leg": "R",
+      "round": 1,
+      "date": "2012-02-23T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "villeperdue",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [17, 25],
+        [27, 25],
+        [6, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R2-astut-2-blere-vb-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2012-03-14T20:15:00+01:00",
+      "home": "astut-2",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [20, 25],
+        [25, 17],
+        [12, 25],
+        [17, 15]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R2-usr-3-csst-1",
+      "leg": "R",
+      "round": 2,
+      "date": "2012-03-14T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "csst-1",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 12],
+        [25, 8]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R2-as-montlouis-2-us-chambray-4",
+      "leg": "R",
+      "round": 2,
+      "date": "2012-03-15T20:00:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "us-chambray-4",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [22, 25],
+        [25, 18],
+        [25, 16],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R2-villeperdue-joue-vb-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2012-03-15T20:30:00+01:00",
+      "home": "villeperdue",
+      "away": "joue-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 26,
+      "status": "validated",
+      "sets": [
+        [5, 25],
+        [6, 25],
+        [26, 24],
+        [15, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R3-us-chambray-5-astut-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2012-03-20T20:00:00+01:00",
+      "home": "us-chambray-5",
+      "away": "astut-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [21, 25],
+        [25, 20],
+        [11, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R3-as-montlouis-2-bouygues-tel-sports",
+      "leg": "R",
+      "round": 3,
+      "date": "2012-03-22T20:00:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 13],
+        [25, 13]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R3-villeperdue-us-chambray-4",
+      "leg": "R",
+      "round": 3,
+      "date": "2012-03-22T20:30:00+01:00",
+      "home": "villeperdue",
+      "away": "us-chambray-4",
+      "venue": "Gymnase municipal",
+      "venueId": 26,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [13, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R3-blere-vb-3-usr-3",
+      "leg": "R",
+      "round": 3,
+      "date": "2012-03-22T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "usr-3",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [11, 25],
+        [12, 25],
+        [25, 22],
+        [13, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R3-joue-vb-3-csst-1",
+      "leg": "R",
+      "round": 3,
+      "date": "2012-05-11T20:30:00+02:00",
+      "home": "joue-vb-3",
+      "away": "csst-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 8],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R4-us-chambray-4-csst-1",
+      "leg": "R",
+      "round": 4,
+      "date": "2012-03-27T20:00:00+02:00",
+      "home": "us-chambray-4",
+      "away": "csst-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2011-E-R4-bouygues-tel-sports-villeperdue",
+      "leg": "R",
+      "round": 4,
+      "date": "2012-03-28T20:00:00+02:00",
+      "home": "bouygues-tel-sports",
+      "away": "villeperdue",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [26, 24],
+        [19, 25],
+        [25, 10]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R4-astut-2-as-montlouis-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2012-03-28T20:15:00+02:00",
+      "home": "astut-2",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [28, 30],
+        [25, 16],
+        [24, 26],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R4-joue-vb-3-us-chambray-5",
+      "leg": "R",
+      "round": 4,
+      "date": "2012-03-30T20:30:00+02:00",
+      "home": "joue-vb-3",
+      "away": "us-chambray-5",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 14],
+        [25, 10]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R5-us-chambray-4-usr-3",
+      "leg": "R",
+      "round": 5,
+      "date": "2012-04-03T20:00:00+02:00",
+      "home": "us-chambray-4",
+      "away": "usr-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 20],
+        [17, 25],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R5-bouygues-tel-sports-astut-2",
+      "leg": "R",
+      "round": 5,
+      "date": "2012-04-04T20:00:00+02:00",
+      "home": "bouygues-tel-sports",
+      "away": "astut-2",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [10, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R5-villeperdue-us-chambray-5",
+      "leg": "R",
+      "round": 5,
+      "date": "2012-04-05T20:30:00+02:00",
+      "home": "villeperdue",
+      "away": "us-chambray-5",
+      "venue": "Gymnase municipal",
+      "venueId": 26,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [24, 26],
+        [22, 25],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R5-blere-vb-3-joue-vb-3",
+      "leg": "R",
+      "round": 5,
+      "date": "2012-04-05T20:30:00+02:00",
+      "home": "blere-vb-3",
+      "away": "joue-vb-3",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [0, 25],
+        [0, 25],
+        [0, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2011-E-R6-us-chambray-5-as-montlouis-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2012-04-10T20:00:00+02:00",
+      "home": "us-chambray-5",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [15, 25],
+        [20, 25],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R6-astut-2-villeperdue",
+      "leg": "R",
+      "round": 6,
+      "date": "2012-04-11T20:15:00+02:00",
+      "home": "astut-2",
+      "away": "villeperdue",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [26, 24],
+        [25, 12]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R6-usr-3-joue-vb-3",
+      "leg": "R",
+      "round": 6,
+      "date": "2012-04-11T20:30:00+02:00",
+      "home": "usr-3",
+      "away": "joue-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [24, 26],
+        [25, 15],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R6-blere-vb-3-csst-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2012-05-03T20:30:00+02:00",
+      "home": "blere-vb-3",
+      "away": "csst-1",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [17, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R7-us-chambray-5-blere-vb-3",
+      "leg": "R",
+      "round": 7,
+      "date": "2012-04-17T20:00:00+02:00",
+      "home": "us-chambray-5",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [25, 6],
+        [28, 26],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R7-bouygues-tel-sports-us-chambray-4",
+      "leg": "R",
+      "round": 7,
+      "date": "2012-04-18T20:00:00+02:00",
+      "home": "bouygues-tel-sports",
+      "away": "us-chambray-4",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [11, 25],
+        [5, 25],
+        [23, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R7-astut-2-joue-vb-3",
+      "leg": "R",
+      "round": 7,
+      "date": "2012-04-18T20:15:00+02:00",
+      "home": "astut-2",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [18, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R7-csst-1-as-montlouis-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2012-04-19T19:30:00+02:00",
+      "home": "csst-1",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [12, 25],
+        [25, 20],
+        [15, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R8-us-chambray-5-usr-3",
+      "leg": "R",
+      "round": 8,
+      "date": "2012-05-22T20:00:00+02:00",
+      "home": "us-chambray-5",
+      "away": "usr-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 21],
+        [15, 25],
+        [25, 20],
+        [7, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R8-us-chambray-4-astut-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2012-05-22T20:00:00+02:00",
+      "home": "us-chambray-4",
+      "away": "astut-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [23, 25],
+        [25, 16],
+        [25, 27]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R8-bouygues-tel-sports-blere-vb-3",
+      "leg": "R",
+      "round": 8,
+      "date": "2012-05-23T20:00:00+02:00",
+      "home": "bouygues-tel-sports",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 16],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R8-villeperdue-as-montlouis-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2012-05-24T20:30:00+02:00",
+      "home": "villeperdue",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase municipal",
+      "venueId": 26,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [12, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R9-astut-2-csst-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2012-05-30T20:15:00+02:00",
+      "home": "astut-2",
+      "away": "csst-1",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 15],
+        [18, 25],
+        [21, 25],
+        [15, 8]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R9-usr-3-bouygues-tel-sports",
+      "leg": "R",
+      "round": 9,
+      "date": "2012-05-30T20:30:00+02:00",
+      "home": "usr-3",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 15],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R9-blere-vb-3-as-montlouis-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2012-05-31T20:30:00+02:00",
+      "home": "blere-vb-3",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [6, 25],
+        [14, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R9-joue-vb-3-us-chambray-4",
+      "leg": "R",
+      "round": 9,
+      "date": "2012-06-01T20:30:00+02:00",
+      "home": "joue-vb-3",
+      "away": "us-chambray-4",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 22],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R10-us-chambray-4-blere-vb-3",
+      "leg": "R",
+      "round": 10,
+      "date": "2012-06-05T20:00:00+02:00",
+      "home": "us-chambray-4",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [26, 24],
+        [25, 21],
+        [19, 25],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R10-us-chambray-5-csst-1",
+      "leg": "R",
+      "round": 10,
+      "date": "2012-06-05T20:00:00+02:00",
+      "home": "us-chambray-5",
+      "away": "csst-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [15, 25],
+        [9, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R10-usr-3-villeperdue",
+      "leg": "R",
+      "round": 10,
+      "date": "2012-06-06T20:30:00+02:00",
+      "home": "usr-3",
+      "away": "villeperdue",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 7],
+        [26, 24]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R10-joue-vb-3-bouygues-tel-sports",
+      "leg": "R",
+      "round": 10,
+      "date": "2012-06-08T20:30:00+02:00",
+      "home": "joue-vb-3",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [25, 15],
+        [25, 7]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R11-us-chambray-5-bouygues-tel-sports",
+      "leg": "R",
+      "round": 11,
+      "date": "2012-06-12T20:00:00+02:00",
+      "home": "us-chambray-5",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [16, 25],
+        [25, 20],
+        [14, 25],
+        [3, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R11-usr-3-astut-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2012-06-13T20:30:00+02:00",
+      "home": "usr-3",
+      "away": "astut-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [23, 25],
+        [25, 15],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R11-villeperdue-csst-1",
+      "leg": "R",
+      "round": 11,
+      "date": "2012-06-14T20:30:00+02:00",
+      "home": "villeperdue",
+      "away": "csst-1",
+      "venue": "Gymnase municipal",
+      "venueId": 26,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [25, 17],
+        [11, 25],
+        [23, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-E-R11-joue-vb-3-as-montlouis-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2012-06-15T20:30:00+02:00",
+      "home": "joue-vb-3",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 22],
+        [17, 25],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    }
+  ]
+}

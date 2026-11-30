@@ -1,0 +1,2255 @@
+{
+  "season": 2022,
+  "pool": "E",
+  "fetchedAt": "2026-11-30T17:16:36+01:00",
+  "teams": [
+    {
+      "id": "as-luynes-4",
+      "name": "AS Luynes 4",
+      "club": "AS Luynes"
+    },
+    {
+      "id": "as-luynes-5",
+      "name": "AS Luynes 5",
+      "club": "AS Luynes"
+    },
+    {
+      "id": "astut-2",
+      "name": "ASTUT 2",
+      "club": "ASTUT"
+    },
+    {
+      "id": "blere-vb-3",
+      "name": "Bléré VB 3",
+      "club": "Bléré VB"
+    },
+    {
+      "id": "eso-3",
+      "name": "ESO 3",
+      "club": "ESO"
+    },
+    {
+      "id": "eso-4",
+      "name": "ESO 4",
+      "club": "ESO"
+    },
+    {
+      "id": "eso-5",
+      "name": "ESO 5",
+      "club": "ESO"
+    },
+    {
+      "id": "gazelec-2",
+      "name": "Gazélec 2",
+      "club": "Gazélec"
+    },
+    {
+      "id": "joue-vb-4",
+      "name": "Joué VB 4",
+      "club": "Joué VB"
+    },
+    {
+      "id": "pl-paul-bert-4",
+      "name": "PL Paul Bert 4",
+      "club": "PL Paul Bert"
+    },
+    {
+      "id": "sas-vb-4",
+      "name": "SAS VB 4",
+      "club": "SAS VB"
+    }
+  ],
+  "matches": [
+    {
+      "id": "2022-E-A1-pl-paul-bert-4-gazelec-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2022-11-16T20:00:00+01:00",
+      "home": "pl-paul-bert-4",
+      "away": "gazelec-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [10, 25],
+        [8, 25],
+        [25, 23],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A1-eso-5-as-luynes-4",
+      "leg": "A",
+      "round": 1,
+      "date": "2022-11-16T20:30:00+01:00",
+      "home": "eso-5",
+      "away": "as-luynes-4",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [22, 25],
+        [20, 25],
+        [25, 27]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A1-eso-4-eso-3",
+      "leg": "A",
+      "round": 1,
+      "date": "2022-11-16T21:00:00+01:00",
+      "home": "eso-4",
+      "away": "eso-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [25, 21],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A1-as-luynes-5-blere-vb-3",
+      "leg": "A",
+      "round": 1,
+      "date": "2022-11-17T20:00:00+01:00",
+      "home": "as-luynes-5",
+      "away": "blere-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 19],
+        [17, 25],
+        [25, 7]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A1-sas-vb-4-joue-vb-4",
+      "leg": "A",
+      "round": 1,
+      "date": "2022-11-17T20:45:00+01:00",
+      "home": "sas-vb-4",
+      "away": "joue-vb-4",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [17, 25],
+        [16, 25],
+        [15, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A2-as-luynes-4-as-luynes-5",
+      "leg": "A",
+      "round": 2,
+      "date": "2022-11-22T20:45:00+01:00",
+      "home": "as-luynes-4",
+      "away": "as-luynes-5",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 11],
+        [19, 25],
+        [25, 13],
+        [16, 14]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A2-pl-paul-bert-4-astut-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2022-11-23T20:00:00+01:00",
+      "home": "pl-paul-bert-4",
+      "away": "astut-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [13, 25],
+        [9, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A2-eso-3-eso-5",
+      "leg": "A",
+      "round": 2,
+      "date": "2022-11-23T20:30:00+01:00",
+      "home": "eso-3",
+      "away": "eso-5",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [20, 25],
+        [19, 25],
+        [25, 13],
+        [15, 17]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A2-eso-4-joue-vb-4",
+      "leg": "A",
+      "round": 2,
+      "date": "2022-11-23T21:00:00+01:00",
+      "home": "eso-4",
+      "away": "joue-vb-4",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [25, 9],
+        [25, 11]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A2-blere-vb-3-gazelec-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2022-11-24T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "gazelec-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [13, 25],
+        [18, 25],
+        [25, 16],
+        [15, 9]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A3-eso-4-eso-5",
+      "leg": "A",
+      "round": 3,
+      "date": "2022-11-30T21:00:00+01:00",
+      "home": "eso-4",
+      "away": "eso-5",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 9],
+        [25, 22],
+        [25, 12]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A3-as-luynes-5-astut-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2022-12-22T20:00:00+01:00",
+      "home": "as-luynes-5",
+      "away": "astut-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 20],
+        [15, 25],
+        [23, 25],
+        [11, 15]
+      ],
+      "score": [2, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A3-blere-vb-3-as-luynes-4",
+      "leg": "A",
+      "round": 3,
+      "date": "2022-12-01T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "as-luynes-4",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [17, 25],
+        [15, 25],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A3-sas-vb-4-gazelec-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2022-12-01T20:45:00+01:00",
+      "home": "sas-vb-4",
+      "away": "gazelec-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [10, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A3-joue-vb-4-eso-3",
+      "leg": "A",
+      "round": 3,
+      "date": "2022-12-02T21:00:00+01:00",
+      "home": "joue-vb-4",
+      "away": "eso-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 18],
+        [24, 26],
+        [25, 17],
+        [15, 6]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A4-pl-paul-bert-4-as-luynes-4",
+      "leg": "A",
+      "round": 4,
+      "date": "2022-12-07T20:00:00+01:00",
+      "home": "pl-paul-bert-4",
+      "away": "as-luynes-4",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [25, 22],
+        [22, 25],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A4-astut-2-eso-4",
+      "leg": "A",
+      "round": 4,
+      "date": "2022-12-07T20:30:00+01:00",
+      "home": "astut-2",
+      "away": "eso-4",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [8, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A4-gazelec-2-joue-vb-4",
+      "leg": "A",
+      "round": 4,
+      "date": "2022-12-07T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "joue-vb-4",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [15, 25],
+        [26, 24],
+        [25, 15],
+        [6, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A4-as-luynes-5-sas-vb-4",
+      "leg": "A",
+      "round": 4,
+      "date": "2022-12-08T20:00:00+01:00",
+      "home": "as-luynes-5",
+      "away": "sas-vb-4",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [19, 25],
+        [19, 25],
+        [25, 15],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A4-blere-vb-3-eso-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2022-12-08T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "eso-3",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [15, 25],
+        [25, 19],
+        [23, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A5-as-luynes-4-astut-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2023-02-16T20:15:00+01:00",
+      "home": "as-luynes-4",
+      "away": "astut-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 19],
+        [25, 14]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A5-pl-paul-bert-4-eso-4",
+      "leg": "A",
+      "round": 5,
+      "date": "2022-12-14T20:00:00+01:00",
+      "home": "pl-paul-bert-4",
+      "away": "eso-4",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [10, 25],
+        [16, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A5-eso-5-gazelec-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2023-02-22T20:30:00+01:00",
+      "home": "eso-5",
+      "away": "gazelec-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 15],
+        [25, 9]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A5-blere-vb-3-joue-vb-4",
+      "leg": "A",
+      "round": 5,
+      "date": "2022-12-15T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "joue-vb-4",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [15, 25],
+        [13, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A5-sas-vb-4-eso-3",
+      "leg": "A",
+      "round": 5,
+      "date": "2022-12-15T20:45:00+01:00",
+      "home": "sas-vb-4",
+      "away": "eso-3",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [21, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A6-eso-3-gazelec-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2023-01-04T20:30:00+01:00",
+      "home": "eso-3",
+      "away": "gazelec-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [24, 26],
+        [25, 10],
+        [22, 25],
+        [15, 6]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A6-astut-2-eso-5",
+      "leg": "A",
+      "round": 6,
+      "date": "2023-01-04T20:30:00+01:00",
+      "home": "astut-2",
+      "away": "eso-5",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 22],
+        [25, 23],
+        [19, 25],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A6-eso-4-as-luynes-5",
+      "leg": "A",
+      "round": 6,
+      "date": "2023-01-04T21:00:00+01:00",
+      "home": "eso-4",
+      "away": "as-luynes-5",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 8],
+        [25, 22],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A6-blere-vb-3-pl-paul-bert-4",
+      "leg": "A",
+      "round": 6,
+      "date": "2023-01-05T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "pl-paul-bert-4",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [27, 29],
+        [25, 16],
+        [25, 11]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A6-sas-vb-4-as-luynes-4",
+      "leg": "A",
+      "round": 6,
+      "date": "2023-01-05T20:45:00+01:00",
+      "home": "sas-vb-4",
+      "away": "as-luynes-4",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [15, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A7-pl-paul-bert-4-sas-vb-4",
+      "leg": "A",
+      "round": 7,
+      "date": "2023-01-11T20:00:00+01:00",
+      "home": "pl-paul-bert-4",
+      "away": "sas-vb-4",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [22, 25],
+        [25, 20],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A7-eso-5-joue-vb-4",
+      "leg": "A",
+      "round": 7,
+      "date": "2023-01-11T20:30:00+01:00",
+      "home": "eso-5",
+      "away": "joue-vb-4",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 15],
+        [26, 24]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A7-astut-2-blere-vb-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2023-01-11T20:30:00+01:00",
+      "home": "astut-2",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [28, 26],
+        [25, 14],
+        [22, 25],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A7-eso-4-gazelec-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2023-01-11T21:00:00+01:00",
+      "home": "eso-4",
+      "away": "gazelec-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 20],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A7-as-luynes-5-eso-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2023-01-12T20:00:00+01:00",
+      "home": "as-luynes-5",
+      "away": "eso-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [23, 25],
+        [25, 23],
+        [26, 24],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A8-eso-5-pl-paul-bert-4",
+      "leg": "A",
+      "round": 8,
+      "date": "2023-01-18T20:30:00+01:00",
+      "home": "eso-5",
+      "away": "pl-paul-bert-4",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 7],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A8-gazelec-2-astut-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2023-01-18T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "astut-2",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [16, 25],
+        [25, 19],
+        [16, 25],
+        [20, 18]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A8-eso-3-as-luynes-4",
+      "leg": "A",
+      "round": 8,
+      "date": "2023-01-18T21:00:00+01:00",
+      "home": "eso-3",
+      "away": "as-luynes-4",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 22],
+        [24, 26],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A8-sas-vb-4-blere-vb-3",
+      "leg": "A",
+      "round": 8,
+      "date": "2023-02-23T20:45:00+01:00",
+      "home": "sas-vb-4",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [22, 25],
+        [26, 24],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A8-joue-vb-4-as-luynes-5",
+      "leg": "A",
+      "round": 8,
+      "date": "2023-01-20T21:00:00+01:00",
+      "home": "joue-vb-4",
+      "away": "as-luynes-5",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 16],
+        [10, 25],
+        [9, 25],
+        [11, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A9-as-luynes-4-eso-4",
+      "leg": "A",
+      "round": 9,
+      "date": "2023-01-24T20:45:00+01:00",
+      "home": "as-luynes-4",
+      "away": "eso-4",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [15, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A9-eso-3-pl-paul-bert-4",
+      "leg": "A",
+      "round": 9,
+      "date": "2023-01-25T20:30:00+01:00",
+      "home": "eso-3",
+      "away": "pl-paul-bert-4",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 12],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A9-gazelec-2-as-luynes-5",
+      "leg": "A",
+      "round": 9,
+      "date": "2023-01-25T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "as-luynes-5",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [18, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A9-sas-vb-4-eso-5",
+      "leg": "A",
+      "round": 9,
+      "date": "2023-01-26T20:45:00+01:00",
+      "home": "sas-vb-4",
+      "away": "eso-5",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [0, 25],
+        [0, 25],
+        [0, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2022-E-A9-joue-vb-4-astut-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2023-01-27T21:00:00+01:00",
+      "home": "joue-vb-4",
+      "away": "astut-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [27, 29],
+        [24, 26],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A10-eso-4-sas-vb-4",
+      "leg": "A",
+      "round": 10,
+      "date": "2023-02-01T20:30:00+01:00",
+      "home": "eso-4",
+      "away": "sas-vb-4",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2022-E-A10-astut-2-eso-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2023-02-01T20:30:00+01:00",
+      "home": "astut-2",
+      "away": "eso-3",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [23, 25],
+        [19, 25],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A10-as-luynes-5-pl-paul-bert-4",
+      "leg": "A",
+      "round": 10,
+      "date": "2023-02-02T20:00:00+01:00",
+      "home": "as-luynes-5",
+      "away": "pl-paul-bert-4",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 11],
+        [23, 25],
+        [25, 13]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A10-blere-vb-3-eso-5",
+      "leg": "A",
+      "round": 10,
+      "date": "2023-02-02T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "eso-5",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [11, 25],
+        [17, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A10-joue-vb-4-as-luynes-4",
+      "leg": "A",
+      "round": 10,
+      "date": "2023-02-03T21:00:00+01:00",
+      "home": "joue-vb-4",
+      "away": "as-luynes-4",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [8, 25],
+        [25, 21],
+        [20, 25],
+        [25, 15],
+        [11, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A11-as-luynes-4-gazelec-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2023-02-07T20:45:00+01:00",
+      "home": "as-luynes-4",
+      "away": "gazelec-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 19],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A11-pl-paul-bert-4-joue-vb-4",
+      "leg": "A",
+      "round": 11,
+      "date": "2023-02-08T20:00:00+01:00",
+      "home": "pl-paul-bert-4",
+      "away": "joue-vb-4",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [12, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A11-eso-5-as-luynes-5",
+      "leg": "A",
+      "round": 11,
+      "date": "2023-02-08T20:30:00+01:00",
+      "home": "eso-5",
+      "away": "as-luynes-5",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [25, 22],
+        [25, 19],
+        [16, 25],
+        [15, 8]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-A11-astut-2-sas-vb-4",
+      "leg": "A",
+      "round": 11,
+      "date": "2023-02-08T20:30:00+01:00",
+      "home": "astut-2",
+      "away": "sas-vb-4",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2022-E-A11-blere-vb-3-eso-4",
+      "leg": "A",
+      "round": 11,
+      "date": "2023-02-09T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "eso-4",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [17, 25],
+        [13, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R1-as-luynes-4-eso-5",
+      "leg": "R",
+      "round": 1,
+      "date": "2023-04-25T20:45:00+02:00",
+      "home": "as-luynes-4",
+      "away": "eso-5",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 21],
+        [25, 23],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R1-gazelec-2-pl-paul-bert-4",
+      "leg": "R",
+      "round": 1,
+      "date": "2023-03-08T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "pl-paul-bert-4",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 18],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R1-eso-3-eso-4",
+      "leg": "R",
+      "round": 1,
+      "date": "2023-03-08T21:00:00+01:00",
+      "home": "eso-3",
+      "away": "eso-4",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [12, 25],
+        [13, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R1-blere-vb-3-as-luynes-5",
+      "leg": "R",
+      "round": 1,
+      "date": "2023-03-09T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "as-luynes-5",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 23],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R1-joue-vb-4-sas-vb-4",
+      "leg": "R",
+      "round": 1,
+      "date": "2023-04-21T20:30:00+02:00",
+      "home": "joue-vb-4",
+      "away": "sas-vb-4",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 11],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": "home"
+    },
+    {
+      "id": "2022-E-R2-gazelec-2-blere-vb-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2023-03-15T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "blere-vb-3",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [12, 25],
+        [25, 23],
+        [14, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R2-astut-2-pl-paul-bert-4",
+      "leg": "R",
+      "round": 2,
+      "date": "2023-03-15T20:30:00+01:00",
+      "home": "astut-2",
+      "away": "pl-paul-bert-4",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 8],
+        [25, 23],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R2-eso-5-eso-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2023-03-15T20:30:00+01:00",
+      "home": "eso-5",
+      "away": "eso-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [18, 25],
+        [25, 16],
+        [23, 25],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R2-as-luynes-5-as-luynes-4",
+      "leg": "R",
+      "round": 2,
+      "date": "2023-03-16T20:00:00+01:00",
+      "home": "as-luynes-5",
+      "away": "as-luynes-4",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [13, 25],
+        [25, 18],
+        [25, 23],
+        [11, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R2-joue-vb-4-eso-4",
+      "leg": "R",
+      "round": 2,
+      "date": "2023-03-17T21:00:00+01:00",
+      "home": "joue-vb-4",
+      "away": "eso-4",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [17, 25],
+        [12, 25],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R3-as-luynes-4-blere-vb-3",
+      "leg": "R",
+      "round": 3,
+      "date": "2023-04-27T20:45:00+02:00",
+      "home": "as-luynes-4",
+      "away": "blere-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [20, 25],
+        [20, 25],
+        [25, 14],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R3-gazelec-2-sas-vb-4",
+      "leg": "R",
+      "round": 3,
+      "date": "2023-03-22T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "sas-vb-4",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 23],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R3-eso-5-eso-4",
+      "leg": "R",
+      "round": 3,
+      "date": "2023-03-22T20:30:00+01:00",
+      "home": "eso-5",
+      "away": "eso-4",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 20],
+        [15, 25],
+        [21, 25],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R3-astut-2-as-luynes-5",
+      "leg": "R",
+      "round": 3,
+      "date": "2023-03-22T20:30:00+01:00",
+      "home": "astut-2",
+      "away": "as-luynes-5",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 21],
+        [15, 25],
+        [24, 26]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R3-eso-3-joue-vb-4",
+      "leg": "R",
+      "round": 3,
+      "date": "2023-03-22T21:00:00+01:00",
+      "home": "eso-3",
+      "away": "joue-vb-4",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [20, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R4-as-luynes-4-pl-paul-bert-4",
+      "leg": "R",
+      "round": 4,
+      "date": "2023-03-28T20:45:00+02:00",
+      "home": "as-luynes-4",
+      "away": "pl-paul-bert-4",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [19, 25],
+        [25, 10],
+        [25, 15]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R4-eso-3-blere-vb-3",
+      "leg": "R",
+      "round": 4,
+      "date": "2023-03-29T21:00:00+02:00",
+      "home": "eso-3",
+      "away": "blere-vb-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [25, 18],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R4-eso-4-astut-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2023-03-29T21:00:00+02:00",
+      "home": "eso-4",
+      "away": "astut-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 14],
+        [22, 25],
+        [25, 14]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R4-sas-vb-4-as-luynes-5",
+      "leg": "R",
+      "round": 4,
+      "date": "2023-03-30T20:45:00+02:00",
+      "home": "sas-vb-4",
+      "away": "as-luynes-5",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [25, 21],
+        [24, 26],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R4-joue-vb-4-gazelec-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2023-03-31T20:30:00+02:00",
+      "home": "joue-vb-4",
+      "away": "gazelec-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [31, 29],
+        [18, 25],
+        [25, 18],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R5-eso-4-pl-paul-bert-4",
+      "leg": "R",
+      "round": 5,
+      "date": "2023-04-05T20:30:00+02:00",
+      "home": "eso-4",
+      "away": "pl-paul-bert-4",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 6],
+        [25, 19],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R5-gazelec-2-eso-5",
+      "leg": "R",
+      "round": 5,
+      "date": "2023-04-05T20:30:00+02:00",
+      "home": "gazelec-2",
+      "away": "eso-5",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [19, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R5-astut-2-as-luynes-4",
+      "leg": "R",
+      "round": 5,
+      "date": "2023-04-05T20:30:00+02:00",
+      "home": "astut-2",
+      "away": "as-luynes-4",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [14, 25],
+        [25, 21],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R5-eso-3-sas-vb-4",
+      "leg": "R",
+      "round": 5,
+      "date": "2023-04-05T21:00:00+02:00",
+      "home": "eso-3",
+      "away": "sas-vb-4",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 15],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R5-joue-vb-4-blere-vb-3",
+      "leg": "R",
+      "round": 5,
+      "date": "2023-04-07T20:30:00+02:00",
+      "home": "joue-vb-4",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [25, 19],
+        [25, 22],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R6-as-luynes-4-sas-vb-4",
+      "leg": "R",
+      "round": 6,
+      "date": "2023-04-11T20:45:00+02:00",
+      "home": "as-luynes-4",
+      "away": "sas-vb-4",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 22],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R6-pl-paul-bert-4-blere-vb-3",
+      "leg": "R",
+      "round": 6,
+      "date": "2023-04-12T20:00:00+02:00",
+      "home": "pl-paul-bert-4",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [24, 26],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R6-gazelec-2-eso-3",
+      "leg": "R",
+      "round": 6,
+      "date": "2023-04-12T20:30:00+02:00",
+      "home": "gazelec-2",
+      "away": "eso-3",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [17, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R6-eso-5-astut-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2023-04-12T20:30:00+02:00",
+      "home": "eso-5",
+      "away": "astut-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [25, 19],
+        [18, 25],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R6-as-luynes-5-eso-4",
+      "leg": "R",
+      "round": 6,
+      "date": "2023-04-13T20:00:00+02:00",
+      "home": "as-luynes-5",
+      "away": "eso-4",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [19, 25],
+        [15, 25],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R7-gazelec-2-eso-4",
+      "leg": "R",
+      "round": 7,
+      "date": "2023-05-03T20:30:00+02:00",
+      "home": "gazelec-2",
+      "away": "eso-4",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [0, 25],
+        [0, 25],
+        [0, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2022-E-R7-eso-3-as-luynes-5",
+      "leg": "R",
+      "round": 7,
+      "date": "2023-05-03T21:00:00+02:00",
+      "home": "eso-3",
+      "away": "as-luynes-5",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 21],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R7-blere-vb-3-astut-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2023-05-04T20:30:00+02:00",
+      "home": "blere-vb-3",
+      "away": "astut-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2022-E-R7-sas-vb-4-pl-paul-bert-4",
+      "leg": "R",
+      "round": 7,
+      "date": "2023-05-04T20:45:00+02:00",
+      "home": "sas-vb-4",
+      "away": "pl-paul-bert-4",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 18],
+        [24, 26],
+        [15, 25],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R7-joue-vb-4-eso-5",
+      "leg": "R",
+      "round": 7,
+      "date": "2023-05-05T20:30:00+02:00",
+      "home": "joue-vb-4",
+      "away": "eso-5",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 16],
+        [25, 10]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R8-as-luynes-4-eso-3",
+      "leg": "R",
+      "round": 8,
+      "date": "2023-05-09T20:45:00+02:00",
+      "home": "as-luynes-4",
+      "away": "eso-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [25, 21],
+        [26, 24]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R8-pl-paul-bert-4-eso-5",
+      "leg": "R",
+      "round": 8,
+      "date": "2023-05-10T20:00:00+02:00",
+      "home": "pl-paul-bert-4",
+      "away": "eso-5",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [11, 25],
+        [25, 27],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R8-astut-2-gazelec-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2023-05-10T20:30:00+02:00",
+      "home": "astut-2",
+      "away": "gazelec-2",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 13],
+        [26, 24],
+        [18, 25],
+        [6, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R8-as-luynes-5-joue-vb-4",
+      "leg": "R",
+      "round": 8,
+      "date": "2023-05-11T20:00:00+02:00",
+      "home": "as-luynes-5",
+      "away": "joue-vb-4",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [20, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R8-blere-vb-3-sas-vb-4",
+      "leg": "R",
+      "round": 8,
+      "date": "2023-05-11T20:30:00+02:00",
+      "home": "blere-vb-3",
+      "away": "sas-vb-4",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 7],
+        [15, 25],
+        [20, 25],
+        [15, 9]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R9-pl-paul-bert-4-eso-3",
+      "leg": "R",
+      "round": 9,
+      "date": "2023-05-24T20:00:00+02:00",
+      "home": "pl-paul-bert-4",
+      "away": "eso-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [15, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R9-eso-5-sas-vb-4",
+      "leg": "R",
+      "round": 9,
+      "date": "2023-05-24T20:30:00+02:00",
+      "home": "eso-5",
+      "away": "sas-vb-4",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [27, 25],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R9-astut-2-joue-vb-4",
+      "leg": "R",
+      "round": 9,
+      "date": "2023-05-24T20:30:00+02:00",
+      "home": "astut-2",
+      "away": "joue-vb-4",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [26, 24],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R9-eso-4-as-luynes-4",
+      "leg": "R",
+      "round": 9,
+      "date": "2023-05-24T21:00:00+02:00",
+      "home": "eso-4",
+      "away": "as-luynes-4",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 20],
+        [27, 25]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R9-as-luynes-5-gazelec-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2023-05-25T20:00:00+02:00",
+      "home": "as-luynes-5",
+      "away": "gazelec-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [25, 16],
+        [21, 25],
+        [25, 20],
+        [15, 9]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R10-as-luynes-4-joue-vb-4",
+      "leg": "R",
+      "round": 10,
+      "date": "2023-06-20T20:45:00+02:00",
+      "home": "as-luynes-4",
+      "away": "joue-vb-4",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 11],
+        [4, 25],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R10-pl-paul-bert-4-as-luynes-5",
+      "leg": "R",
+      "round": 10,
+      "date": "2023-05-31T20:00:00+02:00",
+      "home": "pl-paul-bert-4",
+      "away": "as-luynes-5",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [21, 25],
+        [25, 22],
+        [23, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R10-eso-5-blere-vb-3",
+      "leg": "R",
+      "round": 10,
+      "date": "2023-05-31T20:30:00+02:00",
+      "home": "eso-5",
+      "away": "blere-vb-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [26, 24],
+        [25, 13]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R10-eso-3-astut-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2023-05-31T21:00:00+02:00",
+      "home": "eso-3",
+      "away": "astut-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [27, 25],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R10-sas-vb-4-eso-4",
+      "leg": "R",
+      "round": 10,
+      "date": "2023-06-01T20:45:00+02:00",
+      "home": "sas-vb-4",
+      "away": "eso-4",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [15, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R11-gazelec-2-as-luynes-4",
+      "leg": "R",
+      "round": 11,
+      "date": "2023-06-07T20:30:00+02:00",
+      "home": "gazelec-2",
+      "away": "as-luynes-4",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [8, 25],
+        [24, 26]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R11-eso-4-blere-vb-3",
+      "leg": "R",
+      "round": 11,
+      "date": "2023-06-14T21:00:00+02:00",
+      "home": "eso-4",
+      "away": "blere-vb-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [25, 17],
+        [25, 6]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R11-as-luynes-5-eso-5",
+      "leg": "R",
+      "round": 11,
+      "date": "2023-06-08T20:00:00+02:00",
+      "home": "as-luynes-5",
+      "away": "eso-5",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 20],
+        [25, 19],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R11-sas-vb-4-astut-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2023-06-08T20:45:00+02:00",
+      "home": "sas-vb-4",
+      "away": "astut-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [20, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-E-R11-joue-vb-4-pl-paul-bert-4",
+      "leg": "R",
+      "round": 11,
+      "date": "2023-06-09T20:30:00+02:00",
+      "home": "joue-vb-4",
+      "away": "pl-paul-bert-4",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 13],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    }
+  ]
+}

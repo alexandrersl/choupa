@@ -1,0 +1,2694 @@
+{
+  "season": 2017,
+  "pool": "D",
+  "fetchedAt": "2026-11-30T17:16:36+01:00",
+  "teams": [
+    {
+      "id": "as-luynes-3",
+      "name": "AS Luynes 3",
+      "club": "AS Luynes"
+    },
+    {
+      "id": "as-montlouis-2",
+      "name": "AS Montlouis 2",
+      "club": "AS Montlouis"
+    },
+    {
+      "id": "as-monts-3",
+      "name": "AS Monts 3",
+      "club": "AS Monts"
+    },
+    {
+      "id": "blere-vb-2",
+      "name": "Bléré VB 2",
+      "club": "Bléré VB"
+    },
+    {
+      "id": "csa-ba-705-1",
+      "name": "CSA BA 705 1",
+      "club": "CSA BA 705"
+    },
+    {
+      "id": "eso-3",
+      "name": "ESO 3",
+      "club": "ESO"
+    },
+    {
+      "id": "joue-vb-4",
+      "name": "Joué VB 4",
+      "club": "Joué VB"
+    },
+    {
+      "id": "macs-ripault-2",
+      "name": "MACS Ripault 2",
+      "club": "MACS Ripault"
+    },
+    {
+      "id": "ste-maure-vb-2",
+      "name": "Ste Maure VB 2",
+      "club": "Ste Maure VB"
+    },
+    {
+      "id": "useab-2",
+      "name": "USEAB 2",
+      "club": "USEAB"
+    },
+    {
+      "id": "usr-2",
+      "name": "USR 2",
+      "club": "USR"
+    },
+    {
+      "id": "volley-azay-club-2-2058",
+      "name": "Volley Azay Club 2 (2058)",
+      "club": "Volley Azay Club"
+    }
+  ],
+  "matches": [
+    {
+      "id": "2017-D-A1-volley-azay-club-2-2058-csa-ba-705-1",
+      "leg": "A",
+      "round": 1,
+      "date": "2017-11-08T20:00:00+01:00",
+      "home": "volley-azay-club-2-2058",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [18, 25],
+        [25, 15],
+        [16, 25],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A1-as-luynes-3-as-monts-3",
+      "leg": "A",
+      "round": 1,
+      "date": "2017-11-08T20:30:00+01:00",
+      "home": "as-luynes-3",
+      "away": "as-monts-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [25, 17],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A1-usr-2-eso-3",
+      "leg": "A",
+      "round": 1,
+      "date": "2017-11-08T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "eso-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 13],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A1-as-montlouis-2-macs-ripault-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2017-11-09T20:30:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 21],
+        [23, 25],
+        [20, 25],
+        [15, 8]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A1-blere-vb-2-ste-maure-vb-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2017-11-09T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [20, 25],
+        [25, 21],
+        [25, 13]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A1-useab-2-joue-vb-4",
+      "leg": "A",
+      "round": 1,
+      "date": "2017-11-09T20:30:00+01:00",
+      "home": "useab-2",
+      "away": "joue-vb-4",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 16],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A2-as-monts-3-macs-ripault-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2017-11-15T20:15:00+01:00",
+      "home": "as-monts-3",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [25, 20],
+        [10, 25],
+        [25, 20],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A2-as-luynes-3-usr-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2017-11-15T20:30:00+01:00",
+      "home": "as-luynes-3",
+      "away": "usr-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 21],
+        [16, 25],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A2-ste-maure-vb-2-as-montlouis-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2017-11-16T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [25, 22],
+        [25, 27],
+        [25, 21],
+        [7, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A2-joue-vb-4-eso-3",
+      "leg": "A",
+      "round": 2,
+      "date": "2017-11-16T20:30:00+01:00",
+      "home": "joue-vb-4",
+      "away": "eso-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 21],
+        [25, 16],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A2-blere-vb-2-csa-ba-705-1",
+      "leg": "A",
+      "round": 2,
+      "date": "2018-03-01T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [25, 13],
+        [25, 12],
+        [19, 25],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A2-useab-2-volley-azay-club-2-2058",
+      "leg": "A",
+      "round": 2,
+      "date": "2017-11-16T20:30:00+01:00",
+      "home": "useab-2",
+      "away": "volley-azay-club-2-2058",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [25, 22],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A3-as-monts-3-csa-ba-705-1",
+      "leg": "A",
+      "round": 3,
+      "date": "2017-11-22T20:15:00+01:00",
+      "home": "as-monts-3",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [18, 25],
+        [24, 26]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A3-eso-3-volley-azay-club-2-2058",
+      "leg": "A",
+      "round": 3,
+      "date": "2017-11-22T21:00:00+01:00",
+      "home": "eso-3",
+      "away": "volley-azay-club-2-2058",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [26, 28],
+        [15, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A3-macs-ripault-2-joue-vb-4",
+      "leg": "A",
+      "round": 3,
+      "date": "2017-11-23T19:30:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "joue-vb-4",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [30, 32],
+        [25, 15],
+        [25, 19],
+        [11, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A3-ste-maure-vb-2-as-luynes-3",
+      "leg": "A",
+      "round": 3,
+      "date": "2017-11-23T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "as-luynes-3",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [20, 25],
+        [12, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A3-as-montlouis-2-useab-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2017-11-23T20:30:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "useab-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [26, 28],
+        [25, 23],
+        [25, 18],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A3-usr-2-blere-vb-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2017-11-24T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "blere-vb-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [17, 25],
+        [19, 25],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A4-volley-azay-club-2-2058-as-montlouis-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2017-11-29T20:00:00+01:00",
+      "home": "volley-azay-club-2-2058",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 20],
+        [25, 18],
+        [26, 24]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A4-eso-3-as-luynes-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2017-11-29T21:00:00+01:00",
+      "home": "eso-3",
+      "away": "as-luynes-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [13, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A4-csa-ba-705-1-usr-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2017-11-30T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "usr-2",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 20],
+        [24, 26],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A4-ste-maure-vb-2-macs-ripault-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2017-11-30T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [30, 28],
+        [25, 16],
+        [14, 25],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A4-joue-vb-4-blere-vb-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2017-11-30T20:30:00+01:00",
+      "home": "joue-vb-4",
+      "away": "blere-vb-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 23],
+        [25, 11]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A4-useab-2-as-monts-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2017-11-30T20:30:00+01:00",
+      "home": "useab-2",
+      "away": "as-monts-3",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 7],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A5-as-monts-3-volley-azay-club-2-2058",
+      "leg": "A",
+      "round": 5,
+      "date": "2017-12-06T20:15:00+01:00",
+      "home": "as-monts-3",
+      "away": "volley-azay-club-2-2058",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 22],
+        [17, 25],
+        [25, 15]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A5-usr-2-ste-maure-vb-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2017-12-06T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 3],
+        [25, 10],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A5-as-luynes-3-blere-vb-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2017-12-06T20:30:00+01:00",
+      "home": "as-luynes-3",
+      "away": "blere-vb-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [26, 24],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A5-macs-ripault-2-csa-ba-705-1",
+      "leg": "A",
+      "round": 5,
+      "date": "2017-12-07T19:30:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 17],
+        [18, 25],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A5-joue-vb-4-as-montlouis-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2017-12-07T20:30:00+01:00",
+      "home": "joue-vb-4",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [21, 25],
+        [21, 25],
+        [25, 18],
+        [15, 9]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A5-useab-2-eso-3",
+      "leg": "A",
+      "round": 5,
+      "date": "2017-12-07T20:30:00+01:00",
+      "home": "useab-2",
+      "away": "eso-3",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 22],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A6-usr-2-volley-azay-club-2-2058",
+      "leg": "A",
+      "round": 6,
+      "date": "2017-12-13T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "volley-azay-club-2-2058",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [22, 25],
+        [25, 10],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A6-eso-3-as-montlouis-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2017-12-13T21:00:00+01:00",
+      "home": "eso-3",
+      "away": "as-montlouis-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [7, 25],
+        [19, 25],
+        [11, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A6-ste-maure-vb-2-csa-ba-705-1",
+      "leg": "A",
+      "round": 6,
+      "date": "2017-12-14T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2017-D-A6-blere-vb-2-as-monts-3",
+      "leg": "A",
+      "round": 6,
+      "date": "2017-12-14T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "as-monts-3",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [18, 25],
+        [25, 14],
+        [25, 15]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A6-joue-vb-4-as-luynes-3",
+      "leg": "A",
+      "round": 6,
+      "date": "2017-12-14T20:30:00+01:00",
+      "home": "joue-vb-4",
+      "away": "as-luynes-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [25, 19],
+        [24, 26],
+        [24, 26]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A6-useab-2-macs-ripault-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2017-12-14T20:30:00+01:00",
+      "home": "useab-2",
+      "away": "macs-ripault-2",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 16],
+        [25, 20],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A7-as-monts-3-as-montlouis-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2017-12-20T20:15:00+01:00",
+      "home": "as-monts-3",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [16, 25],
+        [26, 28]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A7-as-luynes-3-useab-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2017-12-20T20:30:00+01:00",
+      "home": "as-luynes-3",
+      "away": "useab-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [17, 25],
+        [28, 26],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A7-csa-ba-705-1-eso-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2017-12-21T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "eso-3",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 13],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A7-ste-maure-vb-2-volley-azay-club-2-2058",
+      "leg": "A",
+      "round": 7,
+      "date": "2017-12-21T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "volley-azay-club-2-2058",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [10, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A7-joue-vb-4-usr-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2017-12-21T20:30:00+01:00",
+      "home": "joue-vb-4",
+      "away": "usr-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [18, 25],
+        [25, 21],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A7-blere-vb-2-macs-ripault-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2017-12-21T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 23],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A8-volley-azay-club-2-2058-joue-vb-4",
+      "leg": "A",
+      "round": 8,
+      "date": "2018-01-10T20:00:00+01:00",
+      "home": "volley-azay-club-2-2058",
+      "away": "joue-vb-4",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [16, 25],
+        [25, 18],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A8-usr-2-as-monts-3",
+      "leg": "A",
+      "round": 8,
+      "date": "2018-01-10T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "as-monts-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 12],
+        [18, 25],
+        [25, 21],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A8-macs-ripault-2-as-luynes-3",
+      "leg": "A",
+      "round": 8,
+      "date": "2018-01-11T19:30:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "as-luynes-3",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [23, 25],
+        [9, 25],
+        [15, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A8-as-montlouis-2-csa-ba-705-1",
+      "leg": "A",
+      "round": 8,
+      "date": "2018-01-11T20:30:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 16],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A8-blere-vb-2-eso-3",
+      "leg": "A",
+      "round": 8,
+      "date": "2018-01-11T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "eso-3",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 17],
+        [25, 11]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A8-useab-2-ste-maure-vb-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2018-01-11T20:30:00+01:00",
+      "home": "useab-2",
+      "away": "ste-maure-vb-2",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 16],
+        [25, 11]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2017-D-A9-volley-azay-club-2-2058-macs-ripault-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2018-01-17T20:00:00+01:00",
+      "home": "volley-azay-club-2-2058",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [21, 25],
+        [25, 18],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A9-as-monts-3-eso-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2018-01-17T20:15:00+01:00",
+      "home": "as-monts-3",
+      "away": "eso-3",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 15],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A9-ste-maure-vb-2-joue-vb-4",
+      "leg": "A",
+      "round": 9,
+      "date": "2018-01-18T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "joue-vb-4",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [21, 25],
+        [12, 25],
+        [24, 26]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A9-csa-ba-705-1-as-luynes-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2018-01-18T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "as-luynes-3",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [14, 25],
+        [25, 22],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A9-as-montlouis-2-usr-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2018-01-18T20:30:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "usr-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 15],
+        [16, 25],
+        [25, 20],
+        [15, 7]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A9-useab-2-blere-vb-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2018-01-18T20:30:00+01:00",
+      "home": "useab-2",
+      "away": "blere-vb-2",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [15, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A10-as-luynes-3-volley-azay-club-2-2058",
+      "leg": "A",
+      "round": 10,
+      "date": "2018-01-24T20:30:00+01:00",
+      "home": "as-luynes-3",
+      "away": "volley-azay-club-2-2058",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 23],
+        [28, 26]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A10-eso-3-macs-ripault-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2018-01-24T20:30:00+01:00",
+      "home": "eso-3",
+      "away": "macs-ripault-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [22, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A10-usr-2-useab-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2018-01-24T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "useab-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [25, 22],
+        [20, 25],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A10-ste-maure-vb-2-as-monts-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2018-01-25T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "as-monts-3",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [22, 25],
+        [11, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A10-joue-vb-4-csa-ba-705-1",
+      "leg": "A",
+      "round": 10,
+      "date": "2018-01-25T20:30:00+01:00",
+      "home": "joue-vb-4",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 12],
+        [19, 25],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A10-blere-vb-2-as-montlouis-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2018-01-25T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 18],
+        [25, 10]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A11-volley-azay-club-2-2058-blere-vb-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2018-01-31T20:00:00+01:00",
+      "home": "volley-azay-club-2-2058",
+      "away": "blere-vb-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [25, 22],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A11-as-monts-3-joue-vb-4",
+      "leg": "A",
+      "round": 11,
+      "date": "2018-01-31T20:15:00+01:00",
+      "home": "as-monts-3",
+      "away": "joue-vb-4",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [16, 25],
+        [25, 18],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A11-eso-3-ste-maure-vb-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2018-01-31T20:30:00+01:00",
+      "home": "eso-3",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [23, 25],
+        [7, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A11-as-luynes-3-as-montlouis-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2018-01-31T20:30:00+01:00",
+      "home": "as-luynes-3",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 7],
+        [25, 22],
+        [25, 14]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A11-macs-ripault-2-usr-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2018-02-01T19:30:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "usr-2",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [28, 26],
+        [12, 25],
+        [20, 25],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-A11-csa-ba-705-1-useab-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2018-02-01T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "useab-2",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [20, 25],
+        [25, 14],
+        [20, 25],
+        [17, 15]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R1-as-monts-3-as-luynes-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2018-06-06T20:15:00+02:00",
+      "home": "as-monts-3",
+      "away": "as-luynes-3",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [20, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R1-eso-3-usr-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2018-02-14T21:00:00+01:00",
+      "home": "eso-3",
+      "away": "usr-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [11, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R1-macs-ripault-2-as-montlouis-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2018-03-27T19:30:00+02:00",
+      "home": "macs-ripault-2",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 17],
+        [25, 16],
+        [25, 12]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R1-csa-ba-705-1-volley-azay-club-2-2058",
+      "leg": "R",
+      "round": 1,
+      "date": "2018-02-15T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "volley-azay-club-2-2058",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [16, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R1-ste-maure-vb-2-blere-vb-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2018-02-15T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "blere-vb-2",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [16, 25],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R1-joue-vb-4-useab-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2018-02-15T20:30:00+01:00",
+      "home": "joue-vb-4",
+      "away": "useab-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [19, 25],
+        [25, 23],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R2-volley-azay-club-2-2058-useab-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2018-02-21T20:00:00+01:00",
+      "home": "volley-azay-club-2-2058",
+      "away": "useab-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 15],
+        [18, 25],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R2-usr-2-as-luynes-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2018-02-21T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "as-luynes-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [25, 12],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R2-eso-3-joue-vb-4",
+      "leg": "R",
+      "round": 2,
+      "date": "2018-02-21T21:00:00+01:00",
+      "home": "eso-3",
+      "away": "joue-vb-4",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [9, 25],
+        [13, 25],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R2-macs-ripault-2-as-monts-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2018-02-22T19:30:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "as-monts-3",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [21, 25],
+        [25, 15],
+        [14, 25],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R2-csa-ba-705-1-blere-vb-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2018-02-22T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "blere-vb-2",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [15, 25],
+        [25, 20],
+        [25, 23],
+        [7, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R2-as-montlouis-2-ste-maure-vb-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2018-02-22T20:30:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 21],
+        [25, 14]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R3-volley-azay-club-2-2058-eso-3",
+      "leg": "R",
+      "round": 3,
+      "date": "2018-03-14T20:00:00+01:00",
+      "home": "volley-azay-club-2-2058",
+      "away": "eso-3",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 20],
+        [24, 26],
+        [25, 15]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R3-as-luynes-3-ste-maure-vb-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2018-06-13T20:30:00+02:00",
+      "home": "as-luynes-3",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": "away"
+    },
+    {
+      "id": "2017-D-R3-csa-ba-705-1-as-monts-3",
+      "leg": "R",
+      "round": 3,
+      "date": "2018-03-15T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "as-monts-3",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [29, 27],
+        [25, 21],
+        [25, 14]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R3-blere-vb-2-usr-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2018-03-15T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "usr-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 20],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R3-joue-vb-4-macs-ripault-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2018-03-15T20:30:00+01:00",
+      "home": "joue-vb-4",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 23],
+        [17, 25],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R3-useab-2-as-montlouis-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2018-03-15T20:30:00+01:00",
+      "home": "useab-2",
+      "away": "as-montlouis-2",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 12],
+        [21, 25],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R4-as-monts-3-useab-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2018-03-21T20:15:00+01:00",
+      "home": "as-monts-3",
+      "away": "useab-2",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [12, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R4-usr-2-csa-ba-705-1",
+      "leg": "R",
+      "round": 4,
+      "date": "2018-03-21T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 12],
+        [25, 20],
+        [21, 25],
+        [17, 15]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R4-as-luynes-3-eso-3",
+      "leg": "R",
+      "round": 4,
+      "date": "2018-03-21T20:30:00+01:00",
+      "home": "as-luynes-3",
+      "away": "eso-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [27, 25],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R4-macs-ripault-2-ste-maure-vb-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2018-03-22T19:30:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 9],
+        [25, 11],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R4-blere-vb-2-joue-vb-4",
+      "leg": "R",
+      "round": 4,
+      "date": "2018-06-07T20:30:00+02:00",
+      "home": "blere-vb-2",
+      "away": "joue-vb-4",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [28, 26],
+        [17, 25],
+        [25, 23],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R4-as-montlouis-2-volley-azay-club-2-2058",
+      "leg": "R",
+      "round": 4,
+      "date": "2018-03-22T20:30:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "volley-azay-club-2-2058",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [17, 25],
+        [23, 25],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R5-volley-azay-club-2-2058-as-monts-3",
+      "leg": "R",
+      "round": 5,
+      "date": "2018-03-28T20:00:00+02:00",
+      "home": "volley-azay-club-2-2058",
+      "away": "as-monts-3",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [19, 25],
+        [22, 25],
+        [25, 22],
+        [15, 9]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R5-eso-3-useab-2",
+      "leg": "R",
+      "round": 5,
+      "date": "2018-03-28T20:30:00+02:00",
+      "home": "eso-3",
+      "away": "useab-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [18, 25],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R5-csa-ba-705-1-macs-ripault-2",
+      "leg": "R",
+      "round": 5,
+      "date": "2018-04-24T20:00:00+02:00",
+      "home": "csa-ba-705-1",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [27, 25],
+        [23, 25],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R5-ste-maure-vb-2-usr-2",
+      "leg": "R",
+      "round": 5,
+      "date": "2018-03-29T20:00:00+02:00",
+      "home": "ste-maure-vb-2",
+      "away": "usr-2",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [0, 25],
+        [0, 25],
+        [0, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2017-D-R5-as-montlouis-2-joue-vb-4",
+      "leg": "R",
+      "round": 5,
+      "date": "2018-03-29T20:30:00+02:00",
+      "home": "as-montlouis-2",
+      "away": "joue-vb-4",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [14, 25],
+        [18, 25],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R5-blere-vb-2-as-luynes-3",
+      "leg": "R",
+      "round": 5,
+      "date": "2018-03-29T20:30:00+02:00",
+      "home": "blere-vb-2",
+      "away": "as-luynes-3",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [12, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R6-volley-azay-club-2-2058-usr-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2018-04-04T20:00:00+02:00",
+      "home": "volley-azay-club-2-2058",
+      "away": "usr-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 22],
+        [22, 25],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R6-as-monts-3-blere-vb-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2018-04-04T20:15:00+02:00",
+      "home": "as-monts-3",
+      "away": "blere-vb-2",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 15],
+        [25, 14],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R6-as-luynes-3-joue-vb-4",
+      "leg": "R",
+      "round": 6,
+      "date": "2018-04-04T20:30:00+02:00",
+      "home": "as-luynes-3",
+      "away": "joue-vb-4",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 21],
+        [18, 25],
+        [25, 17],
+        [11, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R6-macs-ripault-2-useab-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2018-04-05T19:30:00+02:00",
+      "home": "macs-ripault-2",
+      "away": "useab-2",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [25, 22],
+        [24, 26],
+        [15, 25],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R6-csa-ba-705-1-ste-maure-vb-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2018-04-24T20:00:00+02:00",
+      "home": "csa-ba-705-1",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [0, 25],
+        [0, 25],
+        [0, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": "home"
+    },
+    {
+      "id": "2017-D-R6-as-montlouis-2-eso-3",
+      "leg": "R",
+      "round": 6,
+      "date": "2018-04-05T20:30:00+02:00",
+      "home": "as-montlouis-2",
+      "away": "eso-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 22],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R7-volley-azay-club-2-2058-ste-maure-vb-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2018-04-11T20:00:00+02:00",
+      "home": "volley-azay-club-2-2058",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 18],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R7-usr-2-joue-vb-4",
+      "leg": "R",
+      "round": 7,
+      "date": "2018-04-11T20:30:00+02:00",
+      "home": "usr-2",
+      "away": "joue-vb-4",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [19, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R7-eso-3-csa-ba-705-1",
+      "leg": "R",
+      "round": 7,
+      "date": "2018-04-11T21:00:00+02:00",
+      "home": "eso-3",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [21, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R7-macs-ripault-2-blere-vb-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2018-04-12T19:30:00+02:00",
+      "home": "macs-ripault-2",
+      "away": "blere-vb-2",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [24, 26],
+        [20, 25],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R7-as-montlouis-2-as-monts-3",
+      "leg": "R",
+      "round": 7,
+      "date": "2018-04-12T20:30:00+02:00",
+      "home": "as-montlouis-2",
+      "away": "as-monts-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [23, 25],
+        [15, 25],
+        [25, 16],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R7-useab-2-as-luynes-3",
+      "leg": "R",
+      "round": 7,
+      "date": "2018-04-12T20:30:00+02:00",
+      "home": "useab-2",
+      "away": "as-luynes-3",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [19, 25],
+        [24, 26],
+        [25, 21],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R8-as-monts-3-usr-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2018-04-18T20:15:00+02:00",
+      "home": "as-monts-3",
+      "away": "usr-2",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [18, 25],
+        [25, 23],
+        [25, 21],
+        [6, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R8-as-luynes-3-macs-ripault-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2018-04-18T20:30:00+02:00",
+      "home": "as-luynes-3",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 23],
+        [25, 18],
+        [25, 14]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R8-eso-3-blere-vb-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2018-04-18T20:30:00+02:00",
+      "home": "eso-3",
+      "away": "blere-vb-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [6, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R8-csa-ba-705-1-as-montlouis-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2018-04-19T20:00:00+02:00",
+      "home": "csa-ba-705-1",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [19, 25],
+        [25, 21],
+        [18, 25],
+        [15, 9]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R8-ste-maure-vb-2-useab-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2018-04-19T20:00:00+02:00",
+      "home": "ste-maure-vb-2",
+      "away": "useab-2",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [23, 25],
+        [15, 25],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R8-joue-vb-4-volley-azay-club-2-2058",
+      "leg": "R",
+      "round": 8,
+      "date": "2018-04-19T20:30:00+02:00",
+      "home": "joue-vb-4",
+      "away": "volley-azay-club-2-2058",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [20, 25],
+        [25, 17],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R9-as-luynes-3-csa-ba-705-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2018-05-16T20:30:00+02:00",
+      "home": "as-luynes-3",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 7],
+        [25, 21],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R9-usr-2-as-montlouis-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2018-05-16T20:30:00+02:00",
+      "home": "usr-2",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 23],
+        [17, 25],
+        [25, 11]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R9-eso-3-as-monts-3",
+      "leg": "R",
+      "round": 9,
+      "date": "2018-05-16T20:30:00+02:00",
+      "home": "eso-3",
+      "away": "as-monts-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2017-D-R9-macs-ripault-2-volley-azay-club-2-2058",
+      "leg": "R",
+      "round": 9,
+      "date": "2018-05-17T19:30:00+02:00",
+      "home": "macs-ripault-2",
+      "away": "volley-azay-club-2-2058",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [28, 26],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R9-joue-vb-4-ste-maure-vb-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2018-05-17T20:30:00+02:00",
+      "home": "joue-vb-4",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2017-D-R9-blere-vb-2-useab-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2018-05-17T20:30:00+02:00",
+      "home": "blere-vb-2",
+      "away": "useab-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [18, 25],
+        [27, 25],
+        [14, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R10-volley-azay-club-2-2058-as-luynes-3",
+      "leg": "R",
+      "round": 10,
+      "date": "2018-05-23T20:00:00+02:00",
+      "home": "volley-azay-club-2-2058",
+      "away": "as-luynes-3",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [22, 25],
+        [25, 20],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R10-as-monts-3-ste-maure-vb-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2018-05-23T20:15:00+02:00",
+      "home": "as-monts-3",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2017-D-R10-macs-ripault-2-eso-3",
+      "leg": "R",
+      "round": 10,
+      "date": "2018-05-24T19:30:00+02:00",
+      "home": "macs-ripault-2",
+      "away": "eso-3",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 15],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R10-csa-ba-705-1-joue-vb-4",
+      "leg": "R",
+      "round": 10,
+      "date": "2018-05-24T20:00:00+02:00",
+      "home": "csa-ba-705-1",
+      "away": "joue-vb-4",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [0, 25],
+        [0, 25],
+        [0, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2017-D-R10-as-montlouis-2-blere-vb-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2018-05-24T20:30:00+02:00",
+      "home": "as-montlouis-2",
+      "away": "blere-vb-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 18],
+        [8, 25],
+        [21, 25],
+        [9, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R10-useab-2-usr-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2018-05-24T20:30:00+02:00",
+      "home": "useab-2",
+      "away": "usr-2",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 19],
+        [22, 25],
+        [25, 20],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R11-usr-2-macs-ripault-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2018-05-30T20:30:00+02:00",
+      "home": "usr-2",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2017-D-R11-ste-maure-vb-2-eso-3",
+      "leg": "R",
+      "round": 11,
+      "date": "2018-05-31T20:00:00+02:00",
+      "home": "ste-maure-vb-2",
+      "away": "eso-3",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [25, 17],
+        [25, 9],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R11-joue-vb-4-as-monts-3",
+      "leg": "R",
+      "round": 11,
+      "date": "2018-05-31T20:30:00+02:00",
+      "home": "joue-vb-4",
+      "away": "as-monts-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [23, 25],
+        [25, 15],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R11-blere-vb-2-volley-azay-club-2-2058",
+      "leg": "R",
+      "round": 11,
+      "date": "2018-05-31T20:30:00+02:00",
+      "home": "blere-vb-2",
+      "away": "volley-azay-club-2-2058",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [26, 28],
+        [25, 19],
+        [15, 25],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R11-as-montlouis-2-as-luynes-3",
+      "leg": "R",
+      "round": 11,
+      "date": "2018-05-31T20:30:00+02:00",
+      "home": "as-montlouis-2",
+      "away": "as-luynes-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [11, 25],
+        [25, 18],
+        [18, 25],
+        [12, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2017-D-R11-useab-2-csa-ba-705-1",
+      "leg": "R",
+      "round": 11,
+      "date": "2018-05-31T20:30:00+02:00",
+      "home": "useab-2",
+      "away": "csa-ba-705-1",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 18],
+        [25, 13]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    }
+  ]
+}

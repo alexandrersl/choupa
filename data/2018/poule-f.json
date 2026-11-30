@@ -1,0 +1,2248 @@
+{
+  "season": 2018,
+  "pool": "F",
+  "fetchedAt": "2026-11-30T17:16:36+01:00",
+  "teams": [
+    {
+      "id": "amboise-vb-4",
+      "name": "Amboise VB 4",
+      "club": "Amboise VB"
+    },
+    {
+      "id": "as-luynes-4",
+      "name": "AS Luynes 4",
+      "club": "AS Luynes"
+    },
+    {
+      "id": "astut-2",
+      "name": "ASTUT 2",
+      "club": "ASTUT"
+    },
+    {
+      "id": "blere-vb-3",
+      "name": "Bléré VB 3",
+      "club": "Bléré VB"
+    },
+    {
+      "id": "eso-4",
+      "name": "ESO 4",
+      "club": "ESO"
+    },
+    {
+      "id": "esvres-vb-3",
+      "name": "Esvres VB 3",
+      "club": "Esvres VB"
+    },
+    {
+      "id": "esvres-vb-4",
+      "name": "Esvres VB 4",
+      "club": "Esvres VB"
+    },
+    {
+      "id": "gazelec-2",
+      "name": "Gazélec 2",
+      "club": "Gazélec"
+    },
+    {
+      "id": "pl-paul-bert-4",
+      "name": "PL Paul Bert 4",
+      "club": "PL Paul Bert"
+    },
+    {
+      "id": "us-chambray-2",
+      "name": "US Chambray 2",
+      "club": "US Chambray"
+    },
+    {
+      "id": "usr-3",
+      "name": "USR 3",
+      "club": "USR"
+    }
+  ],
+  "matches": [
+    {
+      "id": "2018-F-A1-us-chambray-2-amboise-vb-4",
+      "leg": "A",
+      "round": 1,
+      "date": "2018-11-06T20:45:00+01:00",
+      "home": "us-chambray-2",
+      "away": "amboise-vb-4",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 17],
+        [25, 18],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A1-usr-3-gazelec-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2018-11-07T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "gazelec-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 11],
+        [25, 9]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A1-as-luynes-4-eso-4",
+      "leg": "A",
+      "round": 1,
+      "date": "2018-11-08T20:00:00+01:00",
+      "home": "as-luynes-4",
+      "away": "eso-4",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 4],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A1-blere-vb-3-astut-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2018-11-08T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "astut-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [7, 25],
+        [11, 25],
+        [12, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A1-esvres-vb-3-esvres-vb-4",
+      "leg": "A",
+      "round": 1,
+      "date": "2018-11-08T21:00:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "esvres-vb-4",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [25, 23],
+        [28, 26],
+        [10, 25],
+        [7, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A2-astut-2-as-luynes-4",
+      "leg": "A",
+      "round": 2,
+      "date": "2018-11-14T20:00:00+01:00",
+      "home": "astut-2",
+      "away": "as-luynes-4",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [28, 30],
+        [25, 18],
+        [25, 19],
+        [17, 25],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A2-pl-paul-bert-4-esvres-vb-4",
+      "leg": "A",
+      "round": 2,
+      "date": "2018-11-14T20:00:00+01:00",
+      "home": "pl-paul-bert-4",
+      "away": "esvres-vb-4",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [16, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A2-usr-3-us-chambray-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2018-11-14T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "us-chambray-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [7, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A2-eso-4-amboise-vb-4",
+      "leg": "A",
+      "round": 2,
+      "date": "2018-11-14T20:30:00+01:00",
+      "home": "eso-4",
+      "away": "amboise-vb-4",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [10, 25],
+        [11, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A2-blere-vb-3-gazelec-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2018-11-15T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "gazelec-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [8, 25],
+        [25, 18],
+        [33, 31],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A3-us-chambray-2-blere-vb-3",
+      "leg": "A",
+      "round": 3,
+      "date": "2018-11-20T20:45:00+01:00",
+      "home": "us-chambray-2",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 9],
+        [25, 19],
+        [25, 7]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A3-astut-2-eso-4",
+      "leg": "A",
+      "round": 3,
+      "date": "2018-11-21T20:00:00+01:00",
+      "home": "astut-2",
+      "away": "eso-4",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 21],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A3-pl-paul-bert-4-usr-3",
+      "leg": "A",
+      "round": 3,
+      "date": "2018-11-21T20:00:00+01:00",
+      "home": "pl-paul-bert-4",
+      "away": "usr-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [10, 25],
+        [20, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A3-as-luynes-4-esvres-vb-4",
+      "leg": "A",
+      "round": 3,
+      "date": "2019-02-07T20:00:00+01:00",
+      "home": "as-luynes-4",
+      "away": "esvres-vb-4",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [22, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A3-esvres-vb-3-gazelec-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2018-11-22T21:00:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "gazelec-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 23],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A4-pl-paul-bert-4-blere-vb-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2018-11-28T20:00:00+01:00",
+      "home": "pl-paul-bert-4",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 21],
+        [27, 25]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A4-gazelec-2-us-chambray-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2018-11-28T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "us-chambray-2",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [8, 25],
+        [11, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A4-eso-4-esvres-vb-4",
+      "leg": "A",
+      "round": 4,
+      "date": "2018-11-28T21:00:00+01:00",
+      "home": "eso-4",
+      "away": "esvres-vb-4",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [16, 25],
+        [12, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A4-esvres-vb-3-as-luynes-4",
+      "leg": "A",
+      "round": 4,
+      "date": "2018-11-29T21:00:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "as-luynes-4",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [10, 25],
+        [19, 25],
+        [9, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A4-amboise-vb-4-astut-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2018-11-30T19:45:00+01:00",
+      "home": "amboise-vb-4",
+      "away": "astut-2",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [23, 25],
+        [25, 18],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A5-eso-4-usr-3",
+      "leg": "A",
+      "round": 5,
+      "date": "2018-12-05T20:30:00+01:00",
+      "home": "eso-4",
+      "away": "usr-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [8, 25],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A5-as-luynes-4-us-chambray-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2018-12-06T20:00:00+01:00",
+      "home": "as-luynes-4",
+      "away": "us-chambray-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [18, 25],
+        [6, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A5-blere-vb-3-amboise-vb-4",
+      "leg": "A",
+      "round": 5,
+      "date": "2018-12-06T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "amboise-vb-4",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [16, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A5-esvres-vb-4-gazelec-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2018-12-06T21:00:00+01:00",
+      "home": "esvres-vb-4",
+      "away": "gazelec-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [25, 19],
+        [20, 25],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A5-esvres-vb-3-pl-paul-bert-4",
+      "leg": "A",
+      "round": 5,
+      "date": "2018-12-06T21:00:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "pl-paul-bert-4",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [25, 14],
+        [25, 9],
+        [26, 28],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A6-us-chambray-2-esvres-vb-4",
+      "leg": "A",
+      "round": 6,
+      "date": "2018-12-11T20:45:00+01:00",
+      "home": "us-chambray-2",
+      "away": "esvres-vb-4",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [26, 24],
+        [25, 14]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A6-astut-2-pl-paul-bert-4",
+      "leg": "A",
+      "round": 6,
+      "date": "2019-02-13T20:00:00+01:00",
+      "home": "astut-2",
+      "away": "pl-paul-bert-4",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 22],
+        [25, 12]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A6-eso-4-blere-vb-3",
+      "leg": "A",
+      "round": 6,
+      "date": "2018-12-12T21:00:00+01:00",
+      "home": "eso-4",
+      "away": "blere-vb-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [27, 29],
+        [25, 13],
+        [25, 6]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A6-as-luynes-4-amboise-vb-4",
+      "leg": "A",
+      "round": 6,
+      "date": "2018-12-13T20:00:00+01:00",
+      "home": "as-luynes-4",
+      "away": "amboise-vb-4",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 23],
+        [15, 25],
+        [17, 25],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A6-esvres-vb-3-usr-3",
+      "leg": "A",
+      "round": 6,
+      "date": "2018-12-13T21:00:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "usr-3",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [21, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A7-astut-2-esvres-vb-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2018-12-19T20:00:00+01:00",
+      "home": "astut-2",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [22, 25],
+        [20, 25],
+        [25, 9],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A7-pl-paul-bert-4-us-chambray-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2018-12-19T20:00:00+01:00",
+      "home": "pl-paul-bert-4",
+      "away": "us-chambray-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [7, 25],
+        [16, 25],
+        [8, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A7-eso-4-gazelec-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2018-12-19T20:30:00+01:00",
+      "home": "eso-4",
+      "away": "gazelec-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [23, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A7-blere-vb-3-esvres-vb-4",
+      "leg": "A",
+      "round": 7,
+      "date": "2018-12-20T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "esvres-vb-4",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [22, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A7-amboise-vb-4-usr-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2018-12-21T19:45:00+01:00",
+      "home": "amboise-vb-4",
+      "away": "usr-3",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [13, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A8-astut-2-us-chambray-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2019-01-09T20:00:00+01:00",
+      "home": "astut-2",
+      "away": "us-chambray-2",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [18, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A8-usr-3-as-luynes-4",
+      "leg": "A",
+      "round": 8,
+      "date": "2019-01-09T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "as-luynes-4",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 20],
+        [25, 11]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A8-gazelec-2-pl-paul-bert-4",
+      "leg": "A",
+      "round": 8,
+      "date": "2019-01-09T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "pl-paul-bert-4",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 17],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A8-esvres-vb-3-eso-4",
+      "leg": "A",
+      "round": 8,
+      "date": "2019-01-10T21:00:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "eso-4",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 7],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A8-amboise-vb-4-esvres-vb-4",
+      "leg": "A",
+      "round": 8,
+      "date": "2019-01-11T19:45:00+01:00",
+      "home": "amboise-vb-4",
+      "away": "esvres-vb-4",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [17, 25],
+        [20, 25],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A9-pl-paul-bert-4-eso-4",
+      "leg": "A",
+      "round": 9,
+      "date": "2019-01-16T20:00:00+01:00",
+      "home": "pl-paul-bert-4",
+      "away": "eso-4",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 19],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A9-gazelec-2-astut-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2019-01-16T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "astut-2",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [22, 25],
+        [25, 16],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A9-blere-vb-3-as-luynes-4",
+      "leg": "A",
+      "round": 9,
+      "date": "2019-01-17T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "as-luynes-4",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [21, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A9-esvres-vb-4-usr-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2019-01-17T21:00:00+01:00",
+      "home": "esvres-vb-4",
+      "away": "usr-3",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [22, 25],
+        [24, 26]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A9-amboise-vb-4-esvres-vb-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2019-01-18T19:45:00+01:00",
+      "home": "amboise-vb-4",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [25, 16],
+        [25, 21],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A10-us-chambray-2-esvres-vb-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2019-01-22T20:45:00+01:00",
+      "home": "us-chambray-2",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2018-F-A10-pl-paul-bert-4-as-luynes-4",
+      "leg": "A",
+      "round": 10,
+      "date": "2019-01-23T20:00:00+01:00",
+      "home": "pl-paul-bert-4",
+      "away": "as-luynes-4",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 17],
+        [20, 25],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A10-blere-vb-3-usr-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2019-01-24T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "usr-3",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [8, 25],
+        [12, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A10-esvres-vb-4-astut-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2019-01-24T21:00:00+01:00",
+      "home": "esvres-vb-4",
+      "away": "astut-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 19],
+        [19, 25],
+        [25, 14]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A10-amboise-vb-4-gazelec-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2019-02-06T20:00:00+01:00",
+      "home": "amboise-vb-4",
+      "away": "gazelec-2",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [22, 25],
+        [22, 25],
+        [25, 21],
+        [9, 15]
+      ],
+      "score": [2, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A11-us-chambray-2-eso-4",
+      "leg": "A",
+      "round": 11,
+      "date": "2019-01-29T20:45:00+01:00",
+      "home": "us-chambray-2",
+      "away": "eso-4",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 16],
+        [25, 11]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A11-usr-3-astut-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2019-01-30T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "astut-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 13],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A11-as-luynes-4-gazelec-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2019-01-31T20:00:00+01:00",
+      "home": "as-luynes-4",
+      "away": "gazelec-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [26, 28],
+        [19, 25],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A11-esvres-vb-3-blere-vb-3",
+      "leg": "A",
+      "round": 11,
+      "date": "2019-01-31T21:00:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "blere-vb-3",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 8],
+        [25, 11]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-A11-amboise-vb-4-pl-paul-bert-4",
+      "leg": "A",
+      "round": 11,
+      "date": "2019-03-11T19:45:00+01:00",
+      "home": "amboise-vb-4",
+      "away": "pl-paul-bert-4",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [23, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R1-astut-2-blere-vb-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2019-02-27T20:00:00+01:00",
+      "home": "astut-2",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 14],
+        [25, 10]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R1-gazelec-2-usr-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2019-02-27T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "usr-3",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [16, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R1-eso-4-as-luynes-4",
+      "leg": "R",
+      "round": 1,
+      "date": "2019-02-27T21:00:00+01:00",
+      "home": "eso-4",
+      "away": "as-luynes-4",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [25, 21],
+        [17, 25],
+        [5, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R1-esvres-vb-4-esvres-vb-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2019-02-28T21:00:00+01:00",
+      "home": "esvres-vb-4",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [23, 25],
+        [25, 20],
+        [25, 20],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R1-amboise-vb-4-us-chambray-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2019-03-01T19:45:00+01:00",
+      "home": "amboise-vb-4",
+      "away": "us-chambray-2",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [19, 25],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R2-us-chambray-2-usr-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2019-03-05T20:45:00+01:00",
+      "home": "us-chambray-2",
+      "away": "usr-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 20],
+        [22, 25],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R2-gazelec-2-blere-vb-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2019-04-17T20:30:00+02:00",
+      "home": "gazelec-2",
+      "away": "blere-vb-3",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 9],
+        [31, 29],
+        [25, 13]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R2-as-luynes-4-astut-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2019-03-07T20:00:00+01:00",
+      "home": "as-luynes-4",
+      "away": "astut-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2018-F-R2-esvres-vb-4-pl-paul-bert-4",
+      "leg": "R",
+      "round": 2,
+      "date": "2019-03-07T21:00:00+01:00",
+      "home": "esvres-vb-4",
+      "away": "pl-paul-bert-4",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 22],
+        [29, 27]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R2-amboise-vb-4-eso-4",
+      "leg": "R",
+      "round": 2,
+      "date": "2019-05-20T20:00:00+02:00",
+      "home": "amboise-vb-4",
+      "away": "eso-4",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [11, 25],
+        [25, 27],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R3-gazelec-2-esvres-vb-3",
+      "leg": "R",
+      "round": 3,
+      "date": "2019-03-13T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "esvres-vb-3",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 17],
+        [20, 25],
+        [16, 25],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R3-eso-4-astut-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2019-03-13T20:30:00+01:00",
+      "home": "eso-4",
+      "away": "astut-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 18],
+        [11, 25],
+        [23, 25],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R3-usr-3-pl-paul-bert-4",
+      "leg": "R",
+      "round": 3,
+      "date": "2019-03-13T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "pl-paul-bert-4",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 17],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R3-blere-vb-3-us-chambray-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2019-03-14T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "us-chambray-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [3, 25],
+        [8, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R3-esvres-vb-4-as-luynes-4",
+      "leg": "R",
+      "round": 3,
+      "date": "2019-03-14T21:00:00+01:00",
+      "home": "esvres-vb-4",
+      "away": "as-luynes-4",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 20],
+        [24, 26],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R4-us-chambray-2-gazelec-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2019-03-19T20:45:00+01:00",
+      "home": "us-chambray-2",
+      "away": "gazelec-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2018-F-R4-astut-2-amboise-vb-4",
+      "leg": "R",
+      "round": 4,
+      "date": "2019-03-20T20:00:00+01:00",
+      "home": "astut-2",
+      "away": "amboise-vb-4",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [19, 25],
+        [25, 22],
+        [19, 25],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R4-as-luynes-4-esvres-vb-3",
+      "leg": "R",
+      "round": 4,
+      "date": "2019-03-21T20:00:00+01:00",
+      "home": "as-luynes-4",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [18, 25],
+        [26, 24],
+        [13, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R4-blere-vb-3-pl-paul-bert-4",
+      "leg": "R",
+      "round": 4,
+      "date": "2019-03-21T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "pl-paul-bert-4",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [10, 25],
+        [21, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R4-esvres-vb-4-eso-4",
+      "leg": "R",
+      "round": 4,
+      "date": "2019-03-21T21:00:00+01:00",
+      "home": "esvres-vb-4",
+      "away": "eso-4",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 18],
+        [20, 25],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R5-us-chambray-2-as-luynes-4",
+      "leg": "R",
+      "round": 5,
+      "date": "2019-03-26T20:45:00+01:00",
+      "home": "us-chambray-2",
+      "away": "as-luynes-4",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 20],
+        [25, 10]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R5-pl-paul-bert-4-esvres-vb-3",
+      "leg": "R",
+      "round": 5,
+      "date": "2019-06-19T20:00:00+02:00",
+      "home": "pl-paul-bert-4",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 15],
+        [26, 24],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R5-usr-3-eso-4",
+      "leg": "R",
+      "round": 5,
+      "date": "2019-03-27T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "eso-4",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 18],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R5-gazelec-2-esvres-vb-4",
+      "leg": "R",
+      "round": 5,
+      "date": "2019-03-27T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "esvres-vb-4",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [25, 16],
+        [18, 25],
+        [29, 27],
+        [6, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R5-amboise-vb-4-blere-vb-3",
+      "leg": "R",
+      "round": 5,
+      "date": "2019-04-01T20:00:00+02:00",
+      "home": "amboise-vb-4",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 19],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R6-pl-paul-bert-4-astut-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2019-04-03T20:00:00+02:00",
+      "home": "pl-paul-bert-4",
+      "away": "astut-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [11, 25],
+        [22, 25],
+        [26, 28]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R6-usr-3-esvres-vb-3",
+      "leg": "R",
+      "round": 6,
+      "date": "2019-04-03T20:30:00+02:00",
+      "home": "usr-3",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 17],
+        [25, 12]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R6-blere-vb-3-eso-4",
+      "leg": "R",
+      "round": 6,
+      "date": "2019-04-04T20:30:00+02:00",
+      "home": "blere-vb-3",
+      "away": "eso-4",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [20, 25],
+        [20, 25],
+        [9, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R6-esvres-vb-4-us-chambray-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2019-04-04T21:00:00+02:00",
+      "home": "esvres-vb-4",
+      "away": "us-chambray-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 22],
+        [25, 14]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R6-amboise-vb-4-as-luynes-4",
+      "leg": "R",
+      "round": 6,
+      "date": "2019-04-29T19:45:00+02:00",
+      "home": "amboise-vb-4",
+      "away": "as-luynes-4",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [26, 24],
+        [19, 25],
+        [25, 22],
+        [6, 15]
+      ],
+      "score": [2, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R7-us-chambray-2-pl-paul-bert-4",
+      "leg": "R",
+      "round": 7,
+      "date": "2019-04-23T20:45:00+02:00",
+      "home": "us-chambray-2",
+      "away": "pl-paul-bert-4",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 8],
+        [22, 25],
+        [25, 10]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R7-gazelec-2-eso-4",
+      "leg": "R",
+      "round": 7,
+      "date": "2019-04-24T20:30:00+02:00",
+      "home": "gazelec-2",
+      "away": "eso-4",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [0, 25],
+        [0, 25],
+        [0, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2018-F-R7-usr-3-amboise-vb-4",
+      "leg": "R",
+      "round": 7,
+      "date": "2019-04-24T20:30:00+02:00",
+      "home": "usr-3",
+      "away": "amboise-vb-4",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 9],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R7-esvres-vb-3-astut-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2019-05-27T21:00:00+02:00",
+      "home": "esvres-vb-3",
+      "away": "astut-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 20],
+        [26, 24]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R7-esvres-vb-4-blere-vb-3",
+      "leg": "R",
+      "round": 7,
+      "date": "2019-04-25T21:00:00+02:00",
+      "home": "esvres-vb-4",
+      "away": "blere-vb-3",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 9],
+        [25, 21],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R8-us-chambray-2-astut-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2019-05-14T20:45:00+02:00",
+      "home": "us-chambray-2",
+      "away": "astut-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [19, 25],
+        [25, 12],
+        [25, 8]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R8-pl-paul-bert-4-gazelec-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2019-05-15T20:00:00+02:00",
+      "home": "pl-paul-bert-4",
+      "away": "gazelec-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [24, 26],
+        [22, 25],
+        [23, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R8-eso-4-esvres-vb-3",
+      "leg": "R",
+      "round": 8,
+      "date": "2019-05-15T20:30:00+02:00",
+      "home": "eso-4",
+      "away": "esvres-vb-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [25, 23],
+        [22, 25],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R8-as-luynes-4-usr-3",
+      "leg": "R",
+      "round": 8,
+      "date": "2019-05-16T20:00:00+02:00",
+      "home": "as-luynes-4",
+      "away": "usr-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [7, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R8-esvres-vb-4-amboise-vb-4",
+      "leg": "R",
+      "round": 8,
+      "date": "2019-05-16T21:00:00+02:00",
+      "home": "esvres-vb-4",
+      "away": "amboise-vb-4",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [25, 22],
+        [21, 25],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R9-astut-2-gazelec-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2019-05-22T20:00:00+02:00",
+      "home": "astut-2",
+      "away": "gazelec-2",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [21, 25],
+        [25, 22],
+        [19, 25],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R9-usr-3-esvres-vb-4",
+      "leg": "R",
+      "round": 9,
+      "date": "2019-05-22T20:30:00+02:00",
+      "home": "usr-3",
+      "away": "esvres-vb-4",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [15, 25],
+        [25, 14],
+        [26, 24]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R9-eso-4-pl-paul-bert-4",
+      "leg": "R",
+      "round": 9,
+      "date": "2019-05-22T21:00:00+02:00",
+      "home": "eso-4",
+      "away": "pl-paul-bert-4",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [26, 24],
+        [19, 25],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R9-as-luynes-4-blere-vb-3",
+      "leg": "R",
+      "round": 9,
+      "date": "2019-05-23T20:00:00+02:00",
+      "home": "as-luynes-4",
+      "away": "blere-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [25, 9],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R9-esvres-vb-3-amboise-vb-4",
+      "leg": "R",
+      "round": 9,
+      "date": "2019-05-23T21:00:00+02:00",
+      "home": "esvres-vb-3",
+      "away": "amboise-vb-4",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [21, 25],
+        [25, 20],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R10-astut-2-esvres-vb-4",
+      "leg": "R",
+      "round": 10,
+      "date": "2019-06-05T20:00:00+02:00",
+      "home": "astut-2",
+      "away": "esvres-vb-4",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 21],
+        [16, 25],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R10-gazelec-2-amboise-vb-4",
+      "leg": "R",
+      "round": 10,
+      "date": "2019-06-05T20:30:00+02:00",
+      "home": "gazelec-2",
+      "away": "amboise-vb-4",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 22],
+        [25, 20],
+        [23, 25],
+        [17, 19]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R10-usr-3-blere-vb-3",
+      "leg": "R",
+      "round": 10,
+      "date": "2019-06-05T20:30:00+02:00",
+      "home": "usr-3",
+      "away": "blere-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2018-F-R10-as-luynes-4-pl-paul-bert-4",
+      "leg": "R",
+      "round": 10,
+      "date": "2019-06-06T20:00:00+02:00",
+      "home": "as-luynes-4",
+      "away": "pl-paul-bert-4",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [7, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R10-esvres-vb-3-us-chambray-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2019-05-02T21:00:00+02:00",
+      "home": "esvres-vb-3",
+      "away": "us-chambray-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [13, 25],
+        [3, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R11-astut-2-usr-3",
+      "leg": "R",
+      "round": 11,
+      "date": "2019-06-12T20:00:00+02:00",
+      "home": "astut-2",
+      "away": "usr-3",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [17, 25],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R11-pl-paul-bert-4-amboise-vb-4",
+      "leg": "R",
+      "round": 11,
+      "date": "2019-06-12T20:00:00+02:00",
+      "home": "pl-paul-bert-4",
+      "away": "amboise-vb-4",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [31, 29],
+        [20, 25],
+        [25, 12]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R11-eso-4-us-chambray-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2019-06-12T20:30:00+02:00",
+      "home": "eso-4",
+      "away": "us-chambray-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [13, 25],
+        [11, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R11-gazelec-2-as-luynes-4",
+      "leg": "R",
+      "round": 11,
+      "date": "2019-06-12T20:30:00+02:00",
+      "home": "gazelec-2",
+      "away": "as-luynes-4",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [15, 25],
+        [11, 25],
+        [25, 11],
+        [15, 8]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-F-R11-blere-vb-3-esvres-vb-3",
+      "leg": "R",
+      "round": 11,
+      "date": "2019-06-13T20:30:00+02:00",
+      "home": "blere-vb-3",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [0, 25],
+        [0, 25],
+        [0, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    }
+  ]
+}

@@ -46,17 +46,26 @@ export const seasonLabel = (season: number): string => `${season}-${season + 1}`
 
 const hasResult = (m: Match): boolean => m.status === 'validated' || m.status === 'played';
 
-/** Sets won by each side, e.g. [3, 1]. */
+/** Sets won by each side as published, e.g. [3, 1]. */
 export function setScore(m: Match): [number, number] {
-  return [m.sets.filter(([h, a]) => h > a).length, m.sets.filter(([h, a]) => a > h).length];
+  return m.score ?? [m.sets.filter(([h, a]) => h > a).length, m.sets.filter(([h, a]) => a > h).length];
 }
 
-/** Winner of a match with a result, following the scoring rules (a forfeit loses). */
-export function winnerOf(m: Match): 'home' | 'away' | null {
+/**
+ * Result of a match for one side, following the scoring rules: a team declared forfeit loses,
+ * its opponent keeps the result of the published score. After a forfeit both sides may lose.
+ */
+export function outcomeFor(m: Match, side: 'home' | 'away'): 'V' | 'D' | null {
   if (!hasResult(m)) return null;
-  if (m.forfeit) return m.forfeit === 'home' ? 'away' : 'home';
-  const [home, away] = setScore(m);
-  return home > away ? 'home' : 'away';
+  if (m.forfeit === side || m.forfeit === 'both') return 'D';
+  return setScore(m)[side === 'home' ? 0 : 1] === 3 ? 'V' : 'D';
+}
+
+/** Winning side of a match, or null without a result or when both sides lost (forfeit). */
+export function winnerOf(m: Match): 'home' | 'away' | null {
+  if (outcomeFor(m, 'home') === 'V') return 'home';
+  if (outcomeFor(m, 'away') === 'V') return 'away';
+  return null;
 }
 
 export interface DatedMatch {
@@ -168,7 +177,7 @@ export function teamView(season: SeasonView, teamId: string, today: DayKey): Tea
         match,
         atHome,
         opponent: teamName.get(atHome ? match.away : match.home)!,
-        outcome: winner === null ? null : (winner === 'home') === atHome ? 'V' : 'D',
+        outcome: outcomeFor(match, atHome ? 'home' : 'away'),
         score: hasResult(match) ? (atHome ? `${home}-${away}` : `${away}-${home}`) : null,
       };
     });
@@ -203,10 +212,10 @@ export function zonesOf(season: SeasonView, pool: PoolData): { up: number; down:
 /** Results of the last matches of a team, oldest first, e.g. ["V", "D", "V"]. */
 export function formOf(pool: PoolData, teamId: string, count = 5): ('V' | 'D')[] {
   return pool.matches
-    .filter((m) => (m.home === teamId || m.away === teamId) && winnerOf(m) !== null)
+    .filter((m) => (m.home === teamId || m.away === teamId) && hasResult(m))
     .sort((a, b) => a.date.localeCompare(b.date))
     .slice(-count)
-    .map((m) => ((winnerOf(m) === 'home') === (m.home === teamId) ? 'V' : 'D'));
+    .map((m) => outcomeFor(m, m.home === teamId ? 'home' : 'away')!);
 }
 
 /** First day after `day` with at least one match, if any. */

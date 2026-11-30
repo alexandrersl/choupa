@@ -1,0 +1,1835 @@
+{
+  "season": 2010,
+  "pool": "E",
+  "fetchedAt": "2026-11-30T17:16:36+01:00",
+  "teams": [
+    {
+      "id": "as-luynes-3",
+      "name": "AS Luynes 3",
+      "club": "AS Luynes"
+    },
+    {
+      "id": "blere-vb-3",
+      "name": "Bléré VB 3",
+      "club": "Bléré VB"
+    },
+    {
+      "id": "bouygues-tel-sports",
+      "name": "Bouygues Tel Sports",
+      "club": "Bouygues Tel Sports"
+    },
+    {
+      "id": "csa-ba-705-1",
+      "name": "CSA BA 705 1",
+      "club": "CSA BA 705"
+    },
+    {
+      "id": "eso-4",
+      "name": "ESO 4",
+      "club": "ESO"
+    },
+    {
+      "id": "joue-vb-3",
+      "name": "Joué VB 3",
+      "club": "Joué VB"
+    },
+    {
+      "id": "rs-saint-cyr-1",
+      "name": "RS Saint-Cyr 1",
+      "club": "RS Saint-Cyr"
+    },
+    {
+      "id": "us-chambray-5",
+      "name": "US Chambray 5",
+      "club": "US Chambray"
+    },
+    {
+      "id": "usr-3",
+      "name": "USR 3",
+      "club": "USR"
+    },
+    {
+      "id": "villeperdue",
+      "name": "Villeperdue",
+      "club": "Villeperdue"
+    }
+  ],
+  "matches": [
+    {
+      "id": "2010-E-A1-csa-ba-705-1-us-chambray-5",
+      "leg": "A",
+      "round": 1,
+      "date": "2010-11-16T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "us-chambray-5",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 12],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A1-bouygues-tel-sports-eso-4",
+      "leg": "A",
+      "round": 1,
+      "date": "2010-11-17T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "eso-4",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 19],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A1-usr-3-rs-saint-cyr-1",
+      "leg": "A",
+      "round": 1,
+      "date": "2010-11-17T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "rs-saint-cyr-1",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 23],
+        [13, 25],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A1-villeperdue-blere-vb-3",
+      "leg": "A",
+      "round": 1,
+      "date": "2010-11-18T20:30:00+01:00",
+      "home": "villeperdue",
+      "away": "blere-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 26,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [20, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A1-joue-vb-3-as-luynes-3",
+      "leg": "A",
+      "round": 1,
+      "date": "2010-11-19T20:30:00+01:00",
+      "home": "joue-vb-3",
+      "away": "as-luynes-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 8],
+        [25, 9],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A2-csa-ba-705-1-joue-vb-3",
+      "leg": "A",
+      "round": 2,
+      "date": "2010-11-23T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "joue-vb-3",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 20],
+        [26, 28],
+        [25, 19],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A2-as-luynes-3-villeperdue",
+      "leg": "A",
+      "round": 2,
+      "date": "2010-11-24T20:00:00+01:00",
+      "home": "as-luynes-3",
+      "away": "villeperdue",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [22, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A2-eso-4-usr-3",
+      "leg": "A",
+      "round": 2,
+      "date": "2010-11-24T20:00:00+01:00",
+      "home": "eso-4",
+      "away": "usr-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [13, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A2-rs-saint-cyr-1-us-chambray-5",
+      "leg": "A",
+      "round": 2,
+      "date": "2010-11-24T20:30:00+01:00",
+      "home": "rs-saint-cyr-1",
+      "away": "us-chambray-5",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [25, 6],
+        [25, 10]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A3-us-chambray-5-bouygues-tel-sports",
+      "leg": "A",
+      "round": 3,
+      "date": "2010-11-30T20:00:00+01:00",
+      "home": "us-chambray-5",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 14],
+        [17, 25],
+        [25, 23],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A3-rs-saint-cyr-1-eso-4",
+      "leg": "A",
+      "round": 3,
+      "date": "2010-12-01T20:30:00+01:00",
+      "home": "rs-saint-cyr-1",
+      "away": "eso-4",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 9],
+        [25, 15],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A3-usr-3-joue-vb-3",
+      "leg": "A",
+      "round": 3,
+      "date": "2010-12-01T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "joue-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 14],
+        [21, 25],
+        [25, 9],
+        [17, 15]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A3-blere-vb-3-csa-ba-705-1",
+      "leg": "A",
+      "round": 3,
+      "date": "2010-12-02T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [24, 26],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A4-bouygues-tel-sports-villeperdue",
+      "leg": "A",
+      "round": 4,
+      "date": "2010-12-06T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "villeperdue",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [0, 25],
+        [0, 25],
+        [0, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2010-E-A4-csa-ba-705-1-as-luynes-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2010-12-07T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "as-luynes-3",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 17],
+        [25, 12]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A4-eso-4-us-chambray-5",
+      "leg": "A",
+      "round": 4,
+      "date": "2010-12-08T20:00:00+01:00",
+      "home": "eso-4",
+      "away": "us-chambray-5",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [9, 25],
+        [27, 25],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A4-joue-vb-3-blere-vb-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2010-12-10T20:30:00+01:00",
+      "home": "joue-vb-3",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 15],
+        [25, 13]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A5-as-luynes-3-blere-vb-3",
+      "leg": "A",
+      "round": 5,
+      "date": "2010-12-15T20:00:00+01:00",
+      "home": "as-luynes-3",
+      "away": "blere-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [6, 25],
+        [9, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A5-usr-3-us-chambray-5",
+      "leg": "A",
+      "round": 5,
+      "date": "2010-12-15T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "us-chambray-5",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [25, 12],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A5-rs-saint-cyr-1-joue-vb-3",
+      "leg": "A",
+      "round": 5,
+      "date": "2010-12-15T20:30:00+01:00",
+      "home": "rs-saint-cyr-1",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 11],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A5-villeperdue-csa-ba-705-1",
+      "leg": "A",
+      "round": 5,
+      "date": "2010-12-16T20:30:00+01:00",
+      "home": "villeperdue",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase municipal",
+      "venueId": 26,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [16, 25],
+        [25, 14],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A6-csa-ba-705-1-rs-saint-cyr-1",
+      "leg": "A",
+      "round": 6,
+      "date": "2011-01-04T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "rs-saint-cyr-1",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [15, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A6-eso-4-blere-vb-3",
+      "leg": "A",
+      "round": 6,
+      "date": "2011-01-05T20:00:00+01:00",
+      "home": "eso-4",
+      "away": "blere-vb-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [18, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A6-as-luynes-3-usr-3",
+      "leg": "A",
+      "round": 6,
+      "date": "2011-01-05T20:00:00+01:00",
+      "home": "as-luynes-3",
+      "away": "usr-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [11, 25],
+        [11, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A6-joue-vb-3-bouygues-tel-sports",
+      "leg": "A",
+      "round": 6,
+      "date": "2011-01-07T20:30:00+01:00",
+      "home": "joue-vb-3",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 22],
+        [25, 11]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A7-us-chambray-5-villeperdue",
+      "leg": "A",
+      "round": 7,
+      "date": "2011-01-11T20:00:00+01:00",
+      "home": "us-chambray-5",
+      "away": "villeperdue",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [19, 25],
+        [25, 19],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A7-bouygues-tel-sports-rs-saint-cyr-1",
+      "leg": "A",
+      "round": 7,
+      "date": "2011-01-12T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "rs-saint-cyr-1",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [10, 25],
+        [6, 25],
+        [10, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A7-eso-4-as-luynes-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2011-01-12T20:00:00+01:00",
+      "home": "eso-4",
+      "away": "as-luynes-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [20, 25],
+        [25, 23],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A7-blere-vb-3-usr-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2011-01-13T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "usr-3",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [27, 29],
+        [12, 25],
+        [25, 22],
+        [14, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A8-rs-saint-cyr-1-villeperdue",
+      "leg": "A",
+      "round": 8,
+      "date": "2011-01-19T20:30:00+01:00",
+      "home": "rs-saint-cyr-1",
+      "away": "villeperdue",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 9],
+        [25, 10],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A8-usr-3-csa-ba-705-1",
+      "leg": "A",
+      "round": 8,
+      "date": "2011-04-27T20:30:00+02:00",
+      "home": "usr-3",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [20, 25],
+        [25, 19],
+        [25, 22],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A8-blere-vb-3-bouygues-tel-sports",
+      "leg": "A",
+      "round": 8,
+      "date": "2011-01-20T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [17, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A8-joue-vb-3-eso-4",
+      "leg": "A",
+      "round": 8,
+      "date": "2011-01-21T20:30:00+01:00",
+      "home": "joue-vb-3",
+      "away": "eso-4",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 17],
+        [26, 24]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A9-us-chambray-5-as-luynes-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2011-02-15T20:00:00+01:00",
+      "home": "us-chambray-5",
+      "away": "as-luynes-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 23],
+        [25, 22],
+        [22, 25],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A9-rs-saint-cyr-1-blere-vb-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2011-01-26T20:30:00+01:00",
+      "home": "rs-saint-cyr-1",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [21, 25],
+        [25, 21],
+        [25, 13]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A9-usr-3-bouygues-tel-sports",
+      "leg": "A",
+      "round": 9,
+      "date": "2011-01-26T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 22],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A9-villeperdue-joue-vb-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2011-01-27T20:30:00+01:00",
+      "home": "villeperdue",
+      "away": "joue-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 26,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [19, 25],
+        [10, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A10-us-chambray-5-blere-vb-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2011-03-01T20:00:00+01:00",
+      "home": "us-chambray-5",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [23, 25],
+        [25, 20],
+        [26, 28]
+      ],
+      "score": [1, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A10-bouygues-tel-sports-as-luynes-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2011-02-02T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "as-luynes-3",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 19],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A10-eso-4-csa-ba-705-1",
+      "leg": "A",
+      "round": 10,
+      "date": "2011-02-02T20:00:00+01:00",
+      "home": "eso-4",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [10, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A10-villeperdue-usr-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2011-02-24T20:30:00+01:00",
+      "home": "villeperdue",
+      "away": "usr-3",
+      "venue": "Gymnase municipal",
+      "venueId": 26,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [18, 25],
+        [25, 22],
+        [25, 13],
+        [11, 15]
+      ],
+      "score": [2, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A11-us-chambray-5-joue-vb-3",
+      "leg": "A",
+      "round": 11,
+      "date": "2011-02-08T20:00:00+01:00",
+      "home": "us-chambray-5",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [22, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A11-csa-ba-705-1-bouygues-tel-sports",
+      "leg": "A",
+      "round": 11,
+      "date": "2011-02-08T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 18],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A11-as-luynes-3-rs-saint-cyr-1",
+      "leg": "A",
+      "round": 11,
+      "date": "2011-02-09T20:00:00+01:00",
+      "home": "as-luynes-3",
+      "away": "rs-saint-cyr-1",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [13, 25],
+        [13, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-A11-villeperdue-eso-4",
+      "leg": "A",
+      "round": 11,
+      "date": "2011-02-10T20:30:00+01:00",
+      "home": "villeperdue",
+      "away": "eso-4",
+      "venue": "Gymnase municipal",
+      "venueId": 26,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 10],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R1-us-chambray-5-csa-ba-705-1",
+      "leg": "R",
+      "round": 1,
+      "date": "2011-03-08T20:00:00+01:00",
+      "home": "us-chambray-5",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [20, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R1-eso-4-bouygues-tel-sports",
+      "leg": "R",
+      "round": 1,
+      "date": "2011-03-09T20:00:00+01:00",
+      "home": "eso-4",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [7, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R1-as-luynes-3-joue-vb-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2011-03-09T20:00:00+01:00",
+      "home": "as-luynes-3",
+      "away": "joue-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [19, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R1-rs-saint-cyr-1-usr-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2011-03-09T20:30:00+01:00",
+      "home": "rs-saint-cyr-1",
+      "away": "usr-3",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 16],
+        [25, 9]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R1-blere-vb-3-villeperdue",
+      "leg": "R",
+      "round": 1,
+      "date": "2011-03-10T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "villeperdue",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 16],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R2-us-chambray-5-rs-saint-cyr-1",
+      "leg": "R",
+      "round": 2,
+      "date": "2011-03-15T20:00:00+01:00",
+      "home": "us-chambray-5",
+      "away": "rs-saint-cyr-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [8, 25],
+        [7, 25],
+        [9, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R2-usr-3-eso-4",
+      "leg": "R",
+      "round": 2,
+      "date": "2011-03-16T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "eso-4",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 7],
+        [25, 17],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R2-villeperdue-as-luynes-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2011-03-17T20:30:00+01:00",
+      "home": "villeperdue",
+      "away": "as-luynes-3",
+      "venue": "Gymnase municipal",
+      "venueId": 26,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [13, 25],
+        [15, 25],
+        [25, 18],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R2-joue-vb-3-csa-ba-705-1",
+      "leg": "R",
+      "round": 2,
+      "date": "2011-03-18T20:30:00+01:00",
+      "home": "joue-vb-3",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [12, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R3-csa-ba-705-1-blere-vb-3",
+      "leg": "R",
+      "round": 3,
+      "date": "2011-03-22T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "blere-vb-3",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 20],
+        [16, 25],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R3-eso-4-rs-saint-cyr-1",
+      "leg": "R",
+      "round": 3,
+      "date": "2011-03-23T20:00:00+01:00",
+      "home": "eso-4",
+      "away": "rs-saint-cyr-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [11, 25],
+        [11, 25],
+        [8, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R3-bouygues-tel-sports-us-chambray-5",
+      "leg": "R",
+      "round": 3,
+      "date": "2011-03-23T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "us-chambray-5",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 9],
+        [21, 25],
+        [17, 25],
+        [16, 18]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R3-joue-vb-3-usr-3",
+      "leg": "R",
+      "round": 3,
+      "date": "2011-03-25T20:30:00+01:00",
+      "home": "joue-vb-3",
+      "away": "usr-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [22, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R4-us-chambray-5-eso-4",
+      "leg": "R",
+      "round": 4,
+      "date": "2011-03-29T20:00:00+02:00",
+      "home": "us-chambray-5",
+      "away": "eso-4",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 17],
+        [25, 10]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R4-as-luynes-3-csa-ba-705-1",
+      "leg": "R",
+      "round": 4,
+      "date": "2011-03-30T20:00:00+02:00",
+      "home": "as-luynes-3",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [23, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2010-E-R4-blere-vb-3-joue-vb-3",
+      "leg": "R",
+      "round": 4,
+      "date": "2011-03-31T20:30:00+02:00",
+      "home": "blere-vb-3",
+      "away": "joue-vb-3",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [28, 26],
+        [25, 15],
+        [21, 25],
+        [17, 25],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R4-villeperdue-bouygues-tel-sports",
+      "leg": "R",
+      "round": 4,
+      "date": "2011-03-31T20:30:00+02:00",
+      "home": "villeperdue",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase municipal",
+      "venueId": 26,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 23],
+        [16, 25],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R5-us-chambray-5-usr-3",
+      "leg": "R",
+      "round": 5,
+      "date": "2011-04-05T20:00:00+02:00",
+      "home": "us-chambray-5",
+      "away": "usr-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [26, 24],
+        [12, 25],
+        [25, 23],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R5-csa-ba-705-1-villeperdue",
+      "leg": "R",
+      "round": 5,
+      "date": "2011-04-05T20:00:00+02:00",
+      "home": "csa-ba-705-1",
+      "away": "villeperdue",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [25, 15],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R5-blere-vb-3-as-luynes-3",
+      "leg": "R",
+      "round": 5,
+      "date": "2011-04-07T20:30:00+02:00",
+      "home": "blere-vb-3",
+      "away": "as-luynes-3",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 17],
+        [25, 13],
+        [25, 15]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R5-joue-vb-3-rs-saint-cyr-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2011-04-08T20:30:00+02:00",
+      "home": "joue-vb-3",
+      "away": "rs-saint-cyr-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [21, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R6-bouygues-tel-sports-joue-vb-3",
+      "leg": "R",
+      "round": 6,
+      "date": "2011-04-13T20:00:00+02:00",
+      "home": "bouygues-tel-sports",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 23],
+        [24, 26],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R6-rs-saint-cyr-1-csa-ba-705-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2011-04-13T20:30:00+02:00",
+      "home": "rs-saint-cyr-1",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [25, 9],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R6-usr-3-as-luynes-3",
+      "leg": "R",
+      "round": 6,
+      "date": "2011-04-13T20:30:00+02:00",
+      "home": "usr-3",
+      "away": "as-luynes-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 17],
+        [25, 11],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R6-blere-vb-3-eso-4",
+      "leg": "R",
+      "round": 6,
+      "date": "2011-04-14T20:30:00+02:00",
+      "home": "blere-vb-3",
+      "away": "eso-4",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2010-E-R7-as-luynes-3-eso-4",
+      "leg": "R",
+      "round": 7,
+      "date": "2011-05-04T20:00:00+02:00",
+      "home": "as-luynes-3",
+      "away": "eso-4",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 7],
+        [25, 13],
+        [25, 13]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R7-rs-saint-cyr-1-bouygues-tel-sports",
+      "leg": "R",
+      "round": 7,
+      "date": "2011-05-04T20:30:00+02:00",
+      "home": "rs-saint-cyr-1",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2010-E-R7-usr-3-blere-vb-3",
+      "leg": "R",
+      "round": 7,
+      "date": "2011-05-04T20:30:00+02:00",
+      "home": "usr-3",
+      "away": "blere-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [29, 27],
+        [22, 25],
+        [16, 25],
+        [25, 22],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R7-villeperdue-us-chambray-5",
+      "leg": "R",
+      "round": 7,
+      "date": "2011-05-05T20:30:00+02:00",
+      "home": "villeperdue",
+      "away": "us-chambray-5",
+      "venue": "Gymnase municipal",
+      "venueId": 26,
+      "status": "validated",
+      "sets": [
+        [6, 25],
+        [20, 25],
+        [27, 25],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R8-csa-ba-705-1-usr-3",
+      "leg": "R",
+      "round": 8,
+      "date": "2010-06-14T20:00:00+02:00",
+      "home": "csa-ba-705-1",
+      "away": "usr-3",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [22, 25],
+        [25, 19],
+        [20, 25],
+        [15, 4]
+      ],
+      "score": [3, 2],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R8-eso-4-joue-vb-3",
+      "leg": "R",
+      "round": 8,
+      "date": "2011-05-11T20:00:00+02:00",
+      "home": "eso-4",
+      "away": "joue-vb-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [6, 25],
+        [10, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R8-bouygues-tel-sports-blere-vb-3",
+      "leg": "R",
+      "round": 8,
+      "date": "2011-05-11T20:00:00+02:00",
+      "home": "bouygues-tel-sports",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [16, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R8-villeperdue-rs-saint-cyr-1",
+      "leg": "R",
+      "round": 8,
+      "date": "2011-05-12T20:30:00+02:00",
+      "home": "villeperdue",
+      "away": "rs-saint-cyr-1",
+      "venue": "Gymnase municipal",
+      "venueId": 26,
+      "status": "validated",
+      "sets": [
+        [0, 25],
+        [0, 25],
+        [0, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2010-E-R9-as-luynes-3-us-chambray-5",
+      "leg": "R",
+      "round": 9,
+      "date": "2011-05-18T20:00:00+02:00",
+      "home": "as-luynes-3",
+      "away": "us-chambray-5",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [24, 26],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2010-E-R9-bouygues-tel-sports-usr-3",
+      "leg": "R",
+      "round": 9,
+      "date": "2011-05-18T20:00:00+02:00",
+      "home": "bouygues-tel-sports",
+      "away": "usr-3",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 16],
+        [32, 34],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R9-blere-vb-3-rs-saint-cyr-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2011-06-16T20:30:00+02:00",
+      "home": "blere-vb-3",
+      "away": "rs-saint-cyr-1",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [10, 25],
+        [25, 22],
+        [18, 25],
+        [17, 25]
+      ],
+      "score": [1, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R9-joue-vb-3-villeperdue",
+      "leg": "R",
+      "round": 9,
+      "date": "2011-05-20T20:30:00+02:00",
+      "home": "joue-vb-3",
+      "away": "villeperdue",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [25, 16],
+        [25, 14]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R10-csa-ba-705-1-eso-4",
+      "leg": "R",
+      "round": 10,
+      "date": "2011-05-24T20:00:00+02:00",
+      "home": "csa-ba-705-1",
+      "away": "eso-4",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 7],
+        [25, 14],
+        [25, 9]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R10-as-luynes-3-bouygues-tel-sports",
+      "leg": "R",
+      "round": 10,
+      "date": "2011-05-25T20:00:00+02:00",
+      "home": "as-luynes-3",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [18, 25],
+        [25, 20],
+        [23, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R10-usr-3-villeperdue",
+      "leg": "R",
+      "round": 10,
+      "date": "2011-05-25T20:30:00+02:00",
+      "home": "usr-3",
+      "away": "villeperdue",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 17],
+        [22, 25],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R10-blere-vb-3-us-chambray-5",
+      "leg": "R",
+      "round": 10,
+      "date": "2011-05-26T20:30:00+02:00",
+      "home": "blere-vb-3",
+      "away": "us-chambray-5",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [20, 25],
+        [25, 18],
+        [27, 25]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R11-eso-4-villeperdue",
+      "leg": "R",
+      "round": 11,
+      "date": "2011-06-08T20:00:00+02:00",
+      "home": "eso-4",
+      "away": "villeperdue",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [25, 15],
+        [23, 25],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R11-bouygues-tel-sports-csa-ba-705-1",
+      "leg": "R",
+      "round": 11,
+      "date": "2011-06-08T20:00:00+02:00",
+      "home": "bouygues-tel-sports",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [0, 25],
+        [0, 25],
+        [0, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2010-E-R11-rs-saint-cyr-1-as-luynes-3",
+      "leg": "R",
+      "round": 11,
+      "date": "2011-06-08T20:30:00+02:00",
+      "home": "rs-saint-cyr-1",
+      "away": "as-luynes-3",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 16],
+        [25, 12]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2010-E-R11-joue-vb-3-us-chambray-5",
+      "leg": "R",
+      "round": 11,
+      "date": "2011-06-16T20:30:00+02:00",
+      "home": "joue-vb-3",
+      "away": "us-chambray-5",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 10],
+        [20, 25],
+        [25, 9]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    }
+  ]
+}

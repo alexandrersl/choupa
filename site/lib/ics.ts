@@ -64,7 +64,7 @@ export function matchEvent(match: Match, context: MatchContext): MatchEvent {
     `Poule ${pool}, journée ${match.round} ${match.leg === 'A' ? 'aller' : 'retour'}.`,
     hasResult ? `Résultat : ${homeSets}-${awaySets}${match.sets.length ? ` (${match.sets.map(([h, a]) => `${h}-${a}`).join(', ')})` : ''}.` : '',
     match.status === 'played' ? 'Résultat pas encore validé.' : '',
-    match.forfeit ? `Forfait de ${match.forfeit === 'home' ? home.name : away.name}.` : '',
+    match.forfeit ? (match.forfeit === 'both' ? 'Forfait des deux équipes.' : `Forfait de ${match.forfeit === 'home' ? home.name : away.name}.`) : '',
     waitingForDate ? 'Match reporté, nouvelle date pas encore fixée.' : '',
     match.status === 'missing' ? 'Résultat non connu.' : '',
     'Heure de rendez-vous : le match commence au plus tard 30 minutes après (article 10 du règlement).',

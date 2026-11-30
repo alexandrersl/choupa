@@ -1,0 +1,2277 @@
+{
+  "season": 2018,
+  "pool": "E",
+  "fetchedAt": "2026-11-30T17:16:36+01:00",
+  "teams": [
+    {
+      "id": "as-monts-3",
+      "name": "AS Monts 3",
+      "club": "AS Monts"
+    },
+    {
+      "id": "as-monts-4",
+      "name": "AS Monts 4",
+      "club": "AS Monts"
+    },
+    {
+      "id": "bouygues-tel-sports",
+      "name": "Bouygues Tel Sports",
+      "club": "Bouygues Tel Sports"
+    },
+    {
+      "id": "eso-3",
+      "name": "ESO 3",
+      "club": "ESO"
+    },
+    {
+      "id": "joue-vb-5",
+      "name": "Joué VB 5",
+      "club": "Joué VB"
+    },
+    {
+      "id": "macs-ripault-2",
+      "name": "MACS Ripault 2",
+      "club": "MACS Ripault"
+    },
+    {
+      "id": "mc-mettray",
+      "name": "MC Mettray",
+      "club": "MC Mettray"
+    },
+    {
+      "id": "pl-paul-bert-3",
+      "name": "PL Paul Bert 3",
+      "club": "PL Paul Bert"
+    },
+    {
+      "id": "ste-maure-vb-2",
+      "name": "Ste Maure VB 2",
+      "club": "Ste Maure VB"
+    },
+    {
+      "id": "useab-3",
+      "name": "USEAB 3",
+      "club": "USEAB"
+    },
+    {
+      "id": "vouvray-vb",
+      "name": "Vouvray VB",
+      "club": "Vouvray VB"
+    }
+  ],
+  "matches": [
+    {
+      "id": "2018-E-A1-vouvray-vb-ste-maure-vb-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2018-11-05T21:00:00+01:00",
+      "home": "vouvray-vb",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase Elie Amiand",
+      "venueId": 44,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [21, 25],
+        [25, 13],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A1-bouygues-tel-sports-as-monts-4",
+      "leg": "A",
+      "round": 1,
+      "date": "2018-11-07T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "as-monts-4",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [19, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A1-as-monts-3-mc-mettray",
+      "leg": "A",
+      "round": 1,
+      "date": "2018-11-07T20:15:00+01:00",
+      "home": "as-monts-3",
+      "away": "mc-mettray",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [14, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A1-useab-3-macs-ripault-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2018-11-07T20:30:00+01:00",
+      "home": "useab-3",
+      "away": "macs-ripault-2",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [13, 25],
+        [28, 26],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A1-eso-3-joue-vb-5",
+      "leg": "A",
+      "round": 1,
+      "date": "2018-11-07T21:00:00+01:00",
+      "home": "eso-3",
+      "away": "joue-vb-5",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [16, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A2-pl-paul-bert-3-vouvray-vb",
+      "leg": "A",
+      "round": 2,
+      "date": "2018-11-14T20:00:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "vouvray-vb",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [30, 28],
+        [21, 25],
+        [25, 20],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A2-bouygues-tel-sports-eso-3",
+      "leg": "A",
+      "round": 2,
+      "date": "2018-11-14T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "eso-3",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 13],
+        [22, 25],
+        [27, 29],
+        [8, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A2-as-monts-4-mc-mettray",
+      "leg": "A",
+      "round": 2,
+      "date": "2018-11-14T20:15:00+01:00",
+      "home": "as-monts-4",
+      "away": "mc-mettray",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [18, 25],
+        [23, 25],
+        [25, 18],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A2-ste-maure-vb-2-as-monts-3",
+      "leg": "A",
+      "round": 2,
+      "date": "2018-11-15T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "as-monts-3",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 10],
+        [25, 13],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A2-joue-vb-5-macs-ripault-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2018-11-16T21:00:00+01:00",
+      "home": "joue-vb-5",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [12, 25],
+        [25, 19],
+        [25, 23],
+        [11, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A3-vouvray-vb-macs-ripault-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2018-11-19T21:00:00+01:00",
+      "home": "vouvray-vb",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase Elie Amiand",
+      "venueId": 44,
+      "status": "validated",
+      "sets": [
+        [28, 26],
+        [24, 26],
+        [21, 25],
+        [25, 22],
+        [15, 7]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A3-bouygues-tel-sports-joue-vb-5",
+      "leg": "A",
+      "round": 3,
+      "date": "2018-11-21T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "joue-vb-5",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [11, 25],
+        [16, 25],
+        [25, 27]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A3-as-monts-3-as-monts-4",
+      "leg": "A",
+      "round": 3,
+      "date": "2018-11-21T20:15:00+01:00",
+      "home": "as-monts-3",
+      "away": "as-monts-4",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [17, 25],
+        [17, 25],
+        [9, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A3-useab-3-pl-paul-bert-3",
+      "leg": "A",
+      "round": 3,
+      "date": "2018-11-21T20:30:00+01:00",
+      "home": "useab-3",
+      "away": "pl-paul-bert-3",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [25, 20],
+        [25, 17],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A3-ste-maure-vb-2-mc-mettray",
+      "leg": "A",
+      "round": 3,
+      "date": "2018-11-22T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "mc-mettray",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [23, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A4-vouvray-vb-eso-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2018-11-26T21:00:00+01:00",
+      "home": "vouvray-vb",
+      "away": "eso-3",
+      "venue": "Gymnase Elie Amiand",
+      "venueId": 44,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [28, 26],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A4-bouygues-tel-sports-useab-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2018-11-28T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "useab-3",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 21],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A4-as-monts-4-pl-paul-bert-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2018-11-28T20:15:00+01:00",
+      "home": "as-monts-4",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 22],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A4-ste-maure-vb-2-macs-ripault-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2018-11-29T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [15, 25],
+        [25, 17],
+        [25, 18],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A4-joue-vb-5-mc-mettray",
+      "leg": "A",
+      "round": 4,
+      "date": "2018-11-30T21:00:00+01:00",
+      "home": "joue-vb-5",
+      "away": "mc-mettray",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 17],
+        [25, 22],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A5-pl-paul-bert-3-eso-3",
+      "leg": "A",
+      "round": 5,
+      "date": "2018-12-05T20:00:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "eso-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [23, 25],
+        [21, 25],
+        [25, 22],
+        [16, 18]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A5-as-monts-4-macs-ripault-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2018-12-05T20:15:00+01:00",
+      "home": "as-monts-4",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [23, 25],
+        [30, 28],
+        [24, 26],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A5-useab-3-as-monts-3",
+      "leg": "A",
+      "round": 5,
+      "date": "2018-12-05T20:30:00+01:00",
+      "home": "useab-3",
+      "away": "as-monts-3",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [15, 25],
+        [20, 25],
+        [17, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A5-mc-mettray-vouvray-vb",
+      "leg": "A",
+      "round": 5,
+      "date": "2018-12-07T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "vouvray-vb",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [15, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A5-joue-vb-5-ste-maure-vb-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2019-02-22T21:00:00+01:00",
+      "home": "joue-vb-5",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 12],
+        [15, 25],
+        [25, 12],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A6-bouygues-tel-sports-vouvray-vb",
+      "leg": "A",
+      "round": 6,
+      "date": "2018-12-12T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "vouvray-vb",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [18, 25],
+        [12, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A6-pl-paul-bert-3-ste-maure-vb-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2018-12-12T20:00:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [14, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A6-as-monts-3-eso-3",
+      "leg": "A",
+      "round": 6,
+      "date": "2018-12-12T20:15:00+01:00",
+      "home": "as-monts-3",
+      "away": "eso-3",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [17, 25],
+        [25, 17],
+        [22, 25],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A6-mc-mettray-macs-ripault-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2018-12-14T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [14, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A6-joue-vb-5-useab-3",
+      "leg": "A",
+      "round": 6,
+      "date": "2018-12-14T21:00:00+01:00",
+      "home": "joue-vb-5",
+      "away": "useab-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 14],
+        [23, 25],
+        [25, 12]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A7-vouvray-vb-useab-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2018-12-17T21:00:00+01:00",
+      "home": "vouvray-vb",
+      "away": "useab-3",
+      "venue": "Gymnase Elie Amiand",
+      "venueId": 44,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 12],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A7-bouygues-tel-sports-pl-paul-bert-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2019-02-06T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 23],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A7-as-monts-4-ste-maure-vb-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2018-12-19T20:15:00+01:00",
+      "home": "as-monts-4",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [16, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A7-macs-ripault-2-as-monts-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2018-12-20T19:30:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "as-monts-3",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 5],
+        [23, 25],
+        [25, 12],
+        [27, 25]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A7-mc-mettray-eso-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2018-12-21T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "eso-3",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [23, 25],
+        [25, 18],
+        [22, 25],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A8-vouvray-vb-joue-vb-5",
+      "leg": "A",
+      "round": 8,
+      "date": "2019-01-07T21:00:00+01:00",
+      "home": "vouvray-vb",
+      "away": "joue-vb-5",
+      "venue": "Gymnase Elie Amiand",
+      "venueId": 44,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 11],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A8-pl-paul-bert-3-as-monts-3",
+      "leg": "A",
+      "round": 8,
+      "date": "2019-01-09T20:00:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "as-monts-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [25, 23],
+        [22, 25],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A8-as-monts-4-useab-3",
+      "leg": "A",
+      "round": 8,
+      "date": "2019-01-09T20:15:00+01:00",
+      "home": "as-monts-4",
+      "away": "useab-3",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [21, 25],
+        [25, 17],
+        [25, 18],
+        [21, 19]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A8-eso-3-ste-maure-vb-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2019-01-09T20:30:00+01:00",
+      "home": "eso-3",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [22, 25],
+        [25, 16],
+        [17, 25],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A8-mc-mettray-bouygues-tel-sports",
+      "leg": "A",
+      "round": 8,
+      "date": "2019-01-11T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 17],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A9-vouvray-vb-as-monts-4",
+      "leg": "A",
+      "round": 9,
+      "date": "2019-01-14T21:00:00+01:00",
+      "home": "vouvray-vb",
+      "away": "as-monts-4",
+      "venue": "Gymnase Elie Amiand",
+      "venueId": 44,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [26, 24],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A9-as-monts-3-bouygues-tel-sports",
+      "leg": "A",
+      "round": 9,
+      "date": "2019-01-16T20:15:00+01:00",
+      "home": "as-monts-3",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [29, 27],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A9-eso-3-macs-ripault-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2019-01-16T20:30:00+01:00",
+      "home": "eso-3",
+      "away": "macs-ripault-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [12, 25],
+        [25, 23],
+        [18, 25],
+        [14, 16]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A9-mc-mettray-useab-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2019-01-18T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "useab-3",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [22, 25],
+        [25, 18],
+        [14, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A9-joue-vb-5-pl-paul-bert-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2019-01-18T21:00:00+01:00",
+      "home": "joue-vb-5",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [26, 28],
+        [25, 6],
+        [25, 20],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A10-vouvray-vb-as-monts-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2019-01-21T21:00:00+01:00",
+      "home": "vouvray-vb",
+      "away": "as-monts-3",
+      "venue": "Gymnase Elie Amiand",
+      "venueId": 44,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [21, 25],
+        [25, 19],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A10-as-monts-4-joue-vb-5",
+      "leg": "A",
+      "round": 10,
+      "date": "2019-01-23T20:15:00+01:00",
+      "home": "as-monts-4",
+      "away": "joue-vb-5",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 12],
+        [21, 25],
+        [25, 21],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A10-eso-3-useab-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2019-01-23T21:00:00+01:00",
+      "home": "eso-3",
+      "away": "useab-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [25, 17],
+        [26, 28],
+        [25, 20],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A10-macs-ripault-2-pl-paul-bert-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2019-01-24T19:30:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 19],
+        [25, 16],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A10-ste-maure-vb-2-bouygues-tel-sports",
+      "leg": "A",
+      "round": 10,
+      "date": "2019-01-24T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 16],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A11-pl-paul-bert-3-mc-mettray",
+      "leg": "A",
+      "round": 11,
+      "date": "2019-01-30T20:00:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "mc-mettray",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [23, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A11-as-monts-3-joue-vb-5",
+      "leg": "A",
+      "round": 11,
+      "date": "2019-01-30T20:15:00+01:00",
+      "home": "as-monts-3",
+      "away": "joue-vb-5",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [11, 25],
+        [27, 25],
+        [25, 19],
+        [23, 25],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A11-eso-3-as-monts-4",
+      "leg": "A",
+      "round": 11,
+      "date": "2019-01-30T21:00:00+01:00",
+      "home": "eso-3",
+      "away": "as-monts-4",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [23, 25],
+        [18, 25],
+        [25, 20],
+        [6, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A11-macs-ripault-2-bouygues-tel-sports",
+      "leg": "A",
+      "round": 11,
+      "date": "2019-01-31T19:30:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [25, 14],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-A11-ste-maure-vb-2-useab-3",
+      "leg": "A",
+      "round": 11,
+      "date": "2019-01-31T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "useab-3",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 18],
+        [10, 25],
+        [24, 26],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R1-as-monts-4-bouygues-tel-sports",
+      "leg": "R",
+      "round": 1,
+      "date": "2019-02-27T20:15:00+01:00",
+      "home": "as-monts-4",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 13],
+        [11, 25],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R1-macs-ripault-2-useab-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2019-02-28T19:30:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "useab-3",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [19, 25],
+        [25, 12],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R1-ste-maure-vb-2-vouvray-vb",
+      "leg": "R",
+      "round": 1,
+      "date": "2019-02-28T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "vouvray-vb",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [21, 25],
+        [19, 25],
+        [24, 26]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R1-mc-mettray-as-monts-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2019-03-01T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "as-monts-3",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [17, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R1-joue-vb-5-eso-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2019-03-01T21:00:00+01:00",
+      "home": "joue-vb-5",
+      "away": "eso-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 19],
+        [26, 28],
+        [18, 25],
+        [16, 18]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R2-vouvray-vb-pl-paul-bert-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2019-03-04T21:00:00+01:00",
+      "home": "vouvray-vb",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase Elie Amiand",
+      "venueId": 44,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 18],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R2-as-monts-3-ste-maure-vb-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2019-03-06T20:15:00+01:00",
+      "home": "as-monts-3",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [18, 25],
+        [25, 13],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R2-eso-3-bouygues-tel-sports",
+      "leg": "R",
+      "round": 2,
+      "date": "2019-03-06T21:00:00+01:00",
+      "home": "eso-3",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 18],
+        [18, 25],
+        [29, 27]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R2-macs-ripault-2-joue-vb-5",
+      "leg": "R",
+      "round": 2,
+      "date": "2019-03-07T19:30:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "joue-vb-5",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 16],
+        [21, 25],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R2-mc-mettray-as-monts-4",
+      "leg": "R",
+      "round": 2,
+      "date": "2019-03-08T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "as-monts-4",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [16, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R3-pl-paul-bert-3-useab-3",
+      "leg": "R",
+      "round": 3,
+      "date": "2019-05-29T20:00:00+02:00",
+      "home": "pl-paul-bert-3",
+      "away": "useab-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [11, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R3-as-monts-4-as-monts-3",
+      "leg": "R",
+      "round": 3,
+      "date": "2019-03-13T20:15:00+01:00",
+      "home": "as-monts-4",
+      "away": "as-monts-3",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 19],
+        [24, 26],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R3-macs-ripault-2-vouvray-vb",
+      "leg": "R",
+      "round": 3,
+      "date": "2019-03-14T19:30:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "vouvray-vb",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [8, 25],
+        [13, 25],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R3-mc-mettray-ste-maure-vb-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2019-03-15T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [24, 26],
+        [16, 25],
+        [17, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R3-joue-vb-5-bouygues-tel-sports",
+      "leg": "R",
+      "round": 3,
+      "date": "2019-04-19T21:00:00+02:00",
+      "home": "joue-vb-5",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 12],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R4-pl-paul-bert-3-as-monts-4",
+      "leg": "R",
+      "round": 4,
+      "date": "2019-06-19T20:00:00+02:00",
+      "home": "pl-paul-bert-3",
+      "away": "as-monts-4",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [22, 25],
+        [18, 25],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R4-eso-3-vouvray-vb",
+      "leg": "R",
+      "round": 4,
+      "date": "2019-03-20T20:30:00+01:00",
+      "home": "eso-3",
+      "away": "vouvray-vb",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [18, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R4-useab-3-bouygues-tel-sports",
+      "leg": "R",
+      "round": 4,
+      "date": "2019-03-20T20:30:00+01:00",
+      "home": "useab-3",
+      "away": "bouygues-tel-sports",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 15],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R4-macs-ripault-2-ste-maure-vb-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2019-03-21T19:30:00+01:00",
+      "home": "macs-ripault-2",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 22],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R4-mc-mettray-joue-vb-5",
+      "leg": "R",
+      "round": 4,
+      "date": "2019-03-22T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "joue-vb-5",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [25, 23],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R5-vouvray-vb-mc-mettray",
+      "leg": "R",
+      "round": 5,
+      "date": "2019-03-25T21:00:00+01:00",
+      "home": "vouvray-vb",
+      "away": "mc-mettray",
+      "venue": "Gymnase Elie Amiand",
+      "venueId": 44,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 17],
+        [25, 12]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R5-as-monts-3-useab-3",
+      "leg": "R",
+      "round": 5,
+      "date": "2019-03-27T20:15:00+01:00",
+      "home": "as-monts-3",
+      "away": "useab-3",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 20],
+        [25, 12]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R5-eso-3-pl-paul-bert-3",
+      "leg": "R",
+      "round": 5,
+      "date": "2019-03-27T20:30:00+01:00",
+      "home": "eso-3",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 15],
+        [18, 25],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R5-ste-maure-vb-2-joue-vb-5",
+      "leg": "R",
+      "round": 5,
+      "date": "2019-03-28T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "joue-vb-5",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [22, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R5-macs-ripault-2-as-monts-4",
+      "leg": "R",
+      "round": 5,
+      "date": "2019-04-16T20:30:00+02:00",
+      "home": "macs-ripault-2",
+      "away": "as-monts-4",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [21, 25],
+        [25, 23],
+        [18, 25],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R6-vouvray-vb-bouygues-tel-sports",
+      "leg": "R",
+      "round": 6,
+      "date": "2019-05-20T21:00:00+02:00",
+      "home": "vouvray-vb",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase Elie Amiand",
+      "venueId": 44,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 12],
+        [25, 12]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R6-eso-3-as-monts-3",
+      "leg": "R",
+      "round": 6,
+      "date": "2019-04-03T20:30:00+02:00",
+      "home": "eso-3",
+      "away": "as-monts-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 18],
+        [24, 26],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R6-useab-3-joue-vb-5",
+      "leg": "R",
+      "round": 6,
+      "date": "2019-04-03T20:30:00+02:00",
+      "home": "useab-3",
+      "away": "joue-vb-5",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [14, 25],
+        [26, 24],
+        [16, 25],
+        [11, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R6-macs-ripault-2-mc-mettray",
+      "leg": "R",
+      "round": 6,
+      "date": "2019-04-04T19:30:00+02:00",
+      "home": "macs-ripault-2",
+      "away": "mc-mettray",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 20],
+        [26, 24]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R6-ste-maure-vb-2-pl-paul-bert-3",
+      "leg": "R",
+      "round": 6,
+      "date": "2019-04-04T20:00:00+02:00",
+      "home": "ste-maure-vb-2",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 13],
+        [19, 25],
+        [25, 13],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R7-pl-paul-bert-3-bouygues-tel-sports",
+      "leg": "R",
+      "round": 7,
+      "date": "2019-04-24T20:00:00+02:00",
+      "home": "pl-paul-bert-3",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [26, 24],
+        [23, 25],
+        [12, 25],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R7-as-monts-3-macs-ripault-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2019-04-24T20:15:00+02:00",
+      "home": "as-monts-3",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [15, 25],
+        [15, 25],
+        [25, 20],
+        [6, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R7-useab-3-vouvray-vb",
+      "leg": "R",
+      "round": 7,
+      "date": "2019-04-24T20:30:00+02:00",
+      "home": "useab-3",
+      "away": "vouvray-vb",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [26, 24],
+        [14, 25],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R7-eso-3-mc-mettray",
+      "leg": "R",
+      "round": 7,
+      "date": "2019-04-24T21:00:00+02:00",
+      "home": "eso-3",
+      "away": "mc-mettray",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 16],
+        [22, 25],
+        [25, 22],
+        [15, 9]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R7-ste-maure-vb-2-as-monts-4",
+      "leg": "R",
+      "round": 7,
+      "date": "2019-04-25T20:00:00+02:00",
+      "home": "ste-maure-vb-2",
+      "away": "as-monts-4",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 23],
+        [25, 23],
+        [27, 25]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R8-bouygues-tel-sports-mc-mettray",
+      "leg": "R",
+      "round": 8,
+      "date": "2019-05-15T20:00:00+02:00",
+      "home": "bouygues-tel-sports",
+      "away": "mc-mettray",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 13],
+        [25, 10],
+        [23, 25],
+        [15, 7]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R8-as-monts-3-pl-paul-bert-3",
+      "leg": "R",
+      "round": 8,
+      "date": "2019-05-15T20:15:00+02:00",
+      "home": "as-monts-3",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 15],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R8-useab-3-as-monts-4",
+      "leg": "R",
+      "round": 8,
+      "date": "2019-05-15T20:30:00+02:00",
+      "home": "useab-3",
+      "away": "as-monts-4",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [26, 28],
+        [25, 13],
+        [22, 25],
+        [25, 14],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R8-ste-maure-vb-2-eso-3",
+      "leg": "R",
+      "round": 8,
+      "date": "2019-05-16T20:00:00+02:00",
+      "home": "ste-maure-vb-2",
+      "away": "eso-3",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 17],
+        [13, 25],
+        [13, 25],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R8-joue-vb-5-vouvray-vb",
+      "leg": "R",
+      "round": 8,
+      "date": "2019-05-17T21:00:00+02:00",
+      "home": "joue-vb-5",
+      "away": "vouvray-vb",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [17, 25],
+        [25, 19],
+        [14, 25],
+        [8, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R9-pl-paul-bert-3-joue-vb-5",
+      "leg": "R",
+      "round": 9,
+      "date": "2019-05-22T20:00:00+02:00",
+      "home": "pl-paul-bert-3",
+      "away": "joue-vb-5",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [28, 26],
+        [19, 25],
+        [23, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R9-bouygues-tel-sports-as-monts-3",
+      "leg": "R",
+      "round": 9,
+      "date": "2019-05-22T20:00:00+02:00",
+      "home": "bouygues-tel-sports",
+      "away": "as-monts-3",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [22, 25],
+        [19, 25],
+        [25, 16],
+        [9, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R9-as-monts-4-vouvray-vb",
+      "leg": "R",
+      "round": 9,
+      "date": "2019-05-22T20:15:00+02:00",
+      "home": "as-monts-4",
+      "away": "vouvray-vb",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [17, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R9-useab-3-mc-mettray",
+      "leg": "R",
+      "round": 9,
+      "date": "2019-05-22T20:30:00+02:00",
+      "home": "useab-3",
+      "away": "mc-mettray",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 21],
+        [17, 25],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R9-macs-ripault-2-eso-3",
+      "leg": "R",
+      "round": 9,
+      "date": "2019-05-23T19:30:00+02:00",
+      "home": "macs-ripault-2",
+      "away": "eso-3",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [20, 25],
+        [25, 20],
+        [25, 10]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R10-bouygues-tel-sports-ste-maure-vb-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2019-06-05T20:00:00+02:00",
+      "home": "bouygues-tel-sports",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 20],
+        [17, 25],
+        [25, 22],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R10-pl-paul-bert-3-macs-ripault-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2019-06-05T20:00:00+02:00",
+      "home": "pl-paul-bert-3",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [10, 25],
+        [18, 25],
+        [25, 21],
+        [15, 9]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R10-as-monts-3-vouvray-vb",
+      "leg": "R",
+      "round": 10,
+      "date": "2019-06-05T20:15:00+02:00",
+      "home": "as-monts-3",
+      "away": "vouvray-vb",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [22, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R10-useab-3-eso-3",
+      "leg": "R",
+      "round": 10,
+      "date": "2019-06-05T20:30:00+02:00",
+      "home": "useab-3",
+      "away": "eso-3",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 18],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R10-joue-vb-5-as-monts-4",
+      "leg": "R",
+      "round": 10,
+      "date": "2019-06-07T21:00:00+02:00",
+      "home": "joue-vb-5",
+      "away": "as-monts-4",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 19],
+        [20, 25],
+        [25, 13]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R11-bouygues-tel-sports-macs-ripault-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2019-06-12T20:00:00+02:00",
+      "home": "bouygues-tel-sports",
+      "away": "macs-ripault-2",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [11, 25],
+        [22, 25],
+        [24, 26]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R11-as-monts-4-eso-3",
+      "leg": "R",
+      "round": 11,
+      "date": "2019-06-12T20:15:00+02:00",
+      "home": "as-monts-4",
+      "away": "eso-3",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 18],
+        [25, 18],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R11-useab-3-ste-maure-vb-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2019-06-12T20:30:00+02:00",
+      "home": "useab-3",
+      "away": "ste-maure-vb-2",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [13, 25],
+        [25, 10],
+        [17, 25],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R11-mc-mettray-pl-paul-bert-3",
+      "leg": "R",
+      "round": 11,
+      "date": "2019-06-14T20:30:00+02:00",
+      "home": "mc-mettray",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [22, 25],
+        [25, 20],
+        [15, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-E-R11-joue-vb-5-as-monts-3",
+      "leg": "R",
+      "round": 11,
+      "date": "2019-06-14T21:00:00+02:00",
+      "home": "joue-vb-5",
+      "away": "as-monts-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 10],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    }
+  ]
+}

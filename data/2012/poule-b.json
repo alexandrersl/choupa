@@ -1,0 +1,2705 @@
+{
+  "season": 2012,
+  "pool": "B",
+  "fetchedAt": "2026-11-30T17:16:36+01:00",
+  "teams": [
+    {
+      "id": "amboise-vb-1",
+      "name": "Amboise VB 1",
+      "club": "Amboise VB"
+    },
+    {
+      "id": "as-monts-1",
+      "name": "AS Monts 1",
+      "club": "AS Monts"
+    },
+    {
+      "id": "astut-1",
+      "name": "ASTUT 1",
+      "club": "ASTUT"
+    },
+    {
+      "id": "asv-poceen",
+      "name": "ASV Pocéen",
+      "club": "ASV Pocéen"
+    },
+    {
+      "id": "eso-2",
+      "name": "ESO 2",
+      "club": "ESO"
+    },
+    {
+      "id": "esvres-vb-2",
+      "name": "Esvres VB 2",
+      "club": "Esvres VB"
+    },
+    {
+      "id": "gazelec-1",
+      "name": "Gazélec 1",
+      "club": "Gazélec"
+    },
+    {
+      "id": "joue-vb-2",
+      "name": "Joué VB 2",
+      "club": "Joué VB"
+    },
+    {
+      "id": "ste-maure-vb-1",
+      "name": "Ste Maure VB 1",
+      "club": "Ste Maure VB"
+    },
+    {
+      "id": "us-chambray-2",
+      "name": "US Chambray 2",
+      "club": "US Chambray"
+    },
+    {
+      "id": "useab-2",
+      "name": "USEAB 2",
+      "club": "USEAB"
+    },
+    {
+      "id": "volley-azay-club-1-2058",
+      "name": "Volley Azay Club 1 (2058)",
+      "club": "Volley Azay Club"
+    }
+  ],
+  "matches": [
+    {
+      "id": "2012-B-A1-amboise-vb-1-asv-poceen",
+      "leg": "A",
+      "round": 1,
+      "date": "2012-11-12T20:00:00+01:00",
+      "home": "amboise-vb-1",
+      "away": "asv-poceen",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [17, 25],
+        [13, 25],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A1-eso-2-astut-1",
+      "leg": "A",
+      "round": 1,
+      "date": "2012-11-14T21:00:00+01:00",
+      "home": "eso-2",
+      "away": "astut-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [23, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A1-ste-maure-vb-1-gazelec-1",
+      "leg": "A",
+      "round": 1,
+      "date": "2012-11-15T20:00:00+01:00",
+      "home": "ste-maure-vb-1",
+      "away": "gazelec-1",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [25, 16],
+        [10, 25],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A1-joue-vb-2-us-chambray-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2012-11-15T20:30:00+01:00",
+      "home": "joue-vb-2",
+      "away": "us-chambray-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 19],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A1-useab-2-as-monts-1",
+      "leg": "A",
+      "round": 1,
+      "date": "2012-11-15T20:30:00+01:00",
+      "home": "useab-2",
+      "away": "as-monts-1",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [21, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A1-esvres-vb-2-volley-azay-club-1-2058",
+      "leg": "A",
+      "round": 1,
+      "date": "2012-11-15T20:30:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [23, 25],
+        [25, 19],
+        [16, 25],
+        [15, 17]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A2-amboise-vb-1-us-chambray-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2012-11-19T20:00:00+01:00",
+      "home": "amboise-vb-1",
+      "away": "us-chambray-2",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [26, 24],
+        [23, 25],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A2-volley-azay-club-1-2058-asv-poceen",
+      "leg": "A",
+      "round": 2,
+      "date": "2012-11-21T20:00:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "asv-poceen",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [5, 25],
+        [25, 21],
+        [26, 24],
+        [18, 25],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A2-gazelec-1-as-monts-1",
+      "leg": "A",
+      "round": 2,
+      "date": "2012-11-21T20:30:00+01:00",
+      "home": "gazelec-1",
+      "away": "as-monts-1",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 20],
+        [18, 25],
+        [18, 25],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A2-ste-maure-vb-1-eso-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2013-02-12T20:00:00+01:00",
+      "home": "ste-maure-vb-1",
+      "away": "eso-2",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 18],
+        [23, 25],
+        [20, 25],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A2-esvres-vb-2-useab-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2012-11-22T20:30:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "useab-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [24, 26],
+        [25, 22],
+        [25, 12]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A2-joue-vb-2-astut-1",
+      "leg": "A",
+      "round": 2,
+      "date": "2012-11-22T20:30:00+01:00",
+      "home": "joue-vb-2",
+      "away": "astut-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 27],
+        [13, 25],
+        [25, 11],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A3-asv-poceen-as-monts-1",
+      "leg": "A",
+      "round": 3,
+      "date": "2012-11-27T20:00:00+01:00",
+      "home": "asv-poceen",
+      "away": "as-monts-1",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [24, 26],
+        [25, 17],
+        [25, 16],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A3-eso-2-amboise-vb-1",
+      "leg": "A",
+      "round": 3,
+      "date": "2012-11-28T20:00:00+01:00",
+      "home": "eso-2",
+      "away": "amboise-vb-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [19, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A3-astut-1-esvres-vb-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2012-11-28T20:15:00+01:00",
+      "home": "astut-1",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 20],
+        [23, 25],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A3-gazelec-1-volley-azay-club-1-2058",
+      "leg": "A",
+      "round": 3,
+      "date": "2012-11-28T20:30:00+01:00",
+      "home": "gazelec-1",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 14],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A3-useab-2-us-chambray-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2012-11-29T20:30:00+01:00",
+      "home": "useab-2",
+      "away": "us-chambray-2",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [14, 25],
+        [25, 17],
+        [21, 25],
+        [11, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A3-joue-vb-2-ste-maure-vb-1",
+      "leg": "A",
+      "round": 3,
+      "date": "2012-11-29T20:30:00+01:00",
+      "home": "joue-vb-2",
+      "away": "ste-maure-vb-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 22],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A4-volley-azay-club-1-2058-us-chambray-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2012-12-05T20:00:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "us-chambray-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 20],
+        [19, 25],
+        [25, 14],
+        [18, 16]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A4-astut-1-gazelec-1",
+      "leg": "A",
+      "round": 4,
+      "date": "2012-12-05T20:15:00+01:00",
+      "home": "astut-1",
+      "away": "gazelec-1",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [14, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A4-as-monts-1-eso-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2012-12-05T20:30:00+01:00",
+      "home": "as-monts-1",
+      "away": "eso-2",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [22, 25],
+        [22, 25],
+        [25, 18],
+        [15, 9]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A4-useab-2-joue-vb-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2012-12-06T20:30:00+01:00",
+      "home": "useab-2",
+      "away": "joue-vb-2",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [18, 25],
+        [12, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A4-esvres-vb-2-asv-poceen",
+      "leg": "A",
+      "round": 4,
+      "date": "2012-12-06T20:30:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "asv-poceen",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 23],
+        [20, 25],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A4-amboise-vb-1-ste-maure-vb-1",
+      "leg": "A",
+      "round": 4,
+      "date": "2012-12-07T20:00:00+01:00",
+      "home": "amboise-vb-1",
+      "away": "ste-maure-vb-1",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 14],
+        [25, 14]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A5-us-chambray-2-esvres-vb-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2012-12-11T20:00:00+01:00",
+      "home": "us-chambray-2",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 17],
+        [25, 23],
+        [25, 11]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A5-asv-poceen-ste-maure-vb-1",
+      "leg": "A",
+      "round": 5,
+      "date": "2012-12-11T20:00:00+01:00",
+      "home": "asv-poceen",
+      "away": "ste-maure-vb-1",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 22],
+        [25, 20],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A5-astut-1-useab-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2012-12-12T20:15:00+01:00",
+      "home": "astut-1",
+      "away": "useab-2",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 18],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A5-as-monts-1-amboise-vb-1",
+      "leg": "A",
+      "round": 5,
+      "date": "2012-12-12T20:30:00+01:00",
+      "home": "as-monts-1",
+      "away": "amboise-vb-1",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 27],
+        [25, 20],
+        [17, 25],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A5-gazelec-1-joue-vb-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2013-02-13T20:30:00+01:00",
+      "home": "gazelec-1",
+      "away": "joue-vb-2",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [26, 24],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A5-eso-2-volley-azay-club-1-2058",
+      "leg": "A",
+      "round": 5,
+      "date": "2012-12-12T21:00:00+01:00",
+      "home": "eso-2",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 15],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A6-amboise-vb-1-esvres-vb-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2012-12-17T20:00:00+01:00",
+      "home": "amboise-vb-1",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 19],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A6-asv-poceen-joue-vb-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2012-12-18T20:00:00+01:00",
+      "home": "asv-poceen",
+      "away": "joue-vb-2",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [16, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A6-astut-1-us-chambray-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2012-12-19T20:15:00+01:00",
+      "home": "astut-1",
+      "away": "us-chambray-2",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 23],
+        [31, 29],
+        [20, 25],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A6-gazelec-1-eso-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2012-12-19T20:30:00+01:00",
+      "home": "gazelec-1",
+      "away": "eso-2",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 18],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A6-ste-maure-vb-1-as-monts-1",
+      "leg": "A",
+      "round": 6,
+      "date": "2012-12-20T20:00:00+01:00",
+      "home": "ste-maure-vb-1",
+      "away": "as-monts-1",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [25, 19],
+        [19, 25],
+        [25, 10],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A6-useab-2-volley-azay-club-1-2058",
+      "leg": "A",
+      "round": 6,
+      "date": "2012-12-20T20:30:00+01:00",
+      "home": "useab-2",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [23, 25],
+        [25, 19],
+        [19, 25],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A7-asv-poceen-astut-1",
+      "leg": "A",
+      "round": 7,
+      "date": "2013-01-08T20:00:00+01:00",
+      "home": "asv-poceen",
+      "away": "astut-1",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 17],
+        [17, 25],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A7-us-chambray-2-gazelec-1",
+      "leg": "A",
+      "round": 7,
+      "date": "2013-01-08T20:00:00+01:00",
+      "home": "us-chambray-2",
+      "away": "gazelec-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [25, 20],
+        [12, 25],
+        [17, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A7-eso-2-joue-vb-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2013-01-09T20:00:00+01:00",
+      "home": "eso-2",
+      "away": "joue-vb-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [18, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A7-volley-azay-club-1-2058-as-monts-1",
+      "leg": "A",
+      "round": 7,
+      "date": "2013-01-09T20:00:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "as-monts-1",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [23, 25],
+        [18, 25],
+        [25, 22],
+        [9, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A7-esvres-vb-2-ste-maure-vb-1",
+      "leg": "A",
+      "round": 7,
+      "date": "2013-01-10T20:30:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "ste-maure-vb-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 13],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A7-amboise-vb-1-useab-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2013-01-11T20:00:00+01:00",
+      "home": "amboise-vb-1",
+      "away": "useab-2",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 13],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A8-us-chambray-2-asv-poceen",
+      "leg": "A",
+      "round": 8,
+      "date": "2013-01-15T20:00:00+01:00",
+      "home": "us-chambray-2",
+      "away": "asv-poceen",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [21, 25],
+        [25, 21],
+        [19, 25],
+        [11, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A8-gazelec-1-amboise-vb-1",
+      "leg": "A",
+      "round": 8,
+      "date": "2013-02-27T20:30:00+01:00",
+      "home": "gazelec-1",
+      "away": "amboise-vb-1",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 19],
+        [27, 29],
+        [20, 25],
+        [9, 15]
+      ],
+      "score": [2, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A8-as-monts-1-astut-1",
+      "leg": "A",
+      "round": 8,
+      "date": "2013-01-16T20:30:00+01:00",
+      "home": "as-monts-1",
+      "away": "astut-1",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [21, 25],
+        [31, 29],
+        [25, 12],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A8-eso-2-esvres-vb-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2013-01-16T21:00:00+01:00",
+      "home": "eso-2",
+      "away": "esvres-vb-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [21, 25],
+        [25, 23],
+        [25, 21],
+        [15, 9]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A8-ste-maure-vb-1-useab-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2013-01-17T20:00:00+01:00",
+      "home": "ste-maure-vb-1",
+      "away": "useab-2",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 22],
+        [17, 25],
+        [27, 29]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A8-joue-vb-2-volley-azay-club-1-2058",
+      "leg": "A",
+      "round": 8,
+      "date": "2013-01-17T20:30:00+01:00",
+      "home": "joue-vb-2",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 21],
+        [26, 24]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A9-us-chambray-2-eso-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2013-01-22T20:00:00+01:00",
+      "home": "us-chambray-2",
+      "away": "eso-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [22, 25],
+        [11, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A9-volley-azay-club-1-2058-amboise-vb-1",
+      "leg": "A",
+      "round": 9,
+      "date": "2013-01-23T20:00:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "amboise-vb-1",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [16, 25],
+        [17, 25],
+        [25, 23],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A9-astut-1-ste-maure-vb-1",
+      "leg": "A",
+      "round": 9,
+      "date": "2013-01-23T20:15:00+01:00",
+      "home": "astut-1",
+      "away": "ste-maure-vb-1",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [26, 28],
+        [25, 20],
+        [25, 16],
+        [26, 28],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A9-as-monts-1-joue-vb-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2013-01-23T20:30:00+01:00",
+      "home": "as-monts-1",
+      "away": "joue-vb-2",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [22, 25],
+        [10, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A9-gazelec-1-esvres-vb-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2013-01-23T20:30:00+01:00",
+      "home": "gazelec-1",
+      "away": "esvres-vb-2",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 16],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A9-useab-2-asv-poceen",
+      "leg": "A",
+      "round": 9,
+      "date": "2013-01-24T20:30:00+01:00",
+      "home": "useab-2",
+      "away": "asv-poceen",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [18, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A10-asv-poceen-gazelec-1",
+      "leg": "A",
+      "round": 10,
+      "date": "2013-01-29T20:00:00+01:00",
+      "home": "asv-poceen",
+      "away": "gazelec-1",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [14, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A10-us-chambray-2-ste-maure-vb-1",
+      "leg": "A",
+      "round": 10,
+      "date": "2013-01-29T20:00:00+01:00",
+      "home": "us-chambray-2",
+      "away": "ste-maure-vb-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [22, 25],
+        [20, 25],
+        [25, 20],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A10-eso-2-useab-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2013-01-30T20:00:00+01:00",
+      "home": "eso-2",
+      "away": "useab-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [22, 25],
+        [25, 8],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A10-astut-1-volley-azay-club-1-2058",
+      "leg": "A",
+      "round": 10,
+      "date": "2013-01-30T20:15:00+01:00",
+      "home": "astut-1",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [25, 20],
+        [23, 25],
+        [26, 24]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A10-as-monts-1-esvres-vb-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2013-01-30T20:30:00+01:00",
+      "home": "as-monts-1",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 19],
+        [13, 25],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A10-joue-vb-2-amboise-vb-1",
+      "leg": "A",
+      "round": 10,
+      "date": "2013-01-31T20:30:00+01:00",
+      "home": "joue-vb-2",
+      "away": "amboise-vb-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [20, 25],
+        [28, 26],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A11-us-chambray-2-as-monts-1",
+      "leg": "A",
+      "round": 11,
+      "date": "2013-02-05T20:00:00+01:00",
+      "home": "us-chambray-2",
+      "away": "as-monts-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [24, 26],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A11-asv-poceen-eso-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2013-02-05T20:00:00+01:00",
+      "home": "asv-poceen",
+      "away": "eso-2",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 12],
+        [26, 24]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A11-gazelec-1-useab-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2013-02-06T20:30:00+01:00",
+      "home": "gazelec-1",
+      "away": "useab-2",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 12],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A11-ste-maure-vb-1-volley-azay-club-1-2058",
+      "leg": "A",
+      "round": 11,
+      "date": "2013-02-07T20:00:00+01:00",
+      "home": "ste-maure-vb-1",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 19],
+        [24, 26],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A11-esvres-vb-2-joue-vb-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2013-02-07T20:30:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "joue-vb-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [20, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-A11-amboise-vb-1-astut-1",
+      "leg": "A",
+      "round": 11,
+      "date": "2013-02-08T20:00:00+01:00",
+      "home": "amboise-vb-1",
+      "away": "astut-1",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 19],
+        [25, 12],
+        [25, 14]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R1-us-chambray-2-joue-vb-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2013-03-05T20:00:00+01:00",
+      "home": "us-chambray-2",
+      "away": "joue-vb-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [26, 24],
+        [22, 25],
+        [25, 22],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R1-asv-poceen-amboise-vb-1",
+      "leg": "R",
+      "round": 1,
+      "date": "2013-04-02T20:00:00+02:00",
+      "home": "asv-poceen",
+      "away": "amboise-vb-1",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [22, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R1-volley-azay-club-1-2058-esvres-vb-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2013-03-06T20:00:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 27],
+        [26, 24],
+        [25, 13],
+        [15, 9]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R1-astut-1-eso-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2013-03-06T20:15:00+01:00",
+      "home": "astut-1",
+      "away": "eso-2",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 22],
+        [17, 25],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R1-as-monts-1-useab-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2013-03-06T20:30:00+01:00",
+      "home": "as-monts-1",
+      "away": "useab-2",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [28, 26],
+        [28, 26]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R1-gazelec-1-ste-maure-vb-1",
+      "leg": "R",
+      "round": 1,
+      "date": "2013-03-06T20:30:00+01:00",
+      "home": "gazelec-1",
+      "away": "ste-maure-vb-1",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [25, 20],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R2-asv-poceen-volley-azay-club-1-2058",
+      "leg": "R",
+      "round": 2,
+      "date": "2013-03-12T20:00:00+01:00",
+      "home": "asv-poceen",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 23],
+        [18, 25],
+        [23, 25],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R2-us-chambray-2-amboise-vb-1",
+      "leg": "R",
+      "round": 2,
+      "date": "2013-03-12T20:00:00+01:00",
+      "home": "us-chambray-2",
+      "away": "amboise-vb-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [16, 25],
+        [25, 27]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R2-eso-2-ste-maure-vb-1",
+      "leg": "R",
+      "round": 2,
+      "date": "2013-03-13T20:00:00+01:00",
+      "home": "eso-2",
+      "away": "ste-maure-vb-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [20, 25],
+        [17, 25],
+        [25, 22],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R2-astut-1-joue-vb-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2013-03-13T20:15:00+01:00",
+      "home": "astut-1",
+      "away": "joue-vb-2",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 14],
+        [25, 23],
+        [11, 25],
+        [11, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R2-as-monts-1-gazelec-1",
+      "leg": "R",
+      "round": 2,
+      "date": "2013-03-13T20:30:00+01:00",
+      "home": "as-monts-1",
+      "away": "gazelec-1",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [],
+      "score": [0, 0],
+      "postponed": null,
+      "forfeit": "both"
+    },
+    {
+      "id": "2012-B-R2-useab-2-esvres-vb-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2013-03-14T20:30:00+01:00",
+      "home": "useab-2",
+      "away": "esvres-vb-2",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 23],
+        [21, 25],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R3-amboise-vb-1-eso-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2013-03-18T20:00:00+01:00",
+      "home": "amboise-vb-1",
+      "away": "eso-2",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 23],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R3-us-chambray-2-useab-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2013-03-19T20:00:00+01:00",
+      "home": "us-chambray-2",
+      "away": "useab-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 17],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R3-volley-azay-club-1-2058-gazelec-1",
+      "leg": "R",
+      "round": 3,
+      "date": "2013-03-20T20:00:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "gazelec-1",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [16, 25],
+        [15, 25],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R3-as-monts-1-asv-poceen",
+      "leg": "R",
+      "round": 3,
+      "date": "2013-03-20T20:30:00+01:00",
+      "home": "as-monts-1",
+      "away": "asv-poceen",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 22],
+        [27, 25]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R3-ste-maure-vb-1-joue-vb-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2013-03-21T20:00:00+01:00",
+      "home": "ste-maure-vb-1",
+      "away": "joue-vb-2",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [17, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R3-esvres-vb-2-astut-1",
+      "leg": "R",
+      "round": 3,
+      "date": "2013-03-21T20:30:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "astut-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 21],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R4-us-chambray-2-volley-azay-club-1-2058",
+      "leg": "R",
+      "round": 4,
+      "date": "2013-03-26T20:00:00+01:00",
+      "home": "us-chambray-2",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 8],
+        [25, 23],
+        [23, 25],
+        [19, 17]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R4-asv-poceen-esvres-vb-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2013-03-26T20:00:00+01:00",
+      "home": "asv-poceen",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [22, 25],
+        [25, 12],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R4-eso-2-as-monts-1",
+      "leg": "R",
+      "round": 4,
+      "date": "2013-03-27T20:00:00+01:00",
+      "home": "eso-2",
+      "away": "as-monts-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 18],
+        [12, 25],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R4-gazelec-1-astut-1",
+      "leg": "R",
+      "round": 4,
+      "date": "2013-03-27T20:30:00+01:00",
+      "home": "gazelec-1",
+      "away": "astut-1",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [27, 29],
+        [25, 13],
+        [25, 16],
+        [26, 28],
+        [15, 6]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R4-ste-maure-vb-1-amboise-vb-1",
+      "leg": "R",
+      "round": 4,
+      "date": "2013-03-28T20:00:00+01:00",
+      "home": "ste-maure-vb-1",
+      "away": "amboise-vb-1",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [26, 28],
+        [21, 25],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R4-joue-vb-2-useab-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2013-03-28T20:30:00+01:00",
+      "home": "joue-vb-2",
+      "away": "useab-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 17],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R5-volley-azay-club-1-2058-eso-2",
+      "leg": "R",
+      "round": 5,
+      "date": "2013-04-03T20:00:00+02:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "eso-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [16, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R5-ste-maure-vb-1-asv-poceen",
+      "leg": "R",
+      "round": 5,
+      "date": "2013-04-04T20:00:00+02:00",
+      "home": "ste-maure-vb-1",
+      "away": "asv-poceen",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [25, 21],
+        [23, 25],
+        [12, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R5-esvres-vb-2-us-chambray-2",
+      "leg": "R",
+      "round": 5,
+      "date": "2013-04-04T20:30:00+02:00",
+      "home": "esvres-vb-2",
+      "away": "us-chambray-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [25, 22],
+        [25, 18],
+        [23, 25],
+        [15, 8]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R5-useab-2-astut-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2013-04-04T20:30:00+02:00",
+      "home": "useab-2",
+      "away": "astut-1",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [24, 26],
+        [14, 25],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R5-joue-vb-2-gazelec-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2013-04-04T20:30:00+02:00",
+      "home": "joue-vb-2",
+      "away": "gazelec-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 20],
+        [16, 25],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R5-amboise-vb-1-as-monts-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2013-04-05T20:00:00+02:00",
+      "home": "amboise-vb-1",
+      "away": "as-monts-1",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 13],
+        [25, 21],
+        [24, 26],
+        [15, 7]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R6-us-chambray-2-astut-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2013-04-09T20:00:00+02:00",
+      "home": "us-chambray-2",
+      "away": "astut-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 27],
+        [13, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R6-volley-azay-club-1-2058-useab-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2013-04-10T20:00:00+02:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "useab-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2012-B-R6-as-monts-1-ste-maure-vb-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2013-04-10T20:30:00+02:00",
+      "home": "as-monts-1",
+      "away": "ste-maure-vb-1",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 23],
+        [16, 25],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R6-eso-2-gazelec-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2013-04-10T21:00:00+02:00",
+      "home": "eso-2",
+      "away": "gazelec-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [13, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R6-joue-vb-2-asv-poceen",
+      "leg": "R",
+      "round": 6,
+      "date": "2013-05-02T20:30:00+02:00",
+      "home": "joue-vb-2",
+      "away": "asv-poceen",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 20],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R6-esvres-vb-2-amboise-vb-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2013-04-11T20:30:00+02:00",
+      "home": "esvres-vb-2",
+      "away": "amboise-vb-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [22, 25],
+        [9, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R7-astut-1-asv-poceen",
+      "leg": "R",
+      "round": 7,
+      "date": "2013-05-15T20:15:00+02:00",
+      "home": "astut-1",
+      "away": "asv-poceen",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [22, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R7-as-monts-1-volley-azay-club-1-2058",
+      "leg": "R",
+      "round": 7,
+      "date": "2013-05-15T20:30:00+02:00",
+      "home": "as-monts-1",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [21, 25],
+        [23, 25],
+        [25, 18],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R7-gazelec-1-us-chambray-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2013-05-15T20:30:00+02:00",
+      "home": "gazelec-1",
+      "away": "us-chambray-2",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 21],
+        [24, 26],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R7-ste-maure-vb-1-esvres-vb-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2013-05-16T20:00:00+02:00",
+      "home": "ste-maure-vb-1",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [25, 21],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R7-joue-vb-2-eso-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2013-05-16T20:30:00+02:00",
+      "home": "joue-vb-2",
+      "away": "eso-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [31, 29],
+        [22, 25],
+        [25, 14],
+        [25, 15]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R7-useab-2-amboise-vb-1",
+      "leg": "R",
+      "round": 7,
+      "date": "2013-05-16T20:30:00+02:00",
+      "home": "useab-2",
+      "away": "amboise-vb-1",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [15, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R8-asv-poceen-us-chambray-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2013-05-21T20:00:00+02:00",
+      "home": "asv-poceen",
+      "away": "us-chambray-2",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 17],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R8-volley-azay-club-1-2058-joue-vb-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2013-05-22T20:00:00+02:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "joue-vb-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [25, 21],
+        [15, 25],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R8-astut-1-as-monts-1",
+      "leg": "R",
+      "round": 8,
+      "date": "2013-05-22T20:15:00+02:00",
+      "home": "astut-1",
+      "away": "as-monts-1",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [21, 25],
+        [28, 26],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2012-B-R8-esvres-vb-2-eso-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2013-05-23T20:30:00+02:00",
+      "home": "esvres-vb-2",
+      "away": "eso-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [25, 16],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R8-useab-2-ste-maure-vb-1",
+      "leg": "R",
+      "round": 8,
+      "date": "2013-05-23T20:30:00+02:00",
+      "home": "useab-2",
+      "away": "ste-maure-vb-1",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [19, 25],
+        [25, 17],
+        [17, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R8-amboise-vb-1-gazelec-1",
+      "leg": "R",
+      "round": 8,
+      "date": "2013-05-24T20:00:00+02:00",
+      "home": "amboise-vb-1",
+      "away": "gazelec-1",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [17, 25],
+        [25, 27],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R9-amboise-vb-1-volley-azay-club-1-2058",
+      "leg": "R",
+      "round": 9,
+      "date": "2013-05-27T20:00:00+02:00",
+      "home": "amboise-vb-1",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 19],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R9-asv-poceen-useab-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2013-05-28T20:00:00+02:00",
+      "home": "asv-poceen",
+      "away": "useab-2",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 20],
+        [25, 19],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R9-eso-2-us-chambray-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2013-05-29T21:00:00+02:00",
+      "home": "eso-2",
+      "away": "us-chambray-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [24, 26],
+        [23, 25],
+        [25, 9],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R9-ste-maure-vb-1-astut-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2013-05-30T20:00:00+02:00",
+      "home": "ste-maure-vb-1",
+      "away": "astut-1",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [24, 26],
+        [24, 26],
+        [25, 16],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R9-joue-vb-2-as-monts-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2013-05-30T20:30:00+02:00",
+      "home": "joue-vb-2",
+      "away": "as-monts-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 20],
+        [25, 12],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R9-esvres-vb-2-gazelec-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2013-05-30T20:30:00+02:00",
+      "home": "esvres-vb-2",
+      "away": "gazelec-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [25, 21],
+        [15, 25],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R10-amboise-vb-1-joue-vb-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2013-06-03T20:00:00+02:00",
+      "home": "amboise-vb-1",
+      "away": "joue-vb-2",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [26, 24],
+        [25, 14],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R10-volley-azay-club-1-2058-astut-1",
+      "leg": "R",
+      "round": 10,
+      "date": "2013-06-05T20:00:00+02:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "astut-1",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 23],
+        [21, 25],
+        [25, 23],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R10-gazelec-1-asv-poceen",
+      "leg": "R",
+      "round": 10,
+      "date": "2013-06-05T20:30:00+02:00",
+      "home": "gazelec-1",
+      "away": "asv-poceen",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 8],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R10-ste-maure-vb-1-us-chambray-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2013-06-06T20:00:00+02:00",
+      "home": "ste-maure-vb-1",
+      "away": "us-chambray-2",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [23, 25],
+        [25, 16],
+        [22, 25],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R10-esvres-vb-2-as-monts-1",
+      "leg": "R",
+      "round": 10,
+      "date": "2013-06-06T20:30:00+02:00",
+      "home": "esvres-vb-2",
+      "away": "as-monts-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 16],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R10-useab-2-eso-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2013-06-06T20:30:00+02:00",
+      "home": "useab-2",
+      "away": "eso-2",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [22, 25],
+        [11, 25],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R11-eso-2-asv-poceen",
+      "leg": "R",
+      "round": 11,
+      "date": "2013-06-12T20:00:00+02:00",
+      "home": "eso-2",
+      "away": "asv-poceen",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [22, 25],
+        [8, 25],
+        [25, 21],
+        [7, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R11-volley-azay-club-1-2058-ste-maure-vb-1",
+      "leg": "R",
+      "round": 11,
+      "date": "2013-06-12T20:00:00+02:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "ste-maure-vb-1",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 22],
+        [14, 25],
+        [25, 20],
+        [16, 18]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R11-astut-1-amboise-vb-1",
+      "leg": "R",
+      "round": 11,
+      "date": "2013-06-12T20:15:00+02:00",
+      "home": "astut-1",
+      "away": "amboise-vb-1",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [10, 25],
+        [14, 25],
+        [12, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R11-as-monts-1-us-chambray-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2013-06-12T20:30:00+02:00",
+      "home": "as-monts-1",
+      "away": "us-chambray-2",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [21, 25],
+        [26, 24],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R11-joue-vb-2-esvres-vb-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2013-06-20T20:30:00+02:00",
+      "home": "joue-vb-2",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [22, 25],
+        [25, 19],
+        [18, 25],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2012-B-R11-useab-2-gazelec-1",
+      "leg": "R",
+      "round": 11,
+      "date": "2013-06-13T20:30:00+02:00",
+      "home": "useab-2",
+      "away": "gazelec-1",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [0, 25],
+        [0, 25],
+        [0, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    }
+  ]
+}

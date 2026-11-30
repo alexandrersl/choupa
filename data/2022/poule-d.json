@@ -1,0 +1,2269 @@
+{
+  "season": 2022,
+  "pool": "D",
+  "fetchedAt": "2026-11-30T17:16:36+01:00",
+  "teams": [
+    {
+      "id": "as-montlouis-2",
+      "name": "AS Montlouis 2",
+      "club": "AS Montlouis"
+    },
+    {
+      "id": "esvres-vb-3",
+      "name": "Esvres VB 3",
+      "club": "Esvres VB"
+    },
+    {
+      "id": "joue-vb-3",
+      "name": "Joué VB 3",
+      "club": "Joué VB"
+    },
+    {
+      "id": "mc-mettray",
+      "name": "MC Mettray",
+      "club": "MC Mettray"
+    },
+    {
+      "id": "pl-paul-bert-3",
+      "name": "PL Paul Bert 3",
+      "club": "PL Paul Bert"
+    },
+    {
+      "id": "sas-vb-3",
+      "name": "SAS VB 3",
+      "club": "SAS VB"
+    },
+    {
+      "id": "ste-maure-vb-1",
+      "name": "Ste Maure VB 1",
+      "club": "Ste Maure VB"
+    },
+    {
+      "id": "us-chambray-1",
+      "name": "US Chambray 1",
+      "club": "US Chambray"
+    },
+    {
+      "id": "useab-3",
+      "name": "USEAB 3",
+      "club": "USEAB"
+    },
+    {
+      "id": "usr-2",
+      "name": "USR 2",
+      "club": "USR"
+    },
+    {
+      "id": "vouvray-vb",
+      "name": "Vouvray VB",
+      "club": "Vouvray VB"
+    }
+  ],
+  "matches": [
+    {
+      "id": "2022-D-A1-vouvray-vb-pl-paul-bert-3",
+      "leg": "A",
+      "round": 1,
+      "date": "2022-11-14T21:00:00+01:00",
+      "home": "vouvray-vb",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase Elie Amiand",
+      "venueId": 44,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 27],
+        [25, 17],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A1-us-chambray-1-ste-maure-vb-1",
+      "leg": "A",
+      "round": 1,
+      "date": "2022-11-15T20:45:00+01:00",
+      "home": "us-chambray-1",
+      "away": "ste-maure-vb-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [28, 26],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A1-useab-3-esvres-vb-3",
+      "leg": "A",
+      "round": 1,
+      "date": "2022-11-16T21:00:00+01:00",
+      "home": "useab-3",
+      "away": "esvres-vb-3",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [26, 24],
+        [22, 25],
+        [22, 25],
+        [8, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A1-usr-2-as-montlouis-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2022-11-18T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [25, 23],
+        [18, 25],
+        [20, 25],
+        [11, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A1-joue-vb-3-mc-mettray",
+      "leg": "A",
+      "round": 1,
+      "date": "2022-11-18T21:00:00+01:00",
+      "home": "joue-vb-3",
+      "away": "mc-mettray",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 13],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A2-vouvray-vb-usr-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2022-11-21T21:00:00+01:00",
+      "home": "vouvray-vb",
+      "away": "usr-2",
+      "venue": "Gymnase Elie Amiand",
+      "venueId": 44,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 22],
+        [28, 26]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A2-useab-3-mc-mettray",
+      "leg": "A",
+      "round": 2,
+      "date": "2022-11-23T21:00:00+01:00",
+      "home": "useab-3",
+      "away": "mc-mettray",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 21],
+        [25, 11]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A2-as-montlouis-2-pl-paul-bert-3",
+      "leg": "A",
+      "round": 2,
+      "date": "2022-11-24T20:00:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 9],
+        [27, 25],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A2-esvres-vb-3-sas-vb-3",
+      "leg": "A",
+      "round": 2,
+      "date": "2022-11-24T20:45:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "sas-vb-3",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [14, 25],
+        [11, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A2-joue-vb-3-us-chambray-1",
+      "leg": "A",
+      "round": 2,
+      "date": "2022-11-25T21:00:00+01:00",
+      "home": "joue-vb-3",
+      "away": "us-chambray-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [25, 17],
+        [17, 25],
+        [25, 23],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A3-vouvray-vb-esvres-vb-3",
+      "leg": "A",
+      "round": 3,
+      "date": "2022-11-28T21:00:00+01:00",
+      "home": "vouvray-vb",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Elie Amiand",
+      "venueId": 44,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 21],
+        [25, 21],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A3-ste-maure-vb-1-useab-3",
+      "leg": "A",
+      "round": 3,
+      "date": "2022-12-01T20:00:00+01:00",
+      "home": "ste-maure-vb-1",
+      "away": "useab-3",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [25, 16],
+        [23, 25],
+        [23, 25],
+        [15, 8]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A3-as-montlouis-2-joue-vb-3",
+      "leg": "A",
+      "round": 3,
+      "date": "2022-12-01T20:00:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [21, 25],
+        [7, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A3-mc-mettray-us-chambray-1",
+      "leg": "A",
+      "round": 3,
+      "date": "2022-12-02T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "us-chambray-1",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [23, 25],
+        [7, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A3-usr-2-sas-vb-3",
+      "leg": "A",
+      "round": 3,
+      "date": "2022-12-02T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "sas-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [23, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A4-vouvray-vb-useab-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2022-12-05T21:00:00+01:00",
+      "home": "vouvray-vb",
+      "away": "useab-3",
+      "venue": "Gymnase Elie Amiand",
+      "venueId": 44,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [22, 25],
+        [25, 10],
+        [25, 9]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A4-esvres-vb-3-mc-mettray",
+      "leg": "A",
+      "round": 4,
+      "date": "2022-12-08T20:45:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "mc-mettray",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [26, 24],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A4-sas-vb-3-as-montlouis-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2022-12-08T20:45:00+01:00",
+      "home": "sas-vb-3",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [20, 25],
+        [17, 25],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A4-usr-2-ste-maure-vb-1",
+      "leg": "A",
+      "round": 4,
+      "date": "2022-12-09T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "ste-maure-vb-1",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 19],
+        [16, 25],
+        [25, 21],
+        [16, 18]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A4-joue-vb-3-pl-paul-bert-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2022-12-09T21:00:00+01:00",
+      "home": "joue-vb-3",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [25, 14],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A5-us-chambray-1-useab-3",
+      "leg": "A",
+      "round": 5,
+      "date": "2022-12-13T20:45:00+01:00",
+      "home": "us-chambray-1",
+      "away": "useab-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 23],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A5-as-montlouis-2-ste-maure-vb-1",
+      "leg": "A",
+      "round": 5,
+      "date": "2022-12-15T20:00:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "ste-maure-vb-1",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [16, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A5-sas-vb-3-mc-mettray",
+      "leg": "A",
+      "round": 5,
+      "date": "2022-12-15T20:45:00+01:00",
+      "home": "sas-vb-3",
+      "away": "mc-mettray",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [21, 25],
+        [25, 22],
+        [18, 25],
+        [15, 7]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A5-esvres-vb-3-pl-paul-bert-3",
+      "leg": "A",
+      "round": 5,
+      "date": "2023-03-02T20:45:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [25, 21],
+        [25, 13],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A5-joue-vb-3-usr-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2022-12-16T21:00:00+01:00",
+      "home": "joue-vb-3",
+      "away": "usr-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [20, 25],
+        [22, 25],
+        [25, 10],
+        [15, 9]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A6-vouvray-vb-as-montlouis-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2023-02-27T21:00:00+01:00",
+      "home": "vouvray-vb",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Elie Amiand",
+      "venueId": 44,
+      "status": "validated",
+      "sets": [
+        [0, 25],
+        [0, 25],
+        [0, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": "home"
+    },
+    {
+      "id": "2022-D-A6-us-chambray-1-usr-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2023-01-03T20:45:00+01:00",
+      "home": "us-chambray-1",
+      "away": "usr-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 20],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A6-ste-maure-vb-1-esvres-vb-3",
+      "leg": "A",
+      "round": 6,
+      "date": "2023-01-05T20:00:00+01:00",
+      "home": "ste-maure-vb-1",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [25, 11],
+        [25, 20],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A6-mc-mettray-pl-paul-bert-3",
+      "leg": "A",
+      "round": 6,
+      "date": "2023-01-06T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 27],
+        [26, 24],
+        [25, 12]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A6-joue-vb-3-sas-vb-3",
+      "leg": "A",
+      "round": 6,
+      "date": "2023-01-06T21:00:00+01:00",
+      "home": "joue-vb-3",
+      "away": "sas-vb-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [20, 25],
+        [25, 16],
+        [21, 25],
+        [15, 7]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A7-vouvray-vb-mc-mettray",
+      "leg": "A",
+      "round": 7,
+      "date": "2023-01-09T21:00:00+01:00",
+      "home": "vouvray-vb",
+      "away": "mc-mettray",
+      "venue": "Gymnase Elie Amiand",
+      "venueId": 44,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 18],
+        [21, 25],
+        [25, 22],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A7-us-chambray-1-esvres-vb-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2023-01-10T20:45:00+01:00",
+      "home": "us-chambray-1",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 13],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A7-ste-maure-vb-1-sas-vb-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2023-01-12T20:00:00+01:00",
+      "home": "ste-maure-vb-1",
+      "away": "sas-vb-3",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [20, 25],
+        [27, 25],
+        [25, 19],
+        [15, 9]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A7-usr-2-pl-paul-bert-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2023-02-14T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [17, 25],
+        [27, 25],
+        [17, 25],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A7-joue-vb-3-useab-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2023-01-13T21:00:00+01:00",
+      "home": "joue-vb-3",
+      "away": "useab-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 23],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A8-vouvray-vb-ste-maure-vb-1",
+      "leg": "A",
+      "round": 8,
+      "date": "2023-02-13T21:00:00+01:00",
+      "home": "vouvray-vb",
+      "away": "ste-maure-vb-1",
+      "venue": "Gymnase Elie Amiand",
+      "venueId": 44,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [26, 28],
+        [12, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A8-us-chambray-1-pl-paul-bert-3",
+      "leg": "A",
+      "round": 8,
+      "date": "2023-01-17T20:45:00+01:00",
+      "home": "us-chambray-1",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [21, 25],
+        [25, 16],
+        [17, 25],
+        [16, 14]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A8-as-montlouis-2-mc-mettray",
+      "leg": "A",
+      "round": 8,
+      "date": "2023-01-19T20:00:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "mc-mettray",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [22, 25],
+        [25, 13],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A8-sas-vb-3-useab-3",
+      "leg": "A",
+      "round": 8,
+      "date": "2023-01-19T20:45:00+01:00",
+      "home": "sas-vb-3",
+      "away": "useab-3",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 13],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A8-esvres-vb-3-joue-vb-3",
+      "leg": "A",
+      "round": 8,
+      "date": "2023-03-27T20:45:00+02:00",
+      "home": "esvres-vb-3",
+      "away": "joue-vb-3",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 16],
+        [23, 25],
+        [25, 12],
+        [15, 3]
+      ],
+      "score": [3, 2],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A9-esvres-vb-3-usr-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2023-02-27T20:45:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "usr-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [27, 25],
+        [25, 17],
+        [19, 25],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A9-pl-paul-bert-3-useab-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2023-01-25T20:00:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "useab-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [21, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A9-as-montlouis-2-us-chambray-1",
+      "leg": "A",
+      "round": 9,
+      "date": "2023-06-15T20:00:00+02:00",
+      "home": "as-montlouis-2",
+      "away": "us-chambray-1",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [25, 22],
+        [25, 21],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A9-ste-maure-vb-1-joue-vb-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2023-01-26T20:00:00+01:00",
+      "home": "ste-maure-vb-1",
+      "away": "joue-vb-3",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [14, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A9-sas-vb-3-vouvray-vb",
+      "leg": "A",
+      "round": 9,
+      "date": "2023-01-26T20:45:00+01:00",
+      "home": "sas-vb-3",
+      "away": "vouvray-vb",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 4],
+        [25, 13]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A10-vouvray-vb-joue-vb-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2023-04-03T21:00:00+02:00",
+      "home": "vouvray-vb",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Elie Amiand",
+      "venueId": 44,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [10, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A10-us-chambray-1-sas-vb-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2023-01-31T20:45:00+01:00",
+      "home": "us-chambray-1",
+      "away": "sas-vb-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [25, 23],
+        [22, 25],
+        [25, 11]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A10-pl-paul-bert-3-ste-maure-vb-1",
+      "leg": "A",
+      "round": 10,
+      "date": "2023-02-01T20:00:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "ste-maure-vb-1",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [14, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A10-useab-3-as-montlouis-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2023-02-01T21:00:00+01:00",
+      "home": "useab-3",
+      "away": "as-montlouis-2",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 20],
+        [20, 25],
+        [25, 13]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A10-mc-mettray-usr-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2023-02-03T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "usr-2",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 16],
+        [30, 28],
+        [23, 25],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A11-us-chambray-1-vouvray-vb",
+      "leg": "A",
+      "round": 11,
+      "date": "2023-02-07T20:45:00+01:00",
+      "home": "us-chambray-1",
+      "away": "vouvray-vb",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 22],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A11-useab-3-usr-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2023-02-08T21:00:00+01:00",
+      "home": "useab-3",
+      "away": "usr-2",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [26, 24],
+        [22, 25],
+        [25, 13]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A11-ste-maure-vb-1-mc-mettray",
+      "leg": "A",
+      "round": 11,
+      "date": "2023-02-23T20:00:00+01:00",
+      "home": "ste-maure-vb-1",
+      "away": "mc-mettray",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [25, 6],
+        [25, 17],
+        [25, 13]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A11-esvres-vb-3-as-montlouis-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2023-02-09T20:45:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [20, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-A11-sas-vb-3-pl-paul-bert-3",
+      "leg": "A",
+      "round": 11,
+      "date": "2023-02-09T20:45:00+01:00",
+      "home": "sas-vb-3",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [16, 25],
+        [25, 16],
+        [15, 25],
+        [14, 16]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R1-pl-paul-bert-3-vouvray-vb",
+      "leg": "R",
+      "round": 1,
+      "date": "2023-04-26T20:00:00+02:00",
+      "home": "pl-paul-bert-3",
+      "away": "vouvray-vb",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 10],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R1-as-montlouis-2-usr-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2023-03-09T20:00:00+01:00",
+      "home": "as-montlouis-2",
+      "away": "usr-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [20, 25],
+        [18, 25],
+        [25, 19],
+        [14, 16]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R1-ste-maure-vb-1-us-chambray-1",
+      "leg": "R",
+      "round": 1,
+      "date": "2023-03-09T20:00:00+01:00",
+      "home": "ste-maure-vb-1",
+      "away": "us-chambray-1",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [20, 25],
+        [24, 26]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R1-esvres-vb-3-useab-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2023-03-09T20:45:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "useab-3",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [14, 25],
+        [10, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R1-mc-mettray-joue-vb-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2023-03-10T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [13, 25],
+        [15, 25],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R2-us-chambray-1-joue-vb-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2023-03-14T20:45:00+01:00",
+      "home": "us-chambray-1",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [17, 25],
+        [25, 18],
+        [25, 11]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R2-pl-paul-bert-3-as-montlouis-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2023-03-15T20:00:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [17, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R2-sas-vb-3-esvres-vb-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2023-03-16T20:45:00+01:00",
+      "home": "sas-vb-3",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 17],
+        [25, 9]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R2-mc-mettray-useab-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2023-03-17T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "useab-3",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [23, 25],
+        [31, 29],
+        [28, 26],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R2-usr-2-vouvray-vb",
+      "leg": "R",
+      "round": 2,
+      "date": "2023-03-17T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "vouvray-vb",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [26, 24],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R3-us-chambray-1-mc-mettray",
+      "leg": "R",
+      "round": 3,
+      "date": "2023-03-21T20:45:00+01:00",
+      "home": "us-chambray-1",
+      "away": "mc-mettray",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 14],
+        [23, 25],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R3-useab-3-ste-maure-vb-1",
+      "leg": "R",
+      "round": 3,
+      "date": "2023-03-22T21:00:00+01:00",
+      "home": "useab-3",
+      "away": "ste-maure-vb-1",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [23, 25],
+        [17, 25],
+        [23, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R3-sas-vb-3-usr-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2023-03-23T20:45:00+01:00",
+      "home": "sas-vb-3",
+      "away": "usr-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 21],
+        [21, 25],
+        [25, 9]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R3-esvres-vb-3-vouvray-vb",
+      "leg": "R",
+      "round": 3,
+      "date": "2023-03-23T20:45:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "vouvray-vb",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [25, 4],
+        [25, 10]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R3-joue-vb-3-as-montlouis-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2023-03-24T21:00:00+01:00",
+      "home": "joue-vb-3",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [13, 25],
+        [24, 26]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R4-pl-paul-bert-3-joue-vb-3",
+      "leg": "R",
+      "round": 4,
+      "date": "2023-03-29T20:00:00+02:00",
+      "home": "pl-paul-bert-3",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [27, 25],
+        [12, 25],
+        [11, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R4-useab-3-vouvray-vb",
+      "leg": "R",
+      "round": 4,
+      "date": "2023-03-29T21:00:00+02:00",
+      "home": "useab-3",
+      "away": "vouvray-vb",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2022-D-R4-as-montlouis-2-sas-vb-3",
+      "leg": "R",
+      "round": 4,
+      "date": "2023-03-30T20:00:00+02:00",
+      "home": "as-montlouis-2",
+      "away": "sas-vb-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [26, 28],
+        [22, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R4-ste-maure-vb-1-usr-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2023-03-30T20:00:00+02:00",
+      "home": "ste-maure-vb-1",
+      "away": "usr-2",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 13],
+        [25, 9]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R4-mc-mettray-esvres-vb-3",
+      "leg": "R",
+      "round": 4,
+      "date": "2023-03-31T20:30:00+02:00",
+      "home": "mc-mettray",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [15, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R5-pl-paul-bert-3-esvres-vb-3",
+      "leg": "R",
+      "round": 5,
+      "date": "2023-04-05T20:00:00+02:00",
+      "home": "pl-paul-bert-3",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [13, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R5-useab-3-us-chambray-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2023-04-05T21:00:00+02:00",
+      "home": "useab-3",
+      "away": "us-chambray-1",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [22, 25],
+        [25, 19],
+        [25, 14]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R5-ste-maure-vb-1-as-montlouis-2",
+      "leg": "R",
+      "round": 5,
+      "date": "2023-04-06T20:00:00+02:00",
+      "home": "ste-maure-vb-1",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 12],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R5-usr-2-joue-vb-3",
+      "leg": "R",
+      "round": 5,
+      "date": "2023-06-16T20:30:00+02:00",
+      "home": "usr-2",
+      "away": "joue-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [21, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R5-mc-mettray-sas-vb-3",
+      "leg": "R",
+      "round": 5,
+      "date": "2023-04-07T20:30:00+02:00",
+      "home": "mc-mettray",
+      "away": "sas-vb-3",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [25, 21],
+        [24, 26],
+        [25, 27]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R6-pl-paul-bert-3-mc-mettray",
+      "leg": "R",
+      "round": 6,
+      "date": "2023-04-12T20:00:00+02:00",
+      "home": "pl-paul-bert-3",
+      "away": "mc-mettray",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [15, 25],
+        [11, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R6-as-montlouis-2-vouvray-vb",
+      "leg": "R",
+      "round": 6,
+      "date": "2023-04-13T20:00:00+02:00",
+      "home": "as-montlouis-2",
+      "away": "vouvray-vb",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 23],
+        [24, 26],
+        [25, 15],
+        [8, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R6-esvres-vb-3-ste-maure-vb-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2023-06-15T20:45:00+02:00",
+      "home": "esvres-vb-3",
+      "away": "ste-maure-vb-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 10],
+        [20, 25],
+        [25, 7]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R6-sas-vb-3-joue-vb-3",
+      "leg": "R",
+      "round": 6,
+      "date": "2023-04-17T20:45:00+02:00",
+      "home": "sas-vb-3",
+      "away": "joue-vb-3",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 22],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R6-usr-2-us-chambray-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2023-04-14T20:30:00+02:00",
+      "home": "usr-2",
+      "away": "us-chambray-1",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [13, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R7-pl-paul-bert-3-usr-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2023-05-03T20:00:00+02:00",
+      "home": "pl-paul-bert-3",
+      "away": "usr-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [21, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R7-useab-3-joue-vb-3",
+      "leg": "R",
+      "round": 7,
+      "date": "2023-05-03T21:00:00+02:00",
+      "home": "useab-3",
+      "away": "joue-vb-3",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [18, 25],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R7-sas-vb-3-ste-maure-vb-1",
+      "leg": "R",
+      "round": 7,
+      "date": "2023-05-04T20:45:00+02:00",
+      "home": "sas-vb-3",
+      "away": "ste-maure-vb-1",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 15],
+        [19, 25],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R7-esvres-vb-3-us-chambray-1",
+      "leg": "R",
+      "round": 7,
+      "date": "2023-05-15T20:45:00+02:00",
+      "home": "esvres-vb-3",
+      "away": "us-chambray-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 21],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R7-mc-mettray-vouvray-vb",
+      "leg": "R",
+      "round": 7,
+      "date": "2023-05-05T20:30:00+02:00",
+      "home": "mc-mettray",
+      "away": "vouvray-vb",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [25, 5],
+        [25, 11],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R8-pl-paul-bert-3-us-chambray-1",
+      "leg": "R",
+      "round": 8,
+      "date": "2023-05-10T20:00:00+02:00",
+      "home": "pl-paul-bert-3",
+      "away": "us-chambray-1",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [20, 25],
+        [12, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R8-useab-3-sas-vb-3",
+      "leg": "R",
+      "round": 8,
+      "date": "2023-06-14T21:00:00+02:00",
+      "home": "useab-3",
+      "away": "sas-vb-3",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [20, 25],
+        [25, 18],
+        [24, 26]
+      ],
+      "score": [1, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R8-ste-maure-vb-1-vouvray-vb",
+      "leg": "R",
+      "round": 8,
+      "date": "2023-05-11T20:00:00+02:00",
+      "home": "ste-maure-vb-1",
+      "away": "vouvray-vb",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2022-D-R8-mc-mettray-as-montlouis-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2023-05-12T20:30:00+02:00",
+      "home": "mc-mettray",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [18, 25],
+        [25, 21],
+        [13, 25],
+        [15, 8]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R8-joue-vb-3-esvres-vb-3",
+      "leg": "R",
+      "round": 8,
+      "date": "2023-05-12T20:30:00+02:00",
+      "home": "joue-vb-3",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [9, 25],
+        [16, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R9-vouvray-vb-sas-vb-3",
+      "leg": "R",
+      "round": 9,
+      "date": "2023-05-22T21:00:00+02:00",
+      "home": "vouvray-vb",
+      "away": "sas-vb-3",
+      "venue": "Gymnase Elie Amiand",
+      "venueId": 44,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 17],
+        [10, 25],
+        [15, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R9-us-chambray-1-as-montlouis-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2023-05-23T20:45:00+02:00",
+      "home": "us-chambray-1",
+      "away": "as-montlouis-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 18],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R9-useab-3-pl-paul-bert-3",
+      "leg": "R",
+      "round": 9,
+      "date": "2023-05-24T21:00:00+02:00",
+      "home": "useab-3",
+      "away": "pl-paul-bert-3",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 18],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R9-usr-2-esvres-vb-3",
+      "leg": "R",
+      "round": 9,
+      "date": "2023-05-26T20:30:00+02:00",
+      "home": "usr-2",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [17, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R9-joue-vb-3-ste-maure-vb-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2023-05-26T20:30:00+02:00",
+      "home": "joue-vb-3",
+      "away": "ste-maure-vb-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 20],
+        [25, 19],
+        [25, 0]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R10-ste-maure-vb-1-pl-paul-bert-3",
+      "leg": "R",
+      "round": 10,
+      "date": "2023-06-01T20:00:00+02:00",
+      "home": "ste-maure-vb-1",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2022-D-R10-as-montlouis-2-useab-3",
+      "leg": "R",
+      "round": 10,
+      "date": "2023-06-01T20:00:00+02:00",
+      "home": "as-montlouis-2",
+      "away": "useab-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 18],
+        [13, 25],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R10-sas-vb-3-us-chambray-1",
+      "leg": "R",
+      "round": 10,
+      "date": "2023-06-01T20:45:00+02:00",
+      "home": "sas-vb-3",
+      "away": "us-chambray-1",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [25, 19],
+        [25, 19],
+        [22, 25],
+        [6, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R10-usr-2-mc-mettray",
+      "leg": "R",
+      "round": 10,
+      "date": "2023-06-02T20:30:00+02:00",
+      "home": "usr-2",
+      "away": "mc-mettray",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [14, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R10-joue-vb-3-vouvray-vb",
+      "leg": "R",
+      "round": 10,
+      "date": "2023-06-02T20:30:00+02:00",
+      "home": "joue-vb-3",
+      "away": "vouvray-vb",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 9],
+        [25, 13],
+        [25, 8]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R11-vouvray-vb-us-chambray-1",
+      "leg": "R",
+      "round": 11,
+      "date": "2023-06-05T21:00:00+02:00",
+      "home": "vouvray-vb",
+      "away": "us-chambray-1",
+      "venue": "Gymnase Elie Amiand",
+      "venueId": 44,
+      "status": "validated",
+      "sets": [
+        [10, 25],
+        [23, 25],
+        [12, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R11-pl-paul-bert-3-sas-vb-3",
+      "leg": "R",
+      "round": 11,
+      "date": "2023-06-07T20:00:00+02:00",
+      "home": "pl-paul-bert-3",
+      "away": "sas-vb-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [20, 25],
+        [25, 23],
+        [14, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R11-as-montlouis-2-esvres-vb-3",
+      "leg": "R",
+      "round": 11,
+      "date": "2023-06-08T20:00:00+02:00",
+      "home": "as-montlouis-2",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [10, 25],
+        [10, 25],
+        [11, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R11-mc-mettray-ste-maure-vb-1",
+      "leg": "R",
+      "round": 11,
+      "date": "2023-06-09T20:30:00+02:00",
+      "home": "mc-mettray",
+      "away": "ste-maure-vb-1",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 17],
+        [29, 27]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2022-D-R11-usr-2-useab-3",
+      "leg": "R",
+      "round": 11,
+      "date": "2023-06-09T20:30:00+02:00",
+      "home": "usr-2",
+      "away": "useab-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [12, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    }
+  ]
+}

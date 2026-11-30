@@ -1,0 +1,2704 @@
+{
+  "season": 2016,
+  "pool": "E",
+  "fetchedAt": "2026-11-30T17:16:36+01:00",
+  "teams": [
+    {
+      "id": "as-monts-3",
+      "name": "AS Monts 3",
+      "club": "AS Monts"
+    },
+    {
+      "id": "blere-vb-2",
+      "name": "Bléré VB 2",
+      "club": "Bléré VB"
+    },
+    {
+      "id": "bouygues-tel-sports",
+      "name": "Bouygues Tel Sports",
+      "club": "Bouygues Tel Sports"
+    },
+    {
+      "id": "csa-ba-705-1",
+      "name": "CSA BA 705 1",
+      "club": "CSA BA 705"
+    },
+    {
+      "id": "gazelec-2",
+      "name": "Gazélec 2",
+      "club": "Gazélec"
+    },
+    {
+      "id": "joue-vb-5",
+      "name": "Joué VB 5",
+      "club": "Joué VB"
+    },
+    {
+      "id": "mc-mettray",
+      "name": "MC Mettray",
+      "club": "MC Mettray"
+    },
+    {
+      "id": "pl-paul-bert-3",
+      "name": "PL Paul Bert 3",
+      "club": "PL Paul Bert"
+    },
+    {
+      "id": "sas-vb-4",
+      "name": "SAS VB 4",
+      "club": "SAS VB"
+    },
+    {
+      "id": "us-chambray-4",
+      "name": "US Chambray 4",
+      "club": "US Chambray"
+    },
+    {
+      "id": "useab-3",
+      "name": "USEAB 3",
+      "club": "USEAB"
+    },
+    {
+      "id": "usr-3",
+      "name": "USR 3",
+      "club": "USR"
+    }
+  ],
+  "matches": [
+    {
+      "id": "2016-E-A1-joue-vb-5-us-chambray-4",
+      "leg": "A",
+      "round": 1,
+      "date": "2016-11-08T20:30:00+01:00",
+      "home": "joue-vb-5",
+      "away": "us-chambray-4",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [21, 25],
+        [25, 19],
+        [25, 11]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A1-bouygues-tel-sports-usr-3",
+      "leg": "A",
+      "round": 1,
+      "date": "2016-11-09T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "usr-3",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 18],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A1-gazelec-2-csa-ba-705-1",
+      "leg": "A",
+      "round": 1,
+      "date": "2016-11-09T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "csa-ba-705-1",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [8, 25],
+        [18, 25],
+        [13, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A1-useab-3-blere-vb-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2016-11-09T21:00:00+01:00",
+      "home": "useab-3",
+      "away": "blere-vb-2",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [13, 25],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A1-sas-vb-4-pl-paul-bert-3",
+      "leg": "A",
+      "round": 1,
+      "date": "2016-11-10T20:15:00+01:00",
+      "home": "sas-vb-4",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 14],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A1-mc-mettray-as-monts-3",
+      "leg": "A",
+      "round": 1,
+      "date": "2017-02-10T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "as-monts-3",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [29, 27],
+        [20, 25],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A2-pl-paul-bert-3-csa-ba-705-1",
+      "leg": "A",
+      "round": 2,
+      "date": "2016-11-16T20:00:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [7, 25],
+        [22, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A2-usr-3-as-monts-3",
+      "leg": "A",
+      "round": 2,
+      "date": "2016-11-16T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "as-monts-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [16, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A2-useab-3-us-chambray-4",
+      "leg": "A",
+      "round": 2,
+      "date": "2016-11-16T21:00:00+01:00",
+      "home": "useab-3",
+      "away": "us-chambray-4",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [26, 24],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A2-blere-vb-2-bouygues-tel-sports",
+      "leg": "A",
+      "round": 2,
+      "date": "2016-11-17T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [25, 16],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A2-mc-mettray-gazelec-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2016-11-18T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "gazelec-2",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [23, 25],
+        [25, 18],
+        [22, 25],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A2-joue-vb-5-sas-vb-4",
+      "leg": "A",
+      "round": 2,
+      "date": "2016-11-18T20:30:00+01:00",
+      "home": "joue-vb-5",
+      "away": "sas-vb-4",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [14, 25],
+        [25, 15],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A3-us-chambray-4-bouygues-tel-sports",
+      "leg": "A",
+      "round": 3,
+      "date": "2016-11-22T20:00:00+01:00",
+      "home": "us-chambray-4",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [25, 16],
+        [26, 24],
+        [21, 25],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A3-usr-3-pl-paul-bert-3",
+      "leg": "A",
+      "round": 3,
+      "date": "2016-11-23T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 16],
+        [12, 25],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A3-useab-3-as-monts-3",
+      "leg": "A",
+      "round": 3,
+      "date": "2016-11-23T21:00:00+01:00",
+      "home": "useab-3",
+      "away": "as-monts-3",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [18, 25],
+        [25, 21],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A3-sas-vb-4-gazelec-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2016-11-24T20:15:00+01:00",
+      "home": "sas-vb-4",
+      "away": "gazelec-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 19],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A3-blere-vb-2-csa-ba-705-1",
+      "leg": "A",
+      "round": 3,
+      "date": "2016-11-24T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [29, 27],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A3-joue-vb-5-mc-mettray",
+      "leg": "A",
+      "round": 3,
+      "date": "2016-11-25T20:30:00+01:00",
+      "home": "joue-vb-5",
+      "away": "mc-mettray",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 20],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A4-us-chambray-4-as-monts-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2016-11-29T20:00:00+01:00",
+      "home": "us-chambray-4",
+      "away": "as-monts-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [12, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A4-bouygues-tel-sports-csa-ba-705-1",
+      "leg": "A",
+      "round": 4,
+      "date": "2016-11-30T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 22],
+        [22, 25],
+        [17, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A4-usr-3-sas-vb-4",
+      "leg": "A",
+      "round": 4,
+      "date": "2016-11-30T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "sas-vb-4",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [14, 25],
+        [21, 25],
+        [25, 22],
+        [11, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A4-gazelec-2-joue-vb-5",
+      "leg": "A",
+      "round": 4,
+      "date": "2016-11-30T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "joue-vb-5",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [17, 25],
+        [25, 18],
+        [15, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A4-useab-3-pl-paul-bert-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2016-11-30T21:00:00+01:00",
+      "home": "useab-3",
+      "away": "pl-paul-bert-3",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 15],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A4-mc-mettray-blere-vb-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2016-12-02T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "blere-vb-2",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [17, 25],
+        [24, 26]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A5-us-chambray-4-blere-vb-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2016-12-06T20:00:00+01:00",
+      "home": "us-chambray-4",
+      "away": "blere-vb-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [16, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A5-usr-3-gazelec-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2016-12-07T19:00:00+01:00",
+      "home": "usr-3",
+      "away": "gazelec-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [10, 25],
+        [25, 22],
+        [20, 25],
+        [8, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A5-as-monts-3-bouygues-tel-sports",
+      "leg": "A",
+      "round": 5,
+      "date": "2016-12-07T19:00:00+01:00",
+      "home": "as-monts-3",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [17, 25],
+        [25, 20],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A5-sas-vb-4-csa-ba-705-1",
+      "leg": "A",
+      "round": 5,
+      "date": "2016-12-08T19:00:00+01:00",
+      "home": "sas-vb-4",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [19, 25],
+        [25, 20],
+        [25, 12],
+        [15, 3]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A5-mc-mettray-pl-paul-bert-3",
+      "leg": "A",
+      "round": 5,
+      "date": "2016-12-09T19:00:00+01:00",
+      "home": "mc-mettray",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [26, 24],
+        [25, 14],
+        [23, 25],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A5-joue-vb-5-useab-3",
+      "leg": "A",
+      "round": 5,
+      "date": "2016-12-09T19:00:00+01:00",
+      "home": "joue-vb-5",
+      "away": "useab-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [20, 25],
+        [22, 25],
+        [23, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A6-us-chambray-4-mc-mettray",
+      "leg": "A",
+      "round": 6,
+      "date": "2016-12-13T20:00:00+01:00",
+      "home": "us-chambray-4",
+      "away": "mc-mettray",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [25, 18],
+        [16, 25],
+        [25, 15],
+        [15, 6]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A6-pl-paul-bert-3-gazelec-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2016-12-14T20:00:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "gazelec-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [16, 25],
+        [25, 23],
+        [18, 25],
+        [9, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A6-bouygues-tel-sports-joue-vb-5",
+      "leg": "A",
+      "round": 6,
+      "date": "2016-12-14T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "joue-vb-5",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 9],
+        [25, 16],
+        [25, 10]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A6-as-monts-3-sas-vb-4",
+      "leg": "A",
+      "round": 6,
+      "date": "2016-12-21T20:30:00+01:00",
+      "home": "as-monts-3",
+      "away": "sas-vb-4",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [21, 25],
+        [25, 14],
+        [26, 24]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A6-csa-ba-705-1-useab-3",
+      "leg": "A",
+      "round": 6,
+      "date": "2016-12-15T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "useab-3",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [29, 27],
+        [25, 19],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A6-blere-vb-2-usr-3",
+      "leg": "A",
+      "round": 6,
+      "date": "2016-12-15T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "usr-3",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 14],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A7-as-monts-3-blere-vb-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2017-01-04T20:30:00+01:00",
+      "home": "as-monts-3",
+      "away": "blere-vb-2",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 17],
+        [20, 25],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A7-gazelec-2-bouygues-tel-sports",
+      "leg": "A",
+      "round": 7,
+      "date": "2017-01-04T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "bouygues-tel-sports",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [20, 25],
+        [25, 22],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A7-useab-3-usr-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2017-01-04T21:00:00+01:00",
+      "home": "useab-3",
+      "away": "usr-3",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 21],
+        [18, 25],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A7-csa-ba-705-1-us-chambray-4",
+      "leg": "A",
+      "round": 7,
+      "date": "2017-01-05T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "us-chambray-4",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 17],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A7-joue-vb-5-pl-paul-bert-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2017-01-06T20:30:00+01:00",
+      "home": "joue-vb-5",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 10],
+        [20, 25],
+        [25, 9]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A7-mc-mettray-sas-vb-4",
+      "leg": "A",
+      "round": 7,
+      "date": "2017-01-06T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "sas-vb-4",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [11, 25],
+        [33, 35]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A8-pl-paul-bert-3-us-chambray-4",
+      "leg": "A",
+      "round": 8,
+      "date": "2017-01-11T20:00:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "us-chambray-4",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [25, 20],
+        [24, 26],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A8-bouygues-tel-sports-sas-vb-4",
+      "leg": "A",
+      "round": 8,
+      "date": "2017-01-11T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "sas-vb-4",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [11, 25],
+        [15, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A8-useab-3-mc-mettray",
+      "leg": "A",
+      "round": 8,
+      "date": "2017-01-11T21:00:00+01:00",
+      "home": "useab-3",
+      "away": "mc-mettray",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [29, 27],
+        [25, 12]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A8-csa-ba-705-1-usr-3",
+      "leg": "A",
+      "round": 8,
+      "date": "2017-01-12T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "usr-3",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 22],
+        [25, 14]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A8-blere-vb-2-gazelec-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2017-01-12T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "gazelec-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 10],
+        [25, 13]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A8-joue-vb-5-as-monts-3",
+      "leg": "A",
+      "round": 8,
+      "date": "2017-01-13T20:30:00+01:00",
+      "home": "joue-vb-5",
+      "away": "as-monts-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [20, 25],
+        [22, 25],
+        [25, 17],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A9-bouygues-tel-sports-pl-paul-bert-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2017-01-18T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 22],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A9-usr-3-mc-mettray",
+      "leg": "A",
+      "round": 9,
+      "date": "2017-01-18T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "mc-mettray",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 22],
+        [11, 25],
+        [15, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A9-gazelec-2-useab-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2017-01-18T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "useab-3",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [4, 25],
+        [14, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A9-csa-ba-705-1-as-monts-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2017-01-19T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "as-monts-3",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 19],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A9-sas-vb-4-us-chambray-4",
+      "leg": "A",
+      "round": 9,
+      "date": "2017-01-19T20:15:00+01:00",
+      "home": "sas-vb-4",
+      "away": "us-chambray-4",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 22],
+        [25, 11],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A9-blere-vb-2-joue-vb-5",
+      "leg": "A",
+      "round": 9,
+      "date": "2017-01-19T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "joue-vb-5",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [22, 25],
+        [25, 13],
+        [25, 10],
+        [15, 7]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A10-us-chambray-4-usr-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2017-01-24T20:00:00+01:00",
+      "home": "us-chambray-4",
+      "away": "usr-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 27],
+        [25, 19],
+        [25, 15],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A10-as-monts-3-gazelec-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2017-01-25T20:30:00+01:00",
+      "home": "as-monts-3",
+      "away": "gazelec-2",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [24, 26],
+        [25, 19],
+        [25, 16],
+        [15, 8]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A10-csa-ba-705-1-joue-vb-5",
+      "leg": "A",
+      "round": 10,
+      "date": "2017-01-26T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "joue-vb-5",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 21],
+        [22, 25],
+        [21, 25],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A10-sas-vb-4-useab-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2017-01-26T20:15:00+01:00",
+      "home": "sas-vb-4",
+      "away": "useab-3",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 16],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A10-blere-vb-2-pl-paul-bert-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2017-01-26T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [18, 25],
+        [25, 17],
+        [25, 12]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A10-mc-mettray-bouygues-tel-sports",
+      "leg": "A",
+      "round": 10,
+      "date": "2017-01-27T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [25, 15],
+        [25, 23],
+        [19, 25],
+        [11, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A11-us-chambray-4-gazelec-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2017-02-09T20:00:00+01:00",
+      "home": "us-chambray-4",
+      "away": "gazelec-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 16],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A11-bouygues-tel-sports-useab-3",
+      "leg": "A",
+      "round": 11,
+      "date": "2017-02-01T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "useab-3",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 23],
+        [21, 25],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A11-as-monts-3-pl-paul-bert-3",
+      "leg": "A",
+      "round": 11,
+      "date": "2017-02-01T20:30:00+01:00",
+      "home": "as-monts-3",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 19],
+        [19, 25],
+        [25, 14]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A11-usr-3-joue-vb-5",
+      "leg": "A",
+      "round": 11,
+      "date": "2017-02-01T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "joue-vb-5",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [26, 28],
+        [25, 21],
+        [21, 25],
+        [25, 17],
+        [11, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A11-csa-ba-705-1-mc-mettray",
+      "leg": "A",
+      "round": 11,
+      "date": "2017-02-02T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "mc-mettray",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 27],
+        [25, 21],
+        [22, 25],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-A11-blere-vb-2-sas-vb-4",
+      "leg": "A",
+      "round": 11,
+      "date": "2017-02-02T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "sas-vb-4",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [21, 25],
+        [25, 14],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R1-us-chambray-4-joue-vb-5",
+      "leg": "R",
+      "round": 1,
+      "date": "2017-02-28T20:00:00+01:00",
+      "home": "us-chambray-4",
+      "away": "joue-vb-5",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 16],
+        [25, 20],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R1-pl-paul-bert-3-sas-vb-4",
+      "leg": "R",
+      "round": 1,
+      "date": "2017-03-01T20:00:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "sas-vb-4",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 20],
+        [19, 25],
+        [17, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R1-usr-3-bouygues-tel-sports",
+      "leg": "R",
+      "round": 1,
+      "date": "2017-03-01T20:30:00+01:00",
+      "home": "usr-3",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 23],
+        [25, 22],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R1-as-monts-3-mc-mettray",
+      "leg": "R",
+      "round": 1,
+      "date": "2017-03-01T20:30:00+01:00",
+      "home": "as-monts-3",
+      "away": "mc-mettray",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 10],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R1-csa-ba-705-1-gazelec-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2017-03-02T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "gazelec-2",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 13],
+        [24, 26],
+        [25, 12]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R1-blere-vb-2-useab-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2017-03-02T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "useab-3",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 20],
+        [25, 12]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R2-us-chambray-4-useab-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2017-03-07T20:00:00+01:00",
+      "home": "us-chambray-4",
+      "away": "useab-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [23, 25],
+        [9, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R2-bouygues-tel-sports-blere-vb-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2017-03-08T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "blere-vb-2",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2016-E-R2-as-monts-3-usr-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2017-03-08T20:30:00+01:00",
+      "home": "as-monts-3",
+      "away": "usr-3",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 12],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R2-gazelec-2-mc-mettray",
+      "leg": "R",
+      "round": 2,
+      "date": "2017-03-08T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "mc-mettray",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [14, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R2-csa-ba-705-1-pl-paul-bert-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2017-03-09T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 16],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R2-sas-vb-4-joue-vb-5",
+      "leg": "R",
+      "round": 2,
+      "date": "2017-03-09T20:15:00+01:00",
+      "home": "sas-vb-4",
+      "away": "joue-vb-5",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [13, 25],
+        [14, 25],
+        [23, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R3-pl-paul-bert-3-usr-3",
+      "leg": "R",
+      "round": 3,
+      "date": "2017-03-15T20:00:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "usr-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 15],
+        [28, 26]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R3-bouygues-tel-sports-us-chambray-4",
+      "leg": "R",
+      "round": 3,
+      "date": "2017-03-15T20:00:00+01:00",
+      "home": "bouygues-tel-sports",
+      "away": "us-chambray-4",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 27],
+        [27, 25],
+        [22, 25],
+        [17, 15]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R3-gazelec-2-sas-vb-4",
+      "leg": "R",
+      "round": 3,
+      "date": "2017-03-15T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "sas-vb-4",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [15, 25],
+        [25, 27],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R3-as-monts-3-useab-3",
+      "leg": "R",
+      "round": 3,
+      "date": "2017-03-15T20:30:00+01:00",
+      "home": "as-monts-3",
+      "away": "useab-3",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [28, 26],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R3-csa-ba-705-1-blere-vb-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2017-03-16T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "blere-vb-2",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [25, 19],
+        [18, 25],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R3-mc-mettray-joue-vb-5",
+      "leg": "R",
+      "round": 3,
+      "date": "2017-03-17T20:30:00+01:00",
+      "home": "mc-mettray",
+      "away": "joue-vb-5",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 18],
+        [18, 25],
+        [19, 25],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R4-pl-paul-bert-3-useab-3",
+      "leg": "R",
+      "round": 4,
+      "date": "2017-03-22T20:00:00+01:00",
+      "home": "pl-paul-bert-3",
+      "away": "useab-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 17],
+        [15, 25],
+        [25, 19],
+        [5, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R4-as-monts-3-us-chambray-4",
+      "leg": "R",
+      "round": 4,
+      "date": "2017-03-22T20:30:00+01:00",
+      "home": "as-monts-3",
+      "away": "us-chambray-4",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [25, 16],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R4-csa-ba-705-1-bouygues-tel-sports",
+      "leg": "R",
+      "round": 4,
+      "date": "2017-03-23T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [26, 24],
+        [25, 10]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R4-sas-vb-4-usr-3",
+      "leg": "R",
+      "round": 4,
+      "date": "2017-03-23T20:15:00+01:00",
+      "home": "sas-vb-4",
+      "away": "usr-3",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 18],
+        [20, 25],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R4-blere-vb-2-mc-mettray",
+      "leg": "R",
+      "round": 4,
+      "date": "2017-03-23T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "mc-mettray",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 14],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R4-joue-vb-5-gazelec-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2017-06-08T20:30:00+02:00",
+      "home": "joue-vb-5",
+      "away": "gazelec-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": "away"
+    },
+    {
+      "id": "2016-E-R5-bouygues-tel-sports-as-monts-3",
+      "leg": "R",
+      "round": 5,
+      "date": "2017-03-29T20:00:00+02:00",
+      "home": "bouygues-tel-sports",
+      "away": "as-monts-3",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 23],
+        [23, 25],
+        [25, 18],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R5-pl-paul-bert-3-mc-mettray",
+      "leg": "R",
+      "round": 5,
+      "date": "2017-03-29T20:00:00+02:00",
+      "home": "pl-paul-bert-3",
+      "away": "mc-mettray",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 22],
+        [23, 25],
+        [25, 22],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R5-gazelec-2-usr-3",
+      "leg": "R",
+      "round": 5,
+      "date": "2017-03-29T20:30:00+02:00",
+      "home": "gazelec-2",
+      "away": "usr-3",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [0, 25],
+        [0, 25],
+        [0, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2016-E-R5-useab-3-joue-vb-5",
+      "leg": "R",
+      "round": 5,
+      "date": "2017-03-29T21:00:00+02:00",
+      "home": "useab-3",
+      "away": "joue-vb-5",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [23, 25],
+        [25, 18],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R5-csa-ba-705-1-sas-vb-4",
+      "leg": "R",
+      "round": 5,
+      "date": "2017-06-08T20:00:00+02:00",
+      "home": "csa-ba-705-1",
+      "away": "sas-vb-4",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 17],
+        [24, 26],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R5-blere-vb-2-us-chambray-4",
+      "leg": "R",
+      "round": 5,
+      "date": "2017-03-30T20:30:00+02:00",
+      "home": "blere-vb-2",
+      "away": "us-chambray-4",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 12],
+        [25, 12]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R6-gazelec-2-pl-paul-bert-3",
+      "leg": "R",
+      "round": 6,
+      "date": "2017-04-05T20:30:00+02:00",
+      "home": "gazelec-2",
+      "away": "pl-paul-bert-3",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [15, 25],
+        [25, 17],
+        [13, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R6-usr-3-blere-vb-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2017-04-05T20:30:00+02:00",
+      "home": "usr-3",
+      "away": "blere-vb-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [23, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R6-useab-3-csa-ba-705-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2017-04-05T21:00:00+02:00",
+      "home": "useab-3",
+      "away": "csa-ba-705-1",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 20],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R6-sas-vb-4-as-monts-3",
+      "leg": "R",
+      "round": 6,
+      "date": "2017-04-06T20:15:00+02:00",
+      "home": "sas-vb-4",
+      "away": "as-monts-3",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [24, 26],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R6-joue-vb-5-bouygues-tel-sports",
+      "leg": "R",
+      "round": 6,
+      "date": "2017-04-07T20:30:00+02:00",
+      "home": "joue-vb-5",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [25, 19],
+        [25, 20],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R6-mc-mettray-us-chambray-4",
+      "leg": "R",
+      "round": 6,
+      "date": "2017-04-07T20:30:00+02:00",
+      "home": "mc-mettray",
+      "away": "us-chambray-4",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 5],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R7-us-chambray-4-csa-ba-705-1",
+      "leg": "R",
+      "round": 7,
+      "date": "2017-04-25T20:00:00+02:00",
+      "home": "us-chambray-4",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [19, 25],
+        [19, 25],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R7-pl-paul-bert-3-joue-vb-5",
+      "leg": "R",
+      "round": 7,
+      "date": "2017-04-26T20:00:00+02:00",
+      "home": "pl-paul-bert-3",
+      "away": "joue-vb-5",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [19, 25],
+        [23, 25],
+        [13, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R7-bouygues-tel-sports-gazelec-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2017-04-26T20:00:00+02:00",
+      "home": "bouygues-tel-sports",
+      "away": "gazelec-2",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 18],
+        [25, 23],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R7-usr-3-useab-3",
+      "leg": "R",
+      "round": 7,
+      "date": "2017-04-26T20:30:00+02:00",
+      "home": "usr-3",
+      "away": "useab-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 21],
+        [20, 25],
+        [23, 25],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R7-sas-vb-4-mc-mettray",
+      "leg": "R",
+      "round": 7,
+      "date": "2017-04-27T20:15:00+02:00",
+      "home": "sas-vb-4",
+      "away": "mc-mettray",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [19, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R7-blere-vb-2-as-monts-3",
+      "leg": "R",
+      "round": 7,
+      "date": "2017-04-27T20:30:00+02:00",
+      "home": "blere-vb-2",
+      "away": "as-monts-3",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [25, 23],
+        [10, 25],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R8-us-chambray-4-pl-paul-bert-3",
+      "leg": "R",
+      "round": 8,
+      "date": "2017-05-02T20:00:00+02:00",
+      "home": "us-chambray-4",
+      "away": "pl-paul-bert-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [21, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R8-usr-3-csa-ba-705-1",
+      "leg": "R",
+      "round": 8,
+      "date": "2017-05-03T20:30:00+02:00",
+      "home": "usr-3",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [23, 25],
+        [16, 25],
+        [25, 27]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R8-gazelec-2-blere-vb-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2017-05-03T20:30:00+02:00",
+      "home": "gazelec-2",
+      "away": "blere-vb-2",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [11, 25],
+        [6, 25],
+        [12, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R8-as-monts-3-joue-vb-5",
+      "leg": "R",
+      "round": 8,
+      "date": "2017-05-03T20:30:00+02:00",
+      "home": "as-monts-3",
+      "away": "joue-vb-5",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [22, 25],
+        [25, 21],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R8-sas-vb-4-bouygues-tel-sports",
+      "leg": "R",
+      "round": 8,
+      "date": "2017-05-04T20:15:00+02:00",
+      "home": "sas-vb-4",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [17, 25],
+        [25, 20],
+        [25, 20],
+        [15, 9]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R8-mc-mettray-useab-3",
+      "leg": "R",
+      "round": 8,
+      "date": "2017-05-05T20:30:00+02:00",
+      "home": "mc-mettray",
+      "away": "useab-3",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 20],
+        [11, 25],
+        [25, 23],
+        [17, 15]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R9-us-chambray-4-sas-vb-4",
+      "leg": "R",
+      "round": 9,
+      "date": "2017-05-09T20:00:00+02:00",
+      "home": "us-chambray-4",
+      "away": "sas-vb-4",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 14],
+        [22, 25],
+        [25, 15],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R9-pl-paul-bert-3-bouygues-tel-sports",
+      "leg": "R",
+      "round": 9,
+      "date": "2017-06-14T20:00:00+02:00",
+      "home": "pl-paul-bert-3",
+      "away": "bouygues-tel-sports",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [21, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R9-as-monts-3-csa-ba-705-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2017-05-10T20:30:00+02:00",
+      "home": "as-monts-3",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [15, 25],
+        [25, 22],
+        [26, 24]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R9-useab-3-gazelec-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2017-05-10T21:00:00+02:00",
+      "home": "useab-3",
+      "away": "gazelec-2",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 11],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R9-mc-mettray-usr-3",
+      "leg": "R",
+      "round": 9,
+      "date": "2017-05-12T20:30:00+02:00",
+      "home": "mc-mettray",
+      "away": "usr-3",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 19],
+        [22, 25],
+        [25, 15],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R9-joue-vb-5-blere-vb-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2017-05-12T20:30:00+02:00",
+      "home": "joue-vb-5",
+      "away": "blere-vb-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [17, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R10-pl-paul-bert-3-blere-vb-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2017-06-07T20:00:00+02:00",
+      "home": "pl-paul-bert-3",
+      "away": "blere-vb-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [29, 31],
+        [16, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R10-bouygues-tel-sports-mc-mettray",
+      "leg": "R",
+      "round": 10,
+      "date": "2017-05-17T20:00:00+02:00",
+      "home": "bouygues-tel-sports",
+      "away": "mc-mettray",
+      "venue": "Gymnase Jean Mermoz",
+      "venueId": 18,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [23, 25],
+        [25, 20],
+        [13, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R10-gazelec-2-as-monts-3",
+      "leg": "R",
+      "round": 10,
+      "date": "2017-05-17T20:30:00+02:00",
+      "home": "gazelec-2",
+      "away": "as-monts-3",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [16, 25],
+        [12, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R10-usr-3-us-chambray-4",
+      "leg": "R",
+      "round": 10,
+      "date": "2017-05-17T20:30:00+02:00",
+      "home": "usr-3",
+      "away": "us-chambray-4",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [21, 25],
+        [20, 25],
+        [25, 21],
+        [11, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R10-useab-3-sas-vb-4",
+      "leg": "R",
+      "round": 10,
+      "date": "2017-05-17T21:00:00+02:00",
+      "home": "useab-3",
+      "away": "sas-vb-4",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [26, 28],
+        [25, 18],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R10-joue-vb-5-csa-ba-705-1",
+      "leg": "R",
+      "round": 10,
+      "date": "2017-05-19T20:30:00+02:00",
+      "home": "joue-vb-5",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [19, 25],
+        [16, 25],
+        [12, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R11-pl-paul-bert-3-as-monts-3",
+      "leg": "R",
+      "round": 11,
+      "date": "2017-05-31T20:00:00+02:00",
+      "home": "pl-paul-bert-3",
+      "away": "as-monts-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 10],
+        [17, 25],
+        [25, 23],
+        [8, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R11-gazelec-2-us-chambray-4",
+      "leg": "R",
+      "round": 11,
+      "date": "2017-05-31T20:30:00+02:00",
+      "home": "gazelec-2",
+      "away": "us-chambray-4",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 9],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R11-useab-3-bouygues-tel-sports",
+      "leg": "R",
+      "round": 11,
+      "date": "2017-05-31T21:00:00+02:00",
+      "home": "useab-3",
+      "away": "bouygues-tel-sports",
+      "venue": "Salle Omnisports USEAB",
+      "venueId": 28,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 16],
+        [24, 26],
+        [26, 24]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R11-sas-vb-4-blere-vb-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2017-06-15T20:15:00+02:00",
+      "home": "sas-vb-4",
+      "away": "blere-vb-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [16, 25],
+        [25, 18],
+        [20, 25],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R11-mc-mettray-csa-ba-705-1",
+      "leg": "R",
+      "round": 11,
+      "date": "2017-06-02T20:30:00+02:00",
+      "home": "mc-mettray",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase Moulin Maillet",
+      "venueId": 31,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [12, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2016-E-R11-joue-vb-5-usr-3",
+      "leg": "R",
+      "round": 11,
+      "date": "2017-06-02T20:30:00+02:00",
+      "home": "joue-vb-5",
+      "away": "usr-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 17],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    }
+  ]
+}

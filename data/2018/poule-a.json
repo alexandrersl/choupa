@@ -1,0 +1,2276 @@
+{
+  "season": 2018,
+  "pool": "A",
+  "fetchedAt": "2026-11-30T17:16:36+01:00",
+  "teams": [
+    {
+      "id": "as-luynes-1",
+      "name": "AS Luynes 1",
+      "club": "AS Luynes"
+    },
+    {
+      "id": "aspo-1",
+      "name": "ASPO 1",
+      "club": "ASPO"
+    },
+    {
+      "id": "aspo-2",
+      "name": "ASPO 2",
+      "club": "ASPO"
+    },
+    {
+      "id": "asv-poceen",
+      "name": "ASV Pocéen",
+      "club": "ASV Pocéen"
+    },
+    {
+      "id": "eso-1",
+      "name": "ESO 1",
+      "club": "ESO"
+    },
+    {
+      "id": "gazelec-1",
+      "name": "Gazélec 1",
+      "club": "Gazélec"
+    },
+    {
+      "id": "joue-vb-1",
+      "name": "Joué VB 1",
+      "club": "Joué VB"
+    },
+    {
+      "id": "joue-vb-2",
+      "name": "Joué VB 2",
+      "club": "Joué VB"
+    },
+    {
+      "id": "mjc-azay-le-rideau",
+      "name": "MJC Azay-le-Rideau",
+      "club": "MJC Azay-le-Rideau"
+    },
+    {
+      "id": "pl-paul-bert-1",
+      "name": "PL Paul Bert 1",
+      "club": "PL Paul Bert"
+    },
+    {
+      "id": "usr-1",
+      "name": "USR 1",
+      "club": "USR"
+    }
+  ],
+  "matches": [
+    {
+      "id": "2018-A-A1-aspo-2-asv-poceen",
+      "leg": "A",
+      "round": 1,
+      "date": "2018-11-06T20:00:00+01:00",
+      "home": "aspo-2",
+      "away": "asv-poceen",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 23],
+        [25, 20],
+        [18, 25],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A1-joue-vb-1-as-luynes-1",
+      "leg": "A",
+      "round": 1,
+      "date": "2018-11-06T21:00:00+01:00",
+      "home": "joue-vb-1",
+      "away": "as-luynes-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 19],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A1-pl-paul-bert-1-joue-vb-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2018-11-07T20:00:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "joue-vb-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 27],
+        [23, 25],
+        [25, 18],
+        [15, 6]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A1-eso-1-usr-1",
+      "leg": "A",
+      "round": 1,
+      "date": "2018-11-07T20:30:00+01:00",
+      "home": "eso-1",
+      "away": "usr-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 21],
+        [21, 25],
+        [21, 25],
+        [17, 15]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A1-gazelec-1-mjc-azay-le-rideau",
+      "leg": "A",
+      "round": 1,
+      "date": "2018-11-07T20:30:00+01:00",
+      "home": "gazelec-1",
+      "away": "mjc-azay-le-rideau",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [20, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A2-joue-vb-1-eso-1",
+      "leg": "A",
+      "round": 2,
+      "date": "2018-11-13T21:00:00+01:00",
+      "home": "joue-vb-1",
+      "away": "eso-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [18, 25],
+        [18, 25],
+        [25, 16],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A2-gazelec-1-usr-1",
+      "leg": "A",
+      "round": 2,
+      "date": "2018-11-14T20:30:00+01:00",
+      "home": "gazelec-1",
+      "away": "usr-1",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 21],
+        [20, 25],
+        [24, 26]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A2-as-luynes-1-aspo-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2019-02-07T20:00:00+01:00",
+      "home": "as-luynes-1",
+      "away": "aspo-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [13, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A2-aspo-1-asv-poceen",
+      "leg": "A",
+      "round": 2,
+      "date": "2018-11-15T20:00:00+01:00",
+      "home": "aspo-1",
+      "away": "asv-poceen",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [23, 25],
+        [25, 19],
+        [25, 14]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A2-mjc-azay-le-rideau-joue-vb-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2018-11-15T20:30:00+01:00",
+      "home": "mjc-azay-le-rideau",
+      "away": "joue-vb-2",
+      "venue": "Gymnase Bellevue",
+      "venueId": 7,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 23],
+        [23, 25],
+        [23, 25],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A3-aspo-2-pl-paul-bert-1",
+      "leg": "A",
+      "round": 3,
+      "date": "2018-11-20T20:00:00+01:00",
+      "home": "aspo-2",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 22],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A3-joue-vb-1-mjc-azay-le-rideau",
+      "leg": "A",
+      "round": 3,
+      "date": "2018-11-20T21:00:00+01:00",
+      "home": "joue-vb-1",
+      "away": "mjc-azay-le-rideau",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [25, 18],
+        [19, 25],
+        [25, 17],
+        [17, 15]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A3-gazelec-1-joue-vb-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2019-04-10T20:30:00+02:00",
+      "home": "gazelec-1",
+      "away": "joue-vb-2",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 15],
+        [22, 25],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A3-eso-1-asv-poceen",
+      "leg": "A",
+      "round": 3,
+      "date": "2018-11-21T21:00:00+01:00",
+      "home": "eso-1",
+      "away": "asv-poceen",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 22],
+        [25, 18],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A3-aspo-1-as-luynes-1",
+      "leg": "A",
+      "round": 3,
+      "date": "2018-11-22T20:00:00+01:00",
+      "home": "aspo-1",
+      "away": "as-luynes-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 11],
+        [25, 9]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A4-joue-vb-1-gazelec-1",
+      "leg": "A",
+      "round": 4,
+      "date": "2018-11-27T21:00:00+01:00",
+      "home": "joue-vb-1",
+      "away": "gazelec-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 17],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A4-eso-1-aspo-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2018-11-28T20:30:00+01:00",
+      "home": "eso-1",
+      "away": "aspo-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [21, 25],
+        [25, 21],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A4-as-luynes-1-asv-poceen",
+      "leg": "A",
+      "round": 4,
+      "date": "2018-11-29T20:00:00+01:00",
+      "home": "as-luynes-1",
+      "away": "asv-poceen",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [20, 25],
+        [25, 19],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A4-aspo-1-pl-paul-bert-1",
+      "leg": "A",
+      "round": 4,
+      "date": "2018-11-29T20:00:00+01:00",
+      "home": "aspo-1",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 21],
+        [25, 11]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A4-usr-1-mjc-azay-le-rideau",
+      "leg": "A",
+      "round": 4,
+      "date": "2018-11-30T20:30:00+01:00",
+      "home": "usr-1",
+      "away": "mjc-azay-le-rideau",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [17, 25],
+        [24, 26],
+        [23, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A5-joue-vb-2-joue-vb-1",
+      "leg": "A",
+      "round": 5,
+      "date": "2018-12-04T21:00:00+01:00",
+      "home": "joue-vb-2",
+      "away": "joue-vb-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [19, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A5-pl-paul-bert-1-as-luynes-1",
+      "leg": "A",
+      "round": 5,
+      "date": "2018-12-05T20:00:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "as-luynes-1",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 20],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A5-gazelec-1-aspo-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2018-12-05T20:30:00+01:00",
+      "home": "gazelec-1",
+      "away": "aspo-2",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [25, 17],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A5-eso-1-mjc-azay-le-rideau",
+      "leg": "A",
+      "round": 5,
+      "date": "2018-12-05T21:00:00+01:00",
+      "home": "eso-1",
+      "away": "mjc-azay-le-rideau",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [20, 25],
+        [25, 23],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A5-usr-1-aspo-1",
+      "leg": "A",
+      "round": 5,
+      "date": "2018-12-07T20:30:00+01:00",
+      "home": "usr-1",
+      "away": "aspo-1",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [18, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A6-joue-vb-1-aspo-1",
+      "leg": "A",
+      "round": 6,
+      "date": "2018-12-11T21:00:00+01:00",
+      "home": "joue-vb-1",
+      "away": "aspo-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [21, 25],
+        [14, 25],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A6-pl-paul-bert-1-gazelec-1",
+      "leg": "A",
+      "round": 6,
+      "date": "2018-12-12T20:00:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "gazelec-1",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [26, 24],
+        [25, 12]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A6-eso-1-joue-vb-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2018-12-12T20:30:00+01:00",
+      "home": "eso-1",
+      "away": "joue-vb-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 18],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A6-mjc-azay-le-rideau-aspo-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2018-12-13T20:30:00+01:00",
+      "home": "mjc-azay-le-rideau",
+      "away": "aspo-2",
+      "venue": "Gymnase Bellevue",
+      "venueId": 7,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 9],
+        [25, 13]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A6-usr-1-asv-poceen",
+      "leg": "A",
+      "round": 6,
+      "date": "2019-04-05T20:30:00+02:00",
+      "home": "usr-1",
+      "away": "asv-poceen",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [25, 17],
+        [21, 25],
+        [25, 19],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A7-aspo-2-joue-vb-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2018-12-18T20:00:00+01:00",
+      "home": "aspo-2",
+      "away": "joue-vb-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [22, 25],
+        [26, 24],
+        [25, 22],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A7-asv-poceen-pl-paul-bert-1",
+      "leg": "A",
+      "round": 7,
+      "date": "2018-12-18T20:00:00+01:00",
+      "home": "asv-poceen",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 22],
+        [19, 25],
+        [15, 25],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A7-joue-vb-1-usr-1",
+      "leg": "A",
+      "round": 7,
+      "date": "2018-12-18T21:00:00+01:00",
+      "home": "joue-vb-1",
+      "away": "usr-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 16],
+        [33, 31]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A7-gazelec-1-as-luynes-1",
+      "leg": "A",
+      "round": 7,
+      "date": "2018-12-19T20:30:00+01:00",
+      "home": "gazelec-1",
+      "away": "as-luynes-1",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 15],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A7-aspo-1-mjc-azay-le-rideau",
+      "leg": "A",
+      "round": 7,
+      "date": "2019-01-10T20:00:00+01:00",
+      "home": "aspo-1",
+      "away": "mjc-azay-le-rideau",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [26, 24],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A8-asv-poceen-gazelec-1",
+      "leg": "A",
+      "round": 8,
+      "date": "2019-01-08T20:00:00+01:00",
+      "home": "asv-poceen",
+      "away": "gazelec-1",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [27, 25],
+        [25, 18],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A8-aspo-2-joue-vb-1",
+      "leg": "A",
+      "round": 8,
+      "date": "2019-01-08T20:00:00+01:00",
+      "home": "aspo-2",
+      "away": "joue-vb-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [12, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A8-joue-vb-2-aspo-1",
+      "leg": "A",
+      "round": 8,
+      "date": "2019-01-08T21:00:00+01:00",
+      "home": "joue-vb-2",
+      "away": "aspo-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [19, 25],
+        [24, 26]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A8-pl-paul-bert-1-eso-1",
+      "leg": "A",
+      "round": 8,
+      "date": "2019-01-09T20:00:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "eso-1",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 20],
+        [31, 33],
+        [32, 30],
+        [15, 8]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A8-as-luynes-1-usr-1",
+      "leg": "A",
+      "round": 8,
+      "date": "2019-01-10T20:00:00+01:00",
+      "home": "as-luynes-1",
+      "away": "usr-1",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 22],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A9-aspo-2-aspo-1",
+      "leg": "A",
+      "round": 9,
+      "date": "2019-01-15T20:00:00+01:00",
+      "home": "aspo-2",
+      "away": "aspo-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [9, 25],
+        [14, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A9-joue-vb-2-asv-poceen",
+      "leg": "A",
+      "round": 9,
+      "date": "2019-01-15T21:00:00+01:00",
+      "home": "joue-vb-2",
+      "away": "asv-poceen",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [23, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A9-eso-1-gazelec-1",
+      "leg": "A",
+      "round": 9,
+      "date": "2019-01-16T21:00:00+01:00",
+      "home": "eso-1",
+      "away": "gazelec-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [20, 25],
+        [19, 25],
+        [25, 22],
+        [15, 17]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A9-as-luynes-1-mjc-azay-le-rideau",
+      "leg": "A",
+      "round": 9,
+      "date": "2019-01-17T20:00:00+01:00",
+      "home": "as-luynes-1",
+      "away": "mjc-azay-le-rideau",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [20, 25],
+        [21, 25],
+        [25, 16],
+        [11, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A9-usr-1-pl-paul-bert-1",
+      "leg": "A",
+      "round": 9,
+      "date": "2019-01-18T20:30:00+01:00",
+      "home": "usr-1",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 23],
+        [15, 25],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A10-joue-vb-1-asv-poceen",
+      "leg": "A",
+      "round": 10,
+      "date": "2019-01-22T21:00:00+01:00",
+      "home": "joue-vb-1",
+      "away": "asv-poceen",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 22],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A10-gazelec-1-aspo-1",
+      "leg": "A",
+      "round": 10,
+      "date": "2019-01-23T20:30:00+01:00",
+      "home": "gazelec-1",
+      "away": "aspo-1",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [23, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A10-as-luynes-1-eso-1",
+      "leg": "A",
+      "round": 10,
+      "date": "2019-05-09T20:00:00+02:00",
+      "home": "as-luynes-1",
+      "away": "eso-1",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [18, 25],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A10-mjc-azay-le-rideau-pl-paul-bert-1",
+      "leg": "A",
+      "round": 10,
+      "date": "2019-01-24T20:30:00+01:00",
+      "home": "mjc-azay-le-rideau",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase Bellevue",
+      "venueId": 7,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 21],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A10-usr-1-joue-vb-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2019-01-25T20:30:00+01:00",
+      "home": "usr-1",
+      "away": "joue-vb-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 15],
+        [19, 25],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A11-aspo-2-usr-1",
+      "leg": "A",
+      "round": 11,
+      "date": "2019-01-29T20:00:00+01:00",
+      "home": "aspo-2",
+      "away": "usr-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 21],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A11-asv-poceen-mjc-azay-le-rideau",
+      "leg": "A",
+      "round": 11,
+      "date": "2019-01-29T20:00:00+01:00",
+      "home": "asv-poceen",
+      "away": "mjc-azay-le-rideau",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [16, 25],
+        [11, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A11-joue-vb-2-as-luynes-1",
+      "leg": "A",
+      "round": 11,
+      "date": "2019-01-29T21:00:00+01:00",
+      "home": "joue-vb-2",
+      "away": "as-luynes-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 16],
+        [16, 25],
+        [27, 25],
+        [14, 16]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A11-pl-paul-bert-1-joue-vb-1",
+      "leg": "A",
+      "round": 11,
+      "date": "2019-01-30T20:00:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "joue-vb-1",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 21],
+        [21, 25],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-A11-aspo-1-eso-1",
+      "leg": "A",
+      "round": 11,
+      "date": "2019-01-31T20:00:00+01:00",
+      "home": "aspo-1",
+      "away": "eso-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [13, 25],
+        [19, 25],
+        [25, 19],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R1-asv-poceen-aspo-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2019-02-26T20:00:00+01:00",
+      "home": "asv-poceen",
+      "away": "aspo-2",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [25, 13],
+        [23, 25],
+        [22, 25],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R1-joue-vb-2-pl-paul-bert-1",
+      "leg": "R",
+      "round": 1,
+      "date": "2019-02-26T21:00:00+01:00",
+      "home": "joue-vb-2",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 23],
+        [27, 25],
+        [17, 25],
+        [6, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R1-as-luynes-1-joue-vb-1",
+      "leg": "R",
+      "round": 1,
+      "date": "2019-02-28T20:00:00+01:00",
+      "home": "as-luynes-1",
+      "away": "joue-vb-1",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [15, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R1-mjc-azay-le-rideau-gazelec-1",
+      "leg": "R",
+      "round": 1,
+      "date": "2019-02-28T20:30:00+01:00",
+      "home": "mjc-azay-le-rideau",
+      "away": "gazelec-1",
+      "venue": "Gymnase Bellevue",
+      "venueId": 7,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 21],
+        [23, 25],
+        [25, 14]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R1-usr-1-eso-1",
+      "leg": "R",
+      "round": 1,
+      "date": "2019-03-01T20:30:00+01:00",
+      "home": "usr-1",
+      "away": "eso-1",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [18, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R2-aspo-2-as-luynes-1",
+      "leg": "R",
+      "round": 2,
+      "date": "2019-03-05T20:00:00+01:00",
+      "home": "aspo-2",
+      "away": "as-luynes-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [27, 29],
+        [20, 25],
+        [25, 20],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R2-asv-poceen-aspo-1",
+      "leg": "R",
+      "round": 2,
+      "date": "2019-03-05T20:00:00+01:00",
+      "home": "asv-poceen",
+      "away": "aspo-1",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [19, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R2-joue-vb-2-mjc-azay-le-rideau",
+      "leg": "R",
+      "round": 2,
+      "date": "2019-03-05T21:00:00+01:00",
+      "home": "joue-vb-2",
+      "away": "mjc-azay-le-rideau",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 21],
+        [25, 23],
+        [22, 25],
+        [18, 16]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R2-eso-1-joue-vb-1",
+      "leg": "R",
+      "round": 2,
+      "date": "2019-06-19T20:30:00+02:00",
+      "home": "eso-1",
+      "away": "joue-vb-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [22, 25],
+        [25, 20],
+        [24, 26],
+        [11, 15]
+      ],
+      "score": [2, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R2-usr-1-gazelec-1",
+      "leg": "R",
+      "round": 2,
+      "date": "2019-03-08T20:30:00+01:00",
+      "home": "usr-1",
+      "away": "gazelec-1",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2018-A-R3-asv-poceen-eso-1",
+      "leg": "R",
+      "round": 3,
+      "date": "2019-03-12T20:00:00+01:00",
+      "home": "asv-poceen",
+      "away": "eso-1",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 19],
+        [17, 25],
+        [16, 25],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R3-pl-paul-bert-1-aspo-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2019-03-12T20:00:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "aspo-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 21],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R3-joue-vb-2-gazelec-1",
+      "leg": "R",
+      "round": 3,
+      "date": "2019-03-12T21:00:00+01:00",
+      "home": "joue-vb-2",
+      "away": "gazelec-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 20],
+        [23, 25],
+        [27, 25]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R3-as-luynes-1-aspo-1",
+      "leg": "R",
+      "round": 3,
+      "date": "2019-03-14T20:00:00+01:00",
+      "home": "as-luynes-1",
+      "away": "aspo-1",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [10, 25],
+        [25, 21],
+        [15, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R3-mjc-azay-le-rideau-joue-vb-1",
+      "leg": "R",
+      "round": 3,
+      "date": "2019-05-16T20:30:00+02:00",
+      "home": "mjc-azay-le-rideau",
+      "away": "joue-vb-1",
+      "venue": "Gymnase Bellevue",
+      "venueId": 7,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [16, 25],
+        [18, 25],
+        [25, 27]
+      ],
+      "score": [1, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R4-aspo-2-eso-1",
+      "leg": "R",
+      "round": 4,
+      "date": "2019-03-19T20:00:00+01:00",
+      "home": "aspo-2",
+      "away": "eso-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [24, 26],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R4-asv-poceen-as-luynes-1",
+      "leg": "R",
+      "round": 4,
+      "date": "2019-03-19T20:00:00+01:00",
+      "home": "asv-poceen",
+      "away": "as-luynes-1",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [25, 14],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R4-gazelec-1-joue-vb-1",
+      "leg": "R",
+      "round": 4,
+      "date": "2019-03-20T20:30:00+01:00",
+      "home": "gazelec-1",
+      "away": "joue-vb-1",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [17, 25],
+        [26, 24],
+        [21, 25],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R4-pl-paul-bert-1-aspo-1",
+      "leg": "R",
+      "round": 4,
+      "date": "2019-03-21T20:00:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "aspo-1",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [10, 25],
+        [6, 25],
+        [13, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R4-mjc-azay-le-rideau-usr-1",
+      "leg": "R",
+      "round": 4,
+      "date": "2019-05-09T20:30:00+02:00",
+      "home": "mjc-azay-le-rideau",
+      "away": "usr-1",
+      "venue": "Gymnase Bellevue",
+      "venueId": 7,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [23, 25],
+        [25, 15],
+        [25, 15]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R5-aspo-2-gazelec-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2019-03-26T20:00:00+01:00",
+      "home": "aspo-2",
+      "away": "gazelec-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 19],
+        [25, 23],
+        [23, 25],
+        [15, 5]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R5-joue-vb-1-joue-vb-2",
+      "leg": "R",
+      "round": 5,
+      "date": "2019-03-26T21:00:00+01:00",
+      "home": "joue-vb-1",
+      "away": "joue-vb-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 23],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R5-aspo-1-usr-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2019-03-28T20:00:00+01:00",
+      "home": "aspo-1",
+      "away": "usr-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 22],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R5-as-luynes-1-pl-paul-bert-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2019-03-28T20:00:00+01:00",
+      "home": "as-luynes-1",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [25, 22],
+        [25, 17],
+        [13, 25],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R5-mjc-azay-le-rideau-eso-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2019-03-28T20:30:00+01:00",
+      "home": "mjc-azay-le-rideau",
+      "away": "eso-1",
+      "venue": "Gymnase Bellevue",
+      "venueId": 7,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [13, 25],
+        [17, 25],
+        [25, 21],
+        [15, 6]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R6-aspo-2-mjc-azay-le-rideau",
+      "leg": "R",
+      "round": 6,
+      "date": "2019-06-18T20:00:00+02:00",
+      "home": "aspo-2",
+      "away": "mjc-azay-le-rideau",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [23, 25],
+        [26, 24],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R6-asv-poceen-usr-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2019-04-02T20:00:00+02:00",
+      "home": "asv-poceen",
+      "away": "usr-1",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 22],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R6-joue-vb-2-eso-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2019-04-02T21:00:00+02:00",
+      "home": "joue-vb-2",
+      "away": "eso-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [16, 25],
+        [8, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R6-gazelec-1-pl-paul-bert-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2019-04-03T20:30:00+02:00",
+      "home": "gazelec-1",
+      "away": "pl-paul-bert-1",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 21],
+        [14, 25],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R6-aspo-1-joue-vb-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2019-05-21T20:00:00+02:00",
+      "home": "aspo-1",
+      "away": "joue-vb-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 19],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R7-joue-vb-2-aspo-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2019-04-23T21:00:00+02:00",
+      "home": "joue-vb-2",
+      "away": "aspo-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [23, 25],
+        [25, 19],
+        [19, 25],
+        [9, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R7-pl-paul-bert-1-asv-poceen",
+      "leg": "R",
+      "round": 7,
+      "date": "2019-04-24T20:00:00+02:00",
+      "home": "pl-paul-bert-1",
+      "away": "asv-poceen",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 23],
+        [23, 25],
+        [25, 12]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R7-as-luynes-1-gazelec-1",
+      "leg": "R",
+      "round": 7,
+      "date": "2019-04-25T20:00:00+02:00",
+      "home": "as-luynes-1",
+      "away": "gazelec-1",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [20, 25],
+        [24, 26],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R7-mjc-azay-le-rideau-aspo-1",
+      "leg": "R",
+      "round": 7,
+      "date": "2019-04-25T20:30:00+02:00",
+      "home": "mjc-azay-le-rideau",
+      "away": "aspo-1",
+      "venue": "Gymnase Bellevue",
+      "venueId": 7,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [21, 25],
+        [24, 26]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R7-usr-1-joue-vb-1",
+      "leg": "R",
+      "round": 7,
+      "date": "2019-04-26T20:30:00+02:00",
+      "home": "usr-1",
+      "away": "joue-vb-1",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 19],
+        [21, 25],
+        [25, 17],
+        [15, 8]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R8-joue-vb-1-aspo-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2019-05-14T21:00:00+02:00",
+      "home": "joue-vb-1",
+      "away": "aspo-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 16],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R8-gazelec-1-asv-poceen",
+      "leg": "R",
+      "round": 8,
+      "date": "2019-05-15T20:30:00+02:00",
+      "home": "gazelec-1",
+      "away": "asv-poceen",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [20, 25],
+        [25, 22],
+        [24, 26]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R8-eso-1-pl-paul-bert-1",
+      "leg": "R",
+      "round": 8,
+      "date": "2019-05-15T21:00:00+02:00",
+      "home": "eso-1",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 22],
+        [21, 25],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R8-aspo-1-joue-vb-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2019-05-16T20:00:00+02:00",
+      "home": "aspo-1",
+      "away": "joue-vb-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 18],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R8-usr-1-as-luynes-1",
+      "leg": "R",
+      "round": 8,
+      "date": "2019-05-17T20:30:00+02:00",
+      "home": "usr-1",
+      "away": "as-luynes-1",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [14, 25],
+        [25, 21],
+        [18, 25],
+        [15, 9]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R9-asv-poceen-joue-vb-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2019-05-21T20:00:00+02:00",
+      "home": "asv-poceen",
+      "away": "joue-vb-2",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [27, 25],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R9-pl-paul-bert-1-usr-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2019-05-22T20:00:00+02:00",
+      "home": "pl-paul-bert-1",
+      "away": "usr-1",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [25, 16],
+        [27, 25],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R9-gazelec-1-eso-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2019-05-22T20:30:00+02:00",
+      "home": "gazelec-1",
+      "away": "eso-1",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [0, 25],
+        [0, 25],
+        [0, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2018-A-R9-aspo-1-aspo-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2019-05-23T20:00:00+02:00",
+      "home": "aspo-1",
+      "away": "aspo-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 16],
+        [21, 25],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R9-mjc-azay-le-rideau-as-luynes-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2019-05-23T20:30:00+02:00",
+      "home": "mjc-azay-le-rideau",
+      "away": "as-luynes-1",
+      "venue": "Gymnase Bellevue",
+      "venueId": 7,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [25, 19],
+        [22, 25],
+        [21, 25],
+        [16, 14]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R10-asv-poceen-joue-vb-1",
+      "leg": "R",
+      "round": 10,
+      "date": "2019-06-04T20:00:00+02:00",
+      "home": "asv-poceen",
+      "away": "joue-vb-1",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [21, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R10-joue-vb-2-usr-1",
+      "leg": "R",
+      "round": 10,
+      "date": "2019-06-04T21:00:00+02:00",
+      "home": "joue-vb-2",
+      "away": "usr-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [22, 25],
+        [25, 19],
+        [17, 25],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R10-pl-paul-bert-1-mjc-azay-le-rideau",
+      "leg": "R",
+      "round": 10,
+      "date": "2019-06-05T20:00:00+02:00",
+      "home": "pl-paul-bert-1",
+      "away": "mjc-azay-le-rideau",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [16, 25],
+        [25, 15],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R10-eso-1-as-luynes-1",
+      "leg": "R",
+      "round": 10,
+      "date": "2019-06-05T20:30:00+02:00",
+      "home": "eso-1",
+      "away": "as-luynes-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [22, 25],
+        [25, 23],
+        [25, 11]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R10-aspo-1-gazelec-1",
+      "leg": "R",
+      "round": 10,
+      "date": "2019-06-06T20:00:00+02:00",
+      "home": "aspo-1",
+      "away": "gazelec-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 17],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R11-joue-vb-1-pl-paul-bert-1",
+      "leg": "R",
+      "round": 11,
+      "date": "2019-06-11T21:00:00+02:00",
+      "home": "joue-vb-1",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [23, 25],
+        [25, 16],
+        [26, 24]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R11-eso-1-aspo-1",
+      "leg": "R",
+      "round": 11,
+      "date": "2019-06-12T21:00:00+02:00",
+      "home": "eso-1",
+      "away": "aspo-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [21, 25],
+        [27, 25],
+        [24, 26]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R11-as-luynes-1-joue-vb-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2019-06-13T20:00:00+02:00",
+      "home": "as-luynes-1",
+      "away": "joue-vb-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [14, 25],
+        [20, 25],
+        [25, 21],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2018-A-R11-mjc-azay-le-rideau-asv-poceen",
+      "leg": "R",
+      "round": 11,
+      "date": "2019-06-13T20:30:00+02:00",
+      "home": "mjc-azay-le-rideau",
+      "away": "asv-poceen",
+      "venue": "Gymnase Bellevue",
+      "venueId": 7,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2018-A-R11-usr-1-aspo-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2019-06-14T20:30:00+02:00",
+      "home": "usr-1",
+      "away": "aspo-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 19],
+        [20, 25],
+        [14, 25],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    }
+  ]
+}

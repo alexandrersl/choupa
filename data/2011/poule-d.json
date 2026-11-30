@@ -1,0 +1,1855 @@
+{
+  "season": 2011,
+  "pool": "D",
+  "fetchedAt": "2026-11-30T17:16:36+01:00",
+  "teams": [
+    {
+      "id": "as-luynes-2",
+      "name": "AS Luynes 2",
+      "club": "AS Luynes"
+    },
+    {
+      "id": "as-montlouis-1",
+      "name": "AS Montlouis 1",
+      "club": "AS Montlouis"
+    },
+    {
+      "id": "as-monts-2",
+      "name": "AS Monts 2",
+      "club": "AS Monts"
+    },
+    {
+      "id": "aspo-3",
+      "name": "ASPO 3",
+      "club": "ASPO"
+    },
+    {
+      "id": "csa-ba-705-1",
+      "name": "CSA BA 705 1",
+      "club": "CSA BA 705"
+    },
+    {
+      "id": "eso-3",
+      "name": "ESO 3",
+      "club": "ESO"
+    },
+    {
+      "id": "macs-ripault-3",
+      "name": "MACS Ripault 3",
+      "club": "MACS Ripault"
+    },
+    {
+      "id": "pl-paul-bert-1",
+      "name": "PL Paul Bert 1",
+      "club": "PL Paul Bert"
+    },
+    {
+      "id": "rs-saint-cyr-1",
+      "name": "RS Saint-Cyr 1",
+      "club": "RS Saint-Cyr"
+    },
+    {
+      "id": "ste-maure-vb-2",
+      "name": "Ste Maure VB 2",
+      "club": "Ste Maure VB"
+    }
+  ],
+  "matches": [
+    {
+      "id": "2011-D-A1-pl-paul-bert-1-as-montlouis-1",
+      "leg": "A",
+      "round": 1,
+      "date": "2011-11-14T20:30:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "as-montlouis-1",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [16, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A1-aspo-3-eso-3",
+      "leg": "A",
+      "round": 1,
+      "date": "2011-11-15T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "eso-3",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [7, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A1-csa-ba-705-1-rs-saint-cyr-1",
+      "leg": "A",
+      "round": 1,
+      "date": "2011-11-15T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "rs-saint-cyr-1",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [16, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A1-as-monts-2-macs-ripault-3",
+      "leg": "A",
+      "round": 1,
+      "date": "2011-11-17T20:00:00+01:00",
+      "home": "as-monts-2",
+      "away": "macs-ripault-3",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 23],
+        [25, 18],
+        [29, 27]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A2-aspo-3-as-luynes-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2011-11-22T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "as-luynes-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [17, 25],
+        [25, 22],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A2-eso-3-as-monts-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2011-11-23T21:00:00+01:00",
+      "home": "eso-3",
+      "away": "as-monts-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [22, 25],
+        [25, 16],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A2-macs-ripault-3-as-montlouis-1",
+      "leg": "A",
+      "round": 2,
+      "date": "2011-11-24T19:30:00+01:00",
+      "home": "macs-ripault-3",
+      "away": "as-montlouis-1",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [21, 25],
+        [25, 23],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A2-ste-maure-vb-2-pl-paul-bert-1",
+      "leg": "A",
+      "round": 2,
+      "date": "2011-11-24T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [17, 25],
+        [25, 12],
+        [27, 29]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A3-pl-paul-bert-1-eso-3",
+      "leg": "A",
+      "round": 3,
+      "date": "2011-11-28T20:00:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "eso-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [8, 25],
+        [21, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A3-as-montlouis-1-rs-saint-cyr-1",
+      "leg": "A",
+      "round": 3,
+      "date": "2011-11-29T20:00:00+01:00",
+      "home": "as-montlouis-1",
+      "away": "rs-saint-cyr-1",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [12, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A3-macs-ripault-3-as-luynes-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2011-12-01T19:30:00+01:00",
+      "home": "macs-ripault-3",
+      "away": "as-luynes-2",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [17, 25],
+        [25, 22],
+        [25, 10]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A3-ste-maure-vb-2-csa-ba-705-1",
+      "leg": "A",
+      "round": 3,
+      "date": "2011-12-01T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 23],
+        [10, 25],
+        [11, 25],
+        [3, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A4-eso-3-as-montlouis-1",
+      "leg": "A",
+      "round": 4,
+      "date": "2011-12-07T20:00:00+01:00",
+      "home": "eso-3",
+      "away": "as-montlouis-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [17, 25],
+        [22, 25],
+        [25, 15],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A4-as-luynes-2-rs-saint-cyr-1",
+      "leg": "A",
+      "round": 4,
+      "date": "2011-12-07T20:30:00+01:00",
+      "home": "as-luynes-2",
+      "away": "rs-saint-cyr-1",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [14, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A4-macs-ripault-3-aspo-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2011-12-08T19:30:00+01:00",
+      "home": "macs-ripault-3",
+      "away": "aspo-3",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 14],
+        [21, 25],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A4-as-monts-2-ste-maure-vb-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2011-12-09T20:00:00+01:00",
+      "home": "as-monts-2",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 23],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A5-pl-paul-bert-1-aspo-3",
+      "leg": "A",
+      "round": 5,
+      "date": "2011-12-12T20:00:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "aspo-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [17, 25],
+        [19, 25],
+        [25, 19],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A5-as-montlouis-1-csa-ba-705-1",
+      "leg": "A",
+      "round": 5,
+      "date": "2011-12-13T20:00:00+01:00",
+      "home": "as-montlouis-1",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 20],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A5-macs-ripault-3-eso-3",
+      "leg": "A",
+      "round": 5,
+      "date": "2011-12-15T19:30:00+01:00",
+      "home": "macs-ripault-3",
+      "away": "eso-3",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [12, 25],
+        [10, 25],
+        [25, 23],
+        [9, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A5-ste-maure-vb-2-rs-saint-cyr-1",
+      "leg": "A",
+      "round": 5,
+      "date": "2011-12-15T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "rs-saint-cyr-1",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [6, 25],
+        [16, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A5-as-monts-2-as-luynes-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2011-12-16T20:00:00+01:00",
+      "home": "as-monts-2",
+      "away": "as-luynes-2",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [29, 27],
+        [19, 25],
+        [24, 26],
+        [17, 15]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A6-csa-ba-705-1-pl-paul-bert-1",
+      "leg": "A",
+      "round": 6,
+      "date": "2012-01-03T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 18],
+        [21, 25],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A6-as-montlouis-1-as-luynes-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2012-01-03T20:00:00+01:00",
+      "home": "as-montlouis-1",
+      "away": "as-luynes-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [20, 25],
+        [17, 25],
+        [25, 18],
+        [7, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A6-aspo-3-ste-maure-vb-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2012-01-03T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 13],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A6-rs-saint-cyr-1-eso-3",
+      "leg": "A",
+      "round": 6,
+      "date": "2012-01-06T20:30:00+01:00",
+      "home": "rs-saint-cyr-1",
+      "away": "eso-3",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 14],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A7-macs-ripault-3-csa-ba-705-1",
+      "leg": "A",
+      "round": 7,
+      "date": "2012-01-12T19:30:00+01:00",
+      "home": "macs-ripault-3",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [15, 25],
+        [25, 15],
+        [25, 12],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A7-ste-maure-vb-2-as-luynes-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2012-01-12T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "as-luynes-2",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 18],
+        [22, 25],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A7-as-monts-2-pl-paul-bert-1",
+      "leg": "A",
+      "round": 7,
+      "date": "2012-01-13T20:00:00+01:00",
+      "home": "as-monts-2",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 23],
+        [25, 21],
+        [17, 25],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A7-rs-saint-cyr-1-aspo-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2012-01-13T20:30:00+01:00",
+      "home": "rs-saint-cyr-1",
+      "away": "aspo-3",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 9],
+        [25, 13],
+        [25, 10]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A8-pl-paul-bert-1-macs-ripault-3",
+      "leg": "A",
+      "round": 8,
+      "date": "2012-01-16T20:00:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "macs-ripault-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 22],
+        [18, 25],
+        [16, 25],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A8-as-montlouis-1-ste-maure-vb-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2012-01-17T20:00:00+01:00",
+      "home": "as-montlouis-1",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [18, 25],
+        [25, 19],
+        [25, 15]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A8-csa-ba-705-1-eso-3",
+      "leg": "A",
+      "round": 8,
+      "date": "2012-01-17T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "eso-3",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [15, 25],
+        [26, 24],
+        [23, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A8-rs-saint-cyr-1-as-monts-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2012-01-20T20:30:00+01:00",
+      "home": "rs-saint-cyr-1",
+      "away": "as-monts-2",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [25, 19],
+        [25, 10]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A9-csa-ba-705-1-as-luynes-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2012-01-24T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "as-luynes-2",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [21, 25],
+        [25, 23],
+        [19, 25],
+        [16, 14]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A9-eso-3-ste-maure-vb-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2012-01-25T20:00:00+01:00",
+      "home": "eso-3",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 15],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A9-macs-ripault-3-rs-saint-cyr-1",
+      "leg": "A",
+      "round": 9,
+      "date": "2012-01-26T19:30:00+01:00",
+      "home": "macs-ripault-3",
+      "away": "rs-saint-cyr-1",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [15, 25],
+        [12, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A9-as-monts-2-aspo-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2012-01-27T20:00:00+01:00",
+      "home": "as-monts-2",
+      "away": "aspo-3",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 17],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A10-pl-paul-bert-1-as-luynes-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2012-02-13T20:00:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "as-luynes-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 15],
+        [23, 25],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A10-aspo-3-csa-ba-705-1",
+      "leg": "A",
+      "round": 10,
+      "date": "2012-01-31T20:00:00+01:00",
+      "home": "aspo-3",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [25, 23],
+        [24, 26],
+        [26, 24]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A10-as-montlouis-1-as-monts-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2012-01-31T20:00:00+01:00",
+      "home": "as-montlouis-1",
+      "away": "as-monts-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [21, 25],
+        [25, 16],
+        [24, 26]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A10-ste-maure-vb-2-macs-ripault-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2012-02-02T20:00:00+01:00",
+      "home": "ste-maure-vb-2",
+      "away": "macs-ripault-3",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [17, 25],
+        [21, 25],
+        [25, 13],
+        [15, 9]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A11-pl-paul-bert-1-rs-saint-cyr-1",
+      "leg": "A",
+      "round": 11,
+      "date": "2012-02-06T20:00:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "rs-saint-cyr-1",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [4, 25],
+        [9, 25],
+        [6, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A11-as-montlouis-1-aspo-3",
+      "leg": "A",
+      "round": 11,
+      "date": "2012-02-07T20:00:00+01:00",
+      "home": "as-montlouis-1",
+      "away": "aspo-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [24, 26],
+        [25, 11],
+        [19, 25],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A11-as-luynes-2-eso-3",
+      "leg": "A",
+      "round": 11,
+      "date": "2012-02-08T20:30:00+01:00",
+      "home": "as-luynes-2",
+      "away": "eso-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [21, 25],
+        [25, 20],
+        [23, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-A11-as-monts-2-csa-ba-705-1",
+      "leg": "A",
+      "round": 11,
+      "date": "2012-02-10T20:00:00+01:00",
+      "home": "as-monts-2",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 22],
+        [19, 25],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R1-as-montlouis-1-pl-paul-bert-1",
+      "leg": "R",
+      "round": 1,
+      "date": "2012-02-21T20:00:00+01:00",
+      "home": "as-montlouis-1",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [23, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R1-eso-3-aspo-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2012-02-22T20:00:00+01:00",
+      "home": "eso-3",
+      "away": "aspo-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 19],
+        [25, 15],
+        [25, 15]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R1-macs-ripault-3-as-monts-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2012-02-23T19:30:00+01:00",
+      "home": "macs-ripault-3",
+      "away": "as-monts-2",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [20, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R1-rs-saint-cyr-1-csa-ba-705-1",
+      "leg": "R",
+      "round": 1,
+      "date": "2012-02-24T20:30:00+01:00",
+      "home": "rs-saint-cyr-1",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [29, 27],
+        [25, 9]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2011-D-R2-pl-paul-bert-1-ste-maure-vb-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2012-03-12T20:00:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [25, 14],
+        [15, 25],
+        [12, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R2-as-montlouis-1-macs-ripault-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2012-03-13T20:00:00+01:00",
+      "home": "as-montlouis-1",
+      "away": "macs-ripault-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2011-D-R2-as-luynes-2-aspo-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2012-03-14T20:30:00+01:00",
+      "home": "as-luynes-2",
+      "away": "aspo-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 14],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R2-as-monts-2-eso-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2012-03-16T20:00:00+01:00",
+      "home": "as-monts-2",
+      "away": "eso-3",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [11, 25],
+        [26, 24],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R3-csa-ba-705-1-ste-maure-vb-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2012-03-20T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [25, 15],
+        [25, 20],
+        [15, 25],
+        [8, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R3-as-luynes-2-macs-ripault-3",
+      "leg": "R",
+      "round": 3,
+      "date": "2012-03-21T20:30:00+01:00",
+      "home": "as-luynes-2",
+      "away": "macs-ripault-3",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [16, 25],
+        [25, 14],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R3-eso-3-pl-paul-bert-1",
+      "leg": "R",
+      "round": 3,
+      "date": "2012-03-21T21:00:00+01:00",
+      "home": "eso-3",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [27, 29],
+        [25, 15],
+        [25, 14],
+        [19, 25],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R3-rs-saint-cyr-1-as-montlouis-1",
+      "leg": "R",
+      "round": 3,
+      "date": "2012-03-23T20:30:00+01:00",
+      "home": "rs-saint-cyr-1",
+      "away": "as-montlouis-1",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 14],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R4-aspo-3-macs-ripault-3",
+      "leg": "R",
+      "round": 4,
+      "date": "2012-03-27T20:00:00+02:00",
+      "home": "aspo-3",
+      "away": "macs-ripault-3",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 20],
+        [25, 19],
+        [13, 25],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R4-as-montlouis-1-eso-3",
+      "leg": "R",
+      "round": 4,
+      "date": "2012-03-27T20:00:00+02:00",
+      "home": "as-montlouis-1",
+      "away": "eso-3",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 20],
+        [25, 19],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R4-ste-maure-vb-2-as-monts-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2012-03-29T20:00:00+02:00",
+      "home": "ste-maure-vb-2",
+      "away": "as-monts-2",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [28, 30],
+        [25, 23],
+        [25, 18],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R4-rs-saint-cyr-1-as-luynes-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2012-03-30T20:30:00+02:00",
+      "home": "rs-saint-cyr-1",
+      "away": "as-luynes-2",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [23, 25],
+        [25, 17],
+        [25, 12]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R5-aspo-3-pl-paul-bert-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2012-04-03T20:00:00+02:00",
+      "home": "aspo-3",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [25, 17],
+        [25, 20],
+        [23, 25],
+        [7, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R5-csa-ba-705-1-as-montlouis-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2012-04-19T20:00:00+02:00",
+      "home": "csa-ba-705-1",
+      "away": "as-montlouis-1",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [21, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R5-as-luynes-2-as-monts-2",
+      "leg": "R",
+      "round": 5,
+      "date": "2012-04-04T20:30:00+02:00",
+      "home": "as-luynes-2",
+      "away": "as-monts-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [25, 11],
+        [24, 26],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R5-eso-3-macs-ripault-3",
+      "leg": "R",
+      "round": 5,
+      "date": "2012-04-04T21:00:00+02:00",
+      "home": "eso-3",
+      "away": "macs-ripault-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 15],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R5-rs-saint-cyr-1-ste-maure-vb-2",
+      "leg": "R",
+      "round": 5,
+      "date": "2012-04-27T20:30:00+02:00",
+      "home": "rs-saint-cyr-1",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 10],
+        [25, 3]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R6-pl-paul-bert-1-csa-ba-705-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2012-04-09T20:00:00+02:00",
+      "home": "pl-paul-bert-1",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [28, 26],
+        [25, 21],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R6-eso-3-rs-saint-cyr-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2012-04-11T20:00:00+02:00",
+      "home": "eso-3",
+      "away": "rs-saint-cyr-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [16, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R6-as-luynes-2-as-montlouis-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2012-04-11T20:30:00+02:00",
+      "home": "as-luynes-2",
+      "away": "as-montlouis-1",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [22, 25],
+        [24, 26]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R6-ste-maure-vb-2-aspo-3",
+      "leg": "R",
+      "round": 6,
+      "date": "2012-04-12T20:00:00+02:00",
+      "home": "ste-maure-vb-2",
+      "away": "aspo-3",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 22],
+        [25, 13]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R7-pl-paul-bert-1-as-monts-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2012-04-16T20:00:00+02:00",
+      "home": "pl-paul-bert-1",
+      "away": "as-monts-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [11, 25],
+        [25, 22],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R7-aspo-3-rs-saint-cyr-1",
+      "leg": "R",
+      "round": 7,
+      "date": "2012-04-17T20:00:00+02:00",
+      "home": "aspo-3",
+      "away": "rs-saint-cyr-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [8, 25],
+        [9, 25],
+        [13, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R7-csa-ba-705-1-macs-ripault-3",
+      "leg": "R",
+      "round": 7,
+      "date": "2012-06-21T20:00:00+02:00",
+      "home": "csa-ba-705-1",
+      "away": "macs-ripault-3",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [25, 27],
+        [25, 12],
+        [25, 17],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R7-as-luynes-2-ste-maure-vb-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2012-04-18T20:30:00+02:00",
+      "home": "as-luynes-2",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 13],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R8-eso-3-csa-ba-705-1",
+      "leg": "R",
+      "round": 8,
+      "date": "2012-05-23T20:00:00+02:00",
+      "home": "eso-3",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [25, 23],
+        [23, 25],
+        [25, 15]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R8-macs-ripault-3-pl-paul-bert-1",
+      "leg": "R",
+      "round": 8,
+      "date": "2012-05-24T19:30:00+02:00",
+      "home": "macs-ripault-3",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [20, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R8-ste-maure-vb-2-as-montlouis-1",
+      "leg": "R",
+      "round": 8,
+      "date": "2012-05-24T20:00:00+02:00",
+      "home": "ste-maure-vb-2",
+      "away": "as-montlouis-1",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [23, 25],
+        [25, 18],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R8-as-monts-2-rs-saint-cyr-1",
+      "leg": "R",
+      "round": 8,
+      "date": "2012-06-05T20:00:00+02:00",
+      "home": "as-monts-2",
+      "away": "rs-saint-cyr-1",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [9, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R9-aspo-3-as-monts-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2012-05-29T20:00:00+02:00",
+      "home": "aspo-3",
+      "away": "as-monts-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 19],
+        [25, 22],
+        [19, 25],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R9-as-luynes-2-csa-ba-705-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2012-05-30T20:00:00+02:00",
+      "home": "as-luynes-2",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 20],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R9-ste-maure-vb-2-eso-3",
+      "leg": "R",
+      "round": 9,
+      "date": "2012-06-19T20:00:00+02:00",
+      "home": "ste-maure-vb-2",
+      "away": "eso-3",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [25, 15],
+        [26, 24],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R9-rs-saint-cyr-1-macs-ripault-3",
+      "leg": "R",
+      "round": 9,
+      "date": "2012-06-01T20:30:00+02:00",
+      "home": "rs-saint-cyr-1",
+      "away": "macs-ripault-3",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 17],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R10-as-luynes-2-pl-paul-bert-1",
+      "leg": "R",
+      "round": 10,
+      "date": "2012-06-06T20:30:00+02:00",
+      "home": "as-luynes-2",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 20],
+        [25, 19],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R10-macs-ripault-3-ste-maure-vb-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2012-06-07T19:30:00+02:00",
+      "home": "macs-ripault-3",
+      "away": "ste-maure-vb-2",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [25, 11],
+        [25, 7]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R10-csa-ba-705-1-aspo-3",
+      "leg": "R",
+      "round": 10,
+      "date": "2012-06-07T20:00:00+02:00",
+      "home": "csa-ba-705-1",
+      "away": "aspo-3",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 19],
+        [22, 25],
+        [25, 11]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R10-as-monts-2-as-montlouis-1",
+      "leg": "R",
+      "round": 10,
+      "date": "2012-06-08T20:00:00+02:00",
+      "home": "as-monts-2",
+      "away": "as-montlouis-1",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [16, 25],
+        [24, 26],
+        [24, 26]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R11-aspo-3-as-montlouis-1",
+      "leg": "R",
+      "round": 11,
+      "date": "2012-06-12T20:00:00+02:00",
+      "home": "aspo-3",
+      "away": "as-montlouis-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [13, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R11-csa-ba-705-1-as-monts-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2012-06-12T20:00:00+02:00",
+      "home": "csa-ba-705-1",
+      "away": "as-monts-2",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 21],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R11-eso-3-as-luynes-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2012-06-13T20:00:00+02:00",
+      "home": "eso-3",
+      "away": "as-luynes-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 20],
+        [25, 13]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-D-R11-rs-saint-cyr-1-pl-paul-bert-1",
+      "leg": "R",
+      "round": 11,
+      "date": "2012-06-13T20:30:00+02:00",
+      "home": "rs-saint-cyr-1",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 9],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    }
+  ]
+}

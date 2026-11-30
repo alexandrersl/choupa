@@ -1,0 +1,2264 @@
+{
+  "season": 2023,
+  "pool": "E",
+  "fetchedAt": "2026-11-30T17:16:36+01:00",
+  "teams": [
+    {
+      "id": "astut-2",
+      "name": "ASTUT 2",
+      "club": "ASTUT"
+    },
+    {
+      "id": "ballan-mire-vb-1",
+      "name": "Ballan-Miré VB 1",
+      "club": "Ballan-Miré VB"
+    },
+    {
+      "id": "blere-vb-3",
+      "name": "Bléré VB 3",
+      "club": "Bléré VB"
+    },
+    {
+      "id": "eso-4",
+      "name": "ESO 4",
+      "club": "ESO"
+    },
+    {
+      "id": "esvres-vb-4",
+      "name": "Esvres VB 4",
+      "club": "Esvres VB"
+    },
+    {
+      "id": "gazelec-2",
+      "name": "Gazélec 2",
+      "club": "Gazélec"
+    },
+    {
+      "id": "joue-vb-4",
+      "name": "Joué VB 4",
+      "club": "Joué VB"
+    },
+    {
+      "id": "loches-vb-2",
+      "name": "Loches VB 2",
+      "club": "Loches VB"
+    },
+    {
+      "id": "pl-paul-bert-4",
+      "name": "PL Paul Bert 4",
+      "club": "PL Paul Bert"
+    },
+    {
+      "id": "sas-vb-4",
+      "name": "SAS VB 4",
+      "club": "SAS VB"
+    },
+    {
+      "id": "volley-azay-club-2-2058",
+      "name": "Volley Azay Club 2 (2058)",
+      "club": "Volley Azay Club"
+    }
+  ],
+  "matches": [
+    {
+      "id": "2023-E-A1-astut-2-sas-vb-4",
+      "leg": "A",
+      "round": 1,
+      "date": "2023-11-08T20:00:00+01:00",
+      "home": "astut-2",
+      "away": "sas-vb-4",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [11, 25],
+        [19, 25],
+        [10, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A1-pl-paul-bert-4-volley-azay-club-2-2058",
+      "leg": "A",
+      "round": 1,
+      "date": "2023-11-08T20:30:00+01:00",
+      "home": "pl-paul-bert-4",
+      "away": "volley-azay-club-2-2058",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [8, 25],
+        [25, 23],
+        [12, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A1-ballan-mire-vb-1-eso-4",
+      "leg": "A",
+      "round": 1,
+      "date": "2023-11-09T20:30:00+01:00",
+      "home": "ballan-mire-vb-1",
+      "away": "eso-4",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 16],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A1-blere-vb-3-loches-vb-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2023-11-09T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "loches-vb-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [18, 25],
+        [25, 20],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A1-esvres-vb-4-gazelec-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2023-11-09T20:45:00+01:00",
+      "home": "esvres-vb-4",
+      "away": "gazelec-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 18],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A2-volley-azay-club-2-2058-blere-vb-3",
+      "leg": "A",
+      "round": 2,
+      "date": "2023-11-15T20:15:00+01:00",
+      "home": "volley-azay-club-2-2058",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 21],
+        [28, 30],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A2-eso-4-pl-paul-bert-4",
+      "leg": "A",
+      "round": 2,
+      "date": "2023-11-15T20:30:00+01:00",
+      "home": "eso-4",
+      "away": "pl-paul-bert-4",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 21],
+        [29, 27]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A2-gazelec-2-sas-vb-4",
+      "leg": "A",
+      "round": 2,
+      "date": "2023-11-15T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "sas-vb-4",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 14],
+        [23, 25],
+        [25, 15]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A2-loches-vb-2-astut-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2023-11-15T20:45:00+01:00",
+      "home": "loches-vb-2",
+      "away": "astut-2",
+      "venue": "Gymnase Rousier 1",
+      "venueId": 47,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2023-E-A2-joue-vb-4-esvres-vb-4",
+      "leg": "A",
+      "round": 2,
+      "date": "2023-11-17T20:30:00+01:00",
+      "home": "joue-vb-4",
+      "away": "esvres-vb-4",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [17, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A3-astut-2-pl-paul-bert-4",
+      "leg": "A",
+      "round": 3,
+      "date": "2023-11-22T20:00:00+01:00",
+      "home": "astut-2",
+      "away": "pl-paul-bert-4",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [20, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A3-volley-azay-club-2-2058-loches-vb-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2023-11-22T20:15:00+01:00",
+      "home": "volley-azay-club-2-2058",
+      "away": "loches-vb-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [14, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A3-ballan-mire-vb-1-blere-vb-3",
+      "leg": "A",
+      "round": 3,
+      "date": "2023-11-23T20:30:00+01:00",
+      "home": "ballan-mire-vb-1",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [26, 28],
+        [25, 21],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A3-sas-vb-4-esvres-vb-4",
+      "leg": "A",
+      "round": 3,
+      "date": "2023-11-23T20:45:00+01:00",
+      "home": "sas-vb-4",
+      "away": "esvres-vb-4",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [20, 25],
+        [11, 25],
+        [12, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A3-joue-vb-4-gazelec-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2024-02-05T20:30:00+01:00",
+      "home": "joue-vb-4",
+      "away": "gazelec-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [22, 25],
+        [25, 22],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A4-astut-2-ballan-mire-vb-1",
+      "leg": "A",
+      "round": 4,
+      "date": "2023-11-29T20:00:00+01:00",
+      "home": "astut-2",
+      "away": "ballan-mire-vb-1",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [12, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A4-eso-4-esvres-vb-4",
+      "leg": "A",
+      "round": 4,
+      "date": "2023-11-29T20:30:00+01:00",
+      "home": "eso-4",
+      "away": "esvres-vb-4",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 22],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A4-pl-paul-bert-4-sas-vb-4",
+      "leg": "A",
+      "round": 4,
+      "date": "2023-11-29T20:30:00+01:00",
+      "home": "pl-paul-bert-4",
+      "away": "sas-vb-4",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [12, 25],
+        [21, 25],
+        [12, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A4-loches-vb-2-joue-vb-4",
+      "leg": "A",
+      "round": 4,
+      "date": "2023-11-29T20:45:00+01:00",
+      "home": "loches-vb-2",
+      "away": "joue-vb-4",
+      "venue": "Gymnase Rousier 1",
+      "venueId": 47,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [21, 25],
+        [25, 22],
+        [17, 25],
+        [9, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A4-blere-vb-3-gazelec-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2023-11-30T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "gazelec-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 23],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A5-volley-azay-club-2-2058-gazelec-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2023-12-06T20:15:00+01:00",
+      "home": "volley-azay-club-2-2058",
+      "away": "gazelec-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 16],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A5-ballan-mire-vb-1-loches-vb-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2023-12-07T20:30:00+01:00",
+      "home": "ballan-mire-vb-1",
+      "away": "loches-vb-2",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [19, 25],
+        [25, 20],
+        [24, 26],
+        [15, 8]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A5-sas-vb-4-eso-4",
+      "leg": "A",
+      "round": 5,
+      "date": "2023-12-07T20:45:00+01:00",
+      "home": "sas-vb-4",
+      "away": "eso-4",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [25, 12],
+        [13, 25],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A5-esvres-vb-4-astut-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2023-12-07T20:45:00+01:00",
+      "home": "esvres-vb-4",
+      "away": "astut-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 21],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A5-joue-vb-4-pl-paul-bert-4",
+      "leg": "A",
+      "round": 5,
+      "date": "2023-12-08T20:30:00+01:00",
+      "home": "joue-vb-4",
+      "away": "pl-paul-bert-4",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [17, 25],
+        [25, 15],
+        [22, 25],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A6-gazelec-2-ballan-mire-vb-1",
+      "leg": "A",
+      "round": 6,
+      "date": "2023-12-13T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "ballan-mire-vb-1",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [15, 25],
+        [25, 20],
+        [15, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A6-eso-4-volley-azay-club-2-2058",
+      "leg": "A",
+      "round": 6,
+      "date": "2023-12-13T20:30:00+01:00",
+      "home": "eso-4",
+      "away": "volley-azay-club-2-2058",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 23],
+        [25, 21],
+        [21, 25],
+        [11, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A6-loches-vb-2-sas-vb-4",
+      "leg": "A",
+      "round": 6,
+      "date": "2023-12-13T20:45:00+01:00",
+      "home": "loches-vb-2",
+      "away": "sas-vb-4",
+      "venue": "Gymnase Rousier 1",
+      "venueId": 47,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 16],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A6-blere-vb-3-joue-vb-4",
+      "leg": "A",
+      "round": 6,
+      "date": "2023-12-14T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "joue-vb-4",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [25, 21],
+        [12, 25],
+        [25, 17],
+        [18, 16]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A6-esvres-vb-4-pl-paul-bert-4",
+      "leg": "A",
+      "round": 6,
+      "date": "2023-12-14T20:45:00+01:00",
+      "home": "esvres-vb-4",
+      "away": "pl-paul-bert-4",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [24, 26],
+        [24, 26],
+        [25, 7],
+        [15, 0]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A7-astut-2-volley-azay-club-2-2058",
+      "leg": "A",
+      "round": 7,
+      "date": "2023-12-20T20:00:00+01:00",
+      "home": "astut-2",
+      "away": "volley-azay-club-2-2058",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [22, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A7-pl-paul-bert-4-gazelec-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2023-12-20T20:30:00+01:00",
+      "home": "pl-paul-bert-4",
+      "away": "gazelec-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [15, 25],
+        [17, 25],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A7-ballan-mire-vb-1-esvres-vb-4",
+      "leg": "A",
+      "round": 7,
+      "date": "2023-12-21T20:30:00+01:00",
+      "home": "ballan-mire-vb-1",
+      "away": "esvres-vb-4",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 18],
+        [23, 25],
+        [25, 6]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A7-blere-vb-3-eso-4",
+      "leg": "A",
+      "round": 7,
+      "date": "2024-02-29T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "eso-4",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [23, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A7-joue-vb-4-sas-vb-4",
+      "leg": "A",
+      "round": 7,
+      "date": "2024-02-16T20:30:00+01:00",
+      "home": "joue-vb-4",
+      "away": "sas-vb-4",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [22, 25],
+        [25, 11],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A8-eso-4-astut-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2024-01-10T20:30:00+01:00",
+      "home": "eso-4",
+      "away": "astut-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 20],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A8-gazelec-2-loches-vb-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2024-01-10T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "loches-vb-2",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [25, 20],
+        [23, 25],
+        [27, 25]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A8-blere-vb-3-pl-paul-bert-4",
+      "leg": "A",
+      "round": 8,
+      "date": "2024-01-11T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "pl-paul-bert-4",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [25, 16],
+        [26, 24]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A8-sas-vb-4-ballan-mire-vb-1",
+      "leg": "A",
+      "round": 8,
+      "date": "2024-01-11T20:45:00+01:00",
+      "home": "sas-vb-4",
+      "away": "ballan-mire-vb-1",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [30, 32],
+        [25, 17],
+        [10, 25],
+        [25, 23],
+        [16, 14]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A8-joue-vb-4-volley-azay-club-2-2058",
+      "leg": "A",
+      "round": 8,
+      "date": "2024-01-12T20:30:00+01:00",
+      "home": "joue-vb-4",
+      "away": "volley-azay-club-2-2058",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [25, 27],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A9-astut-2-joue-vb-4",
+      "leg": "A",
+      "round": 9,
+      "date": "2024-01-17T20:00:00+01:00",
+      "home": "astut-2",
+      "away": "joue-vb-4",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 27],
+        [25, 14],
+        [25, 22],
+        [15, 9]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A9-volley-azay-club-2-2058-esvres-vb-4",
+      "leg": "A",
+      "round": 9,
+      "date": "2024-01-17T20:15:00+01:00",
+      "home": "volley-azay-club-2-2058",
+      "away": "esvres-vb-4",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [27, 25],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A9-eso-4-loches-vb-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2024-01-17T20:30:00+01:00",
+      "home": "eso-4",
+      "away": "loches-vb-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [28, 26],
+        [14, 25],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A9-ballan-mire-vb-1-pl-paul-bert-4",
+      "leg": "A",
+      "round": 9,
+      "date": "2024-01-18T20:30:00+01:00",
+      "home": "ballan-mire-vb-1",
+      "away": "pl-paul-bert-4",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [25, 7],
+        [25, 10],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A9-blere-vb-3-sas-vb-4",
+      "leg": "A",
+      "round": 9,
+      "date": "2024-01-18T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "sas-vb-4",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [20, 25],
+        [28, 26],
+        [27, 25],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A10-astut-2-gazelec-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2024-01-24T20:00:00+01:00",
+      "home": "astut-2",
+      "away": "gazelec-2",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [20, 25],
+        [22, 25],
+        [25, 22],
+        [15, 6]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A10-volley-azay-club-2-2058-ballan-mire-vb-1",
+      "leg": "A",
+      "round": 10,
+      "date": "2024-01-24T20:15:00+01:00",
+      "home": "volley-azay-club-2-2058",
+      "away": "ballan-mire-vb-1",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [19, 25],
+        [25, 14],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A10-loches-vb-2-pl-paul-bert-4",
+      "leg": "A",
+      "round": 10,
+      "date": "2024-01-24T20:45:00+01:00",
+      "home": "loches-vb-2",
+      "away": "pl-paul-bert-4",
+      "venue": "Gymnase Rousier 1",
+      "venueId": 47,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 18],
+        [25, 9]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A10-esvres-vb-4-blere-vb-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2024-01-25T20:45:00+01:00",
+      "home": "esvres-vb-4",
+      "away": "blere-vb-3",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [11, 25],
+        [25, 22],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A10-joue-vb-4-eso-4",
+      "leg": "A",
+      "round": 10,
+      "date": "2024-01-26T20:30:00+01:00",
+      "home": "joue-vb-4",
+      "away": "eso-4",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [17, 25],
+        [21, 25],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A11-astut-2-blere-vb-3",
+      "leg": "A",
+      "round": 11,
+      "date": "2024-03-07T20:00:00+01:00",
+      "home": "astut-2",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [16, 25],
+        [25, 23],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A11-eso-4-gazelec-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2024-01-31T20:30:00+01:00",
+      "home": "eso-4",
+      "away": "gazelec-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [13, 25],
+        [25, 18],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A11-loches-vb-2-esvres-vb-4",
+      "leg": "A",
+      "round": 11,
+      "date": "2024-02-07T20:45:00+01:00",
+      "home": "loches-vb-2",
+      "away": "esvres-vb-4",
+      "venue": "Gymnase Rousier 1",
+      "venueId": 47,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [15, 25],
+        [25, 15],
+        [25, 10]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A11-ballan-mire-vb-1-joue-vb-4",
+      "leg": "A",
+      "round": 11,
+      "date": "2024-02-01T20:30:00+01:00",
+      "home": "ballan-mire-vb-1",
+      "away": "joue-vb-4",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 13],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-A11-sas-vb-4-volley-azay-club-2-2058",
+      "leg": "A",
+      "round": 11,
+      "date": "2024-02-01T20:45:00+01:00",
+      "home": "sas-vb-4",
+      "away": "volley-azay-club-2-2058",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [21, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R1-volley-azay-club-2-2058-pl-paul-bert-4",
+      "leg": "R",
+      "round": 1,
+      "date": "2024-03-13T20:15:00+01:00",
+      "home": "volley-azay-club-2-2058",
+      "away": "pl-paul-bert-4",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 7],
+        [25, 13]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R1-eso-4-ballan-mire-vb-1",
+      "leg": "R",
+      "round": 1,
+      "date": "2024-03-13T20:30:00+01:00",
+      "home": "eso-4",
+      "away": "ballan-mire-vb-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [10, 25],
+        [18, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R1-gazelec-2-esvres-vb-4",
+      "leg": "R",
+      "round": 1,
+      "date": "2024-02-14T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "esvres-vb-4",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 22],
+        [28, 26],
+        [25, 27],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R1-loches-vb-2-blere-vb-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2024-02-14T20:45:00+01:00",
+      "home": "loches-vb-2",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Rousier 1",
+      "venueId": 47,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 18],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R1-sas-vb-4-astut-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2024-02-15T20:45:00+01:00",
+      "home": "sas-vb-4",
+      "away": "astut-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [19, 25],
+        [9, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R2-astut-2-loches-vb-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2024-02-21T20:00:00+01:00",
+      "home": "astut-2",
+      "away": "loches-vb-2",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 16],
+        [21, 25],
+        [25, 13]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R2-pl-paul-bert-4-eso-4",
+      "leg": "R",
+      "round": 2,
+      "date": "2024-02-21T20:30:00+01:00",
+      "home": "pl-paul-bert-4",
+      "away": "eso-4",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [18, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R2-blere-vb-3-volley-azay-club-2-2058",
+      "leg": "R",
+      "round": 2,
+      "date": "2024-02-22T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "volley-azay-club-2-2058",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [18, 25],
+        [13, 25],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R2-esvres-vb-4-joue-vb-4",
+      "leg": "R",
+      "round": 2,
+      "date": "2024-02-22T20:45:00+01:00",
+      "home": "esvres-vb-4",
+      "away": "joue-vb-4",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [18, 25],
+        [25, 23],
+        [17, 25],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R2-sas-vb-4-gazelec-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2024-02-22T20:45:00+01:00",
+      "home": "sas-vb-4",
+      "away": "gazelec-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [15, 25],
+        [25, 18],
+        [24, 26],
+        [6, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R3-pl-paul-bert-4-astut-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2024-03-20T20:30:00+01:00",
+      "home": "pl-paul-bert-4",
+      "away": "astut-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 23],
+        [10, 25],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R3-gazelec-2-joue-vb-4",
+      "leg": "R",
+      "round": 3,
+      "date": "2024-03-20T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "joue-vb-4",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [25, 20],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R3-loches-vb-2-volley-azay-club-2-2058",
+      "leg": "R",
+      "round": 3,
+      "date": "2024-05-06T20:45:00+02:00",
+      "home": "loches-vb-2",
+      "away": "volley-azay-club-2-2058",
+      "venue": "Gymnase Rousier 1",
+      "venueId": 47,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [20, 25],
+        [22, 25],
+        [25, 19],
+        [15, 6]
+      ],
+      "score": [3, 2],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R3-blere-vb-3-ballan-mire-vb-1",
+      "leg": "R",
+      "round": 3,
+      "date": "2024-03-21T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "ballan-mire-vb-1",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [8, 25],
+        [27, 29]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R3-esvres-vb-4-sas-vb-4",
+      "leg": "R",
+      "round": 3,
+      "date": "2024-03-21T20:45:00+01:00",
+      "home": "esvres-vb-4",
+      "away": "sas-vb-4",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 20],
+        [25, 15],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R4-gazelec-2-blere-vb-3",
+      "leg": "R",
+      "round": 4,
+      "date": "2024-03-27T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "blere-vb-3",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 20],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R4-ballan-mire-vb-1-astut-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2024-03-28T20:30:00+01:00",
+      "home": "ballan-mire-vb-1",
+      "away": "astut-2",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 14],
+        [25, 6]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R4-esvres-vb-4-eso-4",
+      "leg": "R",
+      "round": 4,
+      "date": "2024-03-28T20:45:00+01:00",
+      "home": "esvres-vb-4",
+      "away": "eso-4",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [28, 26],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R4-sas-vb-4-pl-paul-bert-4",
+      "leg": "R",
+      "round": 4,
+      "date": "2024-03-28T20:45:00+01:00",
+      "home": "sas-vb-4",
+      "away": "pl-paul-bert-4",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 16],
+        [25, 13]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R4-joue-vb-4-loches-vb-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2024-03-29T20:30:00+01:00",
+      "home": "joue-vb-4",
+      "away": "loches-vb-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [20, 25],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R5-astut-2-esvres-vb-4",
+      "leg": "R",
+      "round": 5,
+      "date": "2024-06-12T20:00:00+02:00",
+      "home": "astut-2",
+      "away": "esvres-vb-4",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [16, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R5-eso-4-sas-vb-4",
+      "leg": "R",
+      "round": 5,
+      "date": "2024-04-03T20:30:00+02:00",
+      "home": "eso-4",
+      "away": "sas-vb-4",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [23, 25],
+        [26, 24],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R5-gazelec-2-volley-azay-club-2-2058",
+      "leg": "R",
+      "round": 5,
+      "date": "2024-04-03T20:30:00+02:00",
+      "home": "gazelec-2",
+      "away": "volley-azay-club-2-2058",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [20, 25],
+        [28, 26],
+        [22, 25],
+        [6, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R5-pl-paul-bert-4-joue-vb-4",
+      "leg": "R",
+      "round": 5,
+      "date": "2024-04-03T20:30:00+02:00",
+      "home": "pl-paul-bert-4",
+      "away": "joue-vb-4",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [13, 25],
+        [25, 23],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R5-loches-vb-2-ballan-mire-vb-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2024-04-03T20:45:00+02:00",
+      "home": "loches-vb-2",
+      "away": "ballan-mire-vb-1",
+      "venue": "Gymnase Rousier 1",
+      "venueId": 47,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [23, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R6-volley-azay-club-2-2058-eso-4",
+      "leg": "R",
+      "round": 6,
+      "date": "2024-04-10T20:15:00+02:00",
+      "home": "volley-azay-club-2-2058",
+      "away": "eso-4",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [13, 25],
+        [25, 17],
+        [22, 25],
+        [15, 8]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R6-pl-paul-bert-4-esvres-vb-4",
+      "leg": "R",
+      "round": 6,
+      "date": "2024-04-10T20:30:00+02:00",
+      "home": "pl-paul-bert-4",
+      "away": "esvres-vb-4",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [25, 18],
+        [25, 22],
+        [20, 25],
+        [6, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R6-ballan-mire-vb-1-gazelec-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2024-04-11T20:30:00+02:00",
+      "home": "ballan-mire-vb-1",
+      "away": "gazelec-2",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 13],
+        [25, 8]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R6-sas-vb-4-loches-vb-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2024-04-11T20:45:00+02:00",
+      "home": "sas-vb-4",
+      "away": "loches-vb-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [25, 23],
+        [22, 25],
+        [14, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R6-joue-vb-4-blere-vb-3",
+      "leg": "R",
+      "round": 6,
+      "date": "2024-04-12T20:30:00+02:00",
+      "home": "joue-vb-4",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [22, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R7-volley-azay-club-2-2058-astut-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2024-04-17T20:15:00+02:00",
+      "home": "volley-azay-club-2-2058",
+      "away": "astut-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2023-E-R7-gazelec-2-pl-paul-bert-4",
+      "leg": "R",
+      "round": 7,
+      "date": "2024-05-23T20:30:00+02:00",
+      "home": "gazelec-2",
+      "away": "pl-paul-bert-4",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 16],
+        [25, 9]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R7-eso-4-blere-vb-3",
+      "leg": "R",
+      "round": 7,
+      "date": "2024-04-17T20:30:00+02:00",
+      "home": "eso-4",
+      "away": "blere-vb-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [26, 24],
+        [14, 25],
+        [28, 30]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R7-esvres-vb-4-ballan-mire-vb-1",
+      "leg": "R",
+      "round": 7,
+      "date": "2024-04-18T20:45:00+02:00",
+      "home": "esvres-vb-4",
+      "away": "ballan-mire-vb-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [22, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R7-sas-vb-4-joue-vb-4",
+      "leg": "R",
+      "round": 7,
+      "date": "2024-04-18T20:45:00+02:00",
+      "home": "sas-vb-4",
+      "away": "joue-vb-4",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [25, 13],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R8-astut-2-eso-4",
+      "leg": "R",
+      "round": 8,
+      "date": "2024-05-15T20:00:00+02:00",
+      "home": "astut-2",
+      "away": "eso-4",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [18, 25],
+        [25, 19],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R8-volley-azay-club-2-2058-joue-vb-4",
+      "leg": "R",
+      "round": 8,
+      "date": "2024-05-15T20:15:00+02:00",
+      "home": "volley-azay-club-2-2058",
+      "away": "joue-vb-4",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [23, 25],
+        [25, 18],
+        [26, 24]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R8-pl-paul-bert-4-blere-vb-3",
+      "leg": "R",
+      "round": 8,
+      "date": "2024-06-19T20:30:00+02:00",
+      "home": "pl-paul-bert-4",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [8, 25],
+        [8, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R8-loches-vb-2-gazelec-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2024-05-15T20:45:00+02:00",
+      "home": "loches-vb-2",
+      "away": "gazelec-2",
+      "venue": "Gymnase Rousier 1",
+      "venueId": 47,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [26, 24],
+        [25, 11],
+        [25, 14]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R8-ballan-mire-vb-1-sas-vb-4",
+      "leg": "R",
+      "round": 8,
+      "date": "2024-05-16T20:30:00+02:00",
+      "home": "ballan-mire-vb-1",
+      "away": "sas-vb-4",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [25, 15],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R9-pl-paul-bert-4-ballan-mire-vb-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2024-05-22T20:30:00+02:00",
+      "home": "pl-paul-bert-4",
+      "away": "ballan-mire-vb-1",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [8, 25],
+        [20, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R9-loches-vb-2-eso-4",
+      "leg": "R",
+      "round": 9,
+      "date": "2024-05-22T20:45:00+02:00",
+      "home": "loches-vb-2",
+      "away": "eso-4",
+      "venue": "Gymnase Rousier 1",
+      "venueId": 47,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 19],
+        [27, 25]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R9-sas-vb-4-blere-vb-3",
+      "leg": "R",
+      "round": 9,
+      "date": "2024-05-23T20:45:00+02:00",
+      "home": "sas-vb-4",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 23],
+        [23, 25],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R9-esvres-vb-4-volley-azay-club-2-2058",
+      "leg": "R",
+      "round": 9,
+      "date": "2024-05-23T20:45:00+02:00",
+      "home": "esvres-vb-4",
+      "away": "volley-azay-club-2-2058",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [17, 25],
+        [25, 20],
+        [11, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R9-joue-vb-4-astut-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2024-05-24T20:30:00+02:00",
+      "home": "joue-vb-4",
+      "away": "astut-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 17],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R10-pl-paul-bert-4-loches-vb-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2024-05-29T20:30:00+02:00",
+      "home": "pl-paul-bert-4",
+      "away": "loches-vb-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [9, 25],
+        [11, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2023-E-R10-eso-4-joue-vb-4",
+      "leg": "R",
+      "round": 10,
+      "date": "2024-05-29T20:30:00+02:00",
+      "home": "eso-4",
+      "away": "joue-vb-4",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [22, 25],
+        [21, 25],
+        [10, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R10-gazelec-2-astut-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2024-05-29T20:30:00+02:00",
+      "home": "gazelec-2",
+      "away": "astut-2",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2023-E-R10-ballan-mire-vb-1-volley-azay-club-2-2058",
+      "leg": "R",
+      "round": 10,
+      "date": "2024-05-30T20:30:00+02:00",
+      "home": "ballan-mire-vb-1",
+      "away": "volley-azay-club-2-2058",
+      "venue": "Gymnase Danguillaume (Ballan)",
+      "venueId": 51,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 16],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R10-blere-vb-3-esvres-vb-4",
+      "leg": "R",
+      "round": 10,
+      "date": "2024-05-30T20:30:00+02:00",
+      "home": "blere-vb-3",
+      "away": "esvres-vb-4",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [19, 25],
+        [19, 25],
+        [23, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R11-volley-azay-club-2-2058-sas-vb-4",
+      "leg": "R",
+      "round": 11,
+      "date": "2024-06-05T20:15:00+02:00",
+      "home": "volley-azay-club-2-2058",
+      "away": "sas-vb-4",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 20],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R11-gazelec-2-eso-4",
+      "leg": "R",
+      "round": 11,
+      "date": "2024-06-05T20:30:00+02:00",
+      "home": "gazelec-2",
+      "away": "eso-4",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [17, 25],
+        [21, 25],
+        [25, 22],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R11-blere-vb-3-astut-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2024-06-06T20:30:00+02:00",
+      "home": "blere-vb-3",
+      "away": "astut-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [23, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2023-E-R11-esvres-vb-4-loches-vb-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2024-06-06T20:45:00+02:00",
+      "home": "esvres-vb-4",
+      "away": "loches-vb-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 15],
+        [22, 25],
+        [25, 19],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2023-E-R11-joue-vb-4-ballan-mire-vb-1",
+      "leg": "R",
+      "round": 11,
+      "date": "2024-06-14T20:30:00+02:00",
+      "home": "joue-vb-4",
+      "away": "ballan-mire-vb-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [12, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    }
+  ]
+}

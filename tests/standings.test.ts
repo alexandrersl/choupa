@@ -25,13 +25,10 @@ describe('recomputed standings against the standings shown by the source site', 
     expect(compareWithSite(computeStandings(data), swapped).differences).toHaveLength(2);
   });
 
-  // Open question in ROADMAP.md: for two 2009 forfeits the site counts the sets of the
-  // "sets won" column, which contradicts the set details we store.
-  it('archive-2009-poule-a.html: only the sets of the teams involved in contradictory forfeits differ', () => {
+  // Two 2009 forfeits were declared after the match: the published score (0-3) contradicts the set details.
+  it('archive-2009-poule-a.html: identical, the published score of forfeits prevailing over the set details', () => {
     const { data, siteStandings } = parseFixture('archive-2009-poule-a.html');
-    const { differences } = compareWithSite(computeStandings(data), siteStandings);
-    expect(differences.every((d) => /^(USEAB 1|Esvres VB 1|Bléré VB 1) : sets(Won|Lost) =/.test(d))).toBe(true);
-    expect(differences).toHaveLength(6);
+    expect(compareWithSite(computeStandings(data), siteStandings)).toEqual({ differences: [], warnings: [] });
   });
 });
 
@@ -45,7 +42,7 @@ const pool = (matches: Partial<PoolData['matches'][number]>[]): PoolData => ({
   ],
   matches: matches.map((m, i) => ({
     id: `m${i}`, leg: 'A', round: 1, date: '2026-11-02T20:30:00+01:00', home: 'a', away: 'b', venue: '', venueId: null,
-    status: 'validated', sets: [], postponed: null, forfeit: null, ...m,
+    status: 'validated', sets: [], score: null, postponed: null, forfeit: null, ...m,
   })),
 });
 
@@ -68,10 +65,24 @@ describe('scoring rules', () => {
     expect(rows.find((r) => r.team === 'b')).toMatchObject({ played: 1, points: 1 });
   });
 
-  it('gives 0 point to a forfeiting team and the win to its opponent, whatever the sets say', () => {
-    const rows = computeStandings(pool([{ forfeit: 'home', sets: [[25, 20], [25, 20], [20, 25], [25, 20]] }]));
-    expect(rows.find((r) => r.team === 'a')).toMatchObject({ points: 0, won: 0, lost: 1 });
-    expect(rows.find((r) => r.team === 'b')).toMatchObject({ points: 6, won: 1, lost: 0 });
+  it('gives 0 point and a loss to a team declared forfeit, and its opponent the result of the published score', () => {
+    // 2009: forfeit after a match won on court, published score rewritten to 0-3.
+    const rewritten = computeStandings(pool([{ forfeit: 'home', sets: [[25, 20], [25, 20], [20, 25], [25, 20]], score: [0, 3] }]));
+    expect(rewritten.find((r) => r.team === 'a')).toMatchObject({ points: 0, won: 0, lost: 1, setsWon: 0 });
+    expect(rewritten.find((r) => r.team === 'b')).toMatchObject({ points: 6, won: 1, lost: 0, setsWon: 3 });
+
+    // 2014: players without a licence, the winner on court is declared forfeit and the score kept (3-2).
+    const kept = computeStandings(pool([{ forfeit: 'home', sets: [[25, 20], [20, 25], [25, 20], [20, 25], [15, 10]], score: [3, 2] }]));
+    expect(kept.find((r) => r.team === 'a')).toMatchObject({ points: 0, won: 0, lost: 1 });
+    expect(kept.find((r) => r.team === 'b')).toMatchObject({ points: 3, won: 0, lost: 1, setsWon: 2 });
+  });
+
+  it('gives 0 point and a loss to both teams after a double forfeit', () => {
+    const rows = computeStandings(pool([{ forfeit: 'both', sets: [], score: [0, 0] }]));
+    expect(rows.map((r) => [r.team, r.points, r.played, r.lost])).toEqual([
+      ['a', 0, 1, 1],
+      ['b', 0, 1, 1],
+    ]);
   });
 
   it('sorts by points, then set difference, then point difference', () => {

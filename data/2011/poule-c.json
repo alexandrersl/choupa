@@ -1,0 +1,1856 @@
+{
+  "season": 2011,
+  "pool": "C",
+  "fetchedAt": "2026-11-30T17:16:36+01:00",
+  "teams": [
+    {
+      "id": "amboise-vb-1",
+      "name": "Amboise VB 1",
+      "club": "Amboise VB"
+    },
+    {
+      "id": "amboise-vb-2",
+      "name": "Amboise VB 2",
+      "club": "Amboise VB"
+    },
+    {
+      "id": "aspo-2",
+      "name": "ASPO 2",
+      "club": "ASPO"
+    },
+    {
+      "id": "astut-1",
+      "name": "ASTUT 1",
+      "club": "ASTUT"
+    },
+    {
+      "id": "blere-vb-2",
+      "name": "Bléré VB 2",
+      "club": "Bléré VB"
+    },
+    {
+      "id": "esvres-vb-3",
+      "name": "Esvres VB 3",
+      "club": "Esvres VB"
+    },
+    {
+      "id": "us-chambray-3",
+      "name": "US Chambray 3",
+      "club": "US Chambray"
+    },
+    {
+      "id": "useab-2",
+      "name": "USEAB 2",
+      "club": "USEAB"
+    },
+    {
+      "id": "usr-2",
+      "name": "USR 2",
+      "club": "USR"
+    },
+    {
+      "id": "volley-azay-club-1-2058",
+      "name": "Volley Azay Club 1 (2058)",
+      "club": "Volley Azay Club"
+    }
+  ],
+  "matches": [
+    {
+      "id": "2011-C-A1-us-chambray-3-esvres-vb-3",
+      "leg": "A",
+      "round": 1,
+      "date": "2011-11-15T20:00:00+01:00",
+      "home": "us-chambray-3",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [23, 25],
+        [25, 13],
+        [25, 9]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A1-astut-1-aspo-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2011-11-16T20:15:00+01:00",
+      "home": "astut-1",
+      "away": "aspo-2",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 20],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A1-useab-2-amboise-vb-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2011-11-17T20:30:00+01:00",
+      "home": "useab-2",
+      "away": "amboise-vb-2",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 20],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A1-blere-vb-2-volley-azay-club-1-2058",
+      "leg": "A",
+      "round": 1,
+      "date": "2011-11-17T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [21, 25],
+        [27, 29]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A2-amboise-vb-1-us-chambray-3",
+      "leg": "A",
+      "round": 2,
+      "date": "2011-11-21T20:00:00+01:00",
+      "home": "amboise-vb-1",
+      "away": "us-chambray-3",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [26, 24],
+        [24, 26],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A2-astut-1-useab-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2011-11-23T20:15:00+01:00",
+      "home": "astut-1",
+      "away": "useab-2",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [22, 25],
+        [27, 25],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A2-esvres-vb-3-blere-vb-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2011-11-24T20:30:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "blere-vb-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 22],
+        [24, 26],
+        [25, 19],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A2-usr-2-amboise-vb-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2011-11-24T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "amboise-vb-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 9],
+        [25, 14],
+        [23, 25],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A3-volley-azay-club-1-2058-usr-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2011-11-30T20:00:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "usr-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 22],
+        [24, 26],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A3-blere-vb-2-amboise-vb-1",
+      "leg": "A",
+      "round": 3,
+      "date": "2011-12-01T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "amboise-vb-1",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [14, 25],
+        [25, 20],
+        [22, 25],
+        [3, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A3-amboise-vb-2-astut-1",
+      "leg": "A",
+      "round": 3,
+      "date": "2011-12-02T20:00:00+01:00",
+      "home": "amboise-vb-2",
+      "away": "astut-1",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [8, 25],
+        [13, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A3-aspo-2-esvres-vb-3",
+      "leg": "A",
+      "round": 3,
+      "date": "2011-12-02T20:15:00+01:00",
+      "home": "aspo-2",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [23, 25],
+        [25, 20],
+        [25, 12],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A4-amboise-vb-1-esvres-vb-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2011-12-05T20:00:00+01:00",
+      "home": "amboise-vb-1",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 20],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A4-volley-azay-club-1-2058-aspo-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2012-02-15T20:00:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "aspo-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 22],
+        [19, 25],
+        [26, 24]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A4-astut-1-usr-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2011-12-07T20:15:00+01:00",
+      "home": "astut-1",
+      "away": "usr-2",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 21],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A4-blere-vb-2-useab-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2011-12-08T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "useab-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [22, 25],
+        [25, 9],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A4-amboise-vb-2-us-chambray-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2011-12-09T20:00:00+01:00",
+      "home": "amboise-vb-2",
+      "away": "us-chambray-3",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [10, 25],
+        [22, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A5-amboise-vb-1-useab-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2011-12-12T20:00:00+01:00",
+      "home": "amboise-vb-1",
+      "away": "useab-2",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 18],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A5-us-chambray-3-volley-azay-club-1-2058",
+      "leg": "A",
+      "round": 5,
+      "date": "2011-12-13T20:00:00+01:00",
+      "home": "us-chambray-3",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 22],
+        [22, 25],
+        [21, 25],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A5-esvres-vb-3-astut-1",
+      "leg": "A",
+      "round": 5,
+      "date": "2011-12-15T20:30:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "astut-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [19, 25],
+        [24, 26]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A5-aspo-2-usr-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2011-12-16T20:15:00+01:00",
+      "home": "aspo-2",
+      "away": "usr-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [26, 28],
+        [25, 17],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A6-us-chambray-3-aspo-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2012-01-03T20:00:00+01:00",
+      "home": "us-chambray-3",
+      "away": "aspo-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [20, 25],
+        [25, 19],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A6-astut-1-blere-vb-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2012-01-04T20:15:00+01:00",
+      "home": "astut-1",
+      "away": "blere-vb-2",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [17, 25],
+        [25, 22],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A6-usr-2-amboise-vb-1",
+      "leg": "A",
+      "round": 6,
+      "date": "2012-01-05T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "amboise-vb-1",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [22, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A6-amboise-vb-2-esvres-vb-3",
+      "leg": "A",
+      "round": 6,
+      "date": "2012-01-06T20:00:00+01:00",
+      "home": "amboise-vb-2",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 23],
+        [23, 25],
+        [25, 22],
+        [20, 18]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A7-volley-azay-club-1-2058-useab-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2012-01-11T20:00:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "useab-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 23],
+        [25, 27],
+        [19, 25],
+        [15, 8]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A7-astut-1-amboise-vb-1",
+      "leg": "A",
+      "round": 7,
+      "date": "2012-01-11T20:15:00+01:00",
+      "home": "astut-1",
+      "away": "amboise-vb-1",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 19],
+        [21, 25],
+        [21, 25],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A7-usr-2-us-chambray-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2012-02-16T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "us-chambray-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [25, 12],
+        [21, 25],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": "home"
+    },
+    {
+      "id": "2011-C-A7-aspo-2-blere-vb-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2012-01-13T20:15:00+01:00",
+      "home": "aspo-2",
+      "away": "blere-vb-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [25, 23],
+        [25, 20],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A8-us-chambray-3-blere-vb-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2012-01-17T20:00:00+01:00",
+      "home": "us-chambray-3",
+      "away": "blere-vb-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [28, 26],
+        [19, 25],
+        [22, 25],
+        [25, 14],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A8-volley-azay-club-1-2058-astut-1",
+      "leg": "A",
+      "round": 8,
+      "date": "2012-01-18T20:00:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "astut-1",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [19, 25],
+        [14, 25],
+        [24, 26]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A8-esvres-vb-3-useab-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2012-01-19T20:30:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "useab-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [11, 25],
+        [20, 25],
+        [12, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A8-aspo-2-amboise-vb-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2012-01-20T20:15:00+01:00",
+      "home": "aspo-2",
+      "away": "amboise-vb-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 9],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A9-us-chambray-3-useab-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2012-01-24T20:00:00+01:00",
+      "home": "us-chambray-3",
+      "away": "useab-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 22],
+        [25, 20],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A9-esvres-vb-3-volley-azay-club-1-2058",
+      "leg": "A",
+      "round": 9,
+      "date": "2012-01-26T20:30:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 22],
+        [24, 26],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A9-blere-vb-2-usr-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2012-01-26T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "usr-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [26, 24],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A9-amboise-vb-2-amboise-vb-1",
+      "leg": "A",
+      "round": 9,
+      "date": "2012-01-27T20:00:00+01:00",
+      "home": "amboise-vb-2",
+      "away": "amboise-vb-1",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [23, 25],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A10-amboise-vb-1-aspo-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2012-05-14T20:00:00+02:00",
+      "home": "amboise-vb-1",
+      "away": "aspo-2",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [16, 25],
+        [25, 12],
+        [25, 12]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A10-us-chambray-3-astut-1",
+      "leg": "A",
+      "round": 10,
+      "date": "2012-01-31T20:00:00+01:00",
+      "home": "us-chambray-3",
+      "away": "astut-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 23],
+        [17, 25],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A10-volley-azay-club-1-2058-amboise-vb-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2012-02-01T20:00:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "amboise-vb-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 17],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A10-usr-2-useab-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2012-02-02T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "useab-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [16, 25],
+        [25, 18],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A11-volley-azay-club-1-2058-amboise-vb-1",
+      "leg": "A",
+      "round": 11,
+      "date": "2012-02-08T20:00:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "amboise-vb-1",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [25, 21],
+        [20, 25],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A11-blere-vb-2-amboise-vb-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2012-02-09T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "amboise-vb-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 19],
+        [25, 13]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A11-esvres-vb-3-usr-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2012-02-09T20:30:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "usr-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 19],
+        [25, 23],
+        [16, 25],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-A11-useab-2-aspo-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2012-02-09T20:30:00+01:00",
+      "home": "useab-2",
+      "away": "aspo-2",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [23, 25],
+        [25, 20],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R1-aspo-2-astut-1",
+      "leg": "R",
+      "round": 1,
+      "date": "2012-02-22T20:00:00+01:00",
+      "home": "aspo-2",
+      "away": "astut-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [0, 25],
+        [0, 25],
+        [0, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2011-C-R1-volley-azay-club-1-2058-blere-vb-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2012-02-22T20:00:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "blere-vb-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [16, 25],
+        [24, 26]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R1-esvres-vb-3-us-chambray-3",
+      "leg": "R",
+      "round": 1,
+      "date": "2012-02-23T20:30:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "us-chambray-3",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [19, 25],
+        [25, 11],
+        [25, 21],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R1-amboise-vb-2-useab-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2012-02-24T20:00:00+01:00",
+      "home": "amboise-vb-2",
+      "away": "useab-2",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [16, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R2-us-chambray-3-amboise-vb-1",
+      "leg": "R",
+      "round": 2,
+      "date": "2012-03-13T20:00:00+01:00",
+      "home": "us-chambray-3",
+      "away": "amboise-vb-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [14, 25],
+        [24, 26]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R2-blere-vb-2-esvres-vb-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2012-03-15T20:30:00+01:00",
+      "home": "blere-vb-2",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 12],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R2-useab-2-astut-1",
+      "leg": "R",
+      "round": 2,
+      "date": "2012-03-15T20:30:00+01:00",
+      "home": "useab-2",
+      "away": "astut-1",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [22, 25],
+        [17, 25],
+        [25, 17],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R2-amboise-vb-2-usr-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2012-03-16T20:00:00+01:00",
+      "home": "amboise-vb-2",
+      "away": "usr-2",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [9, 25],
+        [26, 24],
+        [22, 25],
+        [2, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R3-amboise-vb-1-blere-vb-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2012-03-19T20:00:00+01:00",
+      "home": "amboise-vb-1",
+      "away": "blere-vb-2",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [27, 29],
+        [25, 19],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R3-astut-1-amboise-vb-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2012-03-21T20:15:00+01:00",
+      "home": "astut-1",
+      "away": "amboise-vb-2",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 17],
+        [26, 24]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R3-esvres-vb-3-aspo-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2012-03-22T20:30:00+01:00",
+      "home": "esvres-vb-3",
+      "away": "aspo-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 17],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R3-usr-2-volley-azay-club-1-2058",
+      "leg": "R",
+      "round": 3,
+      "date": "2012-03-22T20:30:00+01:00",
+      "home": "usr-2",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [20, 25],
+        [25, 22],
+        [23, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R4-us-chambray-3-amboise-vb-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2012-03-27T20:00:00+02:00",
+      "home": "us-chambray-3",
+      "away": "amboise-vb-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 17],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R4-useab-2-blere-vb-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2012-03-29T20:30:00+02:00",
+      "home": "useab-2",
+      "away": "blere-vb-2",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [22, 25],
+        [20, 25],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R4-esvres-vb-3-amboise-vb-1",
+      "leg": "R",
+      "round": 4,
+      "date": "2012-03-29T20:30:00+02:00",
+      "home": "esvres-vb-3",
+      "away": "amboise-vb-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [19, 25],
+        [25, 19],
+        [18, 25],
+        [8, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R4-usr-2-astut-1",
+      "leg": "R",
+      "round": 4,
+      "date": "2012-03-29T20:30:00+02:00",
+      "home": "usr-2",
+      "away": "astut-1",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [16, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R4-aspo-2-volley-azay-club-1-2058",
+      "leg": "R",
+      "round": 4,
+      "date": "2012-03-30T20:15:00+02:00",
+      "home": "aspo-2",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [26, 28],
+        [19, 25],
+        [25, 22],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R5-volley-azay-club-1-2058-us-chambray-3",
+      "leg": "R",
+      "round": 5,
+      "date": "2012-04-04T20:00:00+02:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "us-chambray-3",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 19],
+        [15, 25],
+        [12, 25],
+        [15, 7]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R5-astut-1-esvres-vb-3",
+      "leg": "R",
+      "round": 5,
+      "date": "2012-04-04T20:15:00+02:00",
+      "home": "astut-1",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [25, 12],
+        [25, 18],
+        [25, 15]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R5-useab-2-amboise-vb-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2012-04-05T20:30:00+02:00",
+      "home": "useab-2",
+      "away": "amboise-vb-1",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [27, 29],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R5-usr-2-aspo-2",
+      "leg": "R",
+      "round": 5,
+      "date": "2012-04-05T20:30:00+02:00",
+      "home": "usr-2",
+      "away": "aspo-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 19],
+        [25, 8]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R6-amboise-vb-1-usr-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2012-04-09T20:00:00+02:00",
+      "home": "amboise-vb-1",
+      "away": "usr-2",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [28, 26],
+        [25, 19],
+        [13, 25],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R6-blere-vb-2-astut-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2012-04-12T20:30:00+02:00",
+      "home": "blere-vb-2",
+      "away": "astut-1",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [20, 25],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R6-esvres-vb-3-amboise-vb-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2012-05-10T20:30:00+02:00",
+      "home": "esvres-vb-3",
+      "away": "amboise-vb-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 15],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R6-aspo-2-us-chambray-3",
+      "leg": "R",
+      "round": 6,
+      "date": "2012-04-13T20:15:00+02:00",
+      "home": "aspo-2",
+      "away": "us-chambray-3",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 17],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R7-amboise-vb-1-astut-1",
+      "leg": "R",
+      "round": 7,
+      "date": "2012-04-16T20:00:00+02:00",
+      "home": "amboise-vb-1",
+      "away": "astut-1",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [23, 25],
+        [12, 25],
+        [17, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R7-us-chambray-3-usr-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2012-04-17T20:00:00+02:00",
+      "home": "us-chambray-3",
+      "away": "usr-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 9],
+        [27, 25],
+        [19, 25],
+        [25, 9]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R7-blere-vb-2-aspo-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2012-04-19T20:30:00+02:00",
+      "home": "blere-vb-2",
+      "away": "aspo-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [22, 25],
+        [23, 25],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R7-useab-2-volley-azay-club-1-2058",
+      "leg": "R",
+      "round": 7,
+      "date": "2012-04-19T20:30:00+02:00",
+      "home": "useab-2",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [28, 26],
+        [23, 25],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R8-astut-1-volley-azay-club-1-2058",
+      "leg": "R",
+      "round": 8,
+      "date": "2012-05-23T20:15:00+02:00",
+      "home": "astut-1",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 21],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R8-blere-vb-2-us-chambray-3",
+      "leg": "R",
+      "round": 8,
+      "date": "2012-05-24T20:30:00+02:00",
+      "home": "blere-vb-2",
+      "away": "us-chambray-3",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 8],
+        [25, 11]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R8-useab-2-esvres-vb-3",
+      "leg": "R",
+      "round": 8,
+      "date": "2012-06-11T20:30:00+02:00",
+      "home": "useab-2",
+      "away": "esvres-vb-3",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 14],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R8-amboise-vb-2-aspo-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2012-05-25T20:00:00+02:00",
+      "home": "amboise-vb-2",
+      "away": "aspo-2",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [13, 25],
+        [25, 17],
+        [25, 15],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R9-amboise-vb-1-amboise-vb-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2012-06-04T20:00:00+02:00",
+      "home": "amboise-vb-1",
+      "away": "amboise-vb-2",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 7],
+        [25, 14],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R9-volley-azay-club-1-2058-esvres-vb-3",
+      "leg": "R",
+      "round": 9,
+      "date": "2012-05-30T20:00:00+02:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [23, 25],
+        [25, 16],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R9-usr-2-blere-vb-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2012-05-31T20:30:00+02:00",
+      "home": "usr-2",
+      "away": "blere-vb-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 17],
+        [18, 25],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R9-useab-2-us-chambray-3",
+      "leg": "R",
+      "round": 9,
+      "date": "2012-05-31T20:30:00+02:00",
+      "home": "useab-2",
+      "away": "us-chambray-3",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 14],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R10-astut-1-us-chambray-3",
+      "leg": "R",
+      "round": 10,
+      "date": "2012-06-06T20:15:00+02:00",
+      "home": "astut-1",
+      "away": "us-chambray-3",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 16],
+        [25, 19],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R10-useab-2-usr-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2012-06-07T20:30:00+02:00",
+      "home": "useab-2",
+      "away": "usr-2",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 17],
+        [25, 13]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R10-amboise-vb-2-volley-azay-club-1-2058",
+      "leg": "R",
+      "round": 10,
+      "date": "2012-06-08T20:00:00+02:00",
+      "home": "amboise-vb-2",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [23, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R10-aspo-2-amboise-vb-1",
+      "leg": "R",
+      "round": 10,
+      "date": "2012-06-19T20:15:00+02:00",
+      "home": "aspo-2",
+      "away": "amboise-vb-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [0, 25],
+        [0, 25],
+        [0, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": "home"
+    },
+    {
+      "id": "2011-C-R11-amboise-vb-1-volley-azay-club-1-2058",
+      "leg": "R",
+      "round": 11,
+      "date": "2012-06-11T20:00:00+02:00",
+      "home": "amboise-vb-1",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 23],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R11-usr-2-esvres-vb-3",
+      "leg": "R",
+      "round": 11,
+      "date": "2012-06-14T20:30:00+02:00",
+      "home": "usr-2",
+      "away": "esvres-vb-3",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 5],
+        [25, 20],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R11-amboise-vb-2-blere-vb-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2012-06-15T20:00:00+02:00",
+      "home": "amboise-vb-2",
+      "away": "blere-vb-2",
+      "venue": "Gymnase Claude Ménard",
+      "venueId": 17,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 21],
+        [17, 25],
+        [26, 24],
+        [15, 5]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2011-C-R11-aspo-2-useab-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2012-06-15T20:15:00+02:00",
+      "home": "aspo-2",
+      "away": "useab-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [18, 25],
+        [25, 22],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    }
+  ]
+}

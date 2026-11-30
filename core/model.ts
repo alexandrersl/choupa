@@ -26,8 +26,14 @@ export interface Match {
   venueId: number | null;
   status: MatchStatus;
   sets: [number, number][];
+  /**
+   * Sets won by each side as published by the source site, null without a result. It equals the
+   * set details, except after a forfeit declared once the match was played (players without a
+   * licence, late score sheet…), where the site may rewrite it.
+   */
+  score: [number, number] | null;
   postponed: Postponement | null;
-  forfeit: 'home' | 'away' | null;
+  forfeit: 'home' | 'away' | 'both' | null;
 }
 
 export interface PoolData {

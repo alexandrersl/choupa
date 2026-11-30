@@ -1,0 +1,1820 @@
+{
+  "season": 2009,
+  "pool": "C",
+  "fetchedAt": "2026-11-30T17:16:36+01:00",
+  "teams": [
+    {
+      "id": "as-montlouis-1",
+      "name": "AS Montlouis 1",
+      "club": "AS Montlouis"
+    },
+    {
+      "id": "astut-1",
+      "name": "ASTUT 1",
+      "club": "ASTUT"
+    },
+    {
+      "id": "csst-1",
+      "name": "CSST 1",
+      "club": "CSST"
+    },
+    {
+      "id": "es-nouzilly-1",
+      "name": "ES Nouzilly 1",
+      "club": "ES Nouzilly"
+    },
+    {
+      "id": "eso-1",
+      "name": "ESO 1",
+      "club": "ESO"
+    },
+    {
+      "id": "esvres-vb-2",
+      "name": "Esvres VB 2",
+      "club": "Esvres VB"
+    },
+    {
+      "id": "joue-vb-2",
+      "name": "Joué VB 2",
+      "club": "Joué VB"
+    },
+    {
+      "id": "ste-maure-vb-1",
+      "name": "Ste Maure VB 1",
+      "club": "Ste Maure VB"
+    },
+    {
+      "id": "useab-2",
+      "name": "USEAB 2",
+      "club": "USEAB"
+    },
+    {
+      "id": "volley-azay-club-1-2058",
+      "name": "Volley Azay Club 1 (2058)",
+      "club": "Volley Azay Club"
+    }
+  ],
+  "matches": [
+    {
+      "id": "2009-C-A1-as-montlouis-1-esvres-vb-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2009-11-17T20:30:00+01:00",
+      "home": "as-montlouis-1",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [23, 25],
+        [14, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A1-volley-azay-club-1-2058-csst-1",
+      "leg": "A",
+      "round": 1,
+      "date": "2009-11-18T20:00:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "csst-1",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 17],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A1-es-nouzilly-1-eso-1",
+      "leg": "A",
+      "round": 1,
+      "date": "2009-11-18T20:30:00+01:00",
+      "home": "es-nouzilly-1",
+      "away": "eso-1",
+      "venue": "Gymnase municipal",
+      "venueId": 30,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [19, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A1-useab-2-astut-1",
+      "leg": "A",
+      "round": 1,
+      "date": "2009-11-19T20:15:00+01:00",
+      "home": "useab-2",
+      "away": "astut-1",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 21],
+        [25, 21],
+        [21, 25],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A1-joue-vb-2-ste-maure-vb-1",
+      "leg": "A",
+      "round": 1,
+      "date": "2009-11-19T20:30:00+01:00",
+      "home": "joue-vb-2",
+      "away": "ste-maure-vb-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [21, 25],
+        [11, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A2-ste-maure-vb-1-as-montlouis-1",
+      "leg": "A",
+      "round": 2,
+      "date": "2009-11-24T20:00:00+01:00",
+      "home": "ste-maure-vb-1",
+      "away": "as-montlouis-1",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 15],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A2-volley-azay-club-1-2058-es-nouzilly-1",
+      "leg": "A",
+      "round": 2,
+      "date": "2009-11-25T20:00:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "es-nouzilly-1",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 23],
+        [25, 23],
+        [21, 25],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A2-astut-1-joue-vb-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2009-11-25T20:30:00+01:00",
+      "home": "astut-1",
+      "away": "joue-vb-2",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 21],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A2-useab-2-csst-1",
+      "leg": "A",
+      "round": 2,
+      "date": "2009-11-26T20:15:00+01:00",
+      "home": "useab-2",
+      "away": "csst-1",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [26, 24],
+        [25, 7]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A2-esvres-vb-2-eso-1",
+      "leg": "A",
+      "round": 2,
+      "date": "2009-11-26T20:30:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "eso-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [14, 25],
+        [25, 18],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A3-as-montlouis-1-astut-1",
+      "leg": "A",
+      "round": 3,
+      "date": "2009-12-01T20:30:00+01:00",
+      "home": "as-montlouis-1",
+      "away": "astut-1",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 20],
+        [25, 15],
+        [12, 25],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A3-eso-1-ste-maure-vb-1",
+      "leg": "A",
+      "round": 3,
+      "date": "2009-12-02T20:00:00+01:00",
+      "home": "eso-1",
+      "away": "ste-maure-vb-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [21, 25],
+        [35, 33],
+        [25, 11]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A3-volley-azay-club-1-2058-useab-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2009-12-02T20:00:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "useab-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [26, 24],
+        [16, 25],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A3-es-nouzilly-1-esvres-vb-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2009-12-02T20:30:00+01:00",
+      "home": "es-nouzilly-1",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase municipal",
+      "venueId": 30,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [13, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A3-joue-vb-2-csst-1",
+      "leg": "A",
+      "round": 3,
+      "date": "2009-12-03T20:30:00+01:00",
+      "home": "joue-vb-2",
+      "away": "csst-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 16],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A4-csst-1-as-montlouis-1",
+      "leg": "A",
+      "round": 4,
+      "date": "2009-12-08T19:30:00+01:00",
+      "home": "csst-1",
+      "away": "as-montlouis-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [23, 25],
+        [12, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A4-volley-azay-club-1-2058-joue-vb-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2009-12-08T20:00:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "joue-vb-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [28, 30],
+        [25, 13],
+        [11, 25],
+        [14, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A4-ste-maure-vb-1-esvres-vb-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2009-12-08T20:00:00+01:00",
+      "home": "ste-maure-vb-1",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [24, 26],
+        [25, 17],
+        [25, 14]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A4-astut-1-eso-1",
+      "leg": "A",
+      "round": 4,
+      "date": "2009-12-09T20:30:00+01:00",
+      "home": "astut-1",
+      "away": "eso-1",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [16, 25],
+        [15, 25],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A4-useab-2-es-nouzilly-1",
+      "leg": "A",
+      "round": 4,
+      "date": "2009-12-10T20:15:00+01:00",
+      "home": "useab-2",
+      "away": "es-nouzilly-1",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 15],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A5-as-montlouis-1-volley-azay-club-1-2058",
+      "leg": "A",
+      "round": 5,
+      "date": "2009-12-15T20:30:00+01:00",
+      "home": "as-montlouis-1",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [26, 28],
+        [25, 20],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A5-eso-1-csst-1",
+      "leg": "A",
+      "round": 5,
+      "date": "2009-12-16T20:00:00+01:00",
+      "home": "eso-1",
+      "away": "csst-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [28, 26],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A5-es-nouzilly-1-ste-maure-vb-1",
+      "leg": "A",
+      "round": 5,
+      "date": "2009-12-16T20:30:00+01:00",
+      "home": "es-nouzilly-1",
+      "away": "ste-maure-vb-1",
+      "venue": "Gymnase municipal",
+      "venueId": 30,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [12, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A5-joue-vb-2-useab-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2009-12-17T20:30:00+01:00",
+      "home": "joue-vb-2",
+      "away": "useab-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [20, 25],
+        [25, 27]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A5-esvres-vb-2-astut-1",
+      "leg": "A",
+      "round": 5,
+      "date": "2009-12-17T20:30:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "astut-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 10],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A6-astut-1-ste-maure-vb-1",
+      "leg": "A",
+      "round": 6,
+      "date": "2010-01-06T20:30:00+01:00",
+      "home": "astut-1",
+      "away": "ste-maure-vb-1",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [14, 25],
+        [25, 23],
+        [12, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A6-eso-1-volley-azay-club-1-2058",
+      "leg": "A",
+      "round": 6,
+      "date": "2010-01-06T21:00:00+01:00",
+      "home": "eso-1",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 15],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A6-csst-1-esvres-vb-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2010-01-07T19:30:00+01:00",
+      "home": "csst-1",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [10, 25],
+        [15, 25],
+        [24, 26]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A6-useab-2-as-montlouis-1",
+      "leg": "A",
+      "round": 6,
+      "date": "2010-01-07T20:15:00+01:00",
+      "home": "useab-2",
+      "away": "as-montlouis-1",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 21],
+        [25, 27],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A6-joue-vb-2-es-nouzilly-1",
+      "leg": "A",
+      "round": 6,
+      "date": "2010-01-07T20:30:00+01:00",
+      "home": "joue-vb-2",
+      "away": "es-nouzilly-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [26, 24],
+        [25, 23],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A7-ste-maure-vb-1-csst-1",
+      "leg": "A",
+      "round": 7,
+      "date": "2010-01-12T20:00:00+01:00",
+      "home": "ste-maure-vb-1",
+      "away": "csst-1",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 14],
+        [22, 25],
+        [25, 14]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A7-as-montlouis-1-joue-vb-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2010-01-12T20:30:00+01:00",
+      "home": "as-montlouis-1",
+      "away": "joue-vb-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [26, 28],
+        [25, 27],
+        [25, 22],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A7-es-nouzilly-1-astut-1",
+      "leg": "A",
+      "round": 7,
+      "date": "2010-01-13T20:30:00+01:00",
+      "home": "es-nouzilly-1",
+      "away": "astut-1",
+      "venue": "Gymnase municipal",
+      "venueId": 30,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [21, 25],
+        [25, 23],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A7-eso-1-useab-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2010-01-13T21:00:00+01:00",
+      "home": "eso-1",
+      "away": "useab-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 13],
+        [13, 25],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A7-esvres-vb-2-volley-azay-club-1-2058",
+      "leg": "A",
+      "round": 7,
+      "date": "2010-01-14T20:30:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [19, 25],
+        [25, 19],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A8-as-montlouis-1-es-nouzilly-1",
+      "leg": "A",
+      "round": 8,
+      "date": "2010-01-19T20:30:00+01:00",
+      "home": "as-montlouis-1",
+      "away": "es-nouzilly-1",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [14, 25],
+        [26, 24],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A8-volley-azay-club-1-2058-ste-maure-vb-1",
+      "leg": "A",
+      "round": 8,
+      "date": "2010-01-20T20:00:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "ste-maure-vb-1",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [18, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A8-eso-1-joue-vb-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2010-01-20T20:00:00+01:00",
+      "home": "eso-1",
+      "away": "joue-vb-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 14],
+        [25, 20],
+        [26, 24]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A8-astut-1-csst-1",
+      "leg": "A",
+      "round": 8,
+      "date": "2010-01-20T20:30:00+01:00",
+      "home": "astut-1",
+      "away": "csst-1",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 18],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A8-useab-2-esvres-vb-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2010-01-21T20:15:00+01:00",
+      "home": "useab-2",
+      "away": "esvres-vb-2",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [11, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A9-ste-maure-vb-1-useab-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2010-01-26T20:00:00+01:00",
+      "home": "ste-maure-vb-1",
+      "away": "useab-2",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 11],
+        [25, 13]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A9-eso-1-as-montlouis-1",
+      "leg": "A",
+      "round": 9,
+      "date": "2010-01-27T20:00:00+01:00",
+      "home": "eso-1",
+      "away": "as-montlouis-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [25, 22],
+        [25, 14]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A9-astut-1-volley-azay-club-1-2058",
+      "leg": "A",
+      "round": 9,
+      "date": "2010-01-27T20:30:00+01:00",
+      "home": "astut-1",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [19, 25],
+        [21, 25],
+        [25, 17],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A9-es-nouzilly-1-csst-1",
+      "leg": "A",
+      "round": 9,
+      "date": "2010-01-27T20:30:00+01:00",
+      "home": "es-nouzilly-1",
+      "away": "csst-1",
+      "venue": "Gymnase municipal",
+      "venueId": 30,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 17],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-A9-esvres-vb-2-joue-vb-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2010-01-28T20:30:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "joue-vb-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [17, 25],
+        [25, 18],
+        [15, 25],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R1-eso-1-es-nouzilly-1",
+      "leg": "R",
+      "round": 1,
+      "date": "2010-02-24T20:00:00+01:00",
+      "home": "eso-1",
+      "away": "es-nouzilly-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [25, 9],
+        [25, 10],
+        [25, 11]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R1-astut-1-useab-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2010-02-24T20:30:00+01:00",
+      "home": "astut-1",
+      "away": "useab-2",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [17, 25],
+        [15, 25],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R1-csst-1-volley-azay-club-1-2058",
+      "leg": "R",
+      "round": 1,
+      "date": "2010-02-25T19:30:00+01:00",
+      "home": "csst-1",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [12, 25],
+        [25, 20],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R1-ste-maure-vb-1-joue-vb-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2010-02-25T20:00:00+01:00",
+      "home": "ste-maure-vb-1",
+      "away": "joue-vb-2",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 16],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R1-esvres-vb-2-as-montlouis-1",
+      "leg": "R",
+      "round": 1,
+      "date": "2010-02-25T20:30:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "as-montlouis-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [28, 26],
+        [25, 20],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R2-as-montlouis-1-ste-maure-vb-1",
+      "leg": "R",
+      "round": 2,
+      "date": "2010-03-02T20:30:00+01:00",
+      "home": "as-montlouis-1",
+      "away": "ste-maure-vb-1",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [20, 25],
+        [28, 30]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R2-eso-1-esvres-vb-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2010-03-03T20:00:00+01:00",
+      "home": "eso-1",
+      "away": "esvres-vb-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [25, 19],
+        [18, 25],
+        [25, 9]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R2-es-nouzilly-1-volley-azay-club-1-2058",
+      "leg": "R",
+      "round": 2,
+      "date": "2010-03-03T20:30:00+01:00",
+      "home": "es-nouzilly-1",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase municipal",
+      "venueId": 30,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [19, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R2-csst-1-useab-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2010-03-04T19:30:00+01:00",
+      "home": "csst-1",
+      "away": "useab-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [10, 25],
+        [13, 25],
+        [10, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R2-joue-vb-2-astut-1",
+      "leg": "R",
+      "round": 2,
+      "date": "2010-03-04T20:30:00+01:00",
+      "home": "joue-vb-2",
+      "away": "astut-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 21],
+        [27, 25]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R3-astut-1-as-montlouis-1",
+      "leg": "R",
+      "round": 3,
+      "date": "2010-03-10T20:30:00+01:00",
+      "home": "astut-1",
+      "away": "as-montlouis-1",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 19],
+        [25, 22],
+        [25, 13]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R3-csst-1-joue-vb-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2010-03-11T19:30:00+01:00",
+      "home": "csst-1",
+      "away": "joue-vb-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [9, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R3-ste-maure-vb-1-eso-1",
+      "leg": "R",
+      "round": 3,
+      "date": "2010-03-11T20:00:00+01:00",
+      "home": "ste-maure-vb-1",
+      "away": "eso-1",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [19, 25],
+        [25, 17],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R3-useab-2-volley-azay-club-1-2058",
+      "leg": "R",
+      "round": 3,
+      "date": "2010-03-11T20:15:00+01:00",
+      "home": "useab-2",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [17, 25],
+        [25, 10],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R3-esvres-vb-2-es-nouzilly-1",
+      "leg": "R",
+      "round": 3,
+      "date": "2010-03-11T20:30:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "es-nouzilly-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 23],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R4-as-montlouis-1-csst-1",
+      "leg": "R",
+      "round": 4,
+      "date": "2010-03-16T20:30:00+01:00",
+      "home": "as-montlouis-1",
+      "away": "csst-1",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [25, 15],
+        [29, 27]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R4-eso-1-astut-1",
+      "leg": "R",
+      "round": 4,
+      "date": "2010-03-17T20:00:00+01:00",
+      "home": "eso-1",
+      "away": "astut-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [23, 25],
+        [25, 15],
+        [25, 11]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R4-es-nouzilly-1-useab-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2010-03-17T20:30:00+01:00",
+      "home": "es-nouzilly-1",
+      "away": "useab-2",
+      "venue": "Gymnase municipal",
+      "venueId": 30,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 17],
+        [14, 25],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R4-joue-vb-2-volley-azay-club-1-2058",
+      "leg": "R",
+      "round": 4,
+      "date": "2010-03-18T20:30:00+01:00",
+      "home": "joue-vb-2",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 6],
+        [25, 23],
+        [19, 25],
+        [25, 11]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R4-esvres-vb-2-ste-maure-vb-1",
+      "leg": "R",
+      "round": 4,
+      "date": "2010-03-18T20:30:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "ste-maure-vb-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [23, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R5-volley-azay-club-1-2058-as-montlouis-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2010-03-24T20:00:00+01:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "as-montlouis-1",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 21],
+        [21, 25],
+        [30, 28]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R5-astut-1-esvres-vb-2",
+      "leg": "R",
+      "round": 5,
+      "date": "2010-03-24T20:30:00+01:00",
+      "home": "astut-1",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [17, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R5-csst-1-eso-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2010-03-25T19:30:00+01:00",
+      "home": "csst-1",
+      "away": "eso-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [27, 29],
+        [15, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R5-ste-maure-vb-1-es-nouzilly-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2010-03-25T20:00:00+01:00",
+      "home": "ste-maure-vb-1",
+      "away": "es-nouzilly-1",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 20],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R5-useab-2-joue-vb-2",
+      "leg": "R",
+      "round": 5,
+      "date": "2010-03-25T20:15:00+01:00",
+      "home": "useab-2",
+      "away": "joue-vb-2",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [19, 25],
+        [25, 18],
+        [28, 26],
+        [17, 19]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R6-as-montlouis-1-useab-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2010-04-20T20:30:00+02:00",
+      "home": "as-montlouis-1",
+      "away": "useab-2",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 22],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R6-volley-azay-club-1-2058-eso-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2010-04-21T20:00:00+02:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "eso-1",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [23, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R6-es-nouzilly-1-joue-vb-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2010-04-21T20:30:00+02:00",
+      "home": "es-nouzilly-1",
+      "away": "joue-vb-2",
+      "venue": "Gymnase municipal",
+      "venueId": 30,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [18, 25],
+        [21, 25],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R6-ste-maure-vb-1-astut-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2010-04-22T20:00:00+02:00",
+      "home": "ste-maure-vb-1",
+      "away": "astut-1",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 14],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R6-esvres-vb-2-csst-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2010-04-22T20:30:00+02:00",
+      "home": "esvres-vb-2",
+      "away": "csst-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 6],
+        [25, 13],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R7-volley-azay-club-1-2058-esvres-vb-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2010-04-28T20:00:00+02:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [11, 25],
+        [21, 25],
+        [13, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R7-astut-1-es-nouzilly-1",
+      "leg": "R",
+      "round": 7,
+      "date": "2010-04-28T20:30:00+02:00",
+      "home": "astut-1",
+      "away": "es-nouzilly-1",
+      "venue": "Gymnase Corneille",
+      "venueId": 12,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [19, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R7-csst-1-ste-maure-vb-1",
+      "leg": "R",
+      "round": 7,
+      "date": "2010-04-29T19:30:00+02:00",
+      "home": "csst-1",
+      "away": "ste-maure-vb-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [14, 25],
+        [13, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R7-useab-2-eso-1",
+      "leg": "R",
+      "round": 7,
+      "date": "2010-04-29T20:15:00+02:00",
+      "home": "useab-2",
+      "away": "eso-1",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [28, 26],
+        [25, 18],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R7-joue-vb-2-as-montlouis-1",
+      "leg": "R",
+      "round": 7,
+      "date": "2010-04-29T20:30:00+02:00",
+      "home": "joue-vb-2",
+      "away": "as-montlouis-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [25, 20],
+        [25, 15],
+        [23, 25],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R8-es-nouzilly-1-as-montlouis-1",
+      "leg": "R",
+      "round": 8,
+      "date": "2010-05-05T20:30:00+02:00",
+      "home": "es-nouzilly-1",
+      "away": "as-montlouis-1",
+      "venue": "Gymnase municipal",
+      "venueId": 30,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 11],
+        [20, 25],
+        [25, 23],
+        [15, 11]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2009-C-R8-csst-1-astut-1",
+      "leg": "R",
+      "round": 8,
+      "date": "2010-05-06T19:30:00+02:00",
+      "home": "csst-1",
+      "away": "astut-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [11, 25],
+        [12, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R8-ste-maure-vb-1-volley-azay-club-1-2058",
+      "leg": "R",
+      "round": 8,
+      "date": "2010-05-06T20:00:00+02:00",
+      "home": "ste-maure-vb-1",
+      "away": "volley-azay-club-1-2058",
+      "venue": "Gymnase de la Manse",
+      "venueId": 25,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 16],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R8-esvres-vb-2-useab-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2010-05-06T20:30:00+02:00",
+      "home": "esvres-vb-2",
+      "away": "useab-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 22],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R8-joue-vb-2-eso-1",
+      "leg": "R",
+      "round": 8,
+      "date": "2010-05-06T20:30:00+02:00",
+      "home": "joue-vb-2",
+      "away": "eso-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [15, 25],
+        [25, 14],
+        [24, 26]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R9-as-montlouis-1-eso-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2010-05-18T20:30:00+02:00",
+      "home": "as-montlouis-1",
+      "away": "eso-1",
+      "venue": "Gymnase Léo Lagrange",
+      "venueId": 19,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [25, 11],
+        [19, 25],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R9-volley-azay-club-1-2058-astut-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2010-05-19T20:00:00+02:00",
+      "home": "volley-azay-club-1-2058",
+      "away": "astut-1",
+      "venue": "Gymnase Alain Foucher",
+      "venueId": 6,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [12, 25],
+        [18, 25],
+        [24, 26]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R9-csst-1-es-nouzilly-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2010-05-20T19:30:00+02:00",
+      "home": "csst-1",
+      "away": "es-nouzilly-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [22, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R9-useab-2-ste-maure-vb-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2010-05-20T20:15:00+02:00",
+      "home": "useab-2",
+      "away": "ste-maure-vb-1",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [22, 25],
+        [22, 25],
+        [23, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2009-C-R9-joue-vb-2-esvres-vb-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2010-05-20T20:30:00+02:00",
+      "home": "joue-vb-2",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 21],
+        [23, 25],
+        [15, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    }
+  ]
+}

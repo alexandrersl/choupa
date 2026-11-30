@@ -95,7 +95,7 @@ const sides = [
                 <small>
                   {label}, {ordinal(rankOf(team.id).rank)} ({rankOf(team.id).points} pts)
                 </small>
-                {match.forfeit === side && <span class="tag tag-warn">Forfait</span>}
+                {(match.forfeit === side || match.forfeit === 'both') && <span class="tag tag-warn">Forfait</span>}
               </a>
             </>
           ))

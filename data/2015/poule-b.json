@@ -1,0 +1,2262 @@
+{
+  "season": 2015,
+  "pool": "B",
+  "fetchedAt": "2026-11-30T17:16:36+01:00",
+  "teams": [
+    {
+      "id": "as-monts-1",
+      "name": "AS Monts 1",
+      "club": "AS Monts"
+    },
+    {
+      "id": "aspo-2",
+      "name": "ASPO 2",
+      "club": "ASPO"
+    },
+    {
+      "id": "asv-poceen",
+      "name": "ASV Pocéen",
+      "club": "ASV Pocéen"
+    },
+    {
+      "id": "blere-vb-1",
+      "name": "Bléré VB 1",
+      "club": "Bléré VB"
+    },
+    {
+      "id": "esvres-vb-2",
+      "name": "Esvres VB 2",
+      "club": "Esvres VB"
+    },
+    {
+      "id": "joue-vb-2",
+      "name": "Joué VB 2",
+      "club": "Joué VB"
+    },
+    {
+      "id": "pl-paul-bert-1",
+      "name": "PL Paul Bert 1",
+      "club": "PL Paul Bert"
+    },
+    {
+      "id": "rs-saint-cyr-1",
+      "name": "RS Saint-Cyr 1",
+      "club": "RS Saint-Cyr"
+    },
+    {
+      "id": "sas-vb-1",
+      "name": "SAS VB 1",
+      "club": "SAS VB"
+    },
+    {
+      "id": "us-chambray-2",
+      "name": "US Chambray 2",
+      "club": "US Chambray"
+    },
+    {
+      "id": "usr-1",
+      "name": "USR 1",
+      "club": "USR"
+    }
+  ],
+  "matches": [
+    {
+      "id": "2015-B-A1-asv-poceen-esvres-vb-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2015-11-03T20:00:00+01:00",
+      "home": "asv-poceen",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [25, 17],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A1-rs-saint-cyr-1-aspo-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2015-11-04T20:30:00+01:00",
+      "home": "rs-saint-cyr-1",
+      "away": "aspo-2",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [14, 25],
+        [25, 23],
+        [15, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2015-B-A1-sas-vb-1-joue-vb-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2015-11-05T20:15:00+01:00",
+      "home": "sas-vb-1",
+      "away": "joue-vb-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 21],
+        [23, 25],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A1-as-monts-1-us-chambray-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2015-11-06T20:00:00+01:00",
+      "home": "as-monts-1",
+      "away": "us-chambray-2",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [17, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A1-usr-1-pl-paul-bert-1",
+      "leg": "A",
+      "round": 1,
+      "date": "2015-11-06T20:30:00+01:00",
+      "home": "usr-1",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 9],
+        [25, 15],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A2-aspo-2-us-chambray-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2015-11-17T20:00:00+01:00",
+      "home": "aspo-2",
+      "away": "us-chambray-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [12, 25],
+        [19, 25],
+        [24, 26]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A2-pl-paul-bert-1-joue-vb-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2015-11-18T20:00:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "joue-vb-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [24, 26],
+        [20, 25],
+        [25, 21],
+        [15, 8]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A2-blere-vb-1-rs-saint-cyr-1",
+      "leg": "A",
+      "round": 2,
+      "date": "2015-11-19T20:30:00+01:00",
+      "home": "blere-vb-1",
+      "away": "rs-saint-cyr-1",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 11],
+        [19, 25],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A2-esvres-vb-2-sas-vb-1",
+      "leg": "A",
+      "round": 2,
+      "date": "2015-11-19T20:30:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "sas-vb-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [7, 25],
+        [19, 25],
+        [25, 16],
+        [29, 31]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A2-as-monts-1-asv-poceen",
+      "leg": "A",
+      "round": 2,
+      "date": "2015-11-20T20:00:00+01:00",
+      "home": "as-monts-1",
+      "away": "asv-poceen",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [21, 25],
+        [25, 16],
+        [25, 21],
+        [16, 18]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A3-aspo-2-esvres-vb-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2015-11-24T20:00:00+01:00",
+      "home": "aspo-2",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 13],
+        [25, 18],
+        [21, 25],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A3-rs-saint-cyr-1-pl-paul-bert-1",
+      "leg": "A",
+      "round": 3,
+      "date": "2015-11-25T20:30:00+01:00",
+      "home": "rs-saint-cyr-1",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 20],
+        [18, 25],
+        [24, 26]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A3-as-monts-1-sas-vb-1",
+      "leg": "A",
+      "round": 3,
+      "date": "2015-11-27T20:00:00+01:00",
+      "home": "as-monts-1",
+      "away": "sas-vb-1",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [25, 18],
+        [22, 25],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A3-usr-1-us-chambray-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2015-11-27T20:30:00+01:00",
+      "home": "usr-1",
+      "away": "us-chambray-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [21, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A3-joue-vb-2-blere-vb-1",
+      "leg": "A",
+      "round": 3,
+      "date": "2015-11-27T20:30:00+01:00",
+      "home": "joue-vb-2",
+      "away": "blere-vb-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 22],
+        [12, 25],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A4-us-chambray-2-blere-vb-1",
+      "leg": "A",
+      "round": 4,
+      "date": "2015-12-01T20:00:00+01:00",
+      "home": "us-chambray-2",
+      "away": "blere-vb-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 19],
+        [26, 24]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A4-asv-poceen-joue-vb-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2015-12-01T20:00:00+01:00",
+      "home": "asv-poceen",
+      "away": "joue-vb-2",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [26, 28],
+        [25, 15],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A4-aspo-2-sas-vb-1",
+      "leg": "A",
+      "round": 4,
+      "date": "2015-12-01T20:00:00+01:00",
+      "home": "aspo-2",
+      "away": "sas-vb-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 12],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A4-pl-paul-bert-1-esvres-vb-2",
+      "leg": "A",
+      "round": 4,
+      "date": "2015-12-02T20:00:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [16, 25],
+        [21, 25],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A4-usr-1-as-monts-1",
+      "leg": "A",
+      "round": 4,
+      "date": "2015-12-04T20:30:00+01:00",
+      "home": "usr-1",
+      "away": "as-monts-1",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 8],
+        [20, 25],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A5-asv-poceen-usr-1",
+      "leg": "A",
+      "round": 5,
+      "date": "2015-12-08T20:00:00+01:00",
+      "home": "asv-poceen",
+      "away": "usr-1",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 12],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A5-pl-paul-bert-1-aspo-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2015-12-09T20:00:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "aspo-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [15, 25],
+        [25, 14],
+        [15, 25],
+        [4, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A5-sas-vb-1-rs-saint-cyr-1",
+      "leg": "A",
+      "round": 5,
+      "date": "2015-12-10T20:15:00+01:00",
+      "home": "sas-vb-1",
+      "away": "rs-saint-cyr-1",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 14],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A5-blere-vb-1-esvres-vb-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2015-12-10T20:30:00+01:00",
+      "home": "blere-vb-1",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 15],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A5-as-monts-1-joue-vb-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2015-12-11T20:00:00+01:00",
+      "home": "as-monts-1",
+      "away": "joue-vb-2",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [23, 25],
+        [25, 19],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A6-us-chambray-2-asv-poceen",
+      "leg": "A",
+      "round": 6,
+      "date": "2015-12-15T20:00:00+01:00",
+      "home": "us-chambray-2",
+      "away": "asv-poceen",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 21],
+        [26, 24]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A6-pl-paul-bert-1-sas-vb-1",
+      "leg": "A",
+      "round": 6,
+      "date": "2015-12-16T20:00:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "sas-vb-1",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [25, 21],
+        [25, 22],
+        [19, 25],
+        [9, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A6-rs-saint-cyr-1-as-monts-1",
+      "leg": "A",
+      "round": 6,
+      "date": "2015-12-16T20:30:00+01:00",
+      "home": "rs-saint-cyr-1",
+      "away": "as-monts-1",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [25, 21],
+        [21, 25],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A6-joue-vb-2-esvres-vb-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2015-12-18T20:30:00+01:00",
+      "home": "joue-vb-2",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [23, 25],
+        [23, 25],
+        [25, 14],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A6-usr-1-blere-vb-1",
+      "leg": "A",
+      "round": 6,
+      "date": "2015-12-18T20:30:00+01:00",
+      "home": "usr-1",
+      "away": "blere-vb-1",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [28, 30],
+        [22, 25],
+        [25, 22],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A7-aspo-2-usr-1",
+      "leg": "A",
+      "round": 7,
+      "date": "2016-01-05T20:00:00+01:00",
+      "home": "aspo-2",
+      "away": "usr-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 19],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A7-pl-paul-bert-1-blere-vb-1",
+      "leg": "A",
+      "round": 7,
+      "date": "2016-01-06T20:00:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "blere-vb-1",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [21, 25],
+        [25, 22],
+        [25, 13],
+        [14, 16]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A7-rs-saint-cyr-1-asv-poceen",
+      "leg": "A",
+      "round": 7,
+      "date": "2016-01-06T20:30:00+01:00",
+      "home": "rs-saint-cyr-1",
+      "away": "asv-poceen",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [18, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A7-esvres-vb-2-as-monts-1",
+      "leg": "A",
+      "round": 7,
+      "date": "2016-01-07T20:30:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "as-monts-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [19, 25],
+        [16, 25],
+        [25, 19],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A7-joue-vb-2-us-chambray-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2016-01-08T20:30:00+01:00",
+      "home": "joue-vb-2",
+      "away": "us-chambray-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 23],
+        [20, 25],
+        [17, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A8-us-chambray-2-rs-saint-cyr-1",
+      "leg": "A",
+      "round": 8,
+      "date": "2016-01-12T20:00:00+01:00",
+      "home": "us-chambray-2",
+      "away": "rs-saint-cyr-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 23],
+        [25, 8]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A8-asv-poceen-pl-paul-bert-1",
+      "leg": "A",
+      "round": 8,
+      "date": "2016-01-12T20:00:00+01:00",
+      "home": "asv-poceen",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 8],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A8-sas-vb-1-usr-1",
+      "leg": "A",
+      "round": 8,
+      "date": "2016-01-14T20:15:00+01:00",
+      "home": "sas-vb-1",
+      "away": "usr-1",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [25, 23],
+        [25, 21],
+        [9, 25],
+        [15, 8]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A8-blere-vb-1-as-monts-1",
+      "leg": "A",
+      "round": 8,
+      "date": "2016-01-14T20:30:00+01:00",
+      "home": "blere-vb-1",
+      "away": "as-monts-1",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [25, 20],
+        [25, 17],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A8-joue-vb-2-aspo-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2016-01-15T20:30:00+01:00",
+      "home": "joue-vb-2",
+      "away": "aspo-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [27, 25],
+        [12, 25],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A9-pl-paul-bert-1-as-monts-1",
+      "leg": "A",
+      "round": 9,
+      "date": "2016-02-26T20:00:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "as-monts-1",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [34, 32],
+        [20, 25],
+        [19, 25],
+        [24, 26]
+      ],
+      "score": [1, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A9-rs-saint-cyr-1-usr-1",
+      "leg": "A",
+      "round": 9,
+      "date": "2016-01-20T20:30:00+01:00",
+      "home": "rs-saint-cyr-1",
+      "away": "usr-1",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [15, 25],
+        [18, 25],
+        [25, 18],
+        [11, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A9-sas-vb-1-asv-poceen",
+      "leg": "A",
+      "round": 9,
+      "date": "2016-01-21T20:15:00+01:00",
+      "home": "sas-vb-1",
+      "away": "asv-poceen",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [21, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A9-blere-vb-1-aspo-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2016-01-21T20:30:00+01:00",
+      "home": "blere-vb-1",
+      "away": "aspo-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [25, 21],
+        [24, 26],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A9-esvres-vb-2-us-chambray-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2016-01-21T20:30:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "us-chambray-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [19, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A10-asv-poceen-blere-vb-1",
+      "leg": "A",
+      "round": 10,
+      "date": "2016-01-26T20:00:00+01:00",
+      "home": "asv-poceen",
+      "away": "blere-vb-1",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [22, 25],
+        [28, 26],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A10-us-chambray-2-sas-vb-1",
+      "leg": "A",
+      "round": 10,
+      "date": "2016-01-26T20:00:00+01:00",
+      "home": "us-chambray-2",
+      "away": "sas-vb-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [21, 25],
+        [25, 17],
+        [25, 11]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A10-esvres-vb-2-usr-1",
+      "leg": "A",
+      "round": 10,
+      "date": "2016-01-28T20:30:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "usr-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [16, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A10-as-monts-1-aspo-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2016-06-03T20:00:00+02:00",
+      "home": "as-monts-1",
+      "away": "aspo-2",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 18],
+        [25, 16],
+        [27, 29],
+        [14, 16]
+      ],
+      "score": [2, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A10-joue-vb-2-rs-saint-cyr-1",
+      "leg": "A",
+      "round": 10,
+      "date": "2016-02-19T20:30:00+01:00",
+      "home": "joue-vb-2",
+      "away": "rs-saint-cyr-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": "away"
+    },
+    {
+      "id": "2015-B-A11-aspo-2-asv-poceen",
+      "leg": "A",
+      "round": 11,
+      "date": "2016-02-02T20:00:00+01:00",
+      "home": "aspo-2",
+      "away": "asv-poceen",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 19],
+        [16, 25],
+        [25, 11]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A11-us-chambray-2-pl-paul-bert-1",
+      "leg": "A",
+      "round": 11,
+      "date": "2016-02-02T20:00:00+01:00",
+      "home": "us-chambray-2",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 20],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A11-esvres-vb-2-rs-saint-cyr-1",
+      "leg": "A",
+      "round": 11,
+      "date": "2016-02-04T20:30:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "rs-saint-cyr-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 23],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A11-blere-vb-1-sas-vb-1",
+      "leg": "A",
+      "round": 11,
+      "date": "2016-02-04T20:30:00+01:00",
+      "home": "blere-vb-1",
+      "away": "sas-vb-1",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [19, 25],
+        [27, 25],
+        [23, 25],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-A11-usr-1-joue-vb-2",
+      "leg": "A",
+      "round": 11,
+      "date": "2016-02-05T20:30:00+01:00",
+      "home": "usr-1",
+      "away": "joue-vb-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 19],
+        [26, 24]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R1-us-chambray-2-as-monts-1",
+      "leg": "R",
+      "round": 1,
+      "date": "2016-03-01T20:00:00+01:00",
+      "home": "us-chambray-2",
+      "away": "as-monts-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 19],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R1-aspo-2-rs-saint-cyr-1",
+      "leg": "R",
+      "round": 1,
+      "date": "2016-03-01T20:00:00+01:00",
+      "home": "aspo-2",
+      "away": "rs-saint-cyr-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 13],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R1-pl-paul-bert-1-usr-1",
+      "leg": "R",
+      "round": 1,
+      "date": "2016-03-02T20:00:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "usr-1",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [24, 26],
+        [19, 25],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R1-esvres-vb-2-asv-poceen",
+      "leg": "R",
+      "round": 1,
+      "date": "2016-03-03T20:30:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "asv-poceen",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [23, 25],
+        [18, 25],
+        [11, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R1-joue-vb-2-sas-vb-1",
+      "leg": "R",
+      "round": 1,
+      "date": "2016-03-04T20:30:00+01:00",
+      "home": "joue-vb-2",
+      "away": "sas-vb-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 16],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R2-asv-poceen-as-monts-1",
+      "leg": "R",
+      "round": 2,
+      "date": "2016-03-08T20:00:00+01:00",
+      "home": "asv-poceen",
+      "away": "as-monts-1",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [28, 26],
+        [18, 25],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R2-us-chambray-2-aspo-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2016-04-05T20:00:00+02:00",
+      "home": "us-chambray-2",
+      "away": "aspo-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [28, 26],
+        [25, 18],
+        [22, 25],
+        [16, 14]
+      ],
+      "score": [3, 2],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R2-rs-saint-cyr-1-blere-vb-1",
+      "leg": "R",
+      "round": 2,
+      "date": "2016-03-09T20:30:00+01:00",
+      "home": "rs-saint-cyr-1",
+      "away": "blere-vb-1",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 20],
+        [12, 25],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R2-sas-vb-1-esvres-vb-2",
+      "leg": "R",
+      "round": 2,
+      "date": "2016-03-10T20:15:00+01:00",
+      "home": "sas-vb-1",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 27],
+        [25, 16],
+        [14, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R2-joue-vb-2-pl-paul-bert-1",
+      "leg": "R",
+      "round": 2,
+      "date": "2016-03-11T20:30:00+01:00",
+      "home": "joue-vb-2",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 21],
+        [25, 15],
+        [19, 25],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R3-us-chambray-2-usr-1",
+      "leg": "R",
+      "round": 3,
+      "date": "2016-03-15T20:00:00+01:00",
+      "home": "us-chambray-2",
+      "away": "usr-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [21, 25],
+        [25, 23],
+        [25, 15],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R3-pl-paul-bert-1-rs-saint-cyr-1",
+      "leg": "R",
+      "round": 3,
+      "date": "2016-03-16T20:00:00+01:00",
+      "home": "pl-paul-bert-1",
+      "away": "rs-saint-cyr-1",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 23],
+        [25, 12]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R3-sas-vb-1-as-monts-1",
+      "leg": "R",
+      "round": 3,
+      "date": "2016-03-17T20:15:00+01:00",
+      "home": "sas-vb-1",
+      "away": "as-monts-1",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [23, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R3-esvres-vb-2-aspo-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2016-03-17T20:30:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "aspo-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 16],
+        [18, 25],
+        [25, 13],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R3-blere-vb-1-joue-vb-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2016-03-17T20:30:00+01:00",
+      "home": "blere-vb-1",
+      "away": "joue-vb-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [25, 17],
+        [25, 20],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R4-sas-vb-1-aspo-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2016-03-24T20:15:00+01:00",
+      "home": "sas-vb-1",
+      "away": "aspo-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [11, 25],
+        [25, 23],
+        [18, 25],
+        [17, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R4-esvres-vb-2-pl-paul-bert-1",
+      "leg": "R",
+      "round": 4,
+      "date": "2016-03-24T20:30:00+01:00",
+      "home": "esvres-vb-2",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [23, 25],
+        [25, 19],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R4-blere-vb-1-us-chambray-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2016-03-24T20:30:00+01:00",
+      "home": "blere-vb-1",
+      "away": "us-chambray-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [23, 25],
+        [24, 26]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R4-as-monts-1-usr-1",
+      "leg": "R",
+      "round": 4,
+      "date": "2016-03-25T20:00:00+01:00",
+      "home": "as-monts-1",
+      "away": "usr-1",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 20],
+        [15, 25],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R4-joue-vb-2-asv-poceen",
+      "leg": "R",
+      "round": 4,
+      "date": "2016-03-25T20:30:00+01:00",
+      "home": "joue-vb-2",
+      "away": "asv-poceen",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [16, 25],
+        [25, 13],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R5-aspo-2-pl-paul-bert-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2016-03-29T20:00:00+02:00",
+      "home": "aspo-2",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 17],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R5-rs-saint-cyr-1-sas-vb-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2016-03-30T20:30:00+02:00",
+      "home": "rs-saint-cyr-1",
+      "away": "sas-vb-1",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [9, 25],
+        [14, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R5-esvres-vb-2-blere-vb-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2016-03-31T20:30:00+02:00",
+      "home": "esvres-vb-2",
+      "away": "blere-vb-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [28, 26],
+        [25, 20],
+        [26, 28],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R5-usr-1-asv-poceen",
+      "leg": "R",
+      "round": 5,
+      "date": "2016-04-01T20:30:00+02:00",
+      "home": "usr-1",
+      "away": "asv-poceen",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 22],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R5-joue-vb-2-as-monts-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2016-04-01T20:30:00+02:00",
+      "home": "joue-vb-2",
+      "away": "as-monts-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 14],
+        [13, 25],
+        [25, 19]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R6-asv-poceen-us-chambray-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2016-04-19T20:00:00+02:00",
+      "home": "asv-poceen",
+      "away": "us-chambray-2",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [23, 25],
+        [11, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R6-sas-vb-1-pl-paul-bert-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2016-04-21T20:15:00+02:00",
+      "home": "sas-vb-1",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [24, 26],
+        [21, 25],
+        [25, 19],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R6-esvres-vb-2-joue-vb-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2016-04-21T20:30:00+02:00",
+      "home": "esvres-vb-2",
+      "away": "joue-vb-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [20, 25],
+        [25, 16],
+        [25, 27],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R6-blere-vb-1-usr-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2016-04-21T20:30:00+02:00",
+      "home": "blere-vb-1",
+      "away": "usr-1",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [17, 25],
+        [13, 25],
+        [25, 15],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R6-as-monts-1-rs-saint-cyr-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2016-04-22T20:00:00+02:00",
+      "home": "as-monts-1",
+      "away": "rs-saint-cyr-1",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [19, 25],
+        [18, 25],
+        [24, 26]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R7-asv-poceen-rs-saint-cyr-1",
+      "leg": "R",
+      "round": 7,
+      "date": "2016-05-03T20:00:00+02:00",
+      "home": "asv-poceen",
+      "away": "rs-saint-cyr-1",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [25, 8],
+        [26, 24],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R7-us-chambray-2-joue-vb-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2016-04-26T20:00:00+02:00",
+      "home": "us-chambray-2",
+      "away": "joue-vb-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 7],
+        [25, 22],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R7-blere-vb-1-pl-paul-bert-1",
+      "leg": "R",
+      "round": 7,
+      "date": "2016-04-28T20:30:00+02:00",
+      "home": "blere-vb-1",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [20, 25],
+        [25, 19],
+        [27, 29]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R7-as-monts-1-esvres-vb-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2016-04-29T20:00:00+02:00",
+      "home": "as-monts-1",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [24, 26],
+        [23, 25],
+        [25, 18],
+        [8, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R7-usr-1-aspo-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2016-04-29T20:30:00+02:00",
+      "home": "usr-1",
+      "away": "aspo-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 21],
+        [25, 23],
+        [22, 25],
+        [15, 8]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R8-aspo-2-joue-vb-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2016-05-10T20:00:00+02:00",
+      "home": "aspo-2",
+      "away": "joue-vb-2",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 20],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R8-pl-paul-bert-1-asv-poceen",
+      "leg": "R",
+      "round": 8,
+      "date": "2016-05-11T20:00:00+02:00",
+      "home": "pl-paul-bert-1",
+      "away": "asv-poceen",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [19, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R8-rs-saint-cyr-1-us-chambray-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2016-05-11T20:30:00+02:00",
+      "home": "rs-saint-cyr-1",
+      "away": "us-chambray-2",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [15, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R8-as-monts-1-blere-vb-1",
+      "leg": "R",
+      "round": 8,
+      "date": "2016-05-13T20:00:00+02:00",
+      "home": "as-monts-1",
+      "away": "blere-vb-1",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 20],
+        [25, 15],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R8-usr-1-sas-vb-1",
+      "leg": "R",
+      "round": 8,
+      "date": "2016-05-13T20:30:00+02:00",
+      "home": "usr-1",
+      "away": "sas-vb-1",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 12],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R9-aspo-2-blere-vb-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2016-05-17T20:00:00+02:00",
+      "home": "aspo-2",
+      "away": "blere-vb-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [14, 25],
+        [25, 17],
+        [25, 12],
+        [15, 7]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R9-us-chambray-2-esvres-vb-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2016-05-17T20:00:00+02:00",
+      "home": "us-chambray-2",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 15],
+        [18, 25],
+        [23, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R9-asv-poceen-sas-vb-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2016-05-17T20:00:00+02:00",
+      "home": "asv-poceen",
+      "away": "sas-vb-1",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [18, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R9-as-monts-1-pl-paul-bert-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2016-05-20T20:00:00+02:00",
+      "home": "as-monts-1",
+      "away": "pl-paul-bert-1",
+      "venue": "Gymnase de Bois-Foucher",
+      "venueId": 20,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 19],
+        [21, 25],
+        [16, 25],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R9-usr-1-rs-saint-cyr-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2016-05-20T20:30:00+02:00",
+      "home": "usr-1",
+      "away": "rs-saint-cyr-1",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 15],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R10-aspo-2-as-monts-1",
+      "leg": "R",
+      "round": 10,
+      "date": "2016-05-24T20:00:00+02:00",
+      "home": "aspo-2",
+      "away": "as-monts-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 15],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R10-rs-saint-cyr-1-joue-vb-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2016-05-25T20:30:00+02:00",
+      "home": "rs-saint-cyr-1",
+      "away": "joue-vb-2",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [16, 25],
+        [11, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R10-sas-vb-1-us-chambray-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2016-05-26T20:15:00+02:00",
+      "home": "sas-vb-1",
+      "away": "us-chambray-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [20, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R10-blere-vb-1-asv-poceen",
+      "leg": "R",
+      "round": 10,
+      "date": "2016-05-26T20:30:00+02:00",
+      "home": "blere-vb-1",
+      "away": "asv-poceen",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [21, 25],
+        [27, 29],
+        [23, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R10-usr-1-esvres-vb-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2016-05-27T20:30:00+02:00",
+      "home": "usr-1",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase municipal",
+      "venueId": 10,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [25, 17],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R11-asv-poceen-aspo-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2016-06-07T20:00:00+02:00",
+      "home": "asv-poceen",
+      "away": "aspo-2",
+      "venue": "Gymnase municipal",
+      "venueId": 21,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 19],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R11-pl-paul-bert-1-us-chambray-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2016-06-01T20:00:00+02:00",
+      "home": "pl-paul-bert-1",
+      "away": "us-chambray-2",
+      "venue": "Gymnase Vaucanson",
+      "venueId": 27,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [19, 25],
+        [20, 25],
+        [14, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R11-rs-saint-cyr-1-esvres-vb-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2016-06-01T20:30:00+02:00",
+      "home": "rs-saint-cyr-1",
+      "away": "esvres-vb-2",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [0, 25],
+        [0, 25],
+        [0, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2015-B-R11-sas-vb-1-blere-vb-1",
+      "leg": "R",
+      "round": 11,
+      "date": "2016-06-02T20:15:00+02:00",
+      "home": "sas-vb-1",
+      "away": "blere-vb-1",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [18, 25],
+        [25, 19],
+        [11, 25],
+        [16, 14]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-B-R11-joue-vb-2-usr-1",
+      "leg": "R",
+      "round": 11,
+      "date": "2016-06-03T20:30:00+02:00",
+      "home": "joue-vb-2",
+      "away": "usr-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [25, 22],
+        [16, 25],
+        [13, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    }
+  ]
+}

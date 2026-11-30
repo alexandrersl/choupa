@@ -24,17 +24,14 @@
 
 Règles du championnat (détail dans `docs/source-structure.md`, § 11) :
 
-- Ordre du classement : tranché le 27/11/2026, points d'abord comme le site, bien que l'article 13 place
-  le nombre de victoires avant. Si la commission confirme le règlement, il suffira de changer le tri dans
-  `scraper/standings.ts` ; le test de comparaison dira alors où le site diffère.
-- Forfait administratif de l'article 11 (feuille de match envoyée après 8 jours) : l'équipe visiteuse garde
-  les points de son résultat, même si elle a perdu. Notre calcul donne toujours 6 points à l'adversaire d'une
-  équipe forfait, ce qui est juste dans les 5 cas observés. Un cas contraire ferait échouer la collecte
-  (classement différent du site) : il faudrait alors enregistrer le motif du forfait.
-- Forfaits de 2009 (étape 5) : pour deux forfaits, le site compte les sets de la colonne « sets gagnés »
-  (0-3), qui contredit le détail des sets que nous enregistrons. Le recalcul de la poule A 2009 diffère donc
-  sur les sets de 3 équipes ; un test documente cet écart. Avant de collecter les archives, il faudra
-  enregistrer ces sets officiels, par exemple dans un champ dédié aux forfaits.
+- Ordre du classement : points d'abord comme le site (décision du 27/11/2026), puis nombre de victoires
+  (constaté le 30/11/2026 sur 10 égalités des archives), puis différences de sets et de points. L'article 13
+  place les victoires avant les points ; si la commission le confirme, il suffira de changer le tri dans
+  `core/standings.ts`.
+- Forfaits : résolu le 30/11/2026 sur les archives. L'équipe forfait a 0 point et une défaite ; l'adversaire
+  garde le résultat du score publié (champ `score`), même s'il a perdu sur le terrain (joueurs sans licence,
+  feuille en retard…). Double forfait : 0 point pour les deux. Les 85 poules d'archives et les 6 poules de la
+  saison donnent alors exactement le classement du site.
 - Match interrompu puis terminé plus tard (article 7) : aucun exemple dans les copies, affichage inconnu.
 
 Modèle de données :

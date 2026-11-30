@@ -1,0 +1,2258 @@
+{
+  "season": 2015,
+  "pool": "A",
+  "fetchedAt": "2026-11-30T17:16:36+01:00",
+  "teams": [
+    {
+      "id": "as-luynes-1",
+      "name": "AS Luynes 1",
+      "club": "AS Luynes"
+    },
+    {
+      "id": "aspo-1",
+      "name": "ASPO 1",
+      "club": "ASPO"
+    },
+    {
+      "id": "csa-ba-705-1",
+      "name": "CSA BA 705 1",
+      "club": "CSA BA 705"
+    },
+    {
+      "id": "eso-1",
+      "name": "ESO 1",
+      "club": "ESO"
+    },
+    {
+      "id": "esvres-vb-1",
+      "name": "Esvres VB 1",
+      "club": "Esvres VB"
+    },
+    {
+      "id": "gazelec-1",
+      "name": "Gazélec 1",
+      "club": "Gazélec"
+    },
+    {
+      "id": "joue-vb-1",
+      "name": "Joué VB 1",
+      "club": "Joué VB"
+    },
+    {
+      "id": "macs-ripault-1",
+      "name": "MACS Ripault 1",
+      "club": "MACS Ripault"
+    },
+    {
+      "id": "mjc-azay-le-rideau",
+      "name": "MJC Azay-le-Rideau",
+      "club": "MJC Azay-le-Rideau"
+    },
+    {
+      "id": "us-chambray-1",
+      "name": "US Chambray 1",
+      "club": "US Chambray"
+    },
+    {
+      "id": "useab-1",
+      "name": "USEAB 1",
+      "club": "USEAB"
+    }
+  ],
+  "matches": [
+    {
+      "id": "2015-A-A1-us-chambray-1-mjc-azay-le-rideau",
+      "leg": "A",
+      "round": 1,
+      "date": "2015-11-03T20:00:00+01:00",
+      "home": "us-chambray-1",
+      "away": "mjc-azay-le-rideau",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 17],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A1-eso-1-useab-1",
+      "leg": "A",
+      "round": 1,
+      "date": "2015-11-04T21:00:00+01:00",
+      "home": "eso-1",
+      "away": "useab-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 15],
+        [16, 25],
+        [22, 25],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A1-macs-ripault-1-joue-vb-1",
+      "leg": "A",
+      "round": 1,
+      "date": "2015-11-05T19:30:00+01:00",
+      "home": "macs-ripault-1",
+      "away": "joue-vb-1",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 13],
+        [25, 21],
+        [26, 28],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A1-as-luynes-1-gazelec-1",
+      "leg": "A",
+      "round": 1,
+      "date": "2015-11-05T20:00:00+01:00",
+      "home": "as-luynes-1",
+      "away": "gazelec-1",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 12],
+        [22, 25],
+        [25, 22],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A1-esvres-vb-1-aspo-1",
+      "leg": "A",
+      "round": 1,
+      "date": "2015-11-05T20:30:00+01:00",
+      "home": "esvres-vb-1",
+      "away": "aspo-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [17, 25],
+        [11, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A2-us-chambray-1-as-luynes-1",
+      "leg": "A",
+      "round": 2,
+      "date": "2015-11-17T20:00:00+01:00",
+      "home": "us-chambray-1",
+      "away": "as-luynes-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 22],
+        [25, 11]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A2-eso-1-mjc-azay-le-rideau",
+      "leg": "A",
+      "round": 2,
+      "date": "2015-11-18T21:00:00+01:00",
+      "home": "eso-1",
+      "away": "mjc-azay-le-rideau",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [23, 25],
+        [25, 17],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A2-aspo-1-macs-ripault-1",
+      "leg": "A",
+      "round": 2,
+      "date": "2015-11-19T20:00:00+01:00",
+      "home": "aspo-1",
+      "away": "macs-ripault-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [22, 25],
+        [28, 26],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A2-useab-1-csa-ba-705-1",
+      "leg": "A",
+      "round": 2,
+      "date": "2015-11-19T20:30:00+01:00",
+      "home": "useab-1",
+      "away": "csa-ba-705-1",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 19],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A2-joue-vb-1-esvres-vb-1",
+      "leg": "A",
+      "round": 2,
+      "date": "2015-11-19T20:30:00+01:00",
+      "home": "joue-vb-1",
+      "away": "esvres-vb-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 15],
+        [25, 18],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A3-gazelec-1-csa-ba-705-1",
+      "leg": "A",
+      "round": 3,
+      "date": "2015-12-01T20:30:00+01:00",
+      "home": "gazelec-1",
+      "away": "csa-ba-705-1",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [23, 25],
+        [25, 18],
+        [25, 18],
+        [15, 8]
+      ],
+      "score": [3, 2],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A3-eso-1-us-chambray-1",
+      "leg": "A",
+      "round": 3,
+      "date": "2015-11-25T21:00:00+01:00",
+      "home": "eso-1",
+      "away": "us-chambray-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [18, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A3-macs-ripault-1-mjc-azay-le-rideau",
+      "leg": "A",
+      "round": 3,
+      "date": "2015-11-26T19:30:00+01:00",
+      "home": "macs-ripault-1",
+      "away": "mjc-azay-le-rideau",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 20],
+        [25, 16],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A3-as-luynes-1-aspo-1",
+      "leg": "A",
+      "round": 3,
+      "date": "2015-11-26T20:00:00+01:00",
+      "home": "as-luynes-1",
+      "away": "aspo-1",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [12, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A3-esvres-vb-1-useab-1",
+      "leg": "A",
+      "round": 3,
+      "date": "2015-11-26T20:30:00+01:00",
+      "home": "esvres-vb-1",
+      "away": "useab-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 19],
+        [25, 27],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A4-eso-1-gazelec-1",
+      "leg": "A",
+      "round": 4,
+      "date": "2015-12-02T21:00:00+01:00",
+      "home": "eso-1",
+      "away": "gazelec-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [27, 29],
+        [25, 14],
+        [28, 26],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A4-aspo-1-us-chambray-1",
+      "leg": "A",
+      "round": 4,
+      "date": "2015-12-03T20:00:00+01:00",
+      "home": "aspo-1",
+      "away": "us-chambray-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [27, 25],
+        [23, 25],
+        [25, 22],
+        [9, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A4-mjc-azay-le-rideau-as-luynes-1",
+      "leg": "A",
+      "round": 4,
+      "date": "2015-12-03T20:15:00+01:00",
+      "home": "mjc-azay-le-rideau",
+      "away": "as-luynes-1",
+      "venue": "Gymnase Bellevue",
+      "venueId": 7,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 17],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A4-joue-vb-1-csa-ba-705-1",
+      "leg": "A",
+      "round": 4,
+      "date": "2015-12-08T20:30:00+01:00",
+      "home": "joue-vb-1",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [26, 24],
+        [25, 19],
+        [28, 26]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A4-esvres-vb-1-macs-ripault-1",
+      "leg": "A",
+      "round": 4,
+      "date": "2015-12-03T20:30:00+01:00",
+      "home": "esvres-vb-1",
+      "away": "macs-ripault-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 17],
+        [25, 17],
+        [22, 25],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A5-us-chambray-1-esvres-vb-1",
+      "leg": "A",
+      "round": 5,
+      "date": "2015-12-08T20:00:00+01:00",
+      "home": "us-chambray-1",
+      "away": "esvres-vb-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2015-A-A5-gazelec-1-joue-vb-1",
+      "leg": "A",
+      "round": 5,
+      "date": "2015-12-09T20:30:00+01:00",
+      "home": "gazelec-1",
+      "away": "joue-vb-1",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 12],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A5-aspo-1-useab-1",
+      "leg": "A",
+      "round": 5,
+      "date": "2015-12-10T20:00:00+01:00",
+      "home": "aspo-1",
+      "away": "useab-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [26, 24],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A5-csa-ba-705-1-eso-1",
+      "leg": "A",
+      "round": 5,
+      "date": "2015-12-10T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "eso-1",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [13, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A5-as-luynes-1-macs-ripault-1",
+      "leg": "A",
+      "round": 5,
+      "date": "2015-12-10T20:00:00+01:00",
+      "home": "as-luynes-1",
+      "away": "macs-ripault-1",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [26, 28],
+        [21, 25],
+        [26, 24],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A6-gazelec-1-aspo-1",
+      "leg": "A",
+      "round": 6,
+      "date": "2015-12-16T20:30:00+01:00",
+      "home": "gazelec-1",
+      "away": "aspo-1",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [22, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A6-csa-ba-705-1-mjc-azay-le-rideau",
+      "leg": "A",
+      "round": 6,
+      "date": "2015-12-17T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "mjc-azay-le-rideau",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [16, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A6-as-luynes-1-esvres-vb-1",
+      "leg": "A",
+      "round": 6,
+      "date": "2015-12-17T20:00:00+01:00",
+      "home": "as-luynes-1",
+      "away": "esvres-vb-1",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 18],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A6-joue-vb-1-eso-1",
+      "leg": "A",
+      "round": 6,
+      "date": "2015-12-17T20:30:00+01:00",
+      "home": "joue-vb-1",
+      "away": "eso-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [22, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A6-useab-1-us-chambray-1",
+      "leg": "A",
+      "round": 6,
+      "date": "2015-12-17T20:30:00+01:00",
+      "home": "useab-1",
+      "away": "us-chambray-1",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [22, 25],
+        [25, 21],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A7-us-chambray-1-macs-ripault-1",
+      "leg": "A",
+      "round": 7,
+      "date": "2016-01-05T20:00:00+01:00",
+      "home": "us-chambray-1",
+      "away": "macs-ripault-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 15],
+        [28, 26]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A7-eso-1-esvres-vb-1",
+      "leg": "A",
+      "round": 7,
+      "date": "2016-01-06T21:00:00+01:00",
+      "home": "eso-1",
+      "away": "esvres-vb-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 21],
+        [22, 25],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A7-csa-ba-705-1-aspo-1",
+      "leg": "A",
+      "round": 7,
+      "date": "2016-01-07T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "aspo-1",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [21, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A7-mjc-azay-le-rideau-joue-vb-1",
+      "leg": "A",
+      "round": 7,
+      "date": "2016-01-07T20:15:00+01:00",
+      "home": "mjc-azay-le-rideau",
+      "away": "joue-vb-1",
+      "venue": "Gymnase Bellevue",
+      "venueId": 7,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [25, 14],
+        [25, 17],
+        [26, 28],
+        [16, 14]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A7-useab-1-gazelec-1",
+      "leg": "A",
+      "round": 7,
+      "date": "2016-01-07T20:30:00+01:00",
+      "home": "useab-1",
+      "away": "gazelec-1",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 19],
+        [16, 25],
+        [18, 25],
+        [16, 18]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2015-A-A8-gazelec-1-mjc-azay-le-rideau",
+      "leg": "A",
+      "round": 8,
+      "date": "2016-01-13T20:30:00+01:00",
+      "home": "gazelec-1",
+      "away": "mjc-azay-le-rideau",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [26, 24],
+        [17, 25],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A8-macs-ripault-1-eso-1",
+      "leg": "A",
+      "round": 8,
+      "date": "2016-01-14T19:30:00+01:00",
+      "home": "macs-ripault-1",
+      "away": "eso-1",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [24, 26],
+        [25, 17],
+        [14, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A8-as-luynes-1-useab-1",
+      "leg": "A",
+      "round": 8,
+      "date": "2016-01-14T20:00:00+01:00",
+      "home": "as-luynes-1",
+      "away": "useab-1",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 20],
+        [18, 25],
+        [25, 23],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A8-joue-vb-1-aspo-1",
+      "leg": "A",
+      "round": 8,
+      "date": "2016-01-14T20:30:00+01:00",
+      "home": "joue-vb-1",
+      "away": "aspo-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [14, 25],
+        [25, 22],
+        [14, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A8-esvres-vb-1-csa-ba-705-1",
+      "leg": "A",
+      "round": 8,
+      "date": "2016-01-14T20:30:00+01:00",
+      "home": "esvres-vb-1",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [28, 26],
+        [25, 15],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A9-us-chambray-1-joue-vb-1",
+      "leg": "A",
+      "round": 9,
+      "date": "2016-01-19T20:00:00+01:00",
+      "home": "us-chambray-1",
+      "away": "joue-vb-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [26, 24],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A9-as-luynes-1-csa-ba-705-1",
+      "leg": "A",
+      "round": 9,
+      "date": "2016-01-19T20:00:00+01:00",
+      "home": "as-luynes-1",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 21],
+        [25, 16]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A9-mjc-azay-le-rideau-aspo-1",
+      "leg": "A",
+      "round": 9,
+      "date": "2016-01-21T20:15:00+01:00",
+      "home": "mjc-azay-le-rideau",
+      "away": "aspo-1",
+      "venue": "Gymnase Bellevue",
+      "venueId": 7,
+      "status": "validated",
+      "sets": [
+        [11, 25],
+        [21, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A9-esvres-vb-1-gazelec-1",
+      "leg": "A",
+      "round": 9,
+      "date": "2016-01-21T20:30:00+01:00",
+      "home": "esvres-vb-1",
+      "away": "gazelec-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [27, 25],
+        [25, 21],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A9-useab-1-macs-ripault-1",
+      "leg": "A",
+      "round": 9,
+      "date": "2016-01-21T20:30:00+01:00",
+      "home": "useab-1",
+      "away": "macs-ripault-1",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [21, 25],
+        [25, 21],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A10-eso-1-as-luynes-1",
+      "leg": "A",
+      "round": 10,
+      "date": "2016-01-27T20:30:00+01:00",
+      "home": "eso-1",
+      "away": "as-luynes-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [20, 25],
+        [25, 18],
+        [25, 13]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A10-gazelec-1-us-chambray-1",
+      "leg": "A",
+      "round": 10,
+      "date": "2016-01-27T20:30:00+01:00",
+      "home": "gazelec-1",
+      "away": "us-chambray-1",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [17, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A10-macs-ripault-1-csa-ba-705-1",
+      "leg": "A",
+      "round": 10,
+      "date": "2016-01-28T19:30:00+01:00",
+      "home": "macs-ripault-1",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 17],
+        [24, 26],
+        [25, 23],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A10-mjc-azay-le-rideau-esvres-vb-1",
+      "leg": "A",
+      "round": 10,
+      "date": "2016-01-28T20:15:00+01:00",
+      "home": "mjc-azay-le-rideau",
+      "away": "esvres-vb-1",
+      "venue": "Gymnase Bellevue",
+      "venueId": 7,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 20],
+        [21, 25],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A10-joue-vb-1-useab-1",
+      "leg": "A",
+      "round": 10,
+      "date": "2016-01-28T20:30:00+01:00",
+      "home": "joue-vb-1",
+      "away": "useab-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 17],
+        [28, 26]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A11-macs-ripault-1-gazelec-1",
+      "leg": "A",
+      "round": 11,
+      "date": "2016-02-04T19:30:00+01:00",
+      "home": "macs-ripault-1",
+      "away": "gazelec-1",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [13, 25],
+        [24, 26]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A11-aspo-1-eso-1",
+      "leg": "A",
+      "round": 11,
+      "date": "2016-02-04T20:00:00+01:00",
+      "home": "aspo-1",
+      "away": "eso-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 14],
+        [26, 24]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A11-csa-ba-705-1-us-chambray-1",
+      "leg": "A",
+      "round": 11,
+      "date": "2016-02-04T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "us-chambray-1",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [20, 25],
+        [25, 20],
+        [4, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A11-mjc-azay-le-rideau-useab-1",
+      "leg": "A",
+      "round": 11,
+      "date": "2016-02-04T20:15:00+01:00",
+      "home": "mjc-azay-le-rideau",
+      "away": "useab-1",
+      "venue": "Gymnase Bellevue",
+      "venueId": 7,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 20],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-A11-joue-vb-1-as-luynes-1",
+      "leg": "A",
+      "round": 11,
+      "date": "2016-02-25T20:30:00+01:00",
+      "home": "joue-vb-1",
+      "away": "as-luynes-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [22, 25],
+        [25, 20],
+        [21, 25],
+        [9, 15]
+      ],
+      "score": [2, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R1-gazelec-1-as-luynes-1",
+      "leg": "R",
+      "round": 1,
+      "date": "2016-03-02T20:30:00+01:00",
+      "home": "gazelec-1",
+      "away": "as-luynes-1",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [25, 17],
+        [21, 25],
+        [25, 22],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R1-aspo-1-esvres-vb-1",
+      "leg": "R",
+      "round": 1,
+      "date": "2016-03-03T20:00:00+01:00",
+      "home": "aspo-1",
+      "away": "esvres-vb-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 21],
+        [25, 27],
+        [25, 12]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R1-mjc-azay-le-rideau-us-chambray-1",
+      "leg": "R",
+      "round": 1,
+      "date": "2016-03-03T20:15:00+01:00",
+      "home": "mjc-azay-le-rideau",
+      "away": "us-chambray-1",
+      "venue": "Gymnase Bellevue",
+      "venueId": 7,
+      "status": "validated",
+      "sets": [
+        [29, 27],
+        [18, 25],
+        [16, 25],
+        [14, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R1-useab-1-eso-1",
+      "leg": "R",
+      "round": 1,
+      "date": "2016-03-03T20:30:00+01:00",
+      "home": "useab-1",
+      "away": "eso-1",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [23, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R1-joue-vb-1-macs-ripault-1",
+      "leg": "R",
+      "round": 1,
+      "date": "2016-03-03T20:30:00+01:00",
+      "home": "joue-vb-1",
+      "away": "macs-ripault-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [17, 25],
+        [18, 25],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R2-macs-ripault-1-aspo-1",
+      "leg": "R",
+      "round": 2,
+      "date": "2016-03-10T19:30:00+01:00",
+      "home": "macs-ripault-1",
+      "away": "aspo-1",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [15, 25],
+        [24, 26]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R2-csa-ba-705-1-useab-1",
+      "leg": "R",
+      "round": 2,
+      "date": "2016-03-10T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "useab-1",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [23, 25],
+        [18, 25],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R2-as-luynes-1-us-chambray-1",
+      "leg": "R",
+      "round": 2,
+      "date": "2016-03-10T20:00:00+01:00",
+      "home": "as-luynes-1",
+      "away": "us-chambray-1",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [28, 26],
+        [25, 23],
+        [15, 25],
+        [12, 25],
+        [5, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R2-mjc-azay-le-rideau-eso-1",
+      "leg": "R",
+      "round": 2,
+      "date": "2016-06-16T20:15:00+02:00",
+      "home": "mjc-azay-le-rideau",
+      "away": "eso-1",
+      "venue": "Gymnase Bellevue",
+      "venueId": 7,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [21, 25],
+        [25, 22],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R2-esvres-vb-1-joue-vb-1",
+      "leg": "R",
+      "round": 2,
+      "date": "2016-03-10T20:30:00+01:00",
+      "home": "esvres-vb-1",
+      "away": "joue-vb-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [25, 18],
+        [23, 25],
+        [19, 25],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R3-us-chambray-1-eso-1",
+      "leg": "R",
+      "round": 3,
+      "date": "2016-06-07T20:00:00+02:00",
+      "home": "us-chambray-1",
+      "away": "eso-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [20, 25],
+        [25, 13],
+        [25, 16],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R3-csa-ba-705-1-gazelec-1",
+      "leg": "R",
+      "round": 3,
+      "date": "2016-04-20T20:00:00+02:00",
+      "home": "csa-ba-705-1",
+      "away": "gazelec-1",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [0, 25],
+        [0, 25],
+        [0, 25]
+      ],
+      "score": [0, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": "home"
+    },
+    {
+      "id": "2015-A-R3-aspo-1-as-luynes-1",
+      "leg": "R",
+      "round": 3,
+      "date": "2016-03-17T20:00:00+01:00",
+      "home": "aspo-1",
+      "away": "as-luynes-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 12],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R3-mjc-azay-le-rideau-macs-ripault-1",
+      "leg": "R",
+      "round": 3,
+      "date": "2016-03-17T20:15:00+01:00",
+      "home": "mjc-azay-le-rideau",
+      "away": "macs-ripault-1",
+      "venue": "Gymnase Bellevue",
+      "venueId": 7,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 16],
+        [19, 25],
+        [22, 25],
+        [15, 9]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R3-useab-1-esvres-vb-1",
+      "leg": "R",
+      "round": 3,
+      "date": "2016-03-17T20:30:00+01:00",
+      "home": "useab-1",
+      "away": "esvres-vb-1",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [26, 24],
+        [22, 25],
+        [14, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R4-us-chambray-1-aspo-1",
+      "leg": "R",
+      "round": 4,
+      "date": "2016-03-22T20:00:00+01:00",
+      "home": "us-chambray-1",
+      "away": "aspo-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [22, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R4-gazelec-1-eso-1",
+      "leg": "R",
+      "round": 4,
+      "date": "2016-03-23T20:30:00+01:00",
+      "home": "gazelec-1",
+      "away": "eso-1",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [27, 25],
+        [25, 18],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R4-macs-ripault-1-esvres-vb-1",
+      "leg": "R",
+      "round": 4,
+      "date": "2016-03-24T19:30:00+01:00",
+      "home": "macs-ripault-1",
+      "away": "esvres-vb-1",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [25, 17],
+        [20, 25],
+        [26, 24],
+        [7, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R4-csa-ba-705-1-joue-vb-1",
+      "leg": "R",
+      "round": 4,
+      "date": "2016-03-24T20:00:00+01:00",
+      "home": "csa-ba-705-1",
+      "away": "joue-vb-1",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [11, 25],
+        [25, 21],
+        [16, 25],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R4-as-luynes-1-mjc-azay-le-rideau",
+      "leg": "R",
+      "round": 4,
+      "date": "2016-03-24T20:00:00+01:00",
+      "home": "as-luynes-1",
+      "away": "mjc-azay-le-rideau",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [25, 20],
+        [14, 25],
+        [25, 23],
+        [16, 18]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R5-eso-1-csa-ba-705-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2016-03-30T20:30:00+02:00",
+      "home": "eso-1",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 23],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R5-macs-ripault-1-as-luynes-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2016-03-31T19:30:00+02:00",
+      "home": "macs-ripault-1",
+      "away": "as-luynes-1",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [25, 20],
+        [24, 26],
+        [25, 20],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R5-useab-1-aspo-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2016-03-31T20:30:00+02:00",
+      "home": "useab-1",
+      "away": "aspo-1",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [17, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R5-esvres-vb-1-us-chambray-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2016-03-31T20:30:00+02:00",
+      "home": "esvres-vb-1",
+      "away": "us-chambray-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 27],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R5-joue-vb-1-gazelec-1",
+      "leg": "R",
+      "round": 5,
+      "date": "2016-03-31T20:30:00+02:00",
+      "home": "joue-vb-1",
+      "away": "gazelec-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 11],
+        [22, 25],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R6-us-chambray-1-useab-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2016-04-19T20:00:00+02:00",
+      "home": "us-chambray-1",
+      "away": "useab-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2015-A-R6-eso-1-joue-vb-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2016-04-20T21:00:00+02:00",
+      "home": "eso-1",
+      "away": "joue-vb-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [18, 25],
+        [21, 25],
+        [25, 19],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R6-aspo-1-gazelec-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2016-04-21T20:00:00+02:00",
+      "home": "aspo-1",
+      "away": "gazelec-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [21, 25],
+        [25, 21],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R6-mjc-azay-le-rideau-csa-ba-705-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2016-04-21T20:15:00+02:00",
+      "home": "mjc-azay-le-rideau",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase Bellevue",
+      "venueId": 7,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 12],
+        [25, 17],
+        [27, 29],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R6-esvres-vb-1-as-luynes-1",
+      "leg": "R",
+      "round": 6,
+      "date": "2016-04-22T20:30:00+02:00",
+      "home": "esvres-vb-1",
+      "away": "as-luynes-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 23],
+        [22, 25],
+        [23, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R7-gazelec-1-useab-1",
+      "leg": "R",
+      "round": 7,
+      "date": "2016-04-27T20:30:00+02:00",
+      "home": "gazelec-1",
+      "away": "useab-1",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [23, 25],
+        [25, 17],
+        [25, 14]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R7-macs-ripault-1-us-chambray-1",
+      "leg": "R",
+      "round": 7,
+      "date": "2016-04-28T19:30:00+02:00",
+      "home": "macs-ripault-1",
+      "away": "us-chambray-1",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2015-A-R7-aspo-1-csa-ba-705-1",
+      "leg": "R",
+      "round": 7,
+      "date": "2016-04-28T20:00:00+02:00",
+      "home": "aspo-1",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 22],
+        [25, 13]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R7-esvres-vb-1-eso-1",
+      "leg": "R",
+      "round": 7,
+      "date": "2016-04-28T20:30:00+02:00",
+      "home": "esvres-vb-1",
+      "away": "eso-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [21, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R7-joue-vb-1-mjc-azay-le-rideau",
+      "leg": "R",
+      "round": 7,
+      "date": "2016-04-28T20:30:00+02:00",
+      "home": "joue-vb-1",
+      "away": "mjc-azay-le-rideau",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 14],
+        [23, 25],
+        [22, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R8-eso-1-macs-ripault-1",
+      "leg": "R",
+      "round": 8,
+      "date": "2016-05-11T20:30:00+02:00",
+      "home": "eso-1",
+      "away": "macs-ripault-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 12],
+        [25, 18],
+        [28, 26]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R8-aspo-1-joue-vb-1",
+      "leg": "R",
+      "round": 8,
+      "date": "2016-05-12T20:00:00+02:00",
+      "home": "aspo-1",
+      "away": "joue-vb-1",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 22],
+        [25, 17],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R8-csa-ba-705-1-esvres-vb-1",
+      "leg": "R",
+      "round": 8,
+      "date": "2016-05-12T20:00:00+02:00",
+      "home": "csa-ba-705-1",
+      "away": "esvres-vb-1",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2015-A-R8-mjc-azay-le-rideau-gazelec-1",
+      "leg": "R",
+      "round": 8,
+      "date": "2016-05-12T20:15:00+02:00",
+      "home": "mjc-azay-le-rideau",
+      "away": "gazelec-1",
+      "venue": "Gymnase Bellevue",
+      "venueId": 7,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [27, 29],
+        [25, 17],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R8-useab-1-as-luynes-1",
+      "leg": "R",
+      "round": 8,
+      "date": "2016-05-12T20:30:00+02:00",
+      "home": "useab-1",
+      "away": "as-luynes-1",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [17, 25],
+        [22, 25],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R9-gazelec-1-esvres-vb-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2016-05-18T20:30:00+02:00",
+      "home": "gazelec-1",
+      "away": "esvres-vb-1",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 21],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R9-macs-ripault-1-useab-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2016-05-19T19:30:00+02:00",
+      "home": "macs-ripault-1",
+      "away": "useab-1",
+      "venue": "Gymnase de la Bafauderie",
+      "venueId": 53,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [25, 20],
+        [23, 25],
+        [24, 26],
+        [15, 6]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R9-aspo-1-mjc-azay-le-rideau",
+      "leg": "R",
+      "round": 9,
+      "date": "2016-05-19T20:00:00+02:00",
+      "home": "aspo-1",
+      "away": "mjc-azay-le-rideau",
+      "venue": "Gymnase Montaigne",
+      "venueId": 29,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [29, 27],
+        [25, 7]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R9-csa-ba-705-1-as-luynes-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2016-05-19T20:00:00+02:00",
+      "home": "csa-ba-705-1",
+      "away": "as-luynes-1",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 21],
+        [12, 25],
+        [20, 25],
+        [16, 14]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R9-joue-vb-1-us-chambray-1",
+      "leg": "R",
+      "round": 9,
+      "date": "2016-05-19T20:30:00+02:00",
+      "home": "joue-vb-1",
+      "away": "us-chambray-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 0],
+        [25, 0],
+        [25, 0]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": "away"
+    },
+    {
+      "id": "2015-A-R10-us-chambray-1-gazelec-1",
+      "leg": "R",
+      "round": 10,
+      "date": "2016-05-24T20:00:00+02:00",
+      "home": "us-chambray-1",
+      "away": "gazelec-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 27],
+        [25, 21],
+        [27, 25],
+        [25, 16]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R10-as-luynes-1-eso-1",
+      "leg": "R",
+      "round": 10,
+      "date": "2016-05-26T20:00:00+02:00",
+      "home": "as-luynes-1",
+      "away": "eso-1",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 16],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R10-csa-ba-705-1-macs-ripault-1",
+      "leg": "R",
+      "round": 10,
+      "date": "2016-05-26T20:00:00+02:00",
+      "home": "csa-ba-705-1",
+      "away": "macs-ripault-1",
+      "venue": "Gymnase BA 705",
+      "venueId": 8,
+      "status": "validated",
+      "sets": [
+        [0, 25],
+        [0, 25],
+        [0, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2015-A-R10-useab-1-joue-vb-1",
+      "leg": "R",
+      "round": 10,
+      "date": "2016-05-26T20:30:00+02:00",
+      "home": "useab-1",
+      "away": "joue-vb-1",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [0, 25],
+        [0, 25],
+        [0, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2015-A-R10-esvres-vb-1-mjc-azay-le-rideau",
+      "leg": "R",
+      "round": 10,
+      "date": "2016-05-26T20:30:00+02:00",
+      "home": "esvres-vb-1",
+      "away": "mjc-azay-le-rideau",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [25, 18],
+        [20, 25],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R11-us-chambray-1-csa-ba-705-1",
+      "leg": "R",
+      "round": 11,
+      "date": "2016-05-31T20:00:00+02:00",
+      "home": "us-chambray-1",
+      "away": "csa-ba-705-1",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 17],
+        [25, 22]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R11-gazelec-1-macs-ripault-1",
+      "leg": "R",
+      "round": 11,
+      "date": "2016-06-01T20:30:00+02:00",
+      "home": "gazelec-1",
+      "away": "macs-ripault-1",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [30, 32],
+        [25, 13],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R11-eso-1-aspo-1",
+      "leg": "R",
+      "round": 11,
+      "date": "2016-06-01T21:00:00+02:00",
+      "home": "eso-1",
+      "away": "aspo-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [23, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R11-as-luynes-1-joue-vb-1",
+      "leg": "R",
+      "round": 11,
+      "date": "2016-06-02T20:00:00+02:00",
+      "home": "as-luynes-1",
+      "away": "joue-vb-1",
+      "venue": "Gymnase municipal",
+      "venueId": 2,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 23],
+        [25, 27],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2015-A-R11-useab-1-mjc-azay-le-rideau",
+      "leg": "R",
+      "round": 11,
+      "date": "2016-06-02T20:30:00+02:00",
+      "home": "useab-1",
+      "away": "mjc-azay-le-rideau",
+      "venue": "Salle Omnisports",
+      "venueId": 5,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [16, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    }
+  ]
+}

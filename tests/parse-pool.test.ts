@@ -39,6 +39,7 @@ describe('pool E, season 2026-2027', () => {
       venueId: 1,
       status: 'validated',
       sets: [[25, 20], [26, 24], [19, 25], [25, 18]],
+      score: [3, 1],
       postponed: null,
       forfeit: null,
     });

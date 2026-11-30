@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "D",
-  "fetchedAt": "2026-11-30T10:56:08+01:00",
+  "fetchedAt": "2026-11-30T17:21:43+01:00",
   "teams": [
     {
       "id": "as-montlouis-2",
@@ -80,6 +80,7 @@
         [22, 25],
         [13, 25]
       ],
+      "score": [0, 3],
       "postponed": null,
       "forfeit": null
     },
@@ -98,6 +99,7 @@
         [25, 10],
         [25, 21]
       ],
+      "score": [3, 0],
       "postponed": null,
       "forfeit": null
     },
@@ -117,6 +119,7 @@
         [18, 25],
         [26, 28]
       ],
+      "score": [1, 3],
       "postponed": null,
       "forfeit": null
     },
@@ -135,6 +138,7 @@
         [25, 12],
         [25, 14]
       ],
+      "score": [3, 0],
       "postponed": null,
       "forfeit": null
     },
@@ -154,6 +158,7 @@
         [26, 24],
         [16, 25]
       ],
+      "score": [1, 3],
       "postponed": null,
       "forfeit": null
     },
@@ -172,6 +177,7 @@
         [25, 23],
         [28, 26]
       ],
+      "score": [3, 0],
       "postponed": null,
       "forfeit": null
     },
@@ -192,6 +198,7 @@
         [18, 25],
         [6, 15]
       ],
+      "score": [2, 3],
       "postponed": null,
       "forfeit": null
     },
@@ -211,6 +218,7 @@
         [25, 12],
         [25, 14]
       ],
+      "score": [3, 1],
       "postponed": null,
       "forfeit": null
     },
@@ -229,6 +237,7 @@
         [27, 25],
         [25, 23]
       ],
+      "score": [3, 0],
       "postponed": null,
       "forfeit": null
     },
@@ -249,6 +258,7 @@
         [25, 14],
         [12, 15]
       ],
+      "score": [2, 3],
       "postponed": null,
       "forfeit": null
     },
@@ -267,6 +277,7 @@
         [22, 25],
         [21, 25]
       ],
+      "score": [0, 3],
       "postponed": null,
       "forfeit": null
     },
@@ -279,13 +290,14 @@
       "away": "nppvb-2",
       "venue": "Gymnase municipal",
       "venueId": 10,
-      "status": "played",
+      "status": "validated",
       "sets": [
         [23, 25],
         [25, 22],
         [25, 22],
         [25, 18]
       ],
+      "score": [3, 1],
       "postponed": null,
       "forfeit": null
     },
@@ -300,6 +312,7 @@
       "venueId": 50,
       "status": "postponed",
       "sets": [],
+      "score": null,
       "postponed": {
         "rescheduled": false,
         "requestedBy": "macs-ripault-2"
@@ -317,6 +330,7 @@
       "venueId": 27,
       "status": "postponed",
       "sets": [],
+      "score": null,
       "postponed": {
         "rescheduled": false,
         "requestedBy": null
@@ -338,6 +352,7 @@
         [25, 20],
         [25, 15]
       ],
+      "score": [3, 0],
       "postponed": null,
       "forfeit": null
     },
@@ -356,6 +371,7 @@
         [19, 25],
         [17, 25]
       ],
+      "score": [0, 3],
       "postponed": null,
       "forfeit": null
     },
@@ -374,6 +390,7 @@
         [22, 25],
         [21, 25]
       ],
+      "score": [0, 3],
       "postponed": null,
       "forfeit": null
     },
@@ -394,6 +411,7 @@
         [25, 20],
         [15, 10]
       ],
+      "score": [3, 2],
       "postponed": null,
       "forfeit": null
     },
@@ -408,6 +426,7 @@
       "venueId": 50,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -422,6 +441,7 @@
       "venueId": 10,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -436,6 +456,7 @@
       "venueId": 27,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -450,6 +471,7 @@
       "venueId": 29,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -464,6 +486,7 @@
       "venueId": 19,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -478,6 +501,7 @@
       "venueId": 37,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -492,6 +516,7 @@
       "venueId": 50,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -506,6 +531,7 @@
       "venueId": 53,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -520,6 +546,7 @@
       "venueId": 27,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -534,6 +561,7 @@
       "venueId": 1,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -548,6 +576,7 @@
       "venueId": 22,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -562,6 +591,7 @@
       "venueId": 29,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -576,6 +606,7 @@
       "venueId": 53,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -590,6 +621,7 @@
       "venueId": 22,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -604,6 +636,7 @@
       "venueId": 19,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -618,6 +651,7 @@
       "venueId": 51,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -632,6 +666,7 @@
       "venueId": 37,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -646,6 +681,7 @@
       "venueId": 10,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -660,6 +696,7 @@
       "venueId": 27,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -674,6 +711,7 @@
       "venueId": 1,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -688,6 +726,7 @@
       "venueId": 22,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -702,6 +741,7 @@
       "venueId": 51,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -716,6 +756,7 @@
       "venueId": 37,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -730,6 +771,7 @@
       "venueId": 10,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -744,6 +786,7 @@
       "venueId": 3,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -758,6 +801,7 @@
       "venueId": 53,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -772,6 +816,7 @@
       "venueId": 22,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -786,6 +831,7 @@
       "venueId": 19,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -800,6 +846,7 @@
       "venueId": 51,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -814,6 +861,7 @@
       "venueId": 37,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -828,6 +876,7 @@
       "venueId": 3,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -842,6 +891,7 @@
       "venueId": 27,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -856,6 +906,7 @@
       "venueId": 29,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -870,6 +921,7 @@
       "venueId": 37,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -884,6 +936,7 @@
       "venueId": 37,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -898,6 +951,7 @@
       "venueId": 10,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -912,6 +966,7 @@
       "venueId": 50,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -926,6 +981,7 @@
       "venueId": 53,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -940,6 +996,7 @@
       "venueId": 22,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -954,6 +1011,7 @@
       "venueId": 29,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -968,6 +1026,7 @@
       "venueId": 51,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -982,6 +1041,7 @@
       "venueId": 10,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -996,6 +1056,7 @@
       "venueId": 50,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1010,6 +1071,7 @@
       "venueId": 27,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1024,6 +1086,7 @@
       "venueId": 19,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1038,6 +1101,7 @@
       "venueId": 51,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1052,6 +1116,7 @@
       "venueId": 3,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1066,6 +1131,7 @@
       "venueId": 37,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1080,6 +1146,7 @@
       "venueId": 1,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1094,6 +1161,7 @@
       "venueId": 22,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1108,6 +1176,7 @@
       "venueId": 29,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1122,6 +1191,7 @@
       "venueId": 37,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1136,6 +1206,7 @@
       "venueId": 10,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1150,6 +1221,7 @@
       "venueId": 51,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1164,6 +1236,7 @@
       "venueId": 50,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1178,6 +1251,7 @@
       "venueId": 27,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1192,6 +1266,7 @@
       "venueId": 22,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1206,6 +1281,7 @@
       "venueId": 19,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1220,6 +1296,7 @@
       "venueId": 37,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1234,6 +1311,7 @@
       "venueId": 37,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1248,6 +1326,7 @@
       "venueId": 53,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1262,6 +1341,7 @@
       "venueId": 29,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1276,6 +1356,7 @@
       "venueId": 19,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1290,6 +1371,7 @@
       "venueId": 51,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1304,6 +1386,7 @@
       "venueId": 37,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1318,6 +1401,7 @@
       "venueId": 10,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1332,6 +1416,7 @@
       "venueId": 53,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1346,6 +1431,7 @@
       "venueId": 1,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1360,6 +1446,7 @@
       "venueId": 22,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1374,6 +1461,7 @@
       "venueId": 51,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1388,6 +1476,7 @@
       "venueId": 3,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1402,6 +1491,7 @@
       "venueId": 37,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1416,6 +1506,7 @@
       "venueId": 19,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1430,6 +1521,7 @@
       "venueId": 51,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1444,6 +1536,7 @@
       "venueId": 3,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1458,6 +1551,7 @@
       "venueId": 37,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1472,6 +1566,7 @@
       "venueId": 37,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1486,6 +1581,7 @@
       "venueId": 10,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1500,6 +1596,7 @@
       "venueId": 50,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1514,6 +1611,7 @@
       "venueId": 27,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1528,6 +1626,7 @@
       "venueId": 1,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1542,6 +1641,7 @@
       "venueId": 29,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1556,6 +1656,7 @@
       "venueId": 3,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1570,6 +1671,7 @@
       "venueId": 37,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1584,6 +1686,7 @@
       "venueId": 50,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1598,6 +1701,7 @@
       "venueId": 53,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1612,6 +1716,7 @@
       "venueId": 29,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1626,6 +1731,7 @@
       "venueId": 19,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1640,6 +1746,7 @@
       "venueId": 3,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1654,6 +1761,7 @@
       "venueId": 37,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1668,6 +1776,7 @@
       "venueId": 50,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1682,6 +1791,7 @@
       "venueId": 27,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1696,6 +1806,7 @@
       "venueId": 1,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1710,6 +1821,7 @@
       "venueId": 29,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1724,6 +1836,7 @@
       "venueId": 37,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1738,6 +1851,7 @@
       "venueId": 10,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1752,6 +1866,7 @@
       "venueId": 50,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1766,6 +1881,7 @@
       "venueId": 53,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1780,6 +1896,7 @@
       "venueId": 1,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1794,6 +1911,7 @@
       "venueId": 22,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1808,6 +1926,7 @@
       "venueId": 19,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1822,6 +1941,7 @@
       "venueId": 51,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1836,6 +1956,7 @@
       "venueId": 27,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1850,6 +1971,7 @@
       "venueId": 1,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1864,6 +1986,7 @@
       "venueId": 19,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1878,6 +2001,7 @@
       "venueId": 3,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1892,6 +2016,7 @@
       "venueId": 37,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1906,6 +2031,7 @@
       "venueId": 37,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1920,6 +2046,7 @@
       "venueId": 53,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1934,6 +2061,7 @@
       "venueId": 1,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1948,6 +2076,7 @@
       "venueId": 22,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1962,6 +2091,7 @@
       "venueId": 29,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1976,6 +2106,7 @@
       "venueId": 37,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     },
@@ -1990,6 +2121,7 @@
       "venueId": 10,
       "status": "scheduled",
       "sets": [],
+      "score": null,
       "postponed": null,
       "forfeit": null
     }

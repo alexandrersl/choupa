@@ -19,9 +19,10 @@ export interface StandingRow {
 const counts = (m: Match): boolean => m.status === 'validated' || m.status === 'played';
 
 /**
- * Standings recomputed from the sets, with the rules of CLAUDE.md:
- * win 6 points, loss 1 point + 1 per set won, forfeit 0 point (the opponent gets the win and 6 points).
- * Sorted by points, then set difference, then point difference; the team name only breaks
+ * Standings recomputed from the results, with the rules of CLAUDE.md: win 6 points, loss 1 point
+ * plus 1 per set won. A team declared forfeit gets 0 point and a loss; its opponent keeps the result
+ * of the published score (a win and 6 points when it has 3 sets, a loss otherwise).
+ * Sorted by points, then wins, then set difference, then point difference; the team name only breaks
  * ties that the source site does not document.
  */
 export function computeStandings(data: PoolData): StandingRow[] {
@@ -38,13 +39,16 @@ export function computeStandings(data: PoolData): StandingRow[] {
     if (!home || !away) {
       throw new Error(`Match ${match.id} : équipe absente de la liste des équipes`);
     }
-    const homeSets = match.sets.filter(([h, a]) => h > a).length;
-    const awaySets = match.sets.filter(([h, a]) => a > h).length;
-    const homeWins = match.forfeit === null ? homeSets > awaySets : match.forfeit === 'away';
+    const [homeSets, awaySets] = match.score ?? [
+      match.sets.filter(([h, a]) => h > a).length,
+      match.sets.filter(([h, a]) => a > h).length,
+    ];
+    const homeForfeit = match.forfeit === 'home' || match.forfeit === 'both';
+    const awayForfeit = match.forfeit === 'away' || match.forfeit === 'both';
 
     const sides = [
-      { row: home, sets: homeSets, conceded: awaySets, scored: sum(match.sets, 0), against: sum(match.sets, 1), wins: homeWins, forfeit: match.forfeit === 'home' },
-      { row: away, sets: awaySets, conceded: homeSets, scored: sum(match.sets, 1), against: sum(match.sets, 0), wins: !homeWins, forfeit: match.forfeit === 'away' },
+      { row: home, sets: homeSets, conceded: awaySets, scored: sum(match.sets, 0), against: sum(match.sets, 1), wins: !homeForfeit && homeSets === 3, forfeit: homeForfeit },
+      { row: away, sets: awaySets, conceded: homeSets, scored: sum(match.sets, 1), against: sum(match.sets, 0), wins: !awayForfeit && awaySets === 3, forfeit: awayForfeit },
     ];
     for (const side of sides) {
       side.row.played += 1;
@@ -78,6 +82,7 @@ export function computeStandings(data: PoolData): StandingRow[] {
     .sort(
       (a, b) =>
         b.points - a.points ||
+        b.won - a.won ||
         b.setsWon - b.setsLost - (a.setsWon - a.setsLost) ||
         b.pointsWon - b.pointsLost - (a.pointsWon - a.pointsLost) ||
         byName(a, b),

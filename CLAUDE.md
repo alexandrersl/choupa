@@ -96,7 +96,9 @@ Un fichier par poule et par saison : `data/<saison>/poule-<lettre>.json`, plus `
   ou `null` quand le site ne le dit pas (archives, report non imputé à une équipe).
   L'objet reste présent une fois le match rejoué. La date d'origine n'est pas enregistrée :
   le site ne l'affiche plus après un changement de date.
-- `forfeit` : `"home"` ou `"away"` pour l'équipe déclarée forfait, sinon `null`.
+- `forfeit` : `"home"`, `"away"` ou `"both"` (double forfait) pour l'équipe déclarée forfait, sinon `null`.
+- `score` : sets gagnés par chaque équipe tels que publiés (colonne « sets gagnés » du site), `null` sans résultat.
+  Égal au détail des sets, sauf après un forfait prononcé une fois le match joué : il fait alors foi.
 - `venueId` : identifiant du gymnase sur le site source (`data-gymnase`), clé de `venues.json`.
 - `sets` : les scores de chaque set, tels qu'affichés, l'équipe à domicile en premier. Vide si le match
   n'a pas de résultat. Les commentaires libres des équipes ne sont jamais collectés.
@@ -108,17 +110,19 @@ Un fichier par poule et par saison : `data/<saison>/poule-<lettre>.json`, plus `
 Le classement n'est pas copié, il est recalculé à partir des sets.
 
 - Victoire : 6 points (3, plus 1 par set gagné). Défaite : 1 point, plus 1 par set gagné.
-- Forfait : 0 point et une défaite pour l'équipe forfait ; une victoire et 6 points pour l'adversaire,
-  quels que soient les sets affichés.
+- Forfait : 0 point et une défaite pour l'équipe forfait. L'adversaire garde le résultat du score publié
+  (`score`) : victoire et 6 points s'il a 3 sets, sinon défaite et 1 point plus 1 par set. Double forfait :
+  0 point et une défaite pour les deux. Règle vérifiée sur les 85 poules d'archives (2009 à 2025).
 - Les matchs `played` (saisis, pas encore validés) comptent, comme sur le site source.
-- Tri aux points : points, puis différence de sets, puis différence de points marqués.
+- Tri aux points : points, puis nombre de victoires, puis différence de sets, puis différence de points marqués.
 - Tri à la moyenne : points par match, puis différence de sets par match, puis différence de points par match.
   Ce troisième critère est une supposition : le site départage parfois autrement (question ouverte). Un ordre
   différent entre équipes à égalité sur les deux premiers critères est un avertissement, pas une erreur.
 
 Le barème est celui de l'article 13 du règlement 2025-2026 (`docs/rules-2025-2026.pdf`), vérifié sur
-286 matchs des copies de référence. L'ordre de tri est celui du site source (points d'abord), décidé le
-27/11/2026 bien que l'article 13 place le nombre de victoires avant les points.
+286 matchs des copies de référence. L'ordre de tri est celui du site source (points d'abord, décidé le
+27/11/2026 bien que l'article 13 place le nombre de victoires avant les points ; le nombre de victoires
+départage ensuite, constaté sur 10 égalités des archives).
 Le classement affiché par le site source est collecté séparément et sert uniquement de contrôle :
 `npm run scrape` le compare au nôtre et échoue sans rien écrire au moindre écart, et un test fait de même
 sur les copies de référence. Un écart est signalé, jamais corrigé en silence.

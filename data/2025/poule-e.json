@@ -1,0 +1,2272 @@
+{
+  "season": 2025,
+  "pool": "E",
+  "fetchedAt": "2026-11-30T17:16:36+01:00",
+  "teams": [
+    {
+      "id": "blere-vb-3",
+      "name": "Bléré VB 3",
+      "club": "Bléré VB"
+    },
+    {
+      "id": "blere-vb-4",
+      "name": "Bléré VB 4",
+      "club": "Bléré VB"
+    },
+    {
+      "id": "eso-4",
+      "name": "ESO 4",
+      "club": "ESO"
+    },
+    {
+      "id": "esvres-vb-4",
+      "name": "Esvres VB 4",
+      "club": "Esvres VB"
+    },
+    {
+      "id": "gazelec-2",
+      "name": "Gazélec 2",
+      "club": "Gazélec"
+    },
+    {
+      "id": "joue-vb-4",
+      "name": "Joué VB 4",
+      "club": "Joué VB"
+    },
+    {
+      "id": "loches-vb-2",
+      "name": "Loches VB 2",
+      "club": "Loches VB"
+    },
+    {
+      "id": "nppvb-2",
+      "name": "NPPVB 2",
+      "club": "NPPVB"
+    },
+    {
+      "id": "rs-saint-cyr-3",
+      "name": "RS Saint-Cyr 3",
+      "club": "RS Saint-Cyr"
+    },
+    {
+      "id": "sas-vb-4",
+      "name": "SAS VB 4",
+      "club": "SAS VB"
+    },
+    {
+      "id": "us-chambray-1",
+      "name": "US Chambray 1",
+      "club": "US Chambray"
+    }
+  ],
+  "matches": [
+    {
+      "id": "2025-E-A1-joue-vb-4-gazelec-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2025-11-03T20:30:00+01:00",
+      "home": "joue-vb-4",
+      "away": "gazelec-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 7],
+        [27, 25],
+        [22, 25],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A1-us-chambray-1-nppvb-2",
+      "leg": "A",
+      "round": 1,
+      "date": "2025-11-04T20:30:00+01:00",
+      "home": "us-chambray-1",
+      "away": "nppvb-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 23],
+        [17, 25],
+        [24, 26],
+        [9, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A1-loches-vb-2-blere-vb-3",
+      "leg": "A",
+      "round": 1,
+      "date": "2025-11-05T20:45:00+01:00",
+      "home": "loches-vb-2",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Rousier 1",
+      "venueId": 47,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [25, 17],
+        [23, 25],
+        [25, 22],
+        [16, 14]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A1-blere-vb-4-sas-vb-4",
+      "leg": "A",
+      "round": 1,
+      "date": "2025-11-06T20:30:00+01:00",
+      "home": "blere-vb-4",
+      "away": "sas-vb-4",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [26, 28],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A1-esvres-vb-4-eso-4",
+      "leg": "A",
+      "round": 1,
+      "date": "2025-11-06T20:45:00+01:00",
+      "home": "esvres-vb-4",
+      "away": "eso-4",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [21, 25],
+        [25, 22],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A2-joue-vb-4-loches-vb-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2025-11-17T20:30:00+01:00",
+      "home": "joue-vb-4",
+      "away": "loches-vb-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [16, 25],
+        [26, 24],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A2-eso-4-blere-vb-3",
+      "leg": "A",
+      "round": 2,
+      "date": "2025-11-19T20:30:00+01:00",
+      "home": "eso-4",
+      "away": "blere-vb-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 22],
+        [25, 17],
+        [21, 25],
+        [9, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A2-blere-vb-4-nppvb-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2025-11-20T20:30:00+01:00",
+      "home": "blere-vb-4",
+      "away": "nppvb-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 23],
+        [25, 12],
+        [21, 25],
+        [6, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A2-sas-vb-4-gazelec-2",
+      "leg": "A",
+      "round": 2,
+      "date": "2025-11-20T20:45:00+01:00",
+      "home": "sas-vb-4",
+      "away": "gazelec-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [23, 25],
+        [25, 23],
+        [25, 11]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A2-rs-saint-cyr-3-esvres-vb-4",
+      "leg": "A",
+      "round": 2,
+      "date": "2025-11-20T20:45:00+01:00",
+      "home": "rs-saint-cyr-3",
+      "away": "esvres-vb-4",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [25, 14],
+        [25, 12]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A3-nppvb-2-joue-vb-4",
+      "leg": "A",
+      "round": 3,
+      "date": "2025-11-24T20:00:00+01:00",
+      "home": "nppvb-2",
+      "away": "joue-vb-4",
+      "venue": "Gymnase Marine Cotereau",
+      "venueId": 50,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 23],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A3-us-chambray-1-blere-vb-4",
+      "leg": "A",
+      "round": 3,
+      "date": "2025-11-25T20:30:00+01:00",
+      "home": "us-chambray-1",
+      "away": "blere-vb-4",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [17, 25],
+        [25, 16],
+        [29, 31],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A3-gazelec-2-loches-vb-2",
+      "leg": "A",
+      "round": 3,
+      "date": "2025-11-26T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "loches-vb-2",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [25, 22],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A3-blere-vb-3-esvres-vb-4",
+      "leg": "A",
+      "round": 3,
+      "date": "2025-11-27T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "esvres-vb-4",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [23, 25],
+        [25, 17],
+        [26, 24]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A3-rs-saint-cyr-3-eso-4",
+      "leg": "A",
+      "round": 3,
+      "date": "2025-11-27T20:45:00+01:00",
+      "home": "rs-saint-cyr-3",
+      "away": "eso-4",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 9],
+        [25, 12]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A4-nppvb-2-esvres-vb-4",
+      "leg": "A",
+      "round": 4,
+      "date": "2025-12-01T20:00:00+01:00",
+      "home": "nppvb-2",
+      "away": "esvres-vb-4",
+      "venue": "Gymnase Marine Cotereau",
+      "venueId": 50,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [25, 16],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A4-gazelec-2-eso-4",
+      "leg": "A",
+      "round": 4,
+      "date": "2025-12-03T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "eso-4",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 15],
+        [12, 25],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A4-loches-vb-2-blere-vb-4",
+      "leg": "A",
+      "round": 4,
+      "date": "2025-12-03T20:45:00+01:00",
+      "home": "loches-vb-2",
+      "away": "blere-vb-4",
+      "venue": "Gymnase Rousier 1",
+      "venueId": 47,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 22],
+        [19, 25],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A4-blere-vb-3-us-chambray-1",
+      "leg": "A",
+      "round": 4,
+      "date": "2025-12-04T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "us-chambray-1",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [14, 25],
+        [25, 21],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A4-sas-vb-4-rs-saint-cyr-3",
+      "leg": "A",
+      "round": 4,
+      "date": "2025-12-04T20:45:00+01:00",
+      "home": "sas-vb-4",
+      "away": "rs-saint-cyr-3",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [13, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A5-joue-vb-4-us-chambray-1",
+      "leg": "A",
+      "round": 5,
+      "date": "2025-12-08T20:30:00+01:00",
+      "home": "joue-vb-4",
+      "away": "us-chambray-1",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 21],
+        [18, 25],
+        [26, 28],
+        [5, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A5-gazelec-2-rs-saint-cyr-3",
+      "leg": "A",
+      "round": 5,
+      "date": "2025-12-10T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "rs-saint-cyr-3",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [2, 25],
+        [9, 25],
+        [9, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A5-loches-vb-2-nppvb-2",
+      "leg": "A",
+      "round": 5,
+      "date": "2025-12-10T20:45:00+01:00",
+      "home": "loches-vb-2",
+      "away": "nppvb-2",
+      "venue": "Gymnase Rousier 1",
+      "venueId": 47,
+      "status": "validated",
+      "sets": [
+        [11, 25],
+        [25, 27],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A5-blere-vb-4-esvres-vb-4",
+      "leg": "A",
+      "round": 5,
+      "date": "2025-12-11T20:30:00+01:00",
+      "home": "blere-vb-4",
+      "away": "esvres-vb-4",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [18, 25],
+        [19, 25],
+        [16, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A5-sas-vb-4-blere-vb-3",
+      "leg": "A",
+      "round": 5,
+      "date": "2025-12-11T20:45:00+01:00",
+      "home": "sas-vb-4",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [21, 25],
+        [25, 14],
+        [22, 25],
+        [16, 14]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A6-nppvb-2-blere-vb-3",
+      "leg": "A",
+      "round": 6,
+      "date": "2025-12-15T20:00:00+01:00",
+      "home": "nppvb-2",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Marine Cotereau",
+      "venueId": 50,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 22],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A6-joue-vb-4-esvres-vb-4",
+      "leg": "A",
+      "round": 6,
+      "date": "2025-12-15T20:30:00+01:00",
+      "home": "joue-vb-4",
+      "away": "esvres-vb-4",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 17],
+        [25, 17],
+        [24, 26],
+        [16, 14]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A6-eso-4-sas-vb-4",
+      "leg": "A",
+      "round": 6,
+      "date": "2025-12-17T20:30:00+01:00",
+      "home": "eso-4",
+      "away": "sas-vb-4",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [19, 25],
+        [28, 26],
+        [7, 25],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": "home"
+    },
+    {
+      "id": "2025-E-A6-blere-vb-4-gazelec-2",
+      "leg": "A",
+      "round": 6,
+      "date": "2025-12-18T20:30:00+01:00",
+      "home": "blere-vb-4",
+      "away": "gazelec-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [26, 24],
+        [25, 16],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A6-rs-saint-cyr-3-us-chambray-1",
+      "leg": "A",
+      "round": 6,
+      "date": "2025-12-18T20:45:00+01:00",
+      "home": "rs-saint-cyr-3",
+      "away": "us-chambray-1",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 23],
+        [22, 25],
+        [18, 25],
+        [16, 14]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A7-joue-vb-4-eso-4",
+      "leg": "A",
+      "round": 7,
+      "date": "2026-01-05T20:30:00+01:00",
+      "home": "joue-vb-4",
+      "away": "eso-4",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 15],
+        [25, 17]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A7-us-chambray-1-loches-vb-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2026-01-06T20:30:00+01:00",
+      "home": "us-chambray-1",
+      "away": "loches-vb-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 21],
+        [19, 25],
+        [25, 14],
+        [15, 8]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A7-gazelec-2-nppvb-2",
+      "leg": "A",
+      "round": 7,
+      "date": "2026-01-07T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "nppvb-2",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [8, 25],
+        [13, 25],
+        [8, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A7-sas-vb-4-esvres-vb-4",
+      "leg": "A",
+      "round": 7,
+      "date": "2026-01-08T20:45:00+01:00",
+      "home": "sas-vb-4",
+      "away": "esvres-vb-4",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 15],
+        [25, 15],
+        [17, 25],
+        [17, 15]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A7-rs-saint-cyr-3-blere-vb-3",
+      "leg": "A",
+      "round": 7,
+      "date": "2026-01-08T20:45:00+01:00",
+      "home": "rs-saint-cyr-3",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 9],
+        [25, 11],
+        [25, 15]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A8-joue-vb-4-rs-saint-cyr-3",
+      "leg": "A",
+      "round": 8,
+      "date": "2026-01-12T20:30:00+01:00",
+      "home": "joue-vb-4",
+      "away": "rs-saint-cyr-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [11, 25],
+        [23, 25],
+        [17, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A8-loches-vb-2-eso-4",
+      "leg": "A",
+      "round": 8,
+      "date": "2026-02-11T20:45:00+01:00",
+      "home": "loches-vb-2",
+      "away": "eso-4",
+      "venue": "Gymnase Rousier 1",
+      "venueId": 47,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 21],
+        [25, 17],
+        [25, 23]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A8-blere-vb-3-blere-vb-4",
+      "leg": "A",
+      "round": 8,
+      "date": "2026-01-15T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "blere-vb-4",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 22],
+        [13, 25],
+        [25, 15],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A8-sas-vb-4-nppvb-2",
+      "leg": "A",
+      "round": 8,
+      "date": "2026-01-15T20:45:00+01:00",
+      "home": "sas-vb-4",
+      "away": "nppvb-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [11, 25],
+        [25, 18],
+        [25, 18],
+        [15, 9]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A8-esvres-vb-4-us-chambray-1",
+      "leg": "A",
+      "round": 8,
+      "date": "2026-01-15T20:45:00+01:00",
+      "home": "esvres-vb-4",
+      "away": "us-chambray-1",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 23],
+        [10, 25],
+        [28, 26]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A9-nppvb-2-rs-saint-cyr-3",
+      "leg": "A",
+      "round": 9,
+      "date": "2026-01-19T20:00:00+01:00",
+      "home": "nppvb-2",
+      "away": "rs-saint-cyr-3",
+      "venue": "Gymnase Marine Cotereau",
+      "venueId": 50,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [20, 25],
+        [16, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A9-esvres-vb-4-loches-vb-2",
+      "leg": "A",
+      "round": 9,
+      "date": "2026-01-19T20:45:00+01:00",
+      "home": "esvres-vb-4",
+      "away": "loches-vb-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 13],
+        [25, 12]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A9-gazelec-2-us-chambray-1",
+      "leg": "A",
+      "round": 9,
+      "date": "2026-01-21T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "us-chambray-1",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [17, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A9-eso-4-blere-vb-4",
+      "leg": "A",
+      "round": 9,
+      "date": "2026-01-21T20:30:00+01:00",
+      "home": "eso-4",
+      "away": "blere-vb-4",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [18, 25],
+        [25, 22],
+        [21, 25],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A9-sas-vb-4-joue-vb-4",
+      "leg": "A",
+      "round": 9,
+      "date": "2026-01-22T20:45:00+01:00",
+      "home": "sas-vb-4",
+      "away": "joue-vb-4",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [19, 25],
+        [26, 24],
+        [15, 25],
+        [15, 17]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A10-nppvb-2-eso-4",
+      "leg": "A",
+      "round": 10,
+      "date": "2026-02-23T20:00:00+01:00",
+      "home": "nppvb-2",
+      "away": "eso-4",
+      "venue": "Gymnase Marine Cotereau",
+      "venueId": 50,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [23, 25],
+        [25, 16],
+        [25, 12]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A10-joue-vb-4-blere-vb-4",
+      "leg": "A",
+      "round": 10,
+      "date": "2026-01-26T20:30:00+01:00",
+      "home": "joue-vb-4",
+      "away": "blere-vb-4",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [20, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A10-us-chambray-1-sas-vb-4",
+      "leg": "A",
+      "round": 10,
+      "date": "2026-01-27T20:30:00+01:00",
+      "home": "us-chambray-1",
+      "away": "sas-vb-4",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 10],
+        [25, 19],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A10-loches-vb-2-rs-saint-cyr-3",
+      "leg": "A",
+      "round": 10,
+      "date": "2026-01-28T20:45:00+01:00",
+      "home": "loches-vb-2",
+      "away": "rs-saint-cyr-3",
+      "venue": "Gymnase Rousier 1",
+      "venueId": 47,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [15, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A10-blere-vb-3-gazelec-2",
+      "leg": "A",
+      "round": 10,
+      "date": "2026-01-29T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "gazelec-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 20],
+        [20, 25],
+        [27, 25]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A11-us-chambray-1-eso-4",
+      "leg": "A",
+      "round": 11,
+      "date": "2026-02-03T20:30:00+01:00",
+      "home": "us-chambray-1",
+      "away": "eso-4",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [25, 16],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A11-gazelec-2-esvres-vb-4",
+      "leg": "A",
+      "round": 11,
+      "date": "2026-02-04T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "esvres-vb-4",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [7, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A11-loches-vb-2-sas-vb-4",
+      "leg": "A",
+      "round": 11,
+      "date": "2026-02-04T20:45:00+01:00",
+      "home": "loches-vb-2",
+      "away": "sas-vb-4",
+      "venue": "Gymnase Rousier 1",
+      "venueId": 47,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [17, 25],
+        [21, 25],
+        [25, 14],
+        [15, 10]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A11-blere-vb-3-joue-vb-4",
+      "leg": "A",
+      "round": 11,
+      "date": "2026-02-05T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "joue-vb-4",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [23, 25],
+        [7, 25],
+        [25, 21],
+        [25, 18],
+        [3, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-A11-rs-saint-cyr-3-blere-vb-4",
+      "leg": "A",
+      "round": 11,
+      "date": "2026-02-05T20:45:00+01:00",
+      "home": "rs-saint-cyr-3",
+      "away": "blere-vb-4",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 17],
+        [25, 9]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R1-nppvb-2-us-chambray-1",
+      "leg": "R",
+      "round": 1,
+      "date": "2026-03-02T20:00:00+01:00",
+      "home": "nppvb-2",
+      "away": "us-chambray-1",
+      "venue": "Gymnase Marine Cotereau",
+      "venueId": 50,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [15, 25],
+        [25, 15],
+        [25, 15]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R1-gazelec-2-joue-vb-4",
+      "leg": "R",
+      "round": 1,
+      "date": "2026-03-04T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "joue-vb-4",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 20],
+        [11, 25],
+        [26, 28]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R1-eso-4-esvres-vb-4",
+      "leg": "R",
+      "round": 1,
+      "date": "2026-03-04T20:30:00+01:00",
+      "home": "eso-4",
+      "away": "esvres-vb-4",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [16, 25],
+        [14, 25],
+        [25, 23],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R1-blere-vb-3-loches-vb-2",
+      "leg": "R",
+      "round": 1,
+      "date": "2026-03-05T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "loches-vb-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [23, 25],
+        [25, 19],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R1-sas-vb-4-blere-vb-4",
+      "leg": "R",
+      "round": 1,
+      "date": "2026-03-05T20:45:00+01:00",
+      "home": "sas-vb-4",
+      "away": "blere-vb-4",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [28, 26],
+        [25, 17],
+        [24, 26],
+        [15, 12]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R2-nppvb-2-blere-vb-4",
+      "leg": "R",
+      "round": 2,
+      "date": "2026-03-09T20:00:00+01:00",
+      "home": "nppvb-2",
+      "away": "blere-vb-4",
+      "venue": "Gymnase Marine Cotereau",
+      "venueId": 50,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 22],
+        [26, 24]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R2-gazelec-2-sas-vb-4",
+      "leg": "R",
+      "round": 2,
+      "date": "2026-03-11T20:30:00+01:00",
+      "home": "gazelec-2",
+      "away": "sas-vb-4",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 22],
+        [25, 23],
+        [18, 25],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R2-loches-vb-2-joue-vb-4",
+      "leg": "R",
+      "round": 2,
+      "date": "2026-03-11T20:45:00+01:00",
+      "home": "loches-vb-2",
+      "away": "joue-vb-4",
+      "venue": "Gymnase Rousier 1",
+      "venueId": 47,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [19, 25],
+        [25, 11],
+        [22, 25],
+        [18, 16]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R2-blere-vb-3-eso-4",
+      "leg": "R",
+      "round": 2,
+      "date": "2026-03-12T20:30:00+01:00",
+      "home": "blere-vb-3",
+      "away": "eso-4",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 21],
+        [22, 25],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R2-esvres-vb-4-rs-saint-cyr-3",
+      "leg": "R",
+      "round": 2,
+      "date": "2026-03-12T20:45:00+01:00",
+      "home": "esvres-vb-4",
+      "away": "rs-saint-cyr-3",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [15, 25],
+        [22, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R3-joue-vb-4-nppvb-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2026-03-16T20:30:00+01:00",
+      "home": "joue-vb-4",
+      "away": "nppvb-2",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [20, 25],
+        [25, 10],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R3-eso-4-rs-saint-cyr-3",
+      "leg": "R",
+      "round": 3,
+      "date": "2026-03-18T20:30:00+01:00",
+      "home": "eso-4",
+      "away": "rs-saint-cyr-3",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [9, 25],
+        [19, 25],
+        [6, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R3-loches-vb-2-gazelec-2",
+      "leg": "R",
+      "round": 3,
+      "date": "2026-03-18T20:45:00+01:00",
+      "home": "loches-vb-2",
+      "away": "gazelec-2",
+      "venue": "Gymnase Rousier 1",
+      "venueId": 47,
+      "status": "validated",
+      "sets": [
+        [25, 14],
+        [25, 19],
+        [20, 25],
+        [21, 25],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R3-blere-vb-4-us-chambray-1",
+      "leg": "R",
+      "round": 3,
+      "date": "2026-03-19T20:30:00+01:00",
+      "home": "blere-vb-4",
+      "away": "us-chambray-1",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [28, 26],
+        [18, 25],
+        [25, 23],
+        [21, 19]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R3-esvres-vb-4-blere-vb-3",
+      "leg": "R",
+      "round": 3,
+      "date": "2026-03-19T20:45:00+01:00",
+      "home": "esvres-vb-4",
+      "away": "blere-vb-3",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 11],
+        [25, 21],
+        [25, 14]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R4-us-chambray-1-blere-vb-3",
+      "leg": "R",
+      "round": 4,
+      "date": "2026-03-24T20:30:00+01:00",
+      "home": "us-chambray-1",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [32, 30],
+        [26, 28],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R4-eso-4-gazelec-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2026-03-25T20:30:00+01:00",
+      "home": "eso-4",
+      "away": "gazelec-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 23],
+        [25, 9],
+        [19, 25],
+        [15, 9]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R4-blere-vb-4-loches-vb-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2026-03-26T20:30:00+01:00",
+      "home": "blere-vb-4",
+      "away": "loches-vb-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [28, 30],
+        [25, 20],
+        [25, 18]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R4-esvres-vb-4-nppvb-2",
+      "leg": "R",
+      "round": 4,
+      "date": "2026-03-26T20:45:00+01:00",
+      "home": "esvres-vb-4",
+      "away": "nppvb-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 17],
+        [21, 25],
+        [25, 16],
+        [13, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R4-rs-saint-cyr-3-sas-vb-4",
+      "leg": "R",
+      "round": 4,
+      "date": "2026-03-26T20:45:00+01:00",
+      "home": "rs-saint-cyr-3",
+      "away": "sas-vb-4",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 7],
+        [25, 19],
+        [25, 18]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R5-nppvb-2-loches-vb-2",
+      "leg": "R",
+      "round": 5,
+      "date": "2026-04-13T20:00:00+02:00",
+      "home": "nppvb-2",
+      "away": "loches-vb-2",
+      "venue": "Gymnase Marine Cotereau",
+      "venueId": 50,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 18],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R5-us-chambray-1-joue-vb-4",
+      "leg": "R",
+      "round": 5,
+      "date": "2026-03-31T20:30:00+02:00",
+      "home": "us-chambray-1",
+      "away": "joue-vb-4",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 18],
+        [25, 20],
+        [13, 25],
+        [25, 15]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R5-blere-vb-3-sas-vb-4",
+      "leg": "R",
+      "round": 5,
+      "date": "2026-04-02T20:30:00+02:00",
+      "home": "blere-vb-3",
+      "away": "sas-vb-4",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [15, 25],
+        [17, 25],
+        [20, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R5-rs-saint-cyr-3-gazelec-2",
+      "leg": "R",
+      "round": 5,
+      "date": "2026-04-02T20:45:00+02:00",
+      "home": "rs-saint-cyr-3",
+      "away": "gazelec-2",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 9],
+        [25, 15],
+        [25, 14]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R5-esvres-vb-4-blere-vb-4",
+      "leg": "R",
+      "round": 5,
+      "date": "2026-04-13T20:45:00+02:00",
+      "home": "esvres-vb-4",
+      "away": "blere-vb-4",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 23],
+        [25, 9]
+      ],
+      "score": [3, 0],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R6-us-chambray-1-rs-saint-cyr-3",
+      "leg": "R",
+      "round": 6,
+      "date": "2026-04-21T20:30:00+02:00",
+      "home": "us-chambray-1",
+      "away": "rs-saint-cyr-3",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 21],
+        [18, 25],
+        [16, 25],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R6-gazelec-2-blere-vb-4",
+      "leg": "R",
+      "round": 6,
+      "date": "2026-04-08T20:30:00+02:00",
+      "home": "gazelec-2",
+      "away": "blere-vb-4",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [17, 25],
+        [25, 19],
+        [26, 28],
+        [15, 13]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R6-blere-vb-3-nppvb-2",
+      "leg": "R",
+      "round": 6,
+      "date": "2026-04-09T20:30:00+02:00",
+      "home": "blere-vb-3",
+      "away": "nppvb-2",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [9, 25],
+        [25, 23],
+        [21, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R6-sas-vb-4-eso-4",
+      "leg": "R",
+      "round": 6,
+      "date": "2026-04-09T20:45:00+02:00",
+      "home": "sas-vb-4",
+      "away": "eso-4",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [16, 25],
+        [25, 19],
+        [25, 19],
+        [15, 11]
+      ],
+      "score": [3, 2],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R6-esvres-vb-4-joue-vb-4",
+      "leg": "R",
+      "round": 6,
+      "date": "2026-04-09T20:45:00+02:00",
+      "home": "esvres-vb-4",
+      "away": "joue-vb-4",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [13, 25],
+        [20, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R7-nppvb-2-gazelec-2",
+      "leg": "R",
+      "round": 7,
+      "date": "2026-04-27T20:00:00+02:00",
+      "home": "nppvb-2",
+      "away": "gazelec-2",
+      "venue": "Gymnase Marine Cotereau",
+      "venueId": 50,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [23, 25],
+        [25, 20],
+        [25, 17]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R7-eso-4-joue-vb-4",
+      "leg": "R",
+      "round": 7,
+      "date": "2026-04-29T20:30:00+02:00",
+      "home": "eso-4",
+      "away": "joue-vb-4",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [26, 24],
+        [25, 17],
+        [29, 31],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R7-loches-vb-2-us-chambray-1",
+      "leg": "R",
+      "round": 7,
+      "date": "2026-04-29T20:45:00+02:00",
+      "home": "loches-vb-2",
+      "away": "us-chambray-1",
+      "venue": "Gymnase Rousier 1",
+      "venueId": 47,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 22],
+        [17, 25],
+        [18, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R7-blere-vb-3-rs-saint-cyr-3",
+      "leg": "R",
+      "round": 7,
+      "date": "2026-04-30T20:30:00+02:00",
+      "home": "blere-vb-3",
+      "away": "rs-saint-cyr-3",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [11, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R7-esvres-vb-4-sas-vb-4",
+      "leg": "R",
+      "round": 7,
+      "date": "2026-04-30T20:45:00+02:00",
+      "home": "esvres-vb-4",
+      "away": "sas-vb-4",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 17],
+        [19, 25],
+        [25, 16],
+        [25, 21]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R8-nppvb-2-sas-vb-4",
+      "leg": "R",
+      "round": 8,
+      "date": "2026-05-04T20:00:00+02:00",
+      "home": "nppvb-2",
+      "away": "sas-vb-4",
+      "venue": "Gymnase Marine Cotereau",
+      "venueId": 50,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [25, 16],
+        [25, 16],
+        [25, 22]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R8-us-chambray-1-esvres-vb-4",
+      "leg": "R",
+      "round": 8,
+      "date": "2026-06-09T20:30:00+02:00",
+      "home": "us-chambray-1",
+      "away": "esvres-vb-4",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 12],
+        [25, 13],
+        [18, 25],
+        [18, 25],
+        [9, 15]
+      ],
+      "score": [2, 3],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R8-eso-4-loches-vb-2",
+      "leg": "R",
+      "round": 8,
+      "date": "2026-05-06T20:30:00+02:00",
+      "home": "eso-4",
+      "away": "loches-vb-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [27, 29],
+        [18, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R8-blere-vb-4-blere-vb-3",
+      "leg": "R",
+      "round": 8,
+      "date": "2026-05-07T20:30:00+02:00",
+      "home": "blere-vb-4",
+      "away": "blere-vb-3",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 23],
+        [25, 20],
+        [25, 21]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R8-rs-saint-cyr-3-joue-vb-4",
+      "leg": "R",
+      "round": 8,
+      "date": "2026-05-12T20:30:00+02:00",
+      "home": "rs-saint-cyr-3",
+      "away": "joue-vb-4",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 17],
+        [19, 25],
+        [25, 20]
+      ],
+      "score": [3, 1],
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": null
+      },
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R9-joue-vb-4-sas-vb-4",
+      "leg": "R",
+      "round": 9,
+      "date": "2026-05-18T20:30:00+02:00",
+      "home": "joue-vb-4",
+      "away": "sas-vb-4",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [12, 25],
+        [25, 20],
+        [25, 10],
+        [25, 10]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R9-us-chambray-1-gazelec-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2026-05-19T20:30:00+02:00",
+      "home": "us-chambray-1",
+      "away": "gazelec-2",
+      "venue": "Gymnase Danguillaume (Chambray)",
+      "venueId": 11,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 16],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R9-loches-vb-2-esvres-vb-4",
+      "leg": "R",
+      "round": 9,
+      "date": "2026-05-20T20:45:00+02:00",
+      "home": "loches-vb-2",
+      "away": "esvres-vb-4",
+      "venue": "Gymnase Rousier 1",
+      "venueId": 47,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [9, 25],
+        [23, 25],
+        [17, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R9-blere-vb-4-eso-4",
+      "leg": "R",
+      "round": 9,
+      "date": "2026-05-21T20:30:00+02:00",
+      "home": "blere-vb-4",
+      "away": "eso-4",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [23, 25],
+        [25, 16],
+        [25, 13]
+      ],
+      "score": [3, 1],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R9-rs-saint-cyr-3-nppvb-2",
+      "leg": "R",
+      "round": 9,
+      "date": "2026-05-21T20:45:00+02:00",
+      "home": "rs-saint-cyr-3",
+      "away": "nppvb-2",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 9],
+        [25, 10],
+        [25, 12]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R10-gazelec-2-blere-vb-3",
+      "leg": "R",
+      "round": 10,
+      "date": "2026-05-27T20:30:00+02:00",
+      "home": "gazelec-2",
+      "away": "blere-vb-3",
+      "venue": "Salle Gazélec",
+      "venueId": 13,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 17],
+        [20, 25],
+        [11, 25],
+        [10, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R10-eso-4-nppvb-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2026-05-27T20:30:00+02:00",
+      "home": "eso-4",
+      "away": "nppvb-2",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [17, 25],
+        [22, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R10-blere-vb-4-joue-vb-4",
+      "leg": "R",
+      "round": 10,
+      "date": "2026-05-28T20:30:00+02:00",
+      "home": "blere-vb-4",
+      "away": "joue-vb-4",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [17, 25],
+        [25, 22],
+        [25, 23],
+        [23, 25],
+        [12, 15]
+      ],
+      "score": [2, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R10-rs-saint-cyr-3-loches-vb-2",
+      "leg": "R",
+      "round": 10,
+      "date": "2026-05-28T20:45:00+02:00",
+      "home": "rs-saint-cyr-3",
+      "away": "loches-vb-2",
+      "venue": "Gymnase Louis Stanichit",
+      "venueId": 22,
+      "status": "validated",
+      "sets": [
+        [25, 5],
+        [25, 19],
+        [25, 19]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R10-sas-vb-4-us-chambray-1",
+      "leg": "R",
+      "round": 10,
+      "date": "2026-05-28T20:45:00+02:00",
+      "home": "sas-vb-4",
+      "away": "us-chambray-1",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [20, 25],
+        [25, 27],
+        [19, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R11-joue-vb-4-blere-vb-3",
+      "leg": "R",
+      "round": 11,
+      "date": "2026-06-01T20:30:00+02:00",
+      "home": "joue-vb-4",
+      "away": "blere-vb-3",
+      "venue": "Gymnase Beaulieu",
+      "venueId": 15,
+      "status": "validated",
+      "sets": [
+        [25, 15],
+        [25, 18],
+        [25, 23]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R11-eso-4-us-chambray-1",
+      "leg": "R",
+      "round": 11,
+      "date": "2026-06-03T20:30:00+02:00",
+      "home": "eso-4",
+      "away": "us-chambray-1",
+      "venue": "Gymnases M. Kobzik et S.Barc",
+      "venueId": 1,
+      "status": "validated",
+      "sets": [
+        [14, 25],
+        [16, 25],
+        [18, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R11-blere-vb-4-rs-saint-cyr-3",
+      "leg": "R",
+      "round": 11,
+      "date": "2026-06-04T20:30:00+02:00",
+      "home": "blere-vb-4",
+      "away": "rs-saint-cyr-3",
+      "venue": "Gymnase des Aigremonts",
+      "venueId": 9,
+      "status": "validated",
+      "sets": [
+        [26, 28],
+        [25, 20],
+        [16, 25],
+        [19, 25]
+      ],
+      "score": [1, 3],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R11-esvres-vb-4-gazelec-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2026-06-04T20:45:00+02:00",
+      "home": "esvres-vb-4",
+      "away": "gazelec-2",
+      "venue": "Gymnase d'Esvres",
+      "venueId": 3,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [25, 6],
+        [25, 20]
+      ],
+      "score": [3, 0],
+      "postponed": null,
+      "forfeit": null
+    },
+    {
+      "id": "2025-E-R11-sas-vb-4-loches-vb-2",
+      "leg": "R",
+      "round": 11,
+      "date": "2026-06-04T20:45:00+02:00",
+      "home": "sas-vb-4",
+      "away": "loches-vb-2",
+      "venue": "Gymnase Léon Brûlon",
+      "venueId": 37,
+      "status": "validated",
+      "sets": [
+        [0, 25],
+        [0, 25],
+        [0, 25]
+      ],
+      "score": [0, 3],
+      "postponed": null,
+      "forfeit": "home"
+    }
+  ]
+}
