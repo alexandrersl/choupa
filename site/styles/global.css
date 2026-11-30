@@ -1,4 +1,4 @@
-/* Volley 37: neutral, monochrome interface; colour only carries meaning (wins, losses, zones, today). */
+/* Volley UFOLEP-FSGT 37: neutral, monochrome interface; colour only carries meaning (wins, losses, zones, today). */
 
 :root {
   color-scheme: light;
@@ -301,6 +301,20 @@ h2 {
 
 .brand:hover {
   text-decoration: none;
+}
+
+.brand-league {
+  font-weight: 500;
+}
+
+.brand {
+  white-space: nowrap;
+}
+
+@media (max-width: 29.99rem) {
+  .brand-season {
+    display: none;
+  }
 }
 
 .brand-season {

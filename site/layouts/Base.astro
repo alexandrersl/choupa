@@ -15,7 +15,9 @@ interface Props {
 
 const { title, description, section } = Astro.props;
 const season = loadCurrentSeason();
-const pageTitle = section === 'matchs' && title === 'Matchs' ? 'Volley 37 : championnat UFOLEP-FSGT d’Indre-et-Loire' : `${title} | Volley 37`;
+const SITE_NAME = 'Volley UFOLEP-FSGT 37';
+const pageTitle =
+  section === 'matchs' && title === 'Matchs' ? `${SITE_NAME} : championnat d’Indre-et-Loire` : `${title} | ${SITE_NAME}`;
 const nav = [
   { id: 'matchs', label: 'Matchs', path: '/' },
   { id: 'classements', label: 'Classements', path: 'poules/' },
@@ -49,7 +51,7 @@ const nav = [
     <header class="topbar">
       <div class="wrap topbar-inner">
         <a class="brand" href={href('/')}>
-          <span>Volley 37</span>
+          <span>Volley <span class="brand-league">UFOLEP-FSGT</span> 37</span>
           <span class="brand-season">{seasonLabel(season.season)}</span>
         </a>
         <nav class="mainnav" aria-label="Navigation principale">

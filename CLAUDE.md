@@ -133,6 +133,7 @@ sur les copies de référence. Un écart est signalé, jamais corrigé en silenc
 - Accessibilité : HTML sémantique, contrastes suffisants, navigation au clavier, thèmes clair et sombre.
 - Mobile d'abord : la majorité des visites se fera sur téléphone.
 - Mention « Site non officiel » et lien vers le site source dans le pied de chaque page.
+- Nom affiché : « Volley UFOLEP-FSGT 37 » (le championnat est commun à l'UFOLEP et à la FSGT).
 - Design : interface monochrome et sobre (gris neutres, noir et blanc), police Geist. La couleur ne sert qu'à
   porter une information : victoire et défaite, zones de montée et de descente, jour sélectionné.
   Une équipe est représentée par une pastille teintée avec l'initiale du club et son numéro (« R4 »).
