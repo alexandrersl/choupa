@@ -1,18 +1,20 @@
 /// <reference lib="dom" />
 /**
  * Display switch for chips and panels ([data-switcher] > a[href="#id"] + [data-panel] id="id").
+ * Several switchers may share a page, even nested: each one only drives its own links and panels.
  * Without JavaScript every panel stays visible and the chips are plain anchors.
  */
 for (const root of document.querySelectorAll<HTMLElement>('[data-switcher]')) {
-  const links = [...root.querySelectorAll<HTMLAnchorElement>('a[data-switch]')];
-  const panels = [...root.querySelectorAll<HTMLElement>('[data-panel]')];
+  const own = <T extends Element>(selector: string): T[] =>
+    [...root.querySelectorAll<T>(selector)].filter((el) => el.closest('[data-switcher]') === root);
+  const links = own<HTMLAnchorElement>('a[data-switch]');
+  const panels = own<HTMLElement>('[data-panel]');
 
-  const select = (id: string): boolean => {
+  const select = (id: string, updateUrl: boolean): boolean => {
     if (!panels.some((panel) => panel.id === id)) return false;
     for (const panel of panels) panel.hidden = panel.id !== id;
     for (const link of links) {
-      const selected = link.hash === `#${id}`;
-      if (selected) {
+      if (link.hash === `#${id}`) {
         link.setAttribute('aria-current', 'true');
         const strip = link.closest<HTMLElement>('.chips');
         if (strip) strip.scrollLeft = link.offsetLeft - (strip.clientWidth - link.clientWidth) / 2;
@@ -20,6 +22,7 @@ for (const root of document.querySelectorAll<HTMLElement>('[data-switcher]')) {
         link.removeAttribute('aria-current');
       }
     }
+    if (updateUrl && root.dataset.url !== 'off') history.replaceState(null, '', `#${id}`);
     return true;
   };
 
@@ -27,8 +30,8 @@ for (const root of document.querySelectorAll<HTMLElement>('[data-switcher]')) {
   for (const link of links) {
     link.addEventListener('click', (event) => {
       event.preventDefault();
-      if (select(link.hash.slice(1))) history.replaceState(null, '', link.hash);
+      select(link.hash.slice(1), true);
     });
   }
-  if (!select(location.hash.slice(1))) select(root.dataset.switcher || panels[0]?.id || '');
+  if (!select(location.hash.slice(1), false)) select(root.dataset.switcher || panels[0]?.id || '', false);
 }

@@ -40,7 +40,11 @@ const zoneOf = (row: StandingRow): string | undefined => {
               <th scope="col"><abbr title="Matchs joués">J</abbr></th>
               <th scope="col"><abbr title="Victoires">V</abbr></th>
               <th scope="col"><abbr title="Défaites">D</abbr></th>
+              <th scope="col" class="c-wide"><abbr title="Sets gagnés">SG</abbr></th>
+              <th scope="col" class="c-wide"><abbr title="Sets perdus">SP</abbr></th>
               <th scope="col"><abbr title="Différence de sets">±S</abbr></th>
+              <th scope="col" class="c-wide"><abbr title="Différence de points marqués">±Pts</abbr></th>
+              <th scope="col" class="c-wide c-form">Forme</th>
               <th scope="col" class="c-pts"><abbr title="Points">Pts</abbr></th>
             </>
           )
@@ -76,7 +80,17 @@ const zoneOf = (row: StandingRow): string | undefined => {
                   <td>{row.played}</td>
                   <td>{row.won}</td>
                   <td>{row.lost}</td>
+                  <td class="c-wide">{row.setsWon}</td>
+                  <td class="c-wide">{row.setsLost}</td>
                   <td>{signed(row.setsWon - row.setsLost)}</td>
+                  <td class="c-wide">{signed(row.pointsWon - row.pointsLost)}</td>
+                  <td class="c-wide c-form">
+                    <span class="form" aria-label={form.length === 0 ? 'aucun match' : form.map((r) => (r === 'V' ? 'victoire' : 'défaite')).join(', ')}>
+                      {form.map((r) => (
+                        <span class:list={['form-dot', 'form-dot-small', r === 'V' ? 'is-won' : 'is-lost']} aria-hidden="true">{r}</span>
+                      ))}
+                    </span>
+                  </td>
                   <td class="c-pts">{row.points}</td>
                 </>
               )}

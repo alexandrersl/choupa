@@ -28,7 +28,8 @@ on remplace `scraper/` et rien d'autre. `site/` et `core/` n'importent jamais ri
 - Node (LTS en cours, version fixée dans `.nvmrc`), TypeScript strict, npm. Les fichiers `.ts` sont
   exécutés directement par Node, sans compilation.
 - Astro en sortie statique. CSS natif avec variables, pas de framework CSS ni de framework JS côté client.
-- JavaScript côté client limité à : équipe favorite (localStorage), bascules d'affichage, simulateur.
+- JavaScript côté client limité à : équipe favorite (localStorage), choix du thème clair / sombre / appareil
+  (localStorage), bascules d'affichage, simulateur. Sans JavaScript, toutes les pages restent lisibles.
 - cheerio pour l'analyse HTML, vitest pour les tests.
 - Hébergement : GitHub Pages, déployé par GitHub Actions. Dépôt public.
 - Avant d'installer une dépendance, vérifie sa version actuelle dans sa documentation. N'ajoute une dépendance que si elle évite un vrai travail.
@@ -134,6 +135,8 @@ sur les copies de référence. Un écart est signalé, jamais corrigé en silenc
   Pas d'imagerie liée au volley : l'identité « terrain et ballon » a été essayée puis refusée le 27/11/2026.
   Tout est dans `site/styles/global.css`.
 - Navigation : barre en bas de l'écran sur téléphone (Matchs, Classements, Équipes), en haut sur grand écran.
+- Grand écran (à partir de 1024 px) : contenu principal et colonne latérale (classement, journée en cours,
+  prochain match), tableaux de classement complets, listes en grille. Le rendu téléphone reste la référence.
 
 ## Méthode de travail
 

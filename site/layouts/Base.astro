@@ -1,6 +1,7 @@
 ---
 import '@fontsource-variable/geist/wght.css';
 import '../styles/global.css';
+import ThemeSwitch from '../components/ThemeSwitch.astro';
 import { SOURCE_URL, href, loadCurrentSeason } from '../lib/data.ts';
 import { formatInstant } from '../lib/dates.ts';
 import { seasonLabel } from '../lib/views.ts';
@@ -8,7 +9,7 @@ import { seasonLabel } from '../lib/views.ts';
 interface Props {
   title: string;
   description?: string;
-  /** Section of the bottom navigation this page belongs to. */
+  /** Section of the main navigation this page belongs to. */
   section: 'matchs' | 'classements' | 'equipes' | 'none';
 }
 
@@ -27,9 +28,14 @@ const nav = [
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#f6f6f7" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+    <script is:inline>
+      try {
+        var theme = localStorage.getItem('volley37-theme');
+        if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+      } catch (e) {}
+    </script>
     <title>{pageTitle}</title>
     <meta
       name="description"
@@ -40,7 +46,7 @@ const nav = [
   </head>
   <body>
     <a class="skip-link" href="#contenu">Aller au contenu</a>
-    <div class="topbar">
+    <header class="topbar">
       <div class="wrap topbar-inner">
         <a class="brand" href={href('/')}>
           <span>Volley 37</span>
@@ -74,8 +80,9 @@ const nav = [
             }
           </ul>
         </nav>
+        <ThemeSwitch />
       </div>
-    </div>
+    </header>
 
     <main id="contenu">
       <slot />
@@ -92,6 +99,7 @@ const nav = [
     </footer>
 
     <script>
+      import '../scripts/theme.ts';
       import '../scripts/switcher.ts';
     </script>
   </body>

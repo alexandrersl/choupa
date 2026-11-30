@@ -1,0 +1,52 @@
+---
+import type { PoolData } from '../../core/model.ts';
+import { computeStandings } from '../../core/standings.ts';
+import TeamBadge from './TeamBadge.astro';
+import { href, loadCurrentSeason } from '../lib/data.ts';
+import { zonesOf } from '../lib/views.ts';
+
+interface Props {
+  pool: PoolData;
+  highlight?: string;
+}
+
+const { pool, highlight } = Astro.props;
+const rows = computeStandings(pool);
+const zones = zonesOf(loadCurrentSeason(), pool);
+const teams = new Map(pool.teams.map((t) => [t.id, t]));
+---
+
+<table class="mini-table">
+  <caption class="visually-hidden">Classement de la poule {pool.pool}</caption>
+  <thead>
+    <tr>
+      <th scope="col" class="c-rank"><abbr title="Rang">#</abbr></th>
+      <th scope="col" class="c-team">Équipe</th>
+      <th scope="col"><abbr title="Matchs joués">J</abbr></th>
+      <th scope="col" class="c-pts"><abbr title="Points">Pts</abbr></th>
+    </tr>
+  </thead>
+  <tbody>
+    {
+      rows.map((row) => (
+        <tr
+          class:list={{
+            'zone-up': row.rank <= zones.up,
+            'zone-down': row.rank > rows.length - zones.down,
+            'is-highlight': row.team === highlight,
+          }}
+        >
+          <td class="c-rank">{row.rank}</td>
+          <th scope="row" class="c-team">
+            <a href={href(`equipes/${row.team}/`)}>
+              <TeamBadge team={teams.get(row.team)!} />
+              <span>{row.name}</span>
+            </a>
+          </th>
+          <td>{row.played}</td>
+          <td class="c-pts">{row.points}</td>
+        </tr>
+      ))
+    }
+  </tbody>
+</table>

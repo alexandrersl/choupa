@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import StandingsMini from '../../components/StandingsMini.astro';
 import TeamBadge from '../../components/TeamBadge.astro';
 import { BUILD_DAY, href, loadCurrentSeason } from '../../lib/data.ts';
 import { dayOf, longDay, shortDay, timeOf } from '../../lib/dates.ts';
@@ -42,7 +43,7 @@ const statusOf = (m: TeamMatch): string | null => {
   section="equipes"
   description={`Prochain match, résultats et classement de ${team.name}, poule ${pool.pool}, saison ${seasonLabel(season.season)}.`}
 >
-  <header class="hero">
+  <header class="hero hero-team">
   <div class="wrap">
     <div class="team-hero">
       <TeamBadge team={team} size="large" />
@@ -70,8 +71,8 @@ const statusOf = (m: TeamMatch): string | null => {
   </div>
   </header>
 
-  <div class="wrap">
-    <section class="next" aria-labelledby="prochain">
+  <div class="wrap team-layout">
+    <section class="next area-next" aria-labelledby="prochain">
       <h2 id="prochain">Prochain match</h2>
       {
         next ? (
@@ -104,7 +105,7 @@ const statusOf = (m: TeamMatch): string | null => {
       }
     </section>
 
-    <section aria-labelledby="forme" class="section">
+    <section aria-labelledby="forme" class="section area-form">
       <h2 id="forme">Forme</h2>
       {
         form.length === 0 ? (
@@ -125,7 +126,7 @@ const statusOf = (m: TeamMatch): string | null => {
       </dl>
     </section>
 
-    <section aria-labelledby="calendrier" class="section" data-switcher={defaultLeg}>
+    <section aria-labelledby="calendrier" class="section area-matches" data-switcher={defaultLeg}>
       <div class="section-head">
         <h2 id="calendrier">Matchs</h2>
         <nav aria-label="Phase">
@@ -174,6 +175,13 @@ const statusOf = (m: TeamMatch): string | null => {
           </div>
         ))
       }
+    </section>
+
+    <section aria-labelledby="classement-poule" class="section area-table">
+      <h2 id="classement-poule">Classement de la poule {pool.pool}</h2>
+      <div class="table-card">
+        <StandingsMini pool={pool} highlight={team.id} />
+      </div>
     </section>
   </div>
 </Base>

@@ -16,7 +16,7 @@
   Sur la machine de développement, Node 26 est installé avec nvm sans changer la version par défaut :
   faire `nvm use` dans le dossier du projet.
 - `npm test` (93 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
-- Dernière mise à jour : 27/11/2026
+- Dernière mise à jour : 30/11/2026
 
 ## Questions ouvertes
 
@@ -95,7 +95,10 @@ Ajoutée le 27/11/2026 : le premier design ne convenait pas.
       Une première version aux couleurs du volley (terrain, ballon, maillots) a été refusée.
 - [x] Navigation mobile : barre en bas, onglets Classement et Matchs par poule, sélecteurs horizontaux.
 - [x] Pages : Matchs (jour par jour sur trois semaines), Classements, Équipes (par club), poule, équipe.
-- [ ] Validation par le propriétaire sur son téléphone.
+- [x] Choix du thème clair, sombre ou selon l'appareil, mémorisé dans le navigateur.
+- [x] Mise en page pour ordinateur : colonne latérale, classement détaillé, grilles (inspirée de FotMob,
+      ESPN et Premier League en version bureau).
+- [ ] Validation par le propriétaire, sur téléphone et sur ordinateur.
 
 Critère : le propriétaire valide le rendu sur le site en ligne.
 
