@@ -1390,8 +1390,13 @@ h2 {
 
 .team-hero {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 0.9rem;
+}
+
+/* The badge lines up with the top of the title, not with the middle of the block. */
+.team-hero > .badge {
+  margin-top: 0.35rem;
 }
 
 .team-hero .hero-title {
@@ -1888,7 +1893,7 @@ h2 {
   .hero-team .wrap {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(24rem, auto);
-    align-items: center;
+    align-items: start;
     column-gap: 2rem;
   }
 
@@ -2717,7 +2722,7 @@ h2 {
   }
 
   .mine-head > .badge {
-    align-self: center;
+    align-self: start;
   }
 
   .mine-change {
@@ -3022,4 +3027,14 @@ h2 {
 
 .is-my-pool .match-list {
   border-color: var(--accent);
+}
+
+/* Links made of a badge and a name: hovering underlines the name only, never the badge. */
+a:has(> .badge):hover {
+  text-decoration: none;
+}
+
+a:has(> .badge):hover > span:not(.badge) {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
 }
