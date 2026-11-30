@@ -10,9 +10,11 @@ interface Props {
   teams: Map<string, Team>;
   /** Print the day above the time, for lists spanning several days. */
   showDay?: boolean;
+  /** Pool letter, for lists mixing several pools. */
+  pool?: string;
 }
 
-const { match, teams, showDay = false } = Astro.props;
+const { match, teams, showDay = false, pool } = Astro.props;
 const winner = winnerOf(match);
 const [homeSets, awaySets] = setScore(match);
 const hasResult = match.status === 'validated' || match.status === 'played';
@@ -40,6 +42,7 @@ const sides = [
         </>
       )
     }
+    {pool && <a class="m-pool" href={href(`poules/${pool.toLowerCase()}/`)}>Poule {pool}</a>}
   </div>
   <div class="m-teams">
     {

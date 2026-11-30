@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { clubOf, instantToParisIso, parseFrenchDate, parisIso, slugify } from '../scraper/text.ts';
+import { slugify } from '../core/slug.ts';
+import { clubOf, instantToParisIso, parseFrenchDate, parisIso } from '../scraper/text.ts';
 
 describe('dates', () => {
   it('reads the French dates of the source site', () => {

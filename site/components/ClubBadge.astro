@@ -1,0 +1,12 @@
+---
+import { clubHue } from '../lib/teams.ts';
+
+interface Props {
+  club: string;
+  size?: 'small' | 'large';
+}
+
+const { club, size = 'small' } = Astro.props;
+---
+
+<span class:list={['badge', `badge-${size}`]} style={`--hue: ${clubHue(club)}`} aria-hidden="true">{club.charAt(0).toUpperCase()}</span>

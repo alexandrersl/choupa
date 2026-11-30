@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import StandingsMini from '../../components/StandingsMini.astro';
 import TeamBadge from '../../components/TeamBadge.astro';
+import { slugify } from '../../../core/slug.ts';
 import { BUILD_DAY, href, loadCurrentSeason } from '../../lib/data.ts';
 import { dayOf, longDay, shortDay, timeOf } from '../../lib/dates.ts';
 import { formOf, seasonLabel, teamView, zonesOf, type TeamMatch } from '../../lib/views.ts';
@@ -40,7 +41,7 @@ const statusOf = (m: TeamMatch): string | null => {
 
 <Base
   title={team.name}
-  section="equipes"
+  section="clubs"
   description={`Prochain match, résultats et classement de ${team.name}, poule ${pool.pool}, saison ${seasonLabel(season.season)}.`}
 >
   <header class="hero hero-team">
@@ -50,7 +51,7 @@ const statusOf = (m: TeamMatch): string | null => {
       <div>
         <h1 class="hero-title">{team.name}</h1>
         <p class="hero-sub">
-          <a href={href(`poules/${pool.pool.toLowerCase()}/`)}>Poule {pool.pool}</a>, saison {seasonLabel(season.season)}
+          <a href={href(`clubs/${slugify(team.club)}/`)}>{team.club}</a>, <a href={href(`poules/${pool.pool.toLowerCase()}/`)}>poule {pool.pool}</a>
         </p>
       </div>
     </div>

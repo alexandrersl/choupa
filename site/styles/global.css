@@ -1090,18 +1090,54 @@ h2 {
   font-weight: 550;
 }
 
-/* Équipes index */
+/* Clubs index */
 
-.club + .club {
-  margin-top: 1.25rem;
+.club-card {
+  break-inside: avoid;
+  margin-bottom: 1.25rem;
 }
 
-.club-name {
+.club-card-head {
   margin-bottom: 0.45rem;
+  font-size: 1rem;
+  letter-spacing: -0.01em;
+}
+
+.club-card-head a {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--ink);
+}
+
+.club-card-head a:hover {
+  text-decoration: none;
+}
+
+.club-card-head a:hover .club-card-name {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.club-card-name {
+  flex: 1;
+  font-weight: 650;
+}
+
+.club-card-count {
   color: var(--muted);
   font-size: 0.85rem;
-  font-weight: 600;
-  letter-spacing: 0;
+  font-weight: 500;
+}
+
+.chevron {
+  width: 1rem;
+  height: 1rem;
+  fill: none;
+  stroke: var(--muted);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .team-list li + li {
@@ -1119,7 +1155,7 @@ h2 {
 
 .team-list a:hover {
   text-decoration: none;
-  background: var(--fill);
+  background: var(--hover);
 }
 
 .team-list li:first-child a {
@@ -1130,6 +1166,10 @@ h2 {
   border-radius: 0 0 var(--radius) var(--radius);
 }
 
+.team-list li:only-child a {
+  border-radius: var(--radius);
+}
+
 .team-list-name {
   flex: 1;
   font-weight: 500;
@@ -1138,6 +1178,101 @@ h2 {
 .team-list-pool {
   color: var(--muted);
   font-size: 0.85rem;
+}
+
+/* Club page */
+
+.section-first {
+  margin-top: 0.5rem;
+}
+
+.section-title {
+  margin-bottom: 0.75rem;
+}
+
+.club-teams {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.club-team {
+  padding: 0.9rem 1rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.club-team-head {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.club-team-name {
+  flex: 1;
+  color: var(--ink);
+  font-weight: 650;
+}
+
+.club-team-pool {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.club-team-stats {
+  display: grid;
+  grid-template-columns: auto auto 1fr;
+  gap: 1.5rem;
+  margin: 0.75rem 0 0;
+}
+
+.club-team-stats dt {
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 550;
+}
+
+.club-team-stats dd {
+  margin: 0.1rem 0 0;
+  font-size: 1.15rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.club-team-stats small {
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 550;
+}
+
+.club-team-next {
+  margin: 0.75rem 0 0;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.875rem;
+}
+
+.m-pool {
+  margin-top: 0.15rem;
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 550;
+}
+
+.venues {
+  padding: 0;
+}
+
+.venues li {
+  padding: 0.65rem 0.9rem;
+  font-size: 0.92rem;
+}
+
+.venues li + li {
+  border-top: 1px solid var(--line);
 }
 
 /* Team page */
@@ -1557,13 +1692,8 @@ h2 {
     column-gap: 1.5rem;
   }
 
-  .club {
-    break-inside: avoid;
-    margin-bottom: 1.25rem;
-  }
-
-  .club + .club {
-    margin-top: 0;
+  .club-teams {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
@@ -1630,6 +1760,17 @@ h2 {
 
   .club-list {
     columns: 3;
+  }
+
+  .club-teams {
+    grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr));
+  }
+
+  .club-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 2rem;
+    align-items: start;
   }
 
   .hero-team .wrap {

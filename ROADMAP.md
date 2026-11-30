@@ -15,7 +15,7 @@
 - Le projet tourne sur Node 26 (LTS en cours, `.nvmrc`). Astro 7 exige Node 22.23 ou plus.
   Sur la machine de développement, Node 26 est installé avec nvm sans changer la version par défaut :
   faire `nvm use` dans le dossier du projet.
-- `npm test` (93 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
+- `npm test` (123 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
 - Dernière mise à jour : 30/11/2026
 
 ## Questions ouvertes
@@ -96,6 +96,8 @@ Ajoutée le 27/11/2026 : le premier design ne convenait pas.
 - [x] Navigation mobile : barre en bas, onglets Classement et Matchs par poule, sélecteurs horizontaux.
 - [x] Pages : Matchs (jour par jour sur trois semaines), Classements, Équipes (par club), poule, équipe.
 - [x] Choix du thème clair, sombre ou selon l'appareil, mémorisé dans le navigateur.
+- [x] Pages club (équipes, prochains matchs, derniers résultats, gymnases) ; l'onglet « Équipes »
+      devient « Clubs ». L'ancienne adresse `/equipes/` redirige vers `/clubs/`.
 - [x] Mise en page pour ordinateur : colonne latérale, classement détaillé, grilles (inspirée de FotMob,
       ESPN et Premier League en version bureau).
 - [ ] Validation par le propriétaire, sur téléphone et sur ordinateur.

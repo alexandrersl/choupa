@@ -81,15 +81,6 @@ export function instantToParisIso(instant: Date): string {
   );
 }
 
-export function slugify(name: string): string {
-  return name
-    .normalize('NFD')
-    .replace(/\p{Diacritic}/gu, '')
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-|-$/g, '');
-}
-
 /** Club of a team, following the rule in CLAUDE.md: the team name without its final number. */
 export function clubOf(teamName: string): string {
   return teamName.replace(/\s*\([^()]*\)$/, '').replace(/ \d+$/, '');

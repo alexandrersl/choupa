@@ -2,7 +2,8 @@ import { load, type CheerioAPI } from 'cheerio';
 import type { AnyNode, Element } from 'domhandler';
 import type { Leg, Match, MatchStatus, PoolData, Team } from '../core/model.ts';
 import { StructureError, type SiteStandingRow } from './model.ts';
-import { cleanText, clubOf, parseFrenchDate, parseHour, parisIso, slugify } from './text.ts';
+import { slugify } from '../core/slug.ts';
+import { cleanText, clubOf, parseFrenchDate, parseHour, parisIso } from './text.ts';
 
 export interface ParsedPoolPage {
   data: PoolData;

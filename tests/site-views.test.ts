@@ -1,7 +1,19 @@
 import { describe, expect, it } from 'vitest';
 import { dayRange, longDay, parisDay, timeOf, weekOf } from '../site/lib/dates.ts';
 import { badgeLabel, clubHue } from '../site/lib/teams.ts';
-import { buildSeason, formOf, groupByDay, matchesBetween, nextMatchDay, roundsOf, teamView, winnerOf, zonesOf } from '../site/lib/views.ts';
+import {
+  buildSeason,
+  clubView,
+  clubsOf,
+  formOf,
+  groupByDay,
+  matchesBetween,
+  nextMatchDay,
+  roundsOf,
+  teamView,
+  winnerOf,
+  zonesOf,
+} from '../site/lib/views.ts';
 import { CURRENT_POOL_FIXTURES, parseFixture } from './helpers.ts';
 
 const season = buildSeason(CURRENT_POOL_FIXTURES.map((name) => parseFixture(name).data));
@@ -123,5 +135,40 @@ describe('team badges', () => {
   it('gives every team of a club the same colour', () => {
     expect(clubHue('RS Saint-Cyr')).toBe(clubHue('RS Saint-Cyr'));
     expect(clubHue('RS Saint-Cyr')).toBeGreaterThanOrEqual(0);
+  });
+});
+
+describe('clubs', () => {
+  it('lists the clubs by name with their teams', () => {
+    const clubs = clubsOf(season);
+    expect(clubs.map((c) => c.name)).toEqual([...clubs.map((c) => c.name)].sort((a, b) => a.localeCompare(b, 'fr')));
+    expect(clubs.reduce((n, c) => n + c.teams.length, 0)).toBe(71);
+    const rsc = clubs.find((c) => c.id === 'rs-saint-cyr')!;
+    expect(rsc.teams.map(({ team, pool }) => `${team.name} (${pool.pool})`)).toEqual([
+      'RS Saint-Cyr 1 (A)',
+      'RS Saint-Cyr 2 (B)',
+      'RS Saint-Cyr 3 (D)',
+      'RS Saint-Cyr 4 (E)',
+    ]);
+  });
+
+  it('gathers the next matches, last results and home halls of a club', () => {
+    const club = clubView(season, 'rs-saint-cyr', CAPTURE_DAY);
+    expect(club.clubTeams).toHaveLength(4);
+    expect(club.clubTeams.find((t) => t.team.id === 'rs-saint-cyr-4')).toMatchObject({ standing: { points: 10 }, form: ['D', 'D', 'V'] });
+    const upcoming = club.upcoming.map(({ match }) => match.date);
+    expect(upcoming).toEqual([...upcoming].sort());
+    expect(upcoming.every((d) => d.slice(0, 10) >= CAPTURE_DAY)).toBe(true);
+    const recent = club.recent.map(({ match }) => match.date);
+    expect(recent).toEqual([...recent].sort().reverse());
+    expect(club.recent.every(({ match }) => match.status === 'validated' || match.status === 'played')).toBe(true);
+    expect(club.venues[0]).toBe('Gymnase Louis Stanichit');
+  });
+
+  it('counts a match between two teams of the same club once', () => {
+    const club = clubView(season, 'blere-vb', CAPTURE_DAY, 200);
+    const ids = [...club.upcoming, ...club.recent].map(({ match }) => match.id);
+    expect(new Set(ids).size).toBe(ids.length);
+    expect(ids.some((id) => id.includes('blere-vb-3') && id.includes('blere-vb-4'))).toBe(true);
   });
 });

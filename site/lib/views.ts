@@ -1,6 +1,7 @@
 import type { Leg, Match, PoolData, Team } from '../../core/model.ts';
 import { computeStandings, type StandingRow } from '../../core/standings.ts';
 import { dayOf, dayRange, weekOf, type DayKey } from './dates.ts';
+import { slugify } from '../../core/slug.ts';
 
 export interface SeasonView {
   season: number;
@@ -211,4 +212,84 @@ export function nextMatchDay(season: SeasonView, day: DayKey): DayKey | null {
     .filter((d) => d > day)
     .sort();
   return days[0] ?? null;
+}
+
+export interface ClubSummary {
+  id: string;
+  name: string;
+  teams: { team: Team; pool: PoolData }[];
+}
+
+/** Clubs of the season, sorted by name, each with its teams sorted by number. */
+export function clubsOf(season: SeasonView): ClubSummary[] {
+  const byName = new Map<string, { team: Team; pool: PoolData }[]>();
+  for (const entry of season.teamById.values()) {
+    byName.set(entry.team.club, [...(byName.get(entry.team.club) ?? []), entry]);
+  }
+  const clubs = [...byName]
+    .map(([name, teams]) => ({
+      id: slugify(name),
+      name,
+      teams: teams.sort((a, b) => a.team.name.localeCompare(b.team.name, 'fr', { numeric: true })),
+    }))
+    .sort((a, b) => a.name.localeCompare(b.name, 'fr'));
+  if (new Set(clubs.map((c) => c.id)).size !== clubs.length) {
+    throw new Error('Deux clubs ont le même identifiant');
+  }
+  return clubs;
+}
+
+export interface ClubTeam {
+  team: Team;
+  pool: PoolData;
+  standing: StandingRow;
+  form: ('V' | 'D')[];
+  next: TeamMatch | null;
+}
+
+export interface ClubView extends ClubSummary {
+  clubTeams: ClubTeam[];
+  /** Next matches of the club's teams, soonest first. */
+  upcoming: DatedMatch[];
+  /** Last results of the club's teams, most recent first. */
+  recent: DatedMatch[];
+  /** Halls where the club plays its home matches, most used first. */
+  venues: string[];
+}
+
+export function clubView(season: SeasonView, clubId: string, today: DayKey, limit = 6): ClubView {
+  const club = clubsOf(season).find((c) => c.id === clubId);
+  if (!club) {
+    throw new Error(`Club inconnu : ${clubId}`);
+  }
+  const ids = new Set(club.teams.map(({ team }) => team.id));
+  const matches = new Map<string, DatedMatch>();
+  for (const { pool } of club.teams) {
+    for (const match of pool.matches) {
+      if (ids.has(match.home) || ids.has(match.away)) matches.set(match.id, { match, pool: pool.pool });
+    }
+  }
+  const all = [...matches.values()];
+  const venueCount = new Map<string, number>();
+  for (const { match } of all) {
+    if (ids.has(match.home) && match.venue) venueCount.set(match.venue, (venueCount.get(match.venue) ?? 0) + 1);
+  }
+
+  return {
+    ...club,
+    clubTeams: club.teams.map(({ team, pool }) => {
+      const view = teamView(season, team.id, today);
+      return { team, pool, standing: view.standing, form: formOf(pool, team.id), next: view.next };
+    }),
+    upcoming: all
+      .filter(({ match }) => !hasResult(match) && !(match.status === 'postponed' && !match.postponed?.rescheduled))
+      .filter(({ match }) => dayOf(match.date) >= today)
+      .sort((a, b) => a.match.date.localeCompare(b.match.date))
+      .slice(0, limit),
+    recent: all
+      .filter(({ match }) => hasResult(match))
+      .sort((a, b) => b.match.date.localeCompare(a.match.date))
+      .slice(0, limit),
+    venues: [...venueCount].sort((a, b) => b[1] - a[1]).map(([venue]) => venue),
+  };
 }
