@@ -29,7 +29,7 @@ const clubCount = clubsOf(season).length;
       towns.map(({ town, clubs }) => (
         <section class="town" id={slugify(town ?? 'autres')} aria-labelledby={`commune-${slugify(town ?? 'autres')}`} data-town-group>
           <h2 class="town-name" id={`commune-${slugify(town ?? 'autres')}`}>
-            {town ?? 'Commune non renseignée'}
+            {town ?? (current ? 'Commune non renseignée' : 'Clubs absents de la saison en cours, commune inconnue')}
           </h2>
           {clubs.map((club) => (
             <div class="club-card" data-club-group={club.id}>

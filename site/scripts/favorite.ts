@@ -36,7 +36,12 @@ function moveFirst(element: HTMLElement, key: string): void {
   if (parent && first && first !== element) parent.insertBefore(element, first);
 }
 
-function highlight(teamId: string | null): void {
+/**
+ * Marks the followed team, its pool and its club. Not in archived seasons: a team of the same name
+ * in an earlier season is not necessarily the same team, and pools change every season.
+ */
+function highlight(followed: string | null): void {
+  const teamId = 'archive' in document.documentElement.dataset ? null : followed;
   for (const el of document.querySelectorAll<HTMLElement>('.is-mine')) el.classList.remove('is-mine');
   if (teamId) {
     for (const el of document.querySelectorAll<HTMLElement>('[data-team], [data-teams]')) {

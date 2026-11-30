@@ -34,8 +34,10 @@ describe('collected archives in data/', () => {
   );
 
   it('has every archived pool of the menu', () => {
-    const archived = files.filter((f) => f.season < Math.max(...seasons));
-    expect(archived).toHaveLength(85);
+    const menu = parseArchiveMenu(readFixture('home.html'), SOURCE);
+    const collected = new Set(files.map((f) => `${f.season}-${f.data.pool}`));
+    const missing = menu.filter((p) => !collected.has(`${p.season}-${String.fromCharCode(64 + p.number)}`));
+    expect(missing).toEqual([]);
   });
 
   it.each(files.map((f) => [`${f.season} ${f.name}`, f.data] as const))('%s: complete results, standings computable', (_, data) => {
