@@ -22,12 +22,12 @@ const clubCount = clubsOf(season).length;
   <div class="wrap club-list">
     {
       towns.map(({ town, clubs }) => (
-        <section class="town" id={slugify(town ?? 'autres')} aria-labelledby={`commune-${slugify(town ?? 'autres')}`}>
+        <section class="town" id={slugify(town ?? 'autres')} aria-labelledby={`commune-${slugify(town ?? 'autres')}`} data-town-group>
           <h2 class="town-name" id={`commune-${slugify(town ?? 'autres')}`}>
             {town ?? 'Commune non renseignée'}
           </h2>
           {clubs.map((club) => (
-            <div class="club-card">
+            <div class="club-card" data-club-group={club.id}>
               <h3 class="club-card-head">
                 <a href={href(`clubs/${club.id}/`)}>
                   <ClubBadge club={club.name} />
@@ -35,6 +35,7 @@ const clubCount = clubsOf(season).length;
                     {club.name}
                     {club.fullName && <span class="club-card-full">{club.fullName}</span>}
                   </span>
+                  <span class="my-tag">Mon club</span>
                   <span class="club-card-count">{club.teams.length === 1 ? '1 équipe' : `${club.teams.length} équipes`}</span>
                   <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
                 </a>

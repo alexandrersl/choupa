@@ -19,16 +19,17 @@ const season = loadCurrentSeason();
         const teams = new Map(pool.teams.map((t) => [t.id, t]));
         const rows = computeStandings(pool);
         return (
-          <section class="pool-card" aria-labelledby={`poule-${pool.pool}`}>
+          <section class="pool-card" aria-labelledby={`poule-${pool.pool}`} data-pool-group={pool.pool}>
             <h2 id={`poule-${pool.pool}`}>
               <a href={href(`poules/${pool.pool.toLowerCase()}/`)}>
                 <span class="pool-letter" aria-hidden="true">{pool.pool}</span>
                 <span>Poule {pool.pool}</span>
               </a>
+              <span class="my-tag">Ma poule</span>
             </h2>
             <ol class="podium">
               {rows.map((row) => (
-                <li>
+                <li data-team={row.team}>
                   <span class="podium-rank">{row.rank}</span>
                   <TeamBadge team={teams.get(row.team)!} />
                   <a href={href(`equipes/${row.team}/`)}>{row.name}</a>

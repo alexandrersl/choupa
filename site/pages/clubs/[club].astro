@@ -28,7 +28,7 @@ const pools = [...new Set(club.teams.map(({ pool }) => pool.pool))].sort();
     <div class="wrap team-hero">
       <ClubBadge club={club.name} size="large" />
       <div>
-        <h1 class="hero-title">{club.name}</h1>
+        <h1 class="hero-title" data-club-group={club.id} data-keep-place>{club.name} <span class="my-tag">Mon club</span></h1>
         {
           (club.fullName || club.town) && (
             <p class="hero-sub hero-sub-strong">

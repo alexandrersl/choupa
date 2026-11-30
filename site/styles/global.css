@@ -2153,8 +2153,14 @@ h2 {
 /* The followed team stands out in standings and match lists. */
 
 .standings tr.is-mine > *,
+.mini-table tr.is-mine > *,
+.team-list-item.is-mine,
+.podium li.is-mine {
+  background: color-mix(in srgb, var(--accent) 7%, var(--surface));
+}
+
+.standings tr.is-mine > *,
 .mini-table tr.is-mine > * {
-  background: var(--fill);
   font-weight: 650;
 }
 
@@ -2803,13 +2809,15 @@ h2 {
 
 /* Rows take the rounded corners of their list, so that a background never overflows them. */
 .match-list > li:first-child,
-.team-matches > li:first-child {
+.team-matches > li:first-child,
+.team-list > li:first-child {
   border-top-left-radius: calc(var(--radius) - 1px);
   border-top-right-radius: calc(var(--radius) - 1px);
 }
 
 .match-list > li:last-child,
-.team-matches > li:last-child {
+.team-matches > li:last-child,
+.team-list > li:last-child {
   border-bottom-left-radius: calc(var(--radius) - 1px);
   border-bottom-right-radius: calc(var(--radius) - 1px);
 }
@@ -3005,22 +3013,6 @@ h2 {
 
 /* Matches page: the followed team's pool comes first */
 
-.my-pool-tag {
-  display: none;
-  margin-left: 0.5rem;
-  padding: 0.05rem 0.5rem;
-  border-radius: 999px;
-  background: var(--accent);
-  color: var(--surface);
-  font-size: 0.72rem;
-  font-weight: 600;
-  vertical-align: 0.1em;
-}
-
-.is-my-pool .my-pool-tag {
-  display: inline-block;
-}
-
 .is-my-pool .pool-group-title a {
   color: var(--ink);
 }
@@ -3037,4 +3029,64 @@ a:has(> .badge):hover {
 a:has(> .badge):hover > span:not(.badge) {
   text-decoration: underline;
   text-underline-offset: 0.2em;
+}
+
+/* "Ma poule", "Mon club", "Mon équipe": the same blue label and outline as on the matches page. */
+
+.my-tag {
+  display: none;
+  margin-left: 0.5rem;
+  padding: 0.1rem 0.55rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--surface);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  white-space: nowrap;
+  vertical-align: 0.3em;
+}
+
+.hero-title .my-tag {
+  font-size: 0.8rem;
+  vertical-align: 0.6em;
+}
+
+.is-my-pool .my-tag,
+.is-my-club .my-tag {
+  display: inline-block;
+}
+
+.pool-card.is-my-pool,
+.is-my-club .team-list {
+  border-color: var(--accent);
+}
+
+.podium li.is-mine {
+  margin: 0 -0.5rem;
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+  border-radius: 8px;
+}
+
+@media (max-width: 63.99rem) {
+  .podium li.is-mine {
+    display: flex;
+  }
+}
+
+.pool-switch a.is-my-pool {
+  position: relative;
+}
+
+.pool-switch a.is-my-pool::after {
+  content: '';
+  position: absolute;
+  top: 0.15rem;
+  right: 0.15rem;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 2px var(--bg);
 }

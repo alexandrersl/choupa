@@ -121,7 +121,8 @@ Critère : le propriétaire valide le rendu sur le site en ligne.
       résultats, carte d'abonnement au calendrier, classement de la poule avec l'équipe surlignée.
       Sans équipe choisie, il invite à en choisir une. Les matchs jour par jour passent sur `/matchs/`.
       L'équipe suivie est aussi surlignée dans les classements et les listes de matchs.
-      Sur la page Matchs, sa poule passe en premier chaque jour (« Ma poule »).
+      Sa poule et son club sont mis en avant partout (étiquettes « Ma poule » et « Mon club », contour bleu,
+      en tête des listes) : pages Matchs, Classements, Clubs, en-têtes de poule et de club.
 - [x] Un fichier `.ics` par équipe, avec UID stables, fuseau `Europe/Paris`, lieu et durée de 2 h.
       `/calendriers/<équipe>.ics`, vérifié par ical.js dans les tests. Report sans date : événement annulé ;
       nouvelle date : l'événement se déplace (même UID).

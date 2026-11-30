@@ -24,6 +24,13 @@ function write(teamId: string | null): void {
   }
 }
 
+/** Puts an element before its first sibling of the same kind, so that a heading above them stays in place. */
+function moveFirst(element: HTMLElement, key: string): void {
+  const parent = element.parentElement;
+  const first = parent ? [...parent.children].find((child) => child instanceof HTMLElement && key in child.dataset) : undefined;
+  if (parent && first && first !== element) parent.insertBefore(element, first);
+}
+
 function highlight(teamId: string | null): void {
   for (const el of document.querySelectorAll<HTMLElement>('.is-mine')) el.classList.remove('is-mine');
   if (teamId) {
@@ -33,13 +40,22 @@ function highlight(teamId: string | null): void {
     }
   }
 
-  // Lists grouped by pool (the matches page) show the followed team's pool first.
-  const pool = teamId ? document.querySelector<HTMLElement>(`button[data-pick="${CSS.escape(teamId)}"]`)?.dataset.pool : undefined;
-  for (const group of document.querySelectorAll<HTMLElement>('[data-pool-group]')) {
-    const mine = group.dataset.poolGroup === pool;
-    group.classList.toggle('is-my-pool', mine);
-    if (mine) group.parentElement?.prepend(group);
-  }
+  // The followed team's pool and club are marked ("Ma poule", "Mon club") and, in lists, moved first.
+  // Elements with data-keep-place (titles, the A-F switch) are only marked.
+  const pick = teamId ? document.querySelector<HTMLElement>(`button[data-pick="${CSS.escape(teamId)}"]`) : null;
+  const mark = (selector: string, value: string | undefined, key: 'poolGroup' | 'clubGroup', className: string): void => {
+    for (const group of document.querySelectorAll<HTMLElement>(selector)) {
+      const mine = value !== undefined && group.dataset[key] === value;
+      group.classList.toggle(className, mine);
+      if (mine && !('keepPlace' in group.dataset)) {
+        moveFirst(group, key);
+        const town = group.parentElement?.closest<HTMLElement>('[data-town-group]');
+        if (town) moveFirst(town, 'townGroup');
+      }
+    }
+  };
+  mark('[data-pool-group]', pick?.dataset.pool, 'poolGroup', 'is-my-pool');
+  mark('[data-club-group]', pick?.dataset.club, 'clubGroup', 'is-my-club');
 }
 
 /** The home page loads the "my team" block of the followed team (one static file per team). */
