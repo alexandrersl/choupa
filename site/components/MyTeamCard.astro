@@ -1,0 +1,89 @@
+---
+import TeamBadge from './TeamBadge.astro';
+import { BUILD_DAY, href, loadCurrentSeason } from '../lib/data.ts';
+import { dayOf, longDay, shortDay, timeOf } from '../lib/dates.ts';
+import { directionsUrl } from '../lib/links.ts';
+import { formOf, teamView, venueOf } from '../lib/views.ts';
+
+interface Props {
+  teamId: string;
+}
+
+const season = loadCurrentSeason();
+const view = teamView(season, Astro.props.teamId, BUILD_DAY);
+const { team, pool, standing, next } = view;
+const last = [...view.firstLeg, ...view.secondLeg]
+  .filter((m) => m.outcome !== null)
+  .sort((a, b) => b.match.date.localeCompare(a.match.date))[0];
+const form = formOf(pool, team.id);
+const venue = next ? venueOf(season, next.match) : null;
+const ordinal = (n: number): string => (n === 1 ? '1er' : `${n}e`);
+---
+
+<article class="my-team" aria-labelledby={`mon-equipe-${team.id}`}>
+  <div class="my-team-head">
+    <TeamBadge team={team} size="large" />
+    <div>
+      <p class="my-team-kicker">Mon équipe</p>
+      <h2 id={`mon-equipe-${team.id}`}><a href={href(`equipes/${team.id}/`)}>{team.name}</a></h2>
+      <p class="my-team-rank">
+        {ordinal(standing.rank)} sur {view.teamsInPool} en poule {pool.pool}, {standing.points} points
+        {
+          form.length > 0 && (
+            <span class="form" aria-label={`Derniers résultats : ${form.map((r) => (r === 'V' ? 'victoire' : 'défaite')).join(', ')}`}>
+              {form.map((r) => (
+                <span class:list={['form-dot', 'form-dot-small', r === 'V' ? 'is-won' : 'is-lost']} aria-hidden="true">{r}</span>
+              ))}
+            </span>
+          )
+        }
+      </p>
+    </div>
+  </div>
+  <div class="my-team-body">
+    <div>
+      <h3>Prochain match</h3>
+      {
+        next ? (
+          <>
+            <p class="my-team-when">{longDay(dayOf(next.match.date))} à {timeOf(next.match.date)}</p>
+            <p>
+              {next.atHome ? 'Reçoit' : 'Chez'} <a href={href(`equipes/${next.opponent.id}/`)}>{next.opponent.name}</a>
+            </p>
+            <p class="muted">
+              {next.match.venue}
+              {venue && (
+                <>
+                  {' '}
+                  <a class="directions" href={directionsUrl(venue)}>Itinéraire</a>
+                </>
+              )}
+            </p>
+          </>
+        ) : (
+          <p class="muted">Aucun match à venir avec une date fixée.</p>
+        )
+      }
+    </div>
+    <div>
+      <h3>Dernier résultat</h3>
+      {
+        last ? (
+          <p>
+            <span class:list={['form-dot', 'form-dot-small', last.outcome === 'V' ? 'is-won' : 'is-lost']} aria-hidden="true">{last.outcome}</span>
+            <span class="visually-hidden">{last.outcome === 'V' ? 'Victoire' : 'Défaite'}</span>{' '}
+            <strong>{last.score}</strong> {last.atHome ? 'contre' : 'chez'} {last.opponent.name}
+            <span class="muted">, {shortDay(dayOf(last.match.date))}</span>
+          </p>
+        ) : (
+          <p class="muted">Pas encore de match joué.</p>
+        )
+      }
+    </div>
+  </div>
+  <p class="my-team-links">
+    <a href={href(`equipes/${team.id}/`)}>Tous les matchs</a>
+    <a href={href(`equipes/${team.id}/#agenda`)}>Ajouter à mon agenda</a>
+    <a href={href(`poules/${pool.pool.toLowerCase()}/`)}>Classement de la poule {pool.pool}</a>
+  </p>
+</article>

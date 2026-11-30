@@ -1,4 +1,4 @@
-import type { Club, ClubsData, Leg, Match, PoolData, Team } from '../../core/model.ts';
+import type { Club, ClubsData, Leg, Match, PoolData, Team, Venue, VenuesData } from '../../core/model.ts';
 import { computeStandings, type StandingRow } from '../../core/standings.ts';
 import { dayOf, dayRange, weekOf, type DayKey } from './dates.ts';
 import { slugify } from '../../core/slug.ts';
@@ -11,9 +11,11 @@ export interface SeasonView {
   teamById: Map<string, { team: Team; pool: PoolData }>;
   /** Town and full name of the clubs, by club id; empty when data/ has no clubs file. */
   clubById: Map<string, Club>;
+  /** Halls by id; empty when data/ has no halls file. */
+  venueById: Map<number, Venue>;
 }
 
-export function buildSeason(pools: PoolData[], clubs?: ClubsData): SeasonView {
+export function buildSeason(pools: PoolData[], clubs?: ClubsData, venues?: VenuesData): SeasonView {
   if (pools.length === 0) {
     throw new Error('Aucune poule dans data/');
   }
@@ -36,6 +38,7 @@ export function buildSeason(pools: PoolData[], clubs?: ClubsData): SeasonView {
     fetchedAt: pools.map((p) => p.fetchedAt).sort().at(-1)!,
     teamById,
     clubById: new Map((clubs?.clubs ?? []).map((club) => [club.id, club])),
+    venueById: new Map((venues?.venues ?? []).map((venue) => [venue.id, venue])),
   };
 }
 
@@ -265,8 +268,8 @@ export interface ClubView extends ClubSummary {
   upcoming: DatedMatch[];
   /** Last results of the club's teams, most recent first. */
   recent: DatedMatch[];
-  /** Halls where the club plays its home matches, most used first. */
-  venues: string[];
+  /** Halls where the club plays its home matches, most used first, with their town when known. */
+  venues: { name: string; venue: Venue | null }[];
 }
 
 export function clubView(season: SeasonView, clubId: string, today: DayKey, limit = 6): ClubView {
@@ -283,8 +286,12 @@ export function clubView(season: SeasonView, clubId: string, today: DayKey, limi
   }
   const all = [...matches.values()];
   const venueCount = new Map<string, number>();
+  const venueByName = new Map<string, Venue | null>();
   for (const { match } of all) {
-    if (ids.has(match.home) && match.venue) venueCount.set(match.venue, (venueCount.get(match.venue) ?? 0) + 1);
+    if (ids.has(match.home) && match.venue) {
+      venueCount.set(match.venue, (venueCount.get(match.venue) ?? 0) + 1);
+      venueByName.set(match.venue, venueByName.get(match.venue) ?? venueOf(season, match));
+    }
   }
 
   return {
@@ -302,7 +309,7 @@ export function clubView(season: SeasonView, clubId: string, today: DayKey, limi
       .filter(({ match }) => hasResult(match))
       .sort((a, b) => b.match.date.localeCompare(a.match.date))
       .slice(0, limit),
-    venues: [...venueCount].sort((a, b) => b[1] - a[1]).map(([venue]) => venue),
+    venues: [...venueCount].sort((a, b) => b[1] - a[1]).map(([name]) => ({ name, venue: venueByName.get(name) ?? null })),
   };
 }
 
@@ -315,4 +322,9 @@ export function clubsByTown(season: SeasonView): { town: string | null; clubs: C
   return [...groups]
     .sort(([a], [b]) => (a === null ? 1 : b === null ? -1 : a.localeCompare(b, 'fr')))
     .map(([town, clubs]) => ({ town, clubs }));
+}
+
+/** Hall of a match, with its town, when the halls file knows it. */
+export function venueOf(season: SeasonView, match: Match): Venue | null {
+  return match.venueId === null ? null : (season.venueById.get(match.venueId) ?? null);
 }

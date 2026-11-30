@@ -30,6 +30,7 @@ const teams = new Map(pool.teams.map((t) => [t.id, t]));
     {
       rows.map((row) => (
         <tr
+          data-team={row.team}
           class:list={{
             'zone-up': row.rank <= zones.up,
             'zone-down': row.rank > rows.length - zones.down,

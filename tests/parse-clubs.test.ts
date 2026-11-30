@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { StructureError } from '../scraper/model.ts';
-import { buildClubs, parseClubsPage, parsePlansPage } from '../scraper/parse-clubs.ts';
+import { buildClubs, buildVenues, parseClubsPage, parsePlansPage, parseVenues } from '../scraper/parse-clubs.ts';
 import { CAPTURED_AT, CURRENT_POOL_FIXTURES, parseFixture, readFixture } from './helpers.ts';
 
 const pools = CURRENT_POOL_FIXTURES.map((name) => parseFixture(name).data);
@@ -55,5 +55,27 @@ describe('clubs of the season', () => {
     const { data: partial, warnings: issues } = buildClubs(pools, townClubs.filter((t) => t.town !== 'Avoine'), teamTowns, CAPTURED_AT);
     expect(issues).toEqual([expect.stringMatching(/^USEAB : commune/)]);
     expect(partial.clubs.find((c) => c.id === 'useab')?.fullName).toBeNull();
+  });
+});
+
+describe('halls', () => {
+  const venues = parseVenues(readFixture('plans.html'));
+
+  it('reads every hall of the plans page with its town, including the "other halls" tab', () => {
+    expect(venues.find((v) => v.id === 22)).toEqual({ id: 22, name: 'Gymnase Louis Stanichit', town: 'Saint-Cyr-sur-Loire' });
+    expect(venues.find((v) => v.id === 16)).toEqual({ id: 16, name: 'Gymnase Guynemer', town: 'Amboise' });
+  });
+
+  it('knows the hall of every match of the season', () => {
+    const { data: halls, warnings: issues } = buildVenues(pools, venues, CAPTURED_AT);
+    expect(issues).toEqual([]);
+    const ids = new Set(halls.venues.map((v) => v.id));
+    const matches = pools.flatMap((p) => p.matches);
+    expect(matches.every((m) => m.venueId !== null && ids.has(m.venueId))).toBe(true);
+  });
+
+  it('warns about a hall missing from the plans page', () => {
+    const { warnings: issues } = buildVenues(pools, venues.filter((v) => v.id !== 22), CAPTURED_AT);
+    expect(issues).toEqual([expect.stringMatching(/^gymnase 22 /)]);
   });
 });

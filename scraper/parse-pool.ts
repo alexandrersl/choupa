@@ -26,6 +26,7 @@ interface CalendarEntry {
   dateText: string;
   hourText: string;
   venue: string;
+  venueId: number | null;
   starred: boolean;
 }
 
@@ -98,6 +99,7 @@ export function parsePoolPage(html: string, fetchedAt: string): ParsedPoolPage {
       home,
       away,
       venue: entry.venue,
+      venueId: entry.venueId,
       status: result.status,
       sets: result.sets,
       postponed: isPostponed ? { rescheduled: entry.starred, requestedBy: null } : null,
@@ -217,11 +219,20 @@ function readCalendar($: CheerioAPI): CalendarEntry[] {
         dateText: rawDate.replace(/\s*\*$/, ''),
         hourText: cellText($, cells[4]),
         venue: cellText($, cells[5]),
+        venueId: readVenueId($(cells[5]).find('a[data-gymnase]').attr('data-gymnase')),
         starred: rawDate.endsWith('*'),
       });
     }
   }
   return entries;
+}
+
+function readVenueId(value: string | undefined): number | null {
+  if (value === undefined) return null;
+  if (!/^\d+$/.test(value)) {
+    throw new StructureError(`Identifiant de gymnase inattendu : « ${value} »`);
+  }
+  return Number(value);
 }
 
 function readSetCells($: CheerioAPI, row: AnyNode): (number | null)[] {

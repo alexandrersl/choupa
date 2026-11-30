@@ -1,0 +1,251 @@
+{
+  "season": 2026,
+  "fetchedAt": "2026-11-30T10:56:08+01:00",
+  "venues": [
+    {
+      "id": 1,
+      "name": "Gymnases M. Kobzik et S.Barc",
+      "town": "Notre Dame d'Oé"
+    },
+    {
+      "id": 2,
+      "name": "Gymnase municipal",
+      "town": "Luynes"
+    },
+    {
+      "id": 3,
+      "name": "Gymnase d'Esvres",
+      "town": "Esvres"
+    },
+    {
+      "id": 4,
+      "name": "Gymnase François Clouet",
+      "town": "Tours"
+    },
+    {
+      "id": 5,
+      "name": "Salle Omnisports",
+      "town": "Beaumont-en-Véron"
+    },
+    {
+      "id": 6,
+      "name": "Gymnase Alain Foucher",
+      "town": "Azay-sur-Cher"
+    },
+    {
+      "id": 7,
+      "name": "Gymnase Bellevue",
+      "town": "Azay-le-Rideau"
+    },
+    {
+      "id": 8,
+      "name": "Gymnase BA 705",
+      "town": "Tours"
+    },
+    {
+      "id": 9,
+      "name": "Gymnase des Aigremonts",
+      "town": "Bléré"
+    },
+    {
+      "id": 10,
+      "name": "Gymnase municipal",
+      "town": "Château-Renault"
+    },
+    {
+      "id": 11,
+      "name": "Gymnase Danguillaume (Chambray)",
+      "town": "Chambray-lès-Tours"
+    },
+    {
+      "id": 12,
+      "name": "Gymnase Corneille",
+      "town": "Tours"
+    },
+    {
+      "id": 13,
+      "name": "Salle Gazélec",
+      "town": "Saint-Cyr-sur-Loire"
+    },
+    {
+      "id": 14,
+      "name": "Gymnase Cosec",
+      "town": "Loches"
+    },
+    {
+      "id": 15,
+      "name": "Gymnase Beaulieu",
+      "town": "Joué-lès-Tours"
+    },
+    {
+      "id": 16,
+      "name": "Gymnase Guynemer",
+      "town": "Amboise"
+    },
+    {
+      "id": 17,
+      "name": "Gymnase Claude Ménard",
+      "town": "Amboise"
+    },
+    {
+      "id": 18,
+      "name": "Gymnase Jean Mermoz",
+      "town": "Tours"
+    },
+    {
+      "id": 19,
+      "name": "Gymnase Léo Lagrange",
+      "town": "Montlouis-sur-Loire"
+    },
+    {
+      "id": 20,
+      "name": "Gymnase de Bois-Foucher",
+      "town": "Monts"
+    },
+    {
+      "id": 21,
+      "name": "Gymnase municipal",
+      "town": "Pocé-sur-Cisse"
+    },
+    {
+      "id": 22,
+      "name": "Gymnase Louis Stanichit",
+      "town": "Saint-Cyr-sur-Loire"
+    },
+    {
+      "id": 23,
+      "name": "Gymnase Vaugourdon",
+      "town": "Monts"
+    },
+    {
+      "id": 24,
+      "name": "Gymnase des Grands-Champs",
+      "town": "Saint-Avertin"
+    },
+    {
+      "id": 25,
+      "name": "Gymnase de la Manse",
+      "town": "Sainte-Maure-de-Touraine"
+    },
+    {
+      "id": 26,
+      "name": "Gymnase municipal",
+      "town": "Villeperdue"
+    },
+    {
+      "id": 27,
+      "name": "Gymnase Vaucanson",
+      "town": "Tours"
+    },
+    {
+      "id": 28,
+      "name": "Salle Omnisports USEAB",
+      "town": "Avoine"
+    },
+    {
+      "id": 29,
+      "name": "Gymnase Montaigne",
+      "town": "Tours"
+    },
+    {
+      "id": 30,
+      "name": "Gymnase municipal",
+      "town": "Nouzilly"
+    },
+    {
+      "id": 31,
+      "name": "Gymnase Moulin Maillet",
+      "town": "Mettray"
+    },
+    {
+      "id": 32,
+      "name": "Gymnase de la Rabière",
+      "town": "Joué-lès-Tours"
+    },
+    {
+      "id": 33,
+      "name": "Lulu Parc",
+      "town": "Rochecorbon"
+    },
+    {
+      "id": 34,
+      "name": "Lac des Bretonnières",
+      "town": "Joué-lès-Tours"
+    },
+    {
+      "id": 35,
+      "name": "Parc de la Gloriette",
+      "town": "Tours"
+    },
+    {
+      "id": 36,
+      "name": "Ile d'Or",
+      "town": "Amboise"
+    },
+    {
+      "id": 37,
+      "name": "Gymnase Léon Brûlon",
+      "town": "Saint-Avertin"
+    },
+    {
+      "id": 38,
+      "name": "Gymnase du SUAPS",
+      "town": "Tours"
+    },
+    {
+      "id": 39,
+      "name": "Gymnase du Hameau",
+      "town": "Sully-sur-Loire"
+    },
+    {
+      "id": 44,
+      "name": "Gymnase Elie Amiand",
+      "town": "Vouvray"
+    },
+    {
+      "id": 46,
+      "name": "Gymnase Hubert Henno",
+      "town": "Joué-lès-Tours"
+    },
+    {
+      "id": 47,
+      "name": "Gymnase Rousier 1",
+      "town": "Loches"
+    },
+    {
+      "id": 48,
+      "name": "Gymnase Michel Pichaud",
+      "town": "Avoine"
+    },
+    {
+      "id": 50,
+      "name": "Gymnase Marine Cotereau",
+      "town": "Neuillé-Pont-Pierre"
+    },
+    {
+      "id": 51,
+      "name": "Gymnase Danguillaume (Ballan)",
+      "town": "Ballan-Miré"
+    },
+    {
+      "id": 52,
+      "name": "Gymnase des Hautes Varennes",
+      "town": "Monts"
+    },
+    {
+      "id": 53,
+      "name": "Gymnase de la Bafauderie",
+      "town": "Montbazon"
+    },
+    {
+      "id": 54,
+      "name": "Gymnase du collège",
+      "town": "Neuillé-Pont-Pierre"
+    },
+    {
+      "id": 55,
+      "name": "Gymnase Rousier 2",
+      "town": "Loches"
+    }
+  ]
+}

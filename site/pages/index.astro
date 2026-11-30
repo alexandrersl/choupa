@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import MatchRow from '../components/MatchRow.astro';
+import MyTeamCard from '../components/MyTeamCard.astro';
 import StandingsMini from '../components/StandingsMini.astro';
 import { BUILD_DAY, href, loadCurrentSeason } from '../lib/data.ts';
 import { addDays, dayOf, longDay, weekOf } from '../lib/dates.ts';
@@ -30,6 +31,17 @@ const byDay = days.map((day) => {
   <div class="page-head wrap">
     <h1>Matchs</h1>
     <p class="page-sub">Toutes les poules, jour par jour.</p>
+  </div>
+
+  <div class="wrap my-team-area">
+    <div data-my-team-slot hidden></div>
+    <aside class="follow-prompt" data-my-team-empty>
+      <p>
+        <strong>Suivez votre équipe</strong> pour voir ici son prochain match, son dernier résultat et son classement.
+      </p>
+      <a class="button" href={href('clubs/')}>Choisir mon équipe</a>
+    </aside>
+    {[...season.teamById.keys()].map((id) => <template data-my-team={id}><MyTeamCard teamId={id} /></template>)}
   </div>
 
   <div data-switcher={panelId(BUILD_DAY)}>
@@ -122,12 +134,6 @@ const byDay = days.map((day) => {
               </div>
             ))
           }
-        </section>
-
-        <section class="side-card find-team">
-          <h2>Suivre son club</h2>
-          <p>Prochains matchs et résultats de toutes les équipes d’un club, ou d’une seule équipe.</p>
-          <a class="button" href={href('clubs/')}>Trouver mon club</a>
         </section>
       </aside>
     </div>

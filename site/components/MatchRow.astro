@@ -3,7 +3,9 @@ import type { Match, Team } from '../../core/model.ts';
 import TeamBadge from './TeamBadge.astro';
 import { href } from '../lib/data.ts';
 import { dayOf, shortDay, timeOf } from '../lib/dates.ts';
-import { setScore, winnerOf } from '../lib/views.ts';
+import { directionsUrl } from '../lib/links.ts';
+import { loadCurrentSeason } from '../lib/data.ts';
+import { setScore, venueOf, winnerOf } from '../lib/views.ts';
 
 interface Props {
   match: Match;
@@ -19,13 +21,14 @@ const winner = winnerOf(match);
 const [homeSets, awaySets] = setScore(match);
 const hasResult = match.status === 'validated' || match.status === 'played';
 const waitingForDate = match.status === 'postponed' && !match.postponed?.rescheduled;
+const venue = venueOf(loadCurrentSeason(), match);
 const sides = [
   { team: teams.get(match.home)!, sets: homeSets, side: 'home' },
   { team: teams.get(match.away)!, sets: awaySets, side: 'away' },
 ] as const;
 ---
 
-<li class:list={['match', { 'has-result': hasResult, 'has-day': showDay }]}>
+<li class:list={['match', { 'has-result': hasResult, 'has-day': showDay }]} data-teams={`${match.home} ${match.away}`}>
   <div class="m-when">
     {
       waitingForDate ? (
@@ -71,7 +74,19 @@ const sides = [
         ))}
       </p>
     ) : (
-      !hasResult && <p class="m-foot">{match.venue}</p>
+      !hasResult && (
+        <p class="m-foot">
+          {match.venue}
+          {venue && !waitingForDate && (
+            <>
+              {' '}
+              <a class="directions" href={directionsUrl(venue)} aria-label={`Itinéraire vers ${venue.name}, ${venue.town}`}>
+                Itinéraire
+              </a>
+            </>
+          )}
+        </p>
+      )
     )
   }
 </li>

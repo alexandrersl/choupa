@@ -1,9 +1,10 @@
-import type { ClubsData, PoolData } from '../../core/model.ts';
+import type { ClubsData, PoolData, VenuesData } from '../../core/model.ts';
 import { parisDay, type DayKey } from './dates.ts';
 import { buildSeason, type SeasonView } from './views.ts';
 
 const poolFiles = import.meta.glob<PoolData>('../../data/*/poule-*.json', { eager: true, import: 'default' });
 const clubFiles = import.meta.glob<ClubsData>('../../data/*/clubs.json', { eager: true, import: 'default' });
+const venueFiles = import.meta.glob<VenuesData>('../../data/*/venues.json', { eager: true, import: 'default' });
 
 let cached: SeasonView | undefined;
 
@@ -16,7 +17,8 @@ export function loadCurrentSeason(): SeasonView {
     throw new Error('Aucune donnée dans data/ : lancer `npm run scrape`.');
   }
   const clubs = Object.values(clubFiles).find((c) => c.season === latest);
-  cached = buildSeason(pools.filter((p) => p.season === latest), clubs);
+  const venues = Object.values(venueFiles).find((v) => v.season === latest);
+  cached = buildSeason(pools.filter((p) => p.season === latest), clubs, venues);
   return cached;
 }
 
@@ -25,6 +27,14 @@ export function href(path: string): string {
   const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   return `${base}/${path.replace(/^\//, '')}`;
 }
+
+/** Absolute address of a page or file of the site, for calendars and subscription links. */
+export function absoluteUrl(path: string): string {
+  return new URL(href(path), import.meta.env.SITE).toString();
+}
+
+/** Address of a team's calendar file, relative to the site. */
+export const calendarPath = (teamId: string): string => `calendriers/${teamId}.ics`;
 
 export const SOURCE_URL = 'https://volley37-ufolep-fsgt.fr/';
 

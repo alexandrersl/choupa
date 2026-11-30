@@ -44,7 +44,7 @@ const pool = (matches: Partial<PoolData['matches'][number]>[]): PoolData => ({
     { id: 'b', name: 'B 1', club: 'B' },
   ],
   matches: matches.map((m, i) => ({
-    id: `m${i}`, leg: 'A', round: 1, date: '2026-11-02T20:30:00+01:00', home: 'a', away: 'b', venue: '',
+    id: `m${i}`, leg: 'A', round: 1, date: '2026-11-02T20:30:00+01:00', home: 'a', away: 'b', venue: '', venueId: null,
     status: 'validated', sets: [], postponed: null, forfeit: null, ...m,
   })),
 });

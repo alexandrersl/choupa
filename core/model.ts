@@ -22,6 +22,8 @@ export interface Match {
   home: string;
   away: string;
   venue: string;
+  /** Hall identifier on the source site (`data-gymnase`), the key of `venues.json`. */
+  venueId: number | null;
   status: MatchStatus;
   sets: [number, number][];
   postponed: Postponement | null;
@@ -51,4 +53,16 @@ export interface ClubsData {
   season: number;
   fetchedAt: string;
   clubs: Club[];
+}
+
+export interface Venue {
+  id: number;
+  name: string;
+  town: string;
+}
+
+export interface VenuesData {
+  season: number;
+  fetchedAt: string;
+  venues: Venue[];
 }

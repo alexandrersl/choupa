@@ -13,6 +13,7 @@ try {
   }
   const placed = season.clubs.clubs.filter((club) => club.town !== null).length;
   console.log(`Clubs : ${season.clubs.clubs.length}, dont ${placed} rattachés à une commune.`);
+  console.log(`Gymnases : ${season.venues.venues.length}.`);
   for (const warning of season.warnings) console.warn(`Attention : ${warning}`);
   console.log(written.length === 0 ? 'Aucun changement dans data/.' : `Fichiers mis à jour :\n  ${written.join('\n  ')}`);
 } catch (error) {

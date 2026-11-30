@@ -55,7 +55,8 @@ Ces identifiants ont été relevés le 26/11/2026. Vérifie-les sur les copies d
 ## Modèle de données
 
 Un fichier par poule et par saison : `data/<saison>/poule-<lettre>.json`, plus `data/<saison>/clubs.json`
-(commune et nom complet de chaque club, tirés des pages Clubs et Plans du site source).
+(commune et nom complet de chaque club, tirés des pages Clubs et Plans du site source) et
+`data/<saison>/venues.json` (gymnases : identifiant, nom, commune, tirés de la page Plans).
 
 ```json
 {
@@ -68,7 +69,7 @@ Un fichier par poule et par saison : `data/<saison>/poule-<lettre>.json`, plus `
     "leg": "A", "round": 1,
     "date": "2026-11-04T20:30:00+01:00",
     "home": "eso-4", "away": "rs-saint-cyr-4",
-    "venue": "Gymnases M. Kobzik et S.Barc",
+    "venue": "Gymnases M. Kobzik et S.Barc", "venueId": 1,
     "status": "validated",
     "sets": [[25, 20], [26, 24], [19, 25], [25, 18]],
     "postponed": null,
@@ -94,6 +95,7 @@ Un fichier par poule et par saison : `data/<saison>/poule-<lettre>.json`, plus `
   L'objet reste présent une fois le match rejoué. La date d'origine n'est pas enregistrée :
   le site ne l'affiche plus après un changement de date.
 - `forfeit` : `"home"` ou `"away"` pour l'équipe déclarée forfait, sinon `null`.
+- `venueId` : identifiant du gymnase sur le site source (`data-gymnase`), clé de `venues.json`.
 - `sets` : les scores de chaque set, tels qu'affichés, l'équipe à domicile en premier. Vide si le match
   n'a pas de résultat. Les commentaires libres des équipes ne sont jamais collectés.
 - `fetchedAt` n'est mis à jour que si le reste du fichier change : `data/` ne bouge dans git que

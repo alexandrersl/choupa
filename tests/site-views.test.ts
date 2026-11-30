@@ -166,7 +166,7 @@ describe('clubs', () => {
     const recent = club.recent.map(({ match }) => match.date);
     expect(recent).toEqual([...recent].sort().reverse());
     expect(club.recent.every(({ match }) => match.status === 'validated' || match.status === 'played')).toBe(true);
-    expect(club.venues[0]).toBe('Gymnase Louis Stanichit');
+    expect(club.venues[0]?.name).toBe('Gymnase Louis Stanichit');
   });
 
   it('counts a match between two teams of the same club once', () => {

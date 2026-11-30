@@ -67,7 +67,7 @@ const zoneOf = (row: StandingRow): string | undefined => {
           const team = teams.get(row.team)!;
           const form = forms?.get(row.team) ?? [];
           return (
-            <tr class:list={[zoneOf(row), { 'is-highlight': row.team === highlight }]}>
+            <tr class:list={[zoneOf(row), { 'is-highlight': row.team === highlight }]} data-team={row.team}>
               <td class="c-rank">{mode === 'ratio' ? row.ratioRank : row.rank}</td>
               <th scope="row" class="c-team">
                 <a href={href(`equipes/${team.id}/`)}>

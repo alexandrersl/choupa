@@ -9,6 +9,7 @@ import {
   ScrapeError,
   USER_AGENT,
   clubsFilePath,
+  venuesFilePath,
   formatDataFile,
   politeFetcher,
   poolFilePath,
@@ -37,7 +38,7 @@ describe('scrapeCurrentSeason', () => {
       const html = await fromFixtures(url);
       return url === CLUBS_URL ? html.replace('<div class="clubs">', '<div class="autre">') : html;
     };
-    await expect(scrapeCurrentSeason(broken, CAPTURED_AT)).rejects.toThrow(/Clubs .*div\.clubs/);
+    await expect(scrapeCurrentSeason(broken, CAPTURED_AT)).rejects.toThrow(/Clubs et gymnases .*div\.clubs/);
   });
 
   it('fails as a whole, listing the faulty pool, when one page has changed', async () => {
@@ -61,15 +62,17 @@ describe('scrapeCurrentSeason', () => {
 describe('writeSeason', () => {
   it('writes data/<season>/poule-<letter>.json and clubs.json, and does not rewrite a file when only fetchedAt changed', async () => {
     const dataDir = await mkdtemp(join(tmpdir(), 'volley37-data-'));
-    const { pools, clubs } = await scrapeCurrentSeason(fromFixtures, CAPTURED_AT);
+    const { pools, clubs, venues } = await scrapeCurrentSeason(fromFixtures, CAPTURED_AT);
 
-    const first = await writeSeason(dataDir, { pools, clubs });
-    expect(first).toHaveLength(7);
+    const first = await writeSeason(dataDir, { pools, clubs, venues });
+    expect(first).toHaveLength(8);
     expect((await readdir(join(dataDir, '2026'))).sort()).toEqual([
       'clubs.json',
       ...['a', 'b', 'c', 'd', 'e', 'f'].map((l) => `poule-${l}.json`),
+      'venues.json',
     ]);
     expect(JSON.parse(await readFile(clubsFilePath(dataDir, clubs), 'utf8'))).toEqual(clubs);
+    expect(JSON.parse(await readFile(venuesFilePath(dataDir, venues), 'utf8'))).toEqual(venues);
 
     const poolE = pools.find((p) => p.pool === 'E')!;
     const path = poolFilePath(dataDir, poolE);
@@ -78,11 +81,13 @@ describe('writeSeason', () => {
 
     const laterAt = '2026-11-27T09:00:00+01:00';
     const later = pools.map((p) => ({ ...p, fetchedAt: laterAt }));
-    expect(await writeSeason(dataDir, { pools: later, clubs: { ...clubs, fetchedAt: laterAt } })).toEqual([]);
+    expect(
+      await writeSeason(dataDir, { pools: later, clubs: { ...clubs, fetchedAt: laterAt }, venues: { ...venues, fetchedAt: laterAt } }),
+    ).toEqual([]);
     expect(JSON.parse(await readFile(path, 'utf8')).fetchedAt).toBe(CAPTURED_AT);
 
     const changed = later.map((p) => (p.pool === 'E' ? { ...p, matches: p.matches.slice(1) } : p));
-    expect(await writeSeason(dataDir, { pools: changed, clubs })).toEqual([path]);
+    expect(await writeSeason(dataDir, { pools: changed, clubs, venues })).toEqual([path]);
   });
 
   it('formats a file with a final newline', async () => {

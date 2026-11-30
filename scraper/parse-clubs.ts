@@ -1,5 +1,5 @@
 import { load } from 'cheerio';
-import type { Club, ClubsData, PoolData } from '../core/model.ts';
+import type { Club, ClubsData, PoolData, Venue, VenuesData } from '../core/model.ts';
 import { slugify } from '../core/slug.ts';
 import { StructureError } from './model.ts';
 import { cleanText } from './text.ts';
@@ -120,5 +120,44 @@ export function buildClubs(pools: PoolData[], townClubs: TownClubs[], teamTowns:
   return {
     data: { season: pools[0]!.season, fetchedAt, clubs: clubs.sort((a, b) => a.name.localeCompare(b.name, 'fr')) },
     warnings,
+  };
+}
+
+/**
+ * Halls of the plans page (?page_id=75), in every tab (pools, beach volley, other halls):
+ * each `a.lk_plan[data-gymnase]` link is followed by its town in brackets.
+ */
+export function parseVenues(html: string): Venue[] {
+  const $ = load(html);
+  const venues = new Map<number, Venue>();
+  for (const link of $('#tabs a.lk_plan[data-gymnase]').toArray()) {
+    const id = Number($(link).attr('data-gymnase'));
+    const name = cleanText($(link).text());
+    const town = cleanText($(link).nextAll('i, strong').first().text()).replace(/^\(\s*|\s*\)$/g, '');
+    if (!Number.isInteger(id) || !name || !town) {
+      throw new StructureError(`Page des plans : gymnase incomplet (« ${name || '?'} »)`);
+    }
+    const known = venues.get(id);
+    if (known && (known.name !== name || known.town !== town)) {
+      throw new StructureError(`Page des plans : le gymnase ${id} a deux noms ou deux communes`);
+    }
+    venues.set(id, { id, name, town });
+  }
+  if (venues.size === 0) {
+    throw new StructureError('Page des plans : aucun gymnase trouvé');
+  }
+  return [...venues.values()].sort((a, b) => a.id - b.id);
+}
+
+/** Halls file of the season, with a warning for every hall used by a match but absent from the plans page. */
+export function buildVenues(pools: PoolData[], venues: Venue[], fetchedAt: string): { data: VenuesData; warnings: string[] } {
+  const known = new Set(venues.map((v) => v.id));
+  const missing = new Map<number, string>();
+  for (const match of pools.flatMap((p) => p.matches)) {
+    if (match.venueId !== null && !known.has(match.venueId)) missing.set(match.venueId, match.venue);
+  }
+  return {
+    data: { season: pools[0]!.season, fetchedAt, venues },
+    warnings: [...missing].map(([id, name]) => `gymnase ${id} (« ${name} ») absent de la page des plans : pas d’itinéraire`),
   };
 }

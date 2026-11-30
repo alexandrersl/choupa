@@ -2,20 +2,18 @@
 
 ## État
 
-- Étapes 0, 1 et 2 terminées le 27/11/2026. Le site est en ligne : https://alexandrersl.github.io/choupa/
-- Étape en cours : 2 bis (design), en attente de validation du propriétaire sur son téléphone.
-  Ergonomie inspirée des sites et applis de ligues sportives (FotMob, Premier League, LNV, Volleyball World) :
-  barre de navigation en bas, sélecteur de jour et de journée, une ligne par équipe dans les matchs,
-  zones de montée et de descente. Style : monochrome et sobre, à la manière des applis récentes ;
-  une première version aux couleurs du volley a été refusée.
-- Étape suivante : 3 (mon équipe et calendrier).
+- Étapes 0, 1 et 2 terminées le 27/11/2026, étape 2 bis (design) le 30/11/2026.
+  Le site est en ligne : https://alexandrersl.github.io/choupa/
+- Étape en cours : 3 (mon équipe et calendrier). Tout est fait et en ligne ; reste le critère, qui demande
+  un essai réel par le propriétaire : s'abonner depuis Google Agenda et depuis un iPhone.
+- Étape suivante : 4 (automatisation).
 - Le site est reconstruit à chaque push sur `main` et chaque matin à 5 h 30 (heure d'hiver) :
   « matchs du jour » et « cette semaine » sont calculés au moment de la construction.
   Les données, elles, ne sont pas encore collectées automatiquement (étape 4) : `npm run scrape` à la main.
 - Le projet tourne sur Node 26 (LTS en cours, `.nvmrc`). Astro 7 exige Node 22.23 ou plus.
   Sur la machine de développement, Node 26 est installé avec nvm sans changer la version par défaut :
   faire `nvm use` dans le dossier du projet.
-- `npm test` (141 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
+- `npm test` (156 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
 - Dernière mise à jour : 30/11/2026
 
 ## Questions ouvertes
@@ -51,15 +49,12 @@ Modèle de données :
   un nombre (l'accueil cite une ancienne équipe « CSA BA 705 »). À vérifier avant de collecter les archives (étape 5).
 - Poules à 11 équipes : l'équipe exempte de chaque journée n'est pas enregistrée ; elle se déduit des
   matchs de la journée. À revoir si le site en a besoin à l'étape 2.
-- Thème : clair ou sombre selon le réglage du téléphone, sans bouton pour forcer l'un ou l'autre.
-  À ajouter si on le demande (ce serait du JavaScript de « bascule d'affichage »).
-- Gymnases : seul le nom est enregistré (`venue`). L'identifiant du site (`data-gymnase`) permettrait de
-  relier un match à la commune donnée par la page Plans. À ajouter si l'étape 3 en a besoin.
 - Commentaires libres des équipes (motif d'un report) : non collectés par prudence, ils peuvent contenir des noms.
-- Adresse des gymnases : seuls le nom et la commune sont dans les pages. L'adresse passe par
-  `admin-ajax.php`, qu'on n'appelle pas. Est-ce suffisant pour le lien d'itinéraire de l'étape 3 ?
-- Heure de début dans les calendriers `.ics` (étape 3) : l'heure affichée, ou 30 minutes plus tard
-  (début contractuel du match selon l'article 10) ?
+- Adresse des gymnases : seuls le nom et la commune sont dans les pages (l'adresse passe par
+  `admin-ajax.php`, qu'on n'appelle pas). L'itinéraire est une recherche « gymnase, commune » dans Google Maps.
+  À vérifier sur quelques gymnases : si la recherche tombe mal, demander les adresses à la commission.
+- Heure dans les calendriers `.ics` : choix du 30/11/2026, l'heure affichée par le site (heure de rendez-vous),
+  avec la mention de l'article 10 dans la description. À revoir si les joueurs préfèrent l'heure de début.
 
 Divers :
 
@@ -109,16 +104,21 @@ Ajoutée le 27/11/2026 : le premier design ne convenait pas.
       devient « Clubs ». L'ancienne adresse `/equipes/` redirige vers `/clubs/`.
 - [x] Mise en page pour ordinateur : colonne latérale, classement détaillé, grilles (inspirée de FotMob,
       ESPN et Premier League en version bureau).
-- [ ] Validation par le propriétaire, sur téléphone et sur ordinateur.
+- [x] Validation par le propriétaire, sur téléphone et sur ordinateur (30/11/2026).
 
 Critère : le propriétaire valide le rendu sur le site en ligne.
 
 ## Étape 3 — Mon équipe et calendrier
 
-- [ ] Choix de l'équipe favorite, mémorisé dans le navigateur, mis en avant dès l'accueil.
-- [ ] Un fichier `.ics` par équipe, avec UID stables, fuseau `Europe/Paris`, lieu et durée de 2 h.
-- [ ] Boutons « S'abonner » (Google Agenda, Apple, Outlook) et « Télécharger ».
-- [ ] Lien d'itinéraire vers le gymnase sur chaque match.
+- [x] Choix de l'équipe favorite, mémorisé dans le navigateur, mis en avant dès l'accueil.
+      Bouton « Suivre cette équipe » sur la page équipe ; carte « Mon équipe » en tête de l'accueil ;
+      l'équipe suivie est surlignée dans les classements et les listes de matchs.
+- [x] Un fichier `.ics` par équipe, avec UID stables, fuseau `Europe/Paris`, lieu et durée de 2 h.
+      `/calendriers/<équipe>.ics`, vérifié par ical.js dans les tests. Report sans date : événement annulé ;
+      nouvelle date : l'événement se déplace (même UID).
+- [x] Boutons « S'abonner » (Google Agenda, Apple, Outlook) et « Télécharger ».
+- [x] Lien d'itinéraire vers le gymnase sur chaque match (gymnases et communes tirés de la page Plans).
+- [ ] Essai réel d'abonnement dans Google Agenda et sur iPhone (à faire par le propriétaire).
 
 Critère : l'abonnement fonctionne dans Google Agenda et sur iPhone, et un report modifié dans `data/` se répercute.
 

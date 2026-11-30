@@ -83,6 +83,10 @@
   box-sizing: border-box;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 html {
   -webkit-text-size-adjust: 100%;
   scroll-padding-top: 7rem;
@@ -1875,5 +1879,250 @@ h2 {
 
   .area-table {
     grid-area: table;
+  }
+}
+
+/* Followed team, calendars, directions */
+
+.my-team-area {
+  margin-bottom: 1.25rem;
+}
+
+.follow-prompt {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.25rem;
+  padding: 1rem 1.1rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.follow-prompt p {
+  flex: 1 1 16rem;
+  margin: 0;
+  color: var(--muted);
+}
+
+.follow-prompt strong {
+  color: var(--ink);
+}
+
+.my-team {
+  padding: 1.1rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.my-team-head {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.my-team-kicker {
+  margin: 0;
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.my-team-head h2 {
+  font-size: 1.5rem;
+  font-weight: 750;
+}
+
+.my-team-head h2 a {
+  color: var(--ink);
+}
+
+.my-team-rank {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.6rem;
+  margin: 0.2rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.my-team-body {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+.my-team-body h3 {
+  margin-bottom: 0.3rem;
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+.my-team-body p {
+  margin: 0.15rem 0 0;
+}
+
+.my-team-when {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.my-team-when::first-letter {
+  text-transform: uppercase;
+}
+
+.my-team-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.25rem;
+  margin: 1rem 0 0;
+  font-size: 0.9rem;
+  font-weight: 550;
+}
+
+@media (min-width: 48rem) {
+  .my-team-body {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.follow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.75rem;
+  padding: 0.45rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.follow[hidden] {
+  display: none;
+}
+
+.follow svg {
+  width: 1.05rem;
+  height: 1.05rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linejoin: round;
+}
+
+.follow[aria-pressed='true'] {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--bg);
+}
+
+.follow[aria-pressed='true'] svg {
+  fill: currentColor;
+}
+
+.button-small {
+  margin-top: 0.75rem;
+  padding: 0.45rem 0.95rem;
+  font-size: 0.875rem;
+}
+
+.directions {
+  margin-left: 0.35rem;
+  font-weight: 550;
+  white-space: nowrap;
+}
+
+.directions::before {
+  content: '';
+  display: inline-block;
+  width: 0.7em;
+  height: 0.7em;
+  margin-right: 0.25em;
+  border-radius: 50% 50% 50% 0;
+  border: 1.5px solid currentColor;
+  transform: rotate(-45deg) translate(-0.05em, 0.05em);
+  vertical-align: -0.05em;
+}
+
+.venues li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.agenda-note {
+  margin: 0 0 0.75rem;
+}
+
+.agenda-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.agenda-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 0.9rem;
+  font-weight: 550;
+  text-align: center;
+}
+
+.agenda-button:hover {
+  text-decoration: none;
+  background: var(--hover);
+}
+
+.agenda-download {
+  color: var(--muted);
+}
+
+/* The followed team stands out in standings and match lists. */
+
+.standings tr.is-mine > *,
+.mini-table tr.is-mine > * {
+  background: var(--fill);
+  font-weight: 650;
+}
+
+.match.is-mine {
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+@media (min-width: 64rem) {
+  .team-layout {
+    grid-template-areas:
+      'matches next'
+      'matches agenda'
+      'matches form'
+      'matches table';
+    grid-template-rows: auto auto auto 1fr;
+  }
+
+  .area-agenda {
+    grid-area: agenda;
   }
 }

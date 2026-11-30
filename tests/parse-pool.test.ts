@@ -36,6 +36,7 @@ describe('pool E, season 2026-2027', () => {
       home: 'eso-4',
       away: 'rs-saint-cyr-4',
       venue: 'Gymnases M. Kobzik et S.Barc',
+      venueId: 1,
       status: 'validated',
       sets: [[25, 20], [26, 24], [19, 25], [25, 18]],
       postponed: null,
