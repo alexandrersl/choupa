@@ -19,12 +19,6 @@ const clubCount = clubsOf(season).length;
     </p>
   </div>
 
-  <nav class="wrap town-index" aria-label="Communes">
-    <ul>
-      {towns.map(({ town }) => <li><a href={`#${slugify(town ?? 'autres')}`}>{town ?? 'Autres'}</a></li>)}
-    </ul>
-  </nav>
-
   <div class="wrap club-list">
     {
       towns.map(({ town, clubs }) => (
