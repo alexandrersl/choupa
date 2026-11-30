@@ -363,12 +363,6 @@ h2 {
   white-space: nowrap;
 }
 
-@media (max-width: 25.99rem) {
-  .brand-season {
-    display: none;
-  }
-}
-
 @media (max-width: 20.5rem) {
   .brand {
     gap: 0.35rem;
@@ -378,13 +372,6 @@ h2 {
   .brand-logo {
     height: 1.5rem;
   }
-}
-
-.brand-season {
-  color: var(--muted);
-  font-size: 0.85rem;
-  font-weight: 500;
-  letter-spacing: 0;
 }
 
 .mainnav {
