@@ -1,0 +1,142 @@
+---
+// "My team" block of the home page, one per team, loaded by the home page for the followed team.
+import Directions from '../../components/Directions.astro';
+import CalendarCard from '../../components/CalendarCard.astro';
+import MatchRow from '../../components/MatchRow.astro';
+import StandingsTable from '../../components/StandingsTable.astro';
+import TeamBadge from '../../components/TeamBadge.astro';
+import { computeStandings } from '../../../core/standings.ts';
+import { slugify } from '../../../core/slug.ts';
+import { BUILD_DAY, href, loadCurrentSeason } from '../../lib/data.ts';
+import { dayOf, longDay, timeOf } from '../../lib/dates.ts';
+import { formOf, teamHighlights, teamView, venueOf, zonesOf } from '../../lib/views.ts';
+
+export const partial = true;
+
+export function getStaticPaths() {
+  return [...loadCurrentSeason().teamById.keys()].map((team) => ({ params: { team } }));
+}
+
+const season = loadCurrentSeason();
+const view = teamView(season, Astro.params.team!, BUILD_DAY);
+const { team, pool, standing, next } = view;
+const { following, recent } = teamHighlights(view);
+const teams = new Map(pool.teams.map((t) => [t.id, t]));
+const nextVenue = next ? venueOf(season, next.match) : null;
+const form = formOf(pool, team.id);
+const ordinal = (n: number): string => (n === 1 ? '1er' : `${n}e`);
+const nextSides = next
+  ? [teams.get(next.match.home)!, teams.get(next.match.away)!]
+  : [];
+---
+
+<div class="mine" data-mine={team.id}>
+  <header class="mine-head">
+    <TeamBadge team={team} size="large" />
+    <div class="mine-title">
+      <h1>{team.name}</h1>
+      <p>
+        <a href={href(`clubs/${slugify(team.club)}/`)}>{team.club}</a>, <a href={href(`poules/${pool.pool.toLowerCase()}/`)}>poule {pool.pool}</a>,
+        {' '}{ordinal(standing.rank)} sur {view.teamsInPool} avec {standing.points} points
+      </p>
+    </div>
+    <button type="button" class="mine-change" data-open-picker>Changer d’équipe</button>
+  </header>
+
+  <div class="mine-grid">
+    <div class="mine-main">
+      <section class="next-hero" aria-labelledby="mine-next">
+        <h2 id="mine-next" class="mine-label">Prochain match</h2>
+        {
+          next ? (
+            <>
+              <p class="next-hero-when">
+                <time datetime={next.match.date}>{longDay(dayOf(next.match.date))}</time>
+                <span class="next-hero-time">{timeOf(next.match.date)}</span>
+              </p>
+              <div class="next-hero-teams">
+                {nextSides.map((side, i) => (
+                  <a class:list={['next-hero-team', { 'is-me': side.id === team.id }]} href={href(`equipes/${side.id}/`)}>
+                    <TeamBadge team={side} size="large" />
+                    <span>{side.name}</span>
+                    <small>{i === 0 ? 'Domicile' : 'Extérieur'}</small>
+                  </a>
+                ))}
+              </div>
+              <div class="next-hero-place">
+                <span>
+                  {next.match.venue}
+                  {nextVenue && <span class="muted">, {nextVenue.town}</span>}
+                </span>
+                {nextVenue && <Directions venue={nextVenue} variant="button" />}
+              </div>
+              {next.match.postponed?.rescheduled && <p class="note">Match reporté, nouvelle date.</p>}
+            </>
+          ) : (
+            <p class="empty">Aucun match à venir avec une date fixée.</p>
+          )
+        }
+      </section>
+
+      {
+        following.length > 0 && (
+          <section class="section" aria-labelledby="mine-following">
+            <h2 id="mine-following">Ensuite</h2>
+            <ul class="match-list">
+              {following.map((m) => (
+                <MatchRow match={m.match} teams={teams} showDay />
+              ))}
+            </ul>
+          </section>
+        )
+      }
+
+      <section class="section" aria-labelledby="mine-results">
+        <div class="section-head">
+          <h2 id="mine-results">Derniers résultats</h2>
+          {
+            form.length > 0 && (
+              <span class="form" aria-label={`Forme : ${form.map((r) => (r === 'V' ? 'victoire' : 'défaite')).join(', ')}`}>
+                {form.map((r) => (
+                  <span class:list={['form-dot', 'form-dot-small', r === 'V' ? 'is-won' : 'is-lost']} aria-hidden="true">{r}</span>
+                ))}
+              </span>
+            )
+          }
+        </div>
+        {
+          recent.length === 0 ? (
+            <p class="empty">Pas encore de match joué.</p>
+          ) : (
+            <ul class="match-list">
+              {recent.map((m) => (
+                <MatchRow match={m.match} teams={teams} showDay />
+              ))}
+            </ul>
+          )
+        }
+        <p class="side-link"><a href={href(`equipes/${team.id}/`)}>Tous les matchs de {team.name}</a></p>
+      </section>
+    </div>
+
+    <div class="mine-side">
+      <CalendarCard team={team} headingId="mine-agenda" />
+
+      <section class="section" aria-labelledby="mine-standings">
+        <div class="section-head">
+          <h2 id="mine-standings">Poule {pool.pool}</h2>
+          <a class="side-link" href={href(`poules/${pool.pool.toLowerCase()}/`)}>Classement détaillé</a>
+        </div>
+        <StandingsTable
+          rows={computeStandings(pool)}
+          mode="points"
+          caption={`Classement de la poule ${pool.pool}`}
+          teams={teams}
+          zones={zonesOf(season, pool)}
+          highlight={team.id}
+          compact
+        />
+      </section>
+    </div>
+  </div>
+</div>

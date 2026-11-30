@@ -12,9 +12,11 @@ interface Props {
   zones: { up: number; down: number };
   forms?: Map<string, ('V' | 'D')[]>;
   highlight?: string;
+  /** Narrow places (side columns): never show the detailed columns. */
+  compact?: boolean;
 }
 
-const { rows, mode, caption, teams, zones, forms, highlight } = Astro.props;
+const { rows, mode, caption, teams, zones, forms, highlight, compact = false } = Astro.props;
 const sorted = mode === 'ratio' ? [...rows].sort((a, b) => a.ratioRank - b.ratioRank) : rows;
 const signed = (n: number): string => (n > 0 ? `+${n}` : n < 0 ? `−${-n}` : '0');
 const perMatch = (value: number, played: number): string =>
@@ -28,7 +30,7 @@ const zoneOf = (row: StandingRow): string | undefined => {
 ---
 
 <div class="table-wrap">
-  <table class:list={['standings', `standings-${mode}`]}>
+  <table class:list={['standings', `standings-${mode}`, { 'standings-compact': compact }]}>
     <caption class="visually-hidden">{caption}</caption>
     <thead>
       <tr>

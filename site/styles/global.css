@@ -400,8 +400,8 @@ h2 {
 
 .mainnav ul {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  max-width: 30rem;
+  grid-template-columns: repeat(4, 1fr);
+  max-width: 32rem;
   margin: 0 auto;
   padding: 0;
   list-style: none;
@@ -1922,116 +1922,6 @@ h2 {
 
 /* Followed team, calendars, directions */
 
-.my-team-area {
-  margin-bottom: 1.25rem;
-}
-
-.follow-prompt {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem 1.25rem;
-  padding: 1rem 1.1rem;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-}
-
-.follow-prompt p {
-  flex: 1 1 16rem;
-  margin: 0;
-  color: var(--muted);
-}
-
-.follow-prompt strong {
-  color: var(--ink);
-}
-
-.my-team {
-  padding: 1.1rem;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-}
-
-.my-team-head {
-  display: flex;
-  align-items: center;
-  gap: 0.9rem;
-}
-
-.my-team-kicker {
-  margin: 0;
-  color: var(--accent);
-  font-size: 0.8rem;
-  font-weight: 600;
-}
-
-.my-team-head h2 {
-  font-size: 1.5rem;
-  font-weight: 750;
-}
-
-.my-team-head h2 a {
-  color: var(--ink);
-}
-
-.my-team-rank {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.25rem 0.6rem;
-  margin: 0.2rem 0 0;
-  color: var(--muted);
-  font-size: 0.9rem;
-}
-
-.my-team-body {
-  display: grid;
-  gap: 1rem;
-  margin-top: 1rem;
-  padding-top: 1rem;
-  border-top: 1px solid var(--line);
-}
-
-.my-team-body h3 {
-  margin-bottom: 0.3rem;
-  color: var(--muted);
-  font-size: 0.8rem;
-  font-weight: 600;
-  letter-spacing: 0;
-}
-
-.my-team-body p,
-.my-team-venue {
-  margin: 0.15rem 0 0;
-}
-
-.my-team-when {
-  font-size: 1.1rem;
-  font-weight: 700;
-}
-
-.my-team-when::first-letter {
-  text-transform: uppercase;
-}
-
-.my-team-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem 1.25rem;
-  margin: 1rem 0 0;
-  font-size: 0.9rem;
-  font-weight: 550;
-}
-
-@media (min-width: 48rem) {
-  .my-team-body {
-    grid-template-columns: 1fr 1fr;
-  }
-}
-
 .follow {
   display: inline-flex;
   align-items: center;
@@ -2532,4 +2422,313 @@ h2 {
 
 .team-list-item.is-mine > a .team-list-name {
   font-weight: 650;
+}
+
+/* Home page: my team */
+
+.mine-slot {
+  display: none;
+}
+
+:root[data-has-team] .mine-slot {
+  display: block;
+}
+
+:root[data-has-team] .welcome {
+  display: none;
+}
+
+.mine-loading {
+  margin: 3rem 0;
+  color: var(--muted);
+  text-align: center;
+}
+
+.mine-head {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-areas:
+    'badge title'
+    'badge change';
+  align-items: center;
+  column-gap: 0.9rem;
+  row-gap: 0.5rem;
+  padding: 1.25rem 0 1rem;
+}
+
+.mine-head > .badge {
+  grid-area: badge;
+  align-self: start;
+}
+
+.mine-title {
+  grid-area: title;
+}
+
+.mine-change {
+  grid-area: change;
+  justify-self: start;
+}
+
+.mine .match.is-mine {
+  box-shadow: none;
+}
+
+.mine-title {
+  flex: 1;
+  min-width: 0;
+}
+
+.mine-title h1 {
+  font-size: 1.9rem;
+  font-weight: 750;
+  letter-spacing: -0.03em;
+}
+
+.mine-title p {
+  margin: 0.2rem 0 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.mine-title a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.mine-change {
+  flex: none;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 550;
+  cursor: pointer;
+}
+
+.mine-label {
+  margin-bottom: 0.6rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+.next-hero {
+  padding: 1.1rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+}
+
+.next-hero-when {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  margin: 0;
+}
+
+.next-hero-when time {
+  font-size: 1.35rem;
+  font-weight: 750;
+  letter-spacing: -0.02em;
+}
+
+.next-hero-when time::first-letter {
+  text-transform: uppercase;
+}
+
+.next-hero-time {
+  font-size: 1.35rem;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+
+.next-hero-teams {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+.next-hero-team {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.9rem 0.5rem;
+  border-radius: 14px;
+  background: var(--bg);
+  color: var(--ink);
+  text-align: center;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.next-hero-team:hover {
+  text-decoration: none;
+  background: var(--hover);
+}
+
+.next-hero-team small {
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.next-hero-team.is-me {
+  box-shadow: inset 0 0 0 2px var(--ink);
+}
+
+.next-hero-place {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  color: var(--ink);
+  font-size: 0.92rem;
+}
+
+.next-hero-place .directions {
+  margin: 0;
+}
+
+.calendar-card {
+  padding: 1.1rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+}
+
+.calendar-card-head {
+  display: flex;
+  gap: 0.85rem;
+  margin-bottom: 0.9rem;
+}
+
+.calendar-card-head svg {
+  flex: none;
+  width: 2.5rem;
+  height: 2.5rem;
+  padding: 0.5rem;
+  border-radius: 12px;
+  background: var(--accent);
+  fill: none;
+  stroke: #fff;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.calendar-card-head h2 {
+  font-size: 1.1rem;
+}
+
+.calendar-card-head p {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.mine-side > .section:first-child,
+.mine-side > .calendar-card:first-child {
+  margin-top: 2rem;
+}
+
+.standings-compact .c-wide {
+  display: none !important;
+}
+
+.standings tr.is-highlight > * {
+  background: var(--fill);
+  font-weight: 650;
+}
+
+.welcome {
+  max-width: 34rem;
+  padding: 2.5rem 0 1rem;
+}
+
+.welcome h1 {
+  font-size: 2.25rem;
+  font-weight: 750;
+  letter-spacing: -0.035em;
+}
+
+.welcome-text {
+  margin: 0.6rem 0 1.25rem;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+.welcome-links {
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.welcome-links li + li {
+  border-top: 1px solid var(--line);
+}
+
+.welcome-links a {
+  display: block;
+  padding: 0.85rem 1rem;
+  color: var(--ink);
+  font-weight: 500;
+}
+
+@media (min-width: 48rem) {
+  .mine-head {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-areas: 'badge title change';
+  }
+
+  .mine-head > .badge {
+    align-self: center;
+  }
+
+  .mine-change {
+    align-self: start;
+  }
+}
+
+@media (min-width: 64rem) {
+  .mine-head {
+    padding-top: 2rem;
+  }
+
+  .mine-title h1 {
+    font-size: 2.5rem;
+  }
+
+  .mine-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 24rem;
+    column-gap: 2rem;
+    align-items: start;
+  }
+
+  .mine-side > .calendar-card:first-child {
+    margin-top: 0;
+  }
+
+  .next-hero {
+    padding: 1.5rem;
+  }
+
+  .next-hero-when time,
+  .next-hero-time {
+    font-size: 1.75rem;
+  }
 }

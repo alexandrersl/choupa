@@ -1,6 +1,6 @@
 /// <reference lib="dom" />
 /**
- * Followed team, kept in the browser (localStorage). It is shown first on the home page and
+ * Followed team, kept in the browser (localStorage). The home page shows its block and it is
  * highlighted in standings and match lists. It is chosen from the team picker (dialog), the
  * stars of the clubs page or the button of a team page. Without JavaScript nothing changes and
  * the "choose my team" links lead to the clubs page.
@@ -24,21 +24,44 @@ function write(teamId: string | null): void {
   }
 }
 
-function render(teamId: string | null): void {
+function highlight(teamId: string | null): void {
   for (const el of document.querySelectorAll<HTMLElement>('.is-mine')) el.classList.remove('is-mine');
-  if (teamId) {
-    for (const el of document.querySelectorAll<HTMLElement>('[data-team], [data-teams]')) {
-      const ids = (el.dataset.teams ?? el.dataset.team ?? '').split(' ');
-      if (ids.includes(teamId)) el.classList.add('is-mine');
+  if (!teamId) return;
+  for (const el of document.querySelectorAll<HTMLElement>('[data-team], [data-teams]')) {
+    const ids = (el.dataset.teams ?? el.dataset.team ?? '').split(' ');
+    if (ids.includes(teamId)) el.classList.add('is-mine');
+  }
+}
+
+/** The home page loads the "my team" block of the followed team (one static file per team). */
+async function loadMyTeam(slot: HTMLElement, teamId: string): Promise<void> {
+  if (slot.dataset.loaded === teamId) return;
+  slot.dataset.loaded = teamId;
+  try {
+    const response = await fetch(`${slot.dataset.src}${encodeURIComponent(teamId)}/`);
+    if (!response.ok) throw new Error(String(response.status));
+    const html = await response.text();
+    if (slot.dataset.loaded !== teamId) return;
+    slot.innerHTML = html;
+  } catch {
+    slot.dataset.loaded = '';
+    slot.innerHTML = '<p class="mine-loading">Impossible d’afficher votre équipe pour le moment. <a href="">Réessayer</a></p>';
+  }
+  highlight(teamId);
+}
+
+function render(teamId: string | null): void {
+  highlight(teamId);
+  if (teamId) document.documentElement.dataset.hasTeam = '';
+  else delete document.documentElement.dataset.hasTeam;
+
+  for (const slot of document.querySelectorAll<HTMLElement>('[data-my-team-slot]')) {
+    if (teamId) void loadMyTeam(slot, teamId);
+    else {
+      slot.dataset.loaded = '';
+      slot.replaceChildren();
     }
   }
-
-  const template = teamId ? document.querySelector<HTMLTemplateElement>(`template[data-my-team="${CSS.escape(teamId)}"]`) : null;
-  for (const slot of document.querySelectorAll<HTMLElement>('[data-my-team-slot]')) {
-    slot.replaceChildren(...(template ? [template.content.cloneNode(true)] : []));
-    slot.hidden = !template;
-  }
-  for (const empty of document.querySelectorAll<HTMLElement>('[data-my-team-empty]')) empty.hidden = Boolean(template);
 
   for (const button of document.querySelectorAll<HTMLButtonElement>('button[data-follow]')) {
     const followed = button.dataset.follow === teamId;
@@ -106,7 +129,7 @@ document.addEventListener('click', (event) => {
   if (pick) {
     choose(pick.dataset.pick || null);
     picker?.close();
-    document.querySelector('[data-my-team-slot]:not([hidden])')?.scrollIntoView({ block: 'start' });
+    if (document.querySelector('[data-my-team-slot]')) window.scrollTo({ top: 0 });
     return;
   }
   const follow = target.closest<HTMLButtonElement>('button[data-follow]');

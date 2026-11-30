@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="90 37 730 730" width="730" height="730">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="98 45 714 714" width="714" height="714">
 <title>Volley 37 (inversé)</title>
-<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="96" y1="0" x2="814" y2="0">
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="108" y1="0" x2="802" y2="0">
 <stop offset="0" stop-color="#2E8DB5"/><stop offset=".22" stop-color="#4DA391"/><stop offset=".45" stop-color="#7DB84A"/><stop offset=".62" stop-color="#C6C122"/><stop offset=".76" stop-color="#F6A90E"/><stop offset=".9" stop-color="#EF6A25"/><stop offset="1" stop-color="#E23B3B"/></linearGradient>
-<mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="900" height="800"><circle cx="455" cy="402" r="348" fill="#fff"/><path fill="#000" d="M350,48
+<mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="900" height="800"><circle cx="455" cy="402" r="347" fill="#fff"/><path fill="#000" d="M350,48
 C500,42 608,140 664,252
 C680,285 705,297 730,292
 C755,287 757,255 745,225
@@ -35,6 +35,5 @@ C330,195 430,275 500,325
 C530,345 590,340 608,310
 C626,280 604,240 574,196
 C528,128 450,76 350,48Z"/></mask></defs>
-<circle cx="455" cy="402" r="348" fill="url(#g)" mask="url(#m)"/>
-<circle cx="455" cy="402" r="353.0" fill="none" stroke="url(#g)" stroke-width="12"/>
+<circle cx="455" cy="402" r="347" fill="url(#g)" mask="url(#m)"/>
 </svg>

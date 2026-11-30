@@ -137,7 +137,7 @@ sur les copies de référence. Un écart est signalé, jamais corrigé en silenc
 - Mobile d'abord : la majorité des visites se fera sur téléphone.
 - Mention « Site non officiel » et lien vers le site source dans le pied de chaque page.
 - Nom affiché : « Volley UFOLEP-FSGT 37 » (le championnat est commun à l'UFOLEP et à la FSGT).
-  Logo : `site/public/logo.svg` (version « inversée avec contour », fournie par le propriétaire le 30/11/2026),
+  Logo : `site/public/logo.svg` (version « inversée », sans contour, fournie par le propriétaire le 30/11/2026),
   dans la barre du haut et comme icône d'onglet (`favicon.svg`, même fichier). C'est le seul élément en couleurs
   vives de l'interface.
 - Design : interface monochrome et sobre (gris neutres, noir et blanc), police Geist. La couleur ne sert qu'à
@@ -145,9 +145,11 @@ sur les copies de référence. Un écart est signalé, jamais corrigé en silenc
   Une équipe est représentée par une pastille teintée avec l'initiale du club et son numéro (« R4 »).
   Pas d'imagerie liée au volley : l'identité « terrain et ballon » a été essayée puis refusée le 27/11/2026.
   Tout est dans `site/styles/global.css`.
-- Navigation : barre en bas de l'écran sur téléphone (Matchs, Classements, Clubs), en haut sur grand écran.
-  Pages : `/` matchs jour par jour, `/poules/<lettre>/` et `.../matchs/`, `/clubs/` et `/clubs/<club>/`,
-  `/equipes/<équipe>/`. L'identifiant d'un club est le slug de son nom (`rs-saint-cyr`).
+- Navigation : barre en bas de l'écran sur téléphone (Mon équipe, Matchs, Classements, Clubs), en haut sur
+  grand écran. Pages : `/` mon équipe, `/matchs/` jour par jour, `/poules/<lettre>/` et `.../matchs/`,
+  `/clubs/` et `/clubs/<club>/`, `/equipes/<équipe>/`, `/calendriers/<équipe>.ics`.
+  `/mon-equipe/<équipe>/` est un fragment HTML (sans page autour) que l'accueil charge pour l'équipe suivie :
+  le site est statique et ne peut pas savoir à l'avance quelle équipe le visiteur suit. L'identifiant d'un club est le slug de son nom (`rs-saint-cyr`).
 - Grand écran (à partir de 1024 px) : contenu principal et colonne latérale (classement, journée en cours,
   prochain match), tableaux de classement complets, listes en grille. Le rendu téléphone reste la référence.
 

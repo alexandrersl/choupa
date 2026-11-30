@@ -1,11 +1,11 @@
 ---
 import Base from '../../layouts/Base.astro';
+import CalendarCard from '../../components/CalendarCard.astro';
 import StandingsMini from '../../components/StandingsMini.astro';
 import TeamBadge from '../../components/TeamBadge.astro';
 import { slugify } from '../../../core/slug.ts';
-import { BUILD_DAY, absoluteUrl, calendarPath, href, loadCurrentSeason } from '../../lib/data.ts';
+import { BUILD_DAY, href, loadCurrentSeason } from '../../lib/data.ts';
 import Directions from '../../components/Directions.astro';
-import { calendarLinks } from '../../lib/links.ts';
 import { dayOf, longDay, shortDay, timeOf } from '../../lib/dates.ts';
 import { formOf, seasonLabel, teamView, venueOf, zonesOf, type TeamMatch } from '../../lib/views.ts';
 
@@ -18,7 +18,6 @@ const view = teamView(season, Astro.params.team!, BUILD_DAY);
 const { team, pool, standing, next } = view;
 const form = formOf(pool, team.id);
 const nextVenue = next ? venueOf(season, next.match) : null;
-const agenda = calendarLinks(absoluteUrl(calendarPath(team.id)), `${team.name} (volley)`);
 const zones = zonesOf(season, pool);
 const ordinal = (n: number): string => (n === 1 ? '1er' : `${n}e`);
 const signed = (n: number): string => (n > 0 ? `+${n}` : n < 0 ? `−${-n}` : '0');
@@ -123,18 +122,9 @@ const statusOf = (m: TeamMatch): string | null => {
       }
     </section>
 
-    <section aria-labelledby="agenda-titre" class="section area-agenda" id="agenda">
-      <h2 id="agenda-titre">Dans mon agenda</h2>
-      <p class="note agenda-note">
-        Les matchs de {team.name} dans votre agenda, mis à jour automatiquement (reports compris).
-      </p>
-      <ul class="agenda-buttons">
-        <li><a class="agenda-button" href={agenda.google} rel="noopener">Google Agenda</a></li>
-        <li><a class="agenda-button" href={agenda.apple}>iPhone, iPad et Mac</a></li>
-        <li><a class="agenda-button" href={agenda.outlook} rel="noopener">Outlook</a></li>
-        <li><a class="agenda-button agenda-download" href={agenda.file} download={`${team.id}.ics`}>Télécharger (.ics)</a></li>
-      </ul>
-    </section>
+    <div class="section area-agenda" id="agenda">
+      <CalendarCard team={team} headingId="agenda-titre" />
+    </div>
 
     <section aria-labelledby="forme" class="section area-form">
       <h2 id="forme">Forme</h2>

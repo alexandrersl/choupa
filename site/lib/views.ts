@@ -328,3 +328,15 @@ export function clubsByTown(season: SeasonView): { town: string | null; clubs: C
 export function venueOf(season: SeasonView, match: Match): Venue | null {
   return match.venueId === null ? null : (season.venueById.get(match.venueId) ?? null);
 }
+
+/** What the "my team" page shows after the next match: the following ones and the last results, newest first. */
+export function teamHighlights(view: TeamView, following = 2, recent = 3): { following: TeamMatch[]; recent: TeamMatch[] } {
+  const all = [...view.firstLeg, ...view.secondLeg].sort((a, b) => a.match.date.localeCompare(b.match.date));
+  const nextIndex = view.next ? all.indexOf(view.next) : -1;
+  const isWaiting = (m: TeamMatch): boolean => m.match.status === 'postponed' && !m.match.postponed?.rescheduled;
+  return {
+    following:
+      nextIndex < 0 ? [] : all.slice(nextIndex + 1).filter((m) => m.outcome === null && !isWaiting(m) && m.match.status !== 'missing').slice(0, following),
+    recent: all.filter((m) => m.outcome !== null).reverse().slice(0, recent),
+  };
+}

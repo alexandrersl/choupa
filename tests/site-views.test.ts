@@ -11,6 +11,7 @@ import {
   matchesBetween,
   nextMatchDay,
   roundsOf,
+  teamHighlights,
   teamView,
   winnerOf,
   zonesOf,
@@ -189,5 +190,19 @@ describe('clubs by town', () => {
 
   it('puts every club under "unknown town" when the clubs file is missing', () => {
     expect(clubsByTown(buildSeason(pools)).map((t) => t.town)).toEqual([null]);
+  });
+});
+
+describe('my team page', () => {
+  it('gives the two matches after the next one and the last three results, newest first', () => {
+    const view = teamView(season, 'rs-saint-cyr-4', CAPTURE_DAY);
+    const { following, recent } = teamHighlights(view);
+    expect(view.next?.opponent.id).toBe('ste-maure-vb-1');
+    expect(following.map((m) => m.opponent.id)).toEqual(['loches-vb-2', 'blere-vb-3']);
+    expect(recent.map((m) => [m.opponent.id, m.outcome])).toEqual([
+      ['useab-4', 'V'],
+      ['esvres-vb-4', 'D'],
+      ['eso-4', 'D'],
+    ]);
   });
 });
