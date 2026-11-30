@@ -2110,10 +2110,6 @@ h2 {
   margin: calc((1.15 * var(--head-size, 2.25rem) - 1.95rem) / 2) 0 0;
 }
 
-.head-row .season-menu {
-  left: auto;
-  right: 0;
-}
 
 .team-hero > div {
   flex: 1;
@@ -2175,6 +2171,19 @@ h2 {
   align-items: baseline;
   justify-content: space-between;
   gap: 1rem;
+  white-space: nowrap;
+}
+
+/* Beside the title, the menu is as wide as its longest line (the phone sheet keeps the screen width). */
+@media (min-width: 48rem) {
+  .season-menu {
+    width: max-content;
+  }
+
+  .head-row .season-menu {
+    left: auto;
+    right: 0;
+  }
 }
 
 .season-menu a[aria-current] {
