@@ -36,6 +36,25 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run build
+      # Browsers may keep a page up to 10 minutes (GitHub Pages sends max-age=600): a page cached before
+      # a deployment still asks for the stylesheet and scripts of the previous build, whose names carry
+      # a content hash. Without them it shows unstyled. The files of the last 7 days are kept alongside.
+      - uses: actions/cache/restore@v6
+        with:
+          path: .previous-assets
+          key: astro-assets-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: astro-assets-
+      - name: Keep the assets of recent deployments
+        run: |
+          mkdir -p .previous-assets
+          find .previous-assets -type f -mtime +7 -delete
+          cp --update=none dist/_astro/* .previous-assets/
+          cp --update=none .previous-assets/* dist/_astro/
+          ls .previous-assets | wc -l
+      - uses: actions/cache/save@v6
+        with:
+          path: .previous-assets
+          key: astro-assets-${{ github.run_id }}-${{ github.run_attempt }}
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

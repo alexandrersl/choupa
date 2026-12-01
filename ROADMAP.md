@@ -12,6 +12,9 @@
   (22 h à 0 h 30 en hiver), toutes les 2 heures en journée. Commit et redéploiement seulement si `data/` change.
   En cas d'échec, une issue « La collecte automatique échoue » est ouverte (e-mail de GitHub au propriétaire)
   et se ferme seule à la collecte réussie suivante.
+- Déploiement : les fichiers CSS et JavaScript des 7 derniers jours sont gardés à côté des nouveaux (cache
+  d'Actions). Sans eux, une page gardée en cache par le navigateur (10 min sur GitHub Pages) juste avant un
+  déploiement s'affichait sans mise en forme : son ancienne feuille de style n'existait plus (constaté le 01/12/2026).
 - Le site est aussi reconstruit chaque matin à 5 h 30 (heure d'hiver) : « aujourd'hui » et « cette semaine »
   sont calculés au moment de la construction.
 - Le projet tourne sur Node 26 (LTS en cours, `.nvmrc`). Astro 7 exige Node 22.23 ou plus.
