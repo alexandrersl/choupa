@@ -45,6 +45,9 @@
   moins 3 victoires. Un visiteur qui suit une équipe ne voit plus cet accueil général.
 - Page Clubs (01/12/2026, demande du propriétaire) : plus d'étoile pour choisir une équipe ; l'équipe suivie y est
   seulement mise en avant, comme sur les autres pages. On la choisit depuis l'accueil ou la page de l'équipe.
+- Application installée sur iPhone (essai du propriétaire, 01/12/2026) : l'installation fonctionne. La page passait
+  sous la barre d'état (heure, batterie) et le haut de la barre du site était masqué : corrigé le même jour avec les
+  marges de sécurité d'iOS, à revérifier sur le téléphone.
 - Page Matchs : des modes d'affichage Liste et Calendrier ont été essayés puis retirés le 01/12/2026 à la demande
   du propriétaire ; la page reste en cartes, jour par jour.
 - `npm test` (308 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
@@ -192,7 +195,8 @@ Critère : un résultat saisi sur le site source apparaît sans intervention.
 
 ## Étape 5 — Contenu et archives
 
-- [x] Pages éditoriales (01/12/2026), liées depuis le pied de page :
+- [x] Pages éditoriales (01/12/2026), liées depuis le pied de page jusqu'au même jour (retirées du pied de page à la
+      demande du propriétaire, elles restent accessibles par leur adresse) :
       `/championnat/` (présentation rédigée pour ce site à partir de la page Présentation du site source et du
       règlement ; chiffres de la saison calculés depuis `data/`), `/reglement/` (l'essentiel de l'édition 2025-2026,
       article par article, avec un lien vers la page Règlement du site source, qui fait foi). Une page `/gymnases/`
@@ -213,7 +217,7 @@ Critère : un résultat saisi sur le site source apparaît sans intervention.
       l'installation passe par le menu du navigateur (Chrome : « Installer l'application » ; Safari : Partager,
       « Sur l'écran d'accueil »). La bannière d'installation automatique de Chrome, qui en exige un, n'est pas visée :
       un service worker risquerait de servir des scores périmés.
-- [ ] Essai réel de l'installation sur iPhone et sur Android : icône, nom, ouverture sans barres du navigateur,
+- [ ] Essai réel de l'installation sur iPhone (installée le 01/12/2026, barre du haut à revérifier) et sur Android : icône, nom, ouverture sans barres du navigateur,
       boutons d'abonnement et de téléchargement du calendrier, itinéraires, retour depuis une page match.
 - [ ] Partage d'un résultat.
 - [ ] Démo à la commission.

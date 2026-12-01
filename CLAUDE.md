@@ -157,7 +157,8 @@ sur les copies de référence. Un écart est signalé, jamais corrigé en silenc
   séries de victoires), `/matchs/` jour par jour, `/poules/<lettre>/` et `.../matchs/`,
   `/clubs/` et `/clubs/<club>/`, `/equipes/<équipe>/`, `/matchs/<match>/`, `/calendriers/<équipe>.ics`
   (abonnement au calendrier complet d'une équipe ; pas d'ajout d'un match seul, choix du 30/11/2026).
-  Pages d'information, liées depuis le pied de page : `/championnat/` (présentation) et `/reglement/` (l'essentiel
+  Pages d'information, sans lien dans le site (accessibles par leur adresse seulement, choix du propriétaire
+  le 01/12/2026) : `/championnat/` (présentation) et `/reglement/` (l'essentiel
   du règlement, avec un lien vers le texte officiel). Pas de page des gymnases (retirée à la demande du propriétaire
   le 01/12/2026) : ils restent sur les pages club et match.
   La page Clubs de la saison en cours propose une carte navigable (dépliable, Leaflet et tuiles OpenStreetMap

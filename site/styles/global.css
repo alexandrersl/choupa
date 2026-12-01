@@ -103,6 +103,25 @@ body {
   padding-bottom: calc(var(--nav-height) + env(safe-area-inset-bottom));
 }
 
+/* Installed on an iPhone, the page runs under the status bar (viewport-fit=cover): the top bar and the bars
+   stuck to the top start below it, and a plain strip hides what scrolls under it. Zero in a browser tab. */
+:root {
+  --safe-top: env(safe-area-inset-top, 0px);
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 30;
+  height: var(--safe-top);
+  background: var(--bg);
+}
+
+.topbar {
+  padding-top: var(--safe-top);
+}
+
 a {
   color: var(--accent);
   text-decoration: none;
@@ -528,7 +547,7 @@ h2 {
 .tabs,
 .chips-bar {
   position: sticky;
-  top: 0;
+  top: var(--safe-top);
   z-index: 10;
   background: var(--bar);
   -webkit-backdrop-filter: saturate(180%) blur(20px);
@@ -1634,15 +1653,6 @@ h2 {
   text-underline-offset: 0.2em;
 }
 
-.footer-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem 1.25rem;
-  margin: 0.75rem 0 0;
-  padding: 0;
-  list-style: none;
-}
-
 /* Text pages: championship, rules */
 
 .prose {
@@ -2096,7 +2106,7 @@ h2 {
 
   .tabs,
   .chips-bar {
-    top: var(--topbar-height);
+    top: calc(var(--topbar-height) + var(--safe-top));
   }
 
   html {
@@ -2143,7 +2153,7 @@ h2 {
 
   .layout-side {
     position: sticky;
-    top: calc(var(--topbar-height) + 5.5rem);
+    top: calc(var(--topbar-height) + var(--safe-top) + 5.5rem);
   }
 
   .layout-main.section,
