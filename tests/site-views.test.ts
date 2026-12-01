@@ -9,6 +9,11 @@ import {
   formOf,
   groupByDay,
   isUpcoming,
+  latestResults,
+  nextMatches,
+  poolLeaders,
+  seasonProgress,
+  winningStreaks,
   matchById,
   matchPreview,
   otherLegOf,
@@ -292,5 +297,60 @@ describe('form of the two teams before a match', () => {
     expect(points).toMatchObject({ home: String(h.points), away: String(a.points) });
     expect(points.better).toBe(h.points === a.points ? null : h.points > a.points ? 'home' : 'away');
     expect(preview.rows.find((r) => r.label === 'Victoires')!.home).toBe(`${h.won} sur ${h.played}`);
+  });
+});
+
+describe('general home page', () => {
+  it('shows the latest results, most recent day first, each day by time', () => {
+    const days = latestResults(season, 8);
+    expect(days.flatMap((d) => d.matches)).toHaveLength(8);
+    expect(days.map((d) => d.day)).toEqual([...days.map((d) => d.day)].sort().reverse());
+    for (const { day, matches } of days) {
+      expect(matches.every(({ match }) => match.status === 'validated' || match.status === 'played')).toBe(true);
+      expect(matches.every(({ match }) => match.date.startsWith(day))).toBe(true);
+      expect(matches.map(({ match }) => match.date)).toEqual(matches.map(({ match }) => match.date).sort());
+    }
+    const newest = season.pools.flatMap((p) => p.matches).filter((m) => m.status === 'validated' || m.status === 'played').map((m) => m.date).sort().at(-1)!;
+    expect(days[0]!.day).toBe(newest.slice(0, 10));
+  });
+
+  it('shows the next matches on a known date from the given day, soonest first', () => {
+    const days = nextMatches(season, CAPTURE_DAY, 8);
+    const items = days.flatMap((d) => d.matches);
+    expect(items).toHaveLength(8);
+    expect(items.every(({ match }) => isUpcoming(match) && match.date.slice(0, 10) >= CAPTURE_DAY)).toBe(true);
+    expect(items.map(({ match }) => match.date)).toEqual(items.map(({ match }) => match.date).sort());
+  });
+
+  it('has nothing to show after the last match or before the first result', () => {
+    expect(nextMatches(season, '2027-12-31')).toEqual([]);
+    const notStarted = buildSeason(pools.map((p) => ({ ...p, matches: p.matches.map((m) => ({ ...m, status: 'scheduled' as const, sets: [], score: null })) })));
+    expect(latestResults(notStarted)).toEqual([]);
+    expect(poolLeaders(notStarted).every((p) => p.rows.length === 0)).toBe(true);
+    expect(seasonProgress(notStarted).played).toBe(0);
+  });
+
+  it('counts the matches played in the season', () => {
+    const { played, total } = seasonProgress(season);
+    expect(total).toBe(season.pools.reduce((n, p) => n + p.matches.length, 0));
+    expect(played).toBe(season.pools.flatMap((p) => p.matches).filter((m) => m.status === 'validated' || m.status === 'played').length);
+  });
+
+  it('gives the first three teams of each pool, as in the standings', () => {
+    const leaders = poolLeaders(season);
+    expect(leaders.map((l) => l.pool.pool)).toEqual(['A', 'B', 'C', 'D', 'E', 'F']);
+    const e = leaders.find((l) => l.pool.pool === 'E')!;
+    expect(e.rows.map((r) => r.rank)).toEqual([1, 2, 3]);
+    expect(e.rows[0]!.team).toBe(teamView(season, e.rows[0]!.team, CAPTURE_DAY).team.id);
+  });
+
+  it('finds the teams on a run of wins, longest first', () => {
+    const streaks = winningStreaks(season, 1, 100);
+    expect(streaks.map((s) => s.wins)).toEqual([...streaks.map((s) => s.wins)].sort((a, b) => b - a));
+    for (const s of streaks) {
+      const form = formOf(season.pools.find((p) => p.pool === s.pool)!, s.team.id, s.wins);
+      expect(form).toEqual(Array(s.wins).fill('V'));
+    }
+    expect(winningStreaks(season, 99)).toEqual([]);
   });
 });

@@ -2884,7 +2884,7 @@ h2 {
   display: block;
 }
 
-:root[data-has-team] .welcome {
+:root[data-has-team] .home {
   display: none;
 }
 
@@ -3102,25 +3102,215 @@ h2 {
   font-weight: 650;
 }
 
-.welcome {
-  max-width: 34rem;
-  padding: 2.5rem 0 1rem;
+/* Home page for visitors without a team */
+
+.home-hero {
+  padding: 1.5rem 0 0.5rem;
 }
 
-.welcome h1 {
-  font-size: 2.25rem;
+.home-season {
+  margin: 0 0 0.35rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: 550;
+}
+
+.home-hero h1 {
+  max-width: 22ch;
+  font-size: 2rem;
   font-weight: 750;
   letter-spacing: -0.035em;
+  line-height: 1.1;
 }
 
-.welcome-text {
-  margin: 0.6rem 0 1.25rem;
+.home-figures {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.6rem;
+  margin: 1.25rem 0 0;
+}
+
+.home-figures > div {
+  padding: 0.7rem 0.85rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.home-figures dt {
   color: var(--muted);
-  font-size: 1.05rem;
+  font-size: 0.8rem;
 }
 
-.welcome-links {
-  margin: 2rem 0 0;
+.home-figures dd {
+  margin: 0.1rem 0 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.home-figures dd small {
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.home-progress {
+  grid-column: 1 / -1;
+}
+
+.home-figures .home-progress-bar {
+  height: 0.4rem;
+  margin-top: 0.5rem;
+  overflow: hidden;
+  background: var(--fill);
+  border-radius: 999px;
+}
+
+.home-progress-bar span {
+  display: block;
+  height: 100%;
+  background: var(--ink);
+  border-radius: inherit;
+}
+
+.follow-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: 0.4rem 0.85rem;
+  margin-top: 1.25rem;
+  padding: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.follow-card-icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  padding: 0.55rem;
+  background: var(--fill);
+  border-radius: 12px;
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 1.7;
+  stroke-linejoin: round;
+}
+
+.follow-card h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.follow-card p {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.follow-card .button {
+  grid-column: 1 / -1;
+  margin-top: 0.5rem;
+  text-align: center;
+}
+
+.home-day + .home-day {
+  margin-top: 1rem;
+}
+
+.home-day-title {
+  margin: 0 0 0.5rem;
+  font-size: 0.95rem;
+  font-weight: 650;
+}
+
+.home-day-title a {
+  color: var(--ink);
+}
+
+.home-day-title::first-letter {
+  text-transform: uppercase;
+}
+
+.home-layout .layout-side {
+  position: static;
+}
+
+.leaders {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.leader-card {
+  display: block;
+  padding: 0.75rem 0.9rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.leader-card:hover {
+  background: var(--hover);
+}
+
+.leader-pool {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.4rem;
+  font-weight: 650;
+}
+
+.leader-pool .pool-letter {
+  width: 1.6rem;
+  height: 1.6rem;
+  font-size: 0.8rem;
+}
+
+.leader-card .empty {
+  display: block;
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+.leader-rows {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.leader-rows li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.3rem 0;
+  font-size: 0.9rem;
+}
+
+.leader-rank {
+  width: 1rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.leader-name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.leader-pts {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.streaks {
+  margin: 0;
   padding: 0;
   list-style: none;
   background: var(--surface);
@@ -3128,15 +3318,78 @@ h2 {
   border-radius: var(--radius);
 }
 
-.welcome-links li + li {
+.streaks li + li {
   border-top: 1px solid var(--line);
 }
 
-.welcome-links a {
-  display: block;
-  padding: 0.85rem 1rem;
+.streaks a {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.6rem 0.9rem;
   color: var(--ink);
-  font-weight: 500;
+  text-decoration: none;
+}
+
+.streak-name {
+  flex: 1;
+  min-width: 0;
+  font-weight: 600;
+}
+
+.streak-name small {
+  display: block;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 450;
+}
+
+.streak-count {
+  font-size: 1.2rem;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.streak-count small {
+  display: block;
+  color: var(--muted);
+  font-size: 0.7rem;
+  font-weight: 450;
+}
+
+@media (min-width: 40rem) {
+  .home-figures {
+    grid-template-columns: repeat(3, 1fr) 2fr;
+  }
+
+  .home-progress {
+    grid-column: auto;
+  }
+
+  .follow-card {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+  }
+
+  .follow-card .button {
+    grid-column: auto;
+    margin-top: 0;
+  }
+
+  .leaders {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 64rem) {
+  .home-hero h1 {
+    font-size: 2.6rem;
+  }
+
+  .home-side .leaders {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (min-width: 48rem) {

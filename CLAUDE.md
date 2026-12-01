@@ -150,8 +150,10 @@ sur les copies de référence. Un écart est signalé, jamais corrigé en silenc
   Une équipe est représentée par une pastille teintée avec l'initiale du club et son numéro (« R4 »).
   Pas d'imagerie liée au volley : l'identité « terrain et ballon » a été essayée puis refusée le 27/11/2026.
   Tout est dans `site/styles/global.css`.
-- Navigation : barre en bas de l'écran sur téléphone (Mon équipe, Matchs, Classements, Clubs), en haut sur
-  grand écran. Pages : `/` mon équipe, `/matchs/` jour par jour, `/poules/<lettre>/` et `.../matchs/`,
+- Navigation : barre en bas de l'écran sur téléphone (Accueil, Matchs, Classements, Clubs), en haut sur
+  grand écran. Pages : `/` accueil (le bloc de l'équipe suivie s'il y en a une ; sinon un accueil général :
+  chiffres de la saison, carte « Suivez votre équipe », derniers résultats, prochains matchs, têtes des poules,
+  séries de victoires), `/matchs/` jour par jour, `/poules/<lettre>/` et `.../matchs/`,
   `/clubs/` et `/clubs/<club>/`, `/equipes/<équipe>/`, `/matchs/<match>/`, `/calendriers/<équipe>.ics`
   (abonnement au calendrier complet d'une équipe ; pas d'ajout d'un match seul, choix du 30/11/2026).
   Pages d'information, liées depuis le pied de page : `/championnat/` (présentation) et `/reglement/` (l'essentiel

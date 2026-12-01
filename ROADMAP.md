@@ -39,7 +39,11 @@
 - Page match (01/12/2026, demande du propriétaire) : avant le match, elle s'ouvre sur la forme des deux équipes
   (5 derniers résultats, classement, points, victoires, différences de sets et de points, meilleure valeur en gras,
   3 derniers matchs de chacune), puis l'itinéraire et l'abonnement au calendrier.
-- `npm test` (302 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
+- Accueil (01/12/2026, demande du propriétaire) : l'onglet « Mon équipe » devient « Accueil ». Avec une équipe
+  suivie, rien ne change. Sans équipe : chiffres de la saison, carte « Suivez votre équipe », 8 derniers
+  résultats et 8 prochains matchs (toutes poules, avec leur date), trois premiers de chaque poule, séries d'au
+  moins 3 victoires. Un visiteur qui suit une équipe ne voit plus cet accueil général.
+- `npm test` (308 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
 - Dernière mise à jour : 01/12/2026
 
 ## Questions ouvertes

@@ -3,13 +3,13 @@ import Base from '../../layouts/Base.astro';
 import MatchRow from '../../components/MatchRow.astro';
 import { BUILD_DAY, href, loadCurrentSeason } from '../../lib/data.ts';
 import { addDays, dayOf, longDay, weekOf } from '../../lib/dates.ts';
-import { matchesBetween, nextMatchDay } from '../../lib/views.ts';
+import { matchDaysWindow, matchesBetween, nextMatchDay } from '../../lib/views.ts';
 
 const season = loadCurrentSeason();
 const teams = new Map([...season.teamById].map(([id, { team }]) => [id, team]));
 
 // Previous, current and next week, so that last results and next matches are one tap away.
-const first = addDays(weekOf(BUILD_DAY).start, -7);
+const { first } = matchDaysWindow(BUILD_DAY);
 const days = Array.from({ length: 21 }, (_, i) => addDays(first, i));
 const matches = matchesBetween(season, days[0]!, days.at(-1)!).filter(
   ({ match }) => !(match.status === 'postponed' && !match.postponed?.rescheduled),

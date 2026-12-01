@@ -1,6 +1,6 @@
 import type { Club, ClubsData, Leg, Match, PoolData, Team, Venue, VenuesData } from '../../core/model.ts';
 import { computeStandings, type StandingRow } from '../../core/standings.ts';
-import { dayOf, dayRange, weekOf, type DayKey } from './dates.ts';
+import { addDays, dayOf, dayRange, weekOf, type DayKey } from './dates.ts';
 import { slugify } from '../../core/slug.ts';
 
 export interface SeasonView {
@@ -88,6 +88,12 @@ export function groupByDay(matches: DatedMatch[]): { day: DayKey; matches: Dated
     groups.set(day, [...(groups.get(day) ?? []), item]);
   }
   return [...groups].map(([day, list]) => ({ day, matches: list }));
+}
+
+/** Days of the matches page: the previous, current and next weeks, Monday to Sunday. */
+export function matchDaysWindow(today: DayKey): { first: DayKey; last: DayKey } {
+  const first = addDays(weekOf(today).start, -7);
+  return { first, last: addDays(first, 20) };
 }
 
 export function currentWeek(today: DayKey): { start: DayKey; end: DayKey } {
@@ -458,4 +464,79 @@ export function matchPreview(season: SeasonView, match: Match, today: DayKey, co
     },
   ];
   return { home, away, rows };
+}
+
+/** Matches of one day, by time. */
+export interface DayOfMatches {
+  day: DayKey;
+  matches: DatedMatch[];
+}
+
+function byDayOf(list: DatedMatch[], newestDayFirst: boolean): DayOfMatches[] {
+  const days = new Map<DayKey, DatedMatch[]>();
+  for (const item of list) {
+    const day = dayOf(item.match.date);
+    days.set(day, [...(days.get(day) ?? []), item]);
+  }
+  return [...days]
+    .sort(([a], [b]) => (newestDayFirst ? b.localeCompare(a) : a.localeCompare(b)))
+    .map(([day, matches]) => ({
+      day,
+      matches: matches.sort((a, b) => a.match.date.localeCompare(b.match.date) || a.pool.localeCompare(b.pool)),
+    }));
+}
+
+const allMatches = (season: SeasonView): DatedMatch[] =>
+  season.pools.flatMap((pool) => pool.matches.map((match) => ({ match, pool: pool.pool })));
+
+/** The most recent results of all pools, grouped by day, most recent day first. */
+export function latestResults(season: SeasonView, limit = 8): DayOfMatches[] {
+  const played = allMatches(season)
+    .filter(({ match }) => hasResult(match))
+    .sort((a, b) => b.match.date.localeCompare(a.match.date))
+    .slice(0, limit);
+  return byDayOf(played, true);
+}
+
+/** The next matches of all pools on a known date, from `today`, grouped by day. */
+export function nextMatches(season: SeasonView, today: DayKey, limit = 8): DayOfMatches[] {
+  const coming = allMatches(season)
+    .filter(({ match }) => isUpcoming(match) && dayOf(match.date) >= today)
+    .sort((a, b) => a.match.date.localeCompare(b.match.date) || a.pool.localeCompare(b.pool))
+    .slice(0, limit);
+  return byDayOf(coming, false);
+}
+
+/** Matches played (with a result) and scheduled in the season. */
+export function seasonProgress(season: SeasonView): { played: number; total: number } {
+  const matches = allMatches(season);
+  return { played: matches.filter(({ match }) => hasResult(match)).length, total: matches.length };
+}
+
+/** First teams of each pool; none for a pool where no match has been played yet. */
+export function poolLeaders(season: SeasonView, count = 3): { pool: PoolData; rows: StandingRow[] }[] {
+  return season.pools.map((pool) => {
+    const rows = computeStandings(pool);
+    return { pool, rows: rows.some((row) => row.played > 0) ? rows.slice(0, count) : [] };
+  });
+}
+
+/**
+ * Teams on a run of wins of at least `min` matches, longest first. A forfeit counts as a loss for
+ * the team declared forfeit, as in the standings.
+ */
+export function winningStreaks(season: SeasonView, min = 3, limit = 5): { team: Team; pool: string; wins: number }[] {
+  const streaks: { team: Team; pool: string; wins: number }[] = [];
+  for (const pool of season.pools) {
+    for (const team of pool.teams) {
+      const outcomes = pool.matches
+        .filter((m) => (m.home === team.id || m.away === team.id) && hasResult(m))
+        .sort((a, b) => a.date.localeCompare(b.date))
+        .map((m) => outcomeFor(m, m.home === team.id ? 'home' : 'away'));
+      let wins = 0;
+      while (wins < outcomes.length && outcomes[outcomes.length - 1 - wins] === 'V') wins++;
+      if (wins >= min) streaks.push({ team, pool: pool.pool, wins });
+    }
+  }
+  return streaks.sort((a, b) => b.wins - a.wins || a.team.name.localeCompare(b.team.name, 'fr', { numeric: true })).slice(0, limit);
 }

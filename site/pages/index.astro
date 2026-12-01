@@ -1,26 +1,161 @@
 ---
 import Base from '../layouts/Base.astro';
-import { href } from '../lib/data.ts';
+import MatchRow from '../components/MatchRow.astro';
+import TeamBadge from '../components/TeamBadge.astro';
+import { BUILD_DAY, href, loadCurrentSeason } from '../lib/data.ts';
+import { longDay } from '../lib/dates.ts';
+import {
+  clubsOf,
+  latestResults,
+  matchDaysWindow,
+  nextMatches,
+  poolLeaders,
+  seasonLabel,
+  seasonProgress,
+  winningStreaks,
+  type DayOfMatches,
+} from '../lib/views.ts';
+
+const season = loadCurrentSeason();
+const teams = new Map([...season.teamById].map(([id, { team }]) => [id, team]));
+const results = latestResults(season, 8);
+const coming = nextMatches(season, BUILD_DAY, 8);
+const progress = seasonProgress(season);
+const leaders = poolLeaders(season);
+const streaks = winningStreaks(season, 3, 5);
+const matchDays = matchDaysWindow(BUILD_DAY);
+// The matches page only has the days of its three weeks.
+const dayLink = (day: string): string =>
+  href(day >= matchDays.first && day <= matchDays.last ? `matchs/#jour-${day}` : 'matchs/');
+const percent = progress.total === 0 ? 0 : Math.round((progress.played / progress.total) * 100);
+const sections: { id: string; title: string; empty: string; days: DayOfMatches[] }[] = [
+  { id: 'resultats', title: 'Derniers résultats', empty: 'Pas encore de résultat cette saison.', days: results },
+  { id: 'a-venir', title: 'Prochains matchs', empty: 'Pas de match à venir avec une date fixée.', days: coming },
+];
 ---
 
-<Base title="Mon équipe" section="mon-equipe">
+<Base title="Accueil" section="accueil">
   <div class="wrap">
     <div class="mine-slot" data-my-team-slot data-src={href('mon-equipe/')} aria-live="polite">
       <p class="mine-loading">Chargement de votre équipe…</p>
     </div>
 
-    <section class="welcome" data-my-team-empty aria-labelledby="bienvenue">
-      <h1 id="bienvenue">Suivez votre équipe</h1>
-      <p class="welcome-text">
-        Choisissez votre équipe : son prochain match, ses derniers résultats, son classement et son calendrier
-        s’afficheront ici à chaque visite.
-      </p>
-      <a class="button" href={href('clubs/')} data-open-picker>Choisir mon équipe</a>
-      <ul class="welcome-links">
-        <li><a href={href('matchs/')}>Tous les matchs, jour par jour</a></li>
-        <li><a href={href('poules/')}>Les classements des six poules</a></li>
-        <li><a href={href('clubs/')}>Les clubs et leurs équipes</a></li>
-      </ul>
-    </section>
+    <div class="home" data-my-team-empty>
+      <header class="home-hero">
+        <p class="home-season">Saison {seasonLabel(season.season)}</p>
+        <h1>Le championnat de volley UFOLEP-FSGT d’Indre-et-Loire</h1>
+        <dl class="home-figures">
+          <div><dt>Équipes</dt><dd>{season.teamById.size}</dd></div>
+          <div><dt>Clubs</dt><dd>{clubsOf(season).length}</dd></div>
+          <div><dt>Poules</dt><dd>{season.pools.length}</dd></div>
+          <div class="home-progress">
+            <dt>Matchs joués</dt>
+            <dd>{progress.played}<small> sur {progress.total}</small></dd>
+            <dd class="home-progress-bar" aria-hidden="true"><span style={`width: ${percent}%`}></span></dd>
+          </div>
+        </dl>
+      </header>
+
+      <section class="follow-card" aria-labelledby="suivre">
+        <svg class="follow-card-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9L12 3.5Z" />
+        </svg>
+        <div>
+          <h2 id="suivre">Suivez votre équipe</h2>
+          <p>Son prochain match, ses résultats, son classement et son calendrier, dès l’ouverture du site.</p>
+        </div>
+        <a class="button" href={href('clubs/')} data-open-picker>Choisir mon équipe</a>
+      </section>
+
+      <div class="layout home-layout">
+        <div class="layout-main">
+          {
+            sections.map(({ id, title, empty, days }) => (
+              <section class="section" aria-labelledby={id}>
+                <div class="section-head">
+                  <h2 id={id}>{title}</h2>
+                  <a class="side-link" href={href('matchs/')}>Tous les matchs</a>
+                </div>
+                {days.length === 0 ? (
+                  <p class="empty">{empty}</p>
+                ) : (
+                  days.map(({ day, matches }) => (
+                    <div class="home-day">
+                      <h3 class="home-day-title">
+                        <a href={dayLink(day)}>{longDay(day)}</a>
+                      </h3>
+                      <ul class="match-list">
+                        {matches.map(({ match, pool }) => (
+                          <MatchRow match={match} teams={teams} pool={pool} />
+                        ))}
+                      </ul>
+                    </div>
+                  ))
+                )}
+              </section>
+            ))
+          }
+        </div>
+
+        <aside class="layout-side home-side">
+          <section class="section" aria-labelledby="en-tete">
+            <div class="section-head">
+              <h2 id="en-tete">En tête des poules</h2>
+              <a class="side-link" href={href('poules/')}>Classements</a>
+            </div>
+            <div class="leaders">
+              {
+                leaders.map(({ pool, rows }) => (
+                  <a class="leader-card" href={href(`poules/${pool.pool.toLowerCase()}/`)}>
+                    <span class="leader-pool">
+                      <span class="pool-letter" aria-hidden="true">{pool.pool}</span>
+                      Poule {pool.pool}
+                    </span>
+                    {rows.length === 0 ? (
+                      <span class="empty">Pas encore de match joué.</span>
+                    ) : (
+                      <ol class="leader-rows">
+                        {rows.map((row) => (
+                          <li>
+                            <span class="leader-rank">{row.rank}</span>
+                            <TeamBadge team={teams.get(row.team)!} />
+                            <span class="leader-name">{row.name}</span>
+                            <span class="leader-pts">{row.points} pts</span>
+                          </li>
+                        ))}
+                      </ol>
+                    )}
+                  </a>
+                ))
+              }
+            </div>
+          </section>
+
+          {
+            streaks.length > 0 && (
+              <section class="section" aria-labelledby="series">
+                <h2 id="series">Séries de victoires</h2>
+                <ol class="streaks">
+                  {streaks.map(({ team, pool, wins }) => (
+                    <li>
+                      <a href={href(`equipes/${team.id}/`)}>
+                        <TeamBadge team={team} />
+                        <span class="streak-name">
+                          {team.name}
+                          <small>Poule {pool}</small>
+                        </span>
+                        <span class="streak-count">
+                          {wins}<small> victoires de suite</small>
+                        </span>
+                      </a>
+                    </li>
+                  ))}
+                </ol>
+              </section>
+            )
+          }
+        </aside>
+      </div>
+    </div>
   </div>
 </Base>
