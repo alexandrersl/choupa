@@ -20,8 +20,15 @@
 - Étape 5 commencée le 30/11/2026 par les archives : les 85 poules de 2009 à 2025 sont collectées
   (`npm run scrape:archives`, une fois) et consultables avec le sélecteur de saison. Leur classement recalculé
   est identique à celui du site source, après correction des règles de forfait et de départage.
-- `npm test` (280 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
-- Dernière mise à jour : 30/11/2026
+- Étape 6 commencée le 01/12/2026, avant la fin des étapes 4 et 5, à la demande du propriétaire : le site
+  s'installe sur téléphone. Reste l'essai sur un vrai téléphone. Une fois installé, le site garde sa propre
+  mémoire sur iPhone : l'équipe suivie est à choisir de nouveau. Une installation est liée à l'adresse actuelle :
+  un changement d'adresse obligera à réinstaller.
+- Collecte automatique irrégulière : du 30/11 à 11 h au 01/12 à 9 h, un seul passage planifié sur une douzaine
+  attendus (01/12 à 2 h 10, qui a bien publié un résultat de la poule C). La reconstruction du matin passe avec
+  8 à 10 h de retard. À observer ; pistes : horaires décalés de l'heure pile, déclenchement par un service extérieur.
+- `npm test` (287 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
+- Dernière mise à jour : 01/12/2026
 
 ## Questions ouvertes
 
@@ -166,7 +173,14 @@ Critère : un résultat saisi sur le site source apparaît sans intervention.
 ## Étape 6 — Finitions
 
 - [ ] Simulateur de classement.
-- [ ] Installation sur téléphone (PWA) et partage d'un résultat.
+- [x] Installation sur téléphone (01/12/2026) : manifeste `site/public/manifest.webmanifest`, icônes tirées du logo
+      dans `site/public/icons/` (générées une fois avec sharp ; ImageMagick rend le logo vide). Sans service worker :
+      l'installation passe par le menu du navigateur (Chrome : « Installer l'application » ; Safari : Partager,
+      « Sur l'écran d'accueil »). La bannière d'installation automatique de Chrome, qui en exige un, n'est pas visée :
+      un service worker risquerait de servir des scores périmés.
+- [ ] Essai réel de l'installation sur iPhone et sur Android : icône, nom, ouverture sans barres du navigateur,
+      boutons d'abonnement et de téléchargement du calendrier, itinéraires, retour depuis une page match.
+- [ ] Partage d'un résultat.
 - [ ] Démo à la commission.
 
 ## Hors périmètre pour l'instant
