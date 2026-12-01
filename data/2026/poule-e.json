@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "E",
-  "fetchedAt": "2026-12-01T02:10:09+01:00",
+  "fetchedAt": "2026-12-01T10:44:40+01:00",
   "teams": [
     {
       "id": "as-luynes-3",
@@ -431,9 +431,13 @@
       "away": "ste-maure-vb-1",
       "venue": "Gymnase Louis Stanichit",
       "venueId": 22,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "played",
+      "sets": [
+        [11, 25],
+        [14, 25],
+        [15, 25]
+      ],
+      "score": [0, 3],
       "postponed": null,
       "forfeit": null
     },
