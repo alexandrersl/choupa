@@ -1,35 +1,32 @@
 ---
-import type { MapView } from '../lib/map.ts';
+import { href, loadCurrentSeason, loadGeo } from '../lib/data.ts';
+import { clubTowns, type ClubMapData } from '../lib/map.ts';
+import { clubsOf } from '../lib/views.ts';
 
-interface Props {
-  map: MapView;
-  title: string;
-}
-
-const { map, title } = Astro.props;
-const round = (n: number): string => n.toFixed(1);
-const clubList = (clubs: string[]): string => (clubs.length === 1 ? clubs[0]! : `${clubs.length} clubs : ${clubs.join(', ')}`);
+const geo = loadGeo();
+const { markers } = clubTowns(clubsOf(loadCurrentSeason()), geo);
+const data: ClubMapData = {
+  outline: geo.outline.map(([lon, lat]) => [lat, lon]),
+  markers,
+  clubsUrl: href('clubs/'),
+};
+// Inside <script>, "</" would end the element early.
+const json = JSON.stringify(data).replace(/</g, '\\u003c');
 ---
 
-<figure class="map">
-  <figcaption>{title}</figcaption>
-  <svg viewBox={`0 0 ${map.width} ${map.height}`} role="group" aria-label={`Carte des clubs : ${title}`}>
-    <path class="map-land" d={map.outline} />
-    {map.frame && <rect class="map-frame" x={round(map.frame.x)} y={round(map.frame.y)} width={round(map.frame.width)} height={round(map.frame.height)} rx="4" />}
-    {map.dots.map((d) => <circle class="map-dot" cx={round(d.x)} cy={round(d.y)} r="3" />)}
-    {
-      map.markers.map((m) => (
-        <a href={`#${m.anchor}`} aria-label={`${m.town} : ${clubList(m.clubs)}`}>
-          <title>{`${m.town} : ${clubList(m.clubs)}`}</title>
-          <circle class="map-hit" cx={round(m.x)} cy={round(m.y)} r="13" />
-          <circle class="map-marker" cx={round(m.x)} cy={round(m.y)} r={m.clubs.length > 1 ? 6.5 : 5} />
-          {m.label && (
-            <text x={round(m.label.x)} y={round(m.label.y)} text-anchor={m.label.anchor}>
-              {m.town}
-            </text>
-          )}
-        </a>
-      ))
-    }
-  </svg>
-</figure>
+<details class="club-map" data-club-map hidden>
+  <summary>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6 9 4Zm0 0v14m6-12v14" /></svg>
+    Voir les clubs sur une carte
+    <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+  </summary>
+  <div class="club-map-canvas" role="region" aria-label="Carte des clubs"></div>
+  <p class="note">
+    Chaque point est placé au centre de la commune du club, pas à son gymnase. Touchez un point pour voir ses clubs.
+  </p>
+  <script type="application/json" set:html={json} />
+</details>
+
+<script>
+  import '../scripts/club-map.ts';
+</script>

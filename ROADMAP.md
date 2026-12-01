@@ -30,13 +30,13 @@
 - Étape 5 terminée le 01/12/2026 : pages Le championnat et Règlement, historique de chaque équipe
   saison par saison. Reste la relecture des deux pages de texte par le propriétaire.
 - Carte des clubs (01/12/2026, demande du propriétaire hors étapes, à la place de la page Gymnases) : sur la page
-  Clubs, une carte dépliable de l'Indre-et-Loire et une carte agrandie autour de Tours, un point par commune,
-  qui mène à la commune dans la liste. Précision : le centre de la commune, pas le gymnase. Une carte interactive
-  (zoom, fond de carte) demanderait une bibliothèque, du JavaScript et des requêtes vers un serveur de tuiles.
+  Clubs, une carte navigable (Leaflet 1.9.4, tuiles OpenStreetMap en gris), un point par commune avec ses clubs.
+  Précision : le centre de la commune, pas le gymnase. Une première version en image fixe a été remplacée le même
+  jour à la demande du propriétaire. Les fonds de carte CARTO, plus sobres, demandent une clé à obtenir par e-mail.
 - Page match (01/12/2026, demande du propriétaire) : avant le match, elle s'ouvre sur la forme des deux équipes
   (5 derniers résultats, classement, points, victoires, différences de sets et de points, meilleure valeur en gras,
   3 derniers matchs de chacune), puis l'itinéraire et l'abonnement au calendrier.
-- `npm test` (305 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
+- `npm test` (302 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
 - Dernière mise à jour : 01/12/2026
 
 ## Questions ouvertes

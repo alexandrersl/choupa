@@ -31,7 +31,7 @@ on remplace `scraper/` et rien d'autre. `site/` et `core/` n'importent jamais ri
 - Astro en sortie statique. CSS natif avec variables, pas de framework CSS ni de framework JS côté client.
 - JavaScript côté client limité à : équipe favorite (localStorage), choix du thème clair / sombre / appareil
   (localStorage ; un bouton qui alterne les trois sur téléphone, trois icônes sur grand écran), bascules
-  d'affichage, simulateur. Sans JavaScript, toutes les pages restent lisibles.
+  d'affichage, simulateur, carte des clubs (Leaflet, chargé seulement à l'ouverture de la carte). Sans JavaScript, toutes les pages restent lisibles.
 - cheerio pour l'analyse HTML, vitest pour les tests.
 - Hébergement : GitHub Pages, déployé par GitHub Actions. Dépôt public.
 - Avant d'installer une dépendance, vérifie sa version actuelle dans sa documentation. N'ajoute une dépendance que si elle évite un vrai travail.
@@ -157,10 +157,12 @@ sur les copies de référence. Un écart est signalé, jamais corrigé en silenc
   Pages d'information, liées depuis le pied de page : `/championnat/` (présentation) et `/reglement/` (l'essentiel
   du règlement, avec un lien vers le texte officiel). Pas de page des gymnases (retirée à la demande du propriétaire
   le 01/12/2026) : ils restent sur les pages club et match.
-  La page Clubs de la saison en cours propose une carte (dépliable, SVG construit avec le site, sans bibliothèque
-  ni JavaScript) : un point par commune de club, au centre de la commune faute d'adresse, et une carte agrandie
-  autour de Tours. Contour du département et centres des communes dans `site/lib/indre-et-loire.json`
-  (IGN Admin Express et geo.api.gouv.fr, Licence ouverte, relevés une fois le 01/12/2026).
+  La page Clubs de la saison en cours propose une carte navigable (dépliable, Leaflet et tuiles OpenStreetMap
+  passées en gris, chargés à l'ouverture ; absente sans JavaScript, la liste reste) : un point par commune de
+  club, au centre de la commune faute d'adresse, zoom limité au niveau de la commune. Contour du département et
+  centres des communes dans `site/lib/indre-et-loire.json` (IGN Admin Express et geo.api.gouv.fr, Licence ouverte,
+  relevés une fois le 01/12/2026). Les tuiles suivent la politique d'usage d'OpenStreetMap
+  (https://operations.osmfoundation.org/policies/tiles/) : mention visible, pas de préchargement.
   `/mon-equipe/<équipe>/` est un fragment HTML (sans page autour) que l'accueil charge pour l'équipe suivie :
   le site est statique et ne peut pas savoir à l'avance quelle équipe le visiteur suit. L'identifiant d'un club est le slug de son nom (`rs-saint-cyr`).
   `/choisir-equipe/` est aussi un fragment : la liste du sélecteur d'équipe, chargée à son ouverture.
