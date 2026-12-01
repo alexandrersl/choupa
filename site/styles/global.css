@@ -1732,44 +1732,6 @@ h2 {
   border-top: 1px solid var(--line);
 }
 
-/* Halls */
-
-.halls > li {
-  align-items: flex-start;
-}
-
-.hall-name {
-  margin: 0;
-  font-weight: 600;
-}
-
-.hall-teams {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem 0.9rem;
-  margin: 0.45rem 0 0;
-  padding: 0;
-  list-style: none;
-}
-
-.venues .hall-teams li {
-  display: block;
-  padding: 0;
-  border: 0;
-}
-
-.hall-teams a {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  color: var(--muted);
-  text-decoration: none;
-}
-
-.hall-teams a:hover span {
-  text-decoration: underline;
-}
-
 /* Side columns, compact tables, wide-screen details */
 
 .layout {

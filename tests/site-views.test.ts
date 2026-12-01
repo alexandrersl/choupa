@@ -8,7 +8,6 @@ import {
   clubsOf,
   formOf,
   groupByDay,
-  hallsByTown,
   isUpcoming,
   matchById,
   otherLegOf,
@@ -21,7 +20,7 @@ import {
   winnerOf,
   zonesOf,
 } from '../site/lib/views.ts';
-import { buildClubs, buildVenues, parseClubsPage, parsePlansPage, parseVenues } from '../scraper/parse-clubs.ts';
+import { buildClubs, parseClubsPage, parsePlansPage } from '../scraper/parse-clubs.ts';
 import { CAPTURED_AT, CURRENT_POOL_FIXTURES, parseFixture, readFixture } from './helpers.ts';
 
 const pools = CURRENT_POOL_FIXTURES.map((name) => parseFixture(name).data);
@@ -261,36 +260,5 @@ describe('team history', () => {
 
   it('has no line for a season where the team did not play', () => {
     expect(histories.get('rs-saint-cyr-4')!.map((r) => r.season)).toEqual([2026]);
-  });
-});
-
-describe('halls', () => {
-  const venues = buildVenues(pools, parseVenues(readFixture('plans.html')), CAPTURED_AT).data;
-  const withHalls = buildSeason(pools, clubsData, venues);
-  const towns = hallsByTown(withHalls);
-  const halls = towns.flatMap((t) => t.halls);
-
-  it('lists the halls of the home matches by town, with the teams that play there', () => {
-    expect(towns.map((t) => t.town)).toEqual([...towns.map((t) => t.town)].sort((a, b) => a.localeCompare(b, 'fr')));
-    const stanichit = halls.find((h) => h.venue.name === 'Gymnase Louis Stanichit')!;
-    expect(stanichit.venue.town).toBe('Saint-Cyr-sur-Loire');
-    expect(stanichit.teams.map((t) => t.id)).toEqual(['rs-saint-cyr-1', 'rs-saint-cyr-2', 'rs-saint-cyr-3', 'rs-saint-cyr-4']);
-  });
-
-  it('keeps apart halls with the same name in different towns', () => {
-    const municipal = halls.filter((h) => h.venue.name === 'Gymnase municipal');
-    expect(municipal.length).toBeGreaterThan(1);
-    expect(new Set(municipal.map((h) => h.venue.town)).size).toBe(municipal.length);
-  });
-
-  it('gives every team of the season exactly one home hall', () => {
-    const homes = halls.flatMap((h) => h.teams.map((t) => t.id));
-    expect(new Set(homes).size).toBe(homes.length);
-    expect(homes.length).toBe(withHalls.teamById.size);
-  });
-
-  it('lists no hall without a home match (beach, spare halls)', () => {
-    expect(halls.length).toBeLessThan(venues.venues.length);
-    expect(halls.every((h) => h.teams.length > 0)).toBe(true);
   });
 });
