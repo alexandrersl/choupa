@@ -2,9 +2,8 @@
 import type { Match, Team } from '../../core/model.ts';
 import TeamBadge from './TeamBadge.astro';
 import { dayOf, shortDay, timeOf } from '../lib/dates.ts';
-import Directions from './Directions.astro';
 import { href, isCurrentSeason, matchPath, pageSeason, seasonPath } from '../lib/data.ts';
-import { setScore, venueOf, winnerOf } from '../lib/views.ts';
+import { setScore, winnerOf } from '../lib/views.ts';
 
 interface Props {
   match: Match;
@@ -24,7 +23,6 @@ const season = pageSeason(Astro.locals);
 const link = (path: string): string => href(seasonPath(season, path));
 // Match pages exist for the current season only.
 const matchPage = isCurrentSeason(season) ? href(matchPath(match.id)) : null;
-const venue = venueOf(season, match);
 const sides = [
   { team: teams.get(match.home)!, sets: homeSets, side: 'home' },
   { team: teams.get(match.away)!, sets: awaySets, side: 'away' },
@@ -82,15 +80,7 @@ const sides = [
       </p>
     ) : (
       !hasResult && (
-        <div class="m-foot">
-          {match.venue}
-          {venue && !waitingForDate && (
-            <>
-              {' '}
-              <Directions venue={venue} />
-            </>
-          )}
-        </div>
+        <div class="m-foot">{match.venue}</div>
       )
     )
   }

@@ -3,7 +3,9 @@ import Base from '../layouts/Base.astro';
 import ClubBadge from '../components/ClubBadge.astro';
 import TeamBadge from '../components/TeamBadge.astro';
 import SeasonSelect from '../components/SeasonSelect.astro';
-import { href, isCurrentSeason, pageSeason, seasonPath } from '../lib/data.ts';
+import { href, isCurrentSeason, loadGeo, pageSeason, seasonPath } from '../lib/data.ts';
+import { clubMaps } from '../lib/map.ts';
+import ClubMap from '../components/ClubMap.astro';
 import { slugify } from '../../core/slug.ts';
 import { clubsByTown, clubsOf } from '../lib/views.ts';
 
@@ -12,6 +14,7 @@ const current = isCurrentSeason(season);
 const link = (path: string): string => href(seasonPath(season, path));
 const towns = clubsByTown(season);
 const clubCount = clubsOf(season).length;
+const maps = current ? clubMaps(clubsOf(season), loadGeo()) : null;
 ---
 
 <Base title="Clubs" section="clubs">
@@ -25,6 +28,28 @@ const clubCount = clubsOf(season).length;
       {current && ' Touchez l’étoile d’une équipe pour en faire votre équipe.'}
     </p>
   </div>
+
+  {
+    maps && (
+      <div class="wrap">
+        <details class="club-map">
+          <summary>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6 9 4Zm0 0v14m6-12v14" /></svg>
+            Voir les clubs sur une carte
+            <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+          </summary>
+          <div class="club-maps">
+            <ClubMap map={maps.overview} title="Indre-et-Loire" />
+            <ClubMap map={maps.zoom} title="Autour de Tours" />
+          </div>
+          <p class="note">
+            Chaque point est placé au centre de la commune du club, pas à son gymnase. Touchez une commune pour voir ses clubs.
+            Contour du département : IGN Admin Express ; centre des communes : geo.api.gouv.fr.
+          </p>
+        </details>
+      </div>
+    )
+  }
 
   <div class="wrap club-list">
     {

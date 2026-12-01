@@ -1732,6 +1732,132 @@ h2 {
   border-top: 1px solid var(--line);
 }
 
+/* Map of the clubs */
+
+.club-map {
+  margin-bottom: 1.5rem;
+}
+
+.club-map summary {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.75rem 0.9rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+
+.club-map summary::-webkit-details-marker {
+  display: none;
+}
+
+.club-map summary svg {
+  width: 1.2rem;
+  height: 1.2rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linejoin: round;
+}
+
+.club-map summary .chevron {
+  margin-left: auto;
+  color: var(--muted);
+  transition: transform 0.15s;
+}
+
+.club-map[open] summary .chevron {
+  transform: rotate(180deg);
+}
+
+.club-maps {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.map {
+  margin: 0;
+  padding: 0.75rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.map figcaption {
+  margin-bottom: 0.5rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 550;
+}
+
+.map svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+}
+
+.map-land {
+  fill: var(--fill);
+  stroke: var(--muted);
+  stroke-width: 0.8;
+  stroke-linejoin: round;
+}
+
+.map-frame {
+  fill: none;
+  stroke: var(--muted);
+  stroke-width: 1;
+  stroke-dasharray: 3 3;
+}
+
+.map-dot {
+  fill: var(--muted);
+}
+
+.map-hit {
+  fill: transparent;
+}
+
+.map-marker {
+  fill: var(--ink);
+  stroke: var(--surface);
+  stroke-width: 1.5;
+}
+
+.map text {
+  fill: var(--ink);
+  font-size: 11px;
+  font-weight: 550;
+  paint-order: stroke;
+  stroke: var(--fill);
+  stroke-width: 3px;
+  stroke-linejoin: round;
+}
+
+.map a:hover text,
+.map a:focus-visible text {
+  text-decoration: underline;
+}
+
+.map a:focus-visible {
+  outline: none;
+}
+
+.map a:focus-visible .map-marker {
+  stroke: var(--accent);
+  stroke-width: 3;
+}
+
+.town {
+  scroll-margin-top: calc(var(--topbar-height) + 1rem);
+}
+
 /* Side columns, compact tables, wide-screen details */
 
 .layout {
@@ -2009,6 +2135,11 @@ h2 {
 
   .club-list {
     columns: 3;
+  }
+
+  .club-maps {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
   }
 
   .club-teams {
@@ -3038,7 +3169,6 @@ h2 {
 }
 
 .m-team-link,
-.m-foot .directions,
 .m-pool,
 .tm-opponent,
 .tm-result .tag {

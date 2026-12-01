@@ -29,7 +29,11 @@
   8 à 10 h de retard. À observer ; pistes : horaires décalés de l'heure pile, déclenchement par un service extérieur.
 - Étape 5 terminée le 01/12/2026 : pages Le championnat et Règlement, historique de chaque équipe
   saison par saison. Reste la relecture des deux pages de texte par le propriétaire.
-- `npm test` (291 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
+- Carte des clubs (01/12/2026, demande du propriétaire hors étapes, à la place de la page Gymnases) : sur la page
+  Clubs, une carte dépliable de l'Indre-et-Loire et une carte agrandie autour de Tours, un point par commune,
+  qui mène à la commune dans la liste. Précision : le centre de la commune, pas le gymnase. Une carte interactive
+  (zoom, fond de carte) demanderait une bibliothèque, du JavaScript et des requêtes vers un serveur de tuiles.
+- `npm test` (302 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
 - Dernière mise à jour : 01/12/2026
 
 ## Questions ouvertes
@@ -149,6 +153,8 @@ Critère : le propriétaire valide le rendu sur le site en ligne.
 - [x] Lien d'itinéraire vers le gymnase sur chaque match (gymnases et communes tirés de la page Plans).
       Au choix : Google Maps, Waze, Plans (Apple) et, sur Android, toute autre appli de cartes.
       Sur téléphone le choix s'ouvre en bas de l'écran ; sur ordinateur, en menu déroulant.
+      Depuis le 01/12/2026 (demande du propriétaire), il n'est plus dans les lignes des listes de matchs :
+      seulement sur la page du match, la carte du prochain match et les gymnases d'un club.
 - [x] Essai réel d'abonnement sur iPhone : fonctionne (propriétaire, 30/11/2026).
 - [ ] Essai réel d'abonnement dans Google Agenda.
 

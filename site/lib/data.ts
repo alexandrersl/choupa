@@ -1,10 +1,15 @@
 import type { ClubsData, PoolData, VenuesData } from '../../core/model.ts';
 import { parisDay, type DayKey } from './dates.ts';
+import type { GeoData } from './map.ts';
 import { buildSeason, NO_ZONES, teamHistories, zonesOf, type SeasonRecord, type SeasonView } from './views.ts';
 
 const poolFiles = import.meta.glob<PoolData>('../../data/*/poule-*.json', { eager: true, import: 'default' });
 const clubFiles = import.meta.glob<ClubsData>('../../data/*/clubs.json', { eager: true, import: 'default' });
 const venueFiles = import.meta.glob<VenuesData>('../../data/*/venues.json', { eager: true, import: 'default' });
+const geoFiles = import.meta.glob<GeoData>('./indre-et-loire.json', { eager: true, import: 'default' });
+
+/** Outline of the département and centre of its communes, for the map of the clubs (`indre-et-loire.json`). */
+export const loadGeo = (): GeoData => Object.values(geoFiles)[0]!;
 
 let seasons: SeasonView[] | undefined;
 
