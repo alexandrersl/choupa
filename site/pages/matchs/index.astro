@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import MatchLines from '../../components/MatchLines.astro';
 import MatchRow from '../../components/MatchRow.astro';
 import { BUILD_DAY, href, loadCurrentSeason } from '../../lib/data.ts';
 import { addDays, dayOf, longDay, weekOf } from '../../lib/dates.ts';
@@ -28,11 +29,29 @@ const byDay = days.map((day) => {
 <Base title="Matchs" section="matchs" description="Tous les matchs du championnat de volley UFOLEP-FSGT d’Indre-et-Loire, jour par jour.">
   <div class="page-head wrap">
     <h1>Matchs</h1>
-    <p class="page-sub">Toutes les poules, jour par jour.</p>
+    <div class="head-row">
+      <p class="page-sub">Toutes les poules, jour par jour.</p>
+      <div class="view-switch" role="group" aria-label="Affichage" data-view-switch hidden>
+        <button type="button" data-view-choice="cards" aria-pressed="true">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="7" rx="2" /><rect x="4" y="13" width="16" height="7" rx="2" /></svg>
+          <span>Cartes</span>
+        </button>
+        <button type="button" data-view-choice="list" aria-pressed="false" class="view-switch-list">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
+          <span>Liste</span>
+        </button>
+        <button type="button" data-view-choice="calendar" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5" /><path d="M3.5 10h17M8 3v4M16 3v4" /></svg>
+          <span>Calendrier</span>
+        </button>
+      </div>
+    </div>
   </div>
 
 
-  <div data-switcher={panelId(BUILD_DAY)}>
+  <div class="view-calendar wrap" data-calendar-slot data-src={href('matchs/calendrier/')} aria-live="polite"></div>
+
+  <div class="matches-days" data-switcher={panelId(BUILD_DAY)}>
     <nav class="chips-bar" aria-label="Choisir un jour">
       <ul class="chips chips-days wrap">
         {
@@ -82,11 +101,14 @@ const byDay = days.map((day) => {
                         <a href={href(`poules/${pool.toLowerCase()}/`)}>Poule {pool}</a>
                         <span class="my-tag">Ma poule</span>
                       </h3>
-                      <ul class="match-list">
+                      <ul class="match-list view-cards">
                         {list.map(({ match }) => (
                           <MatchRow match={match} teams={teams} />
                         ))}
                       </ul>
+                      <div class="view-list">
+                        <MatchLines matches={list} teams={teams} caption={`Poule ${pool}, ${longDay(day)}`} />
+                      </div>
                     </div>
                   ))}
                 </div>
@@ -98,4 +120,7 @@ const byDay = days.map((day) => {
 
     </div>
   </div>
+  <script>
+    import '../../scripts/match-views.ts';
+  </script>
 </Base>

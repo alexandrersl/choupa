@@ -168,6 +168,9 @@ sur les copies de référence. Un écart est signalé, jamais corrigé en silenc
   `/mon-equipe/<équipe>/` est un fragment HTML (sans page autour) que l'accueil charge pour l'équipe suivie :
   le site est statique et ne peut pas savoir à l'avance quelle équipe le visiteur suit. L'identifiant d'un club est le slug de son nom (`rs-saint-cyr`).
   `/choisir-equipe/` est aussi un fragment : la liste du sélecteur d'équipe, chargée à son ouverture.
+  `/matchs/` s'affiche en cartes (par défaut), en liste (grand écran : une ligne par match, sets entre les
+  équipes et le score) ou en calendrier ; le choix est gardé dans le navigateur. Le calendrier (mois par mois,
+  toute la saison) est le fragment `/matchs/calendrier/`, chargé au premier usage : trop lourd pour chaque visite.
 - Saisons : la saison en cours est à la racine ; les archives reprennent les pages classements, poules, clubs
   et équipes sous `/saisons/<année>/` (mêmes vues dans `site/views/`, saison passée par `Astro.locals.season`).
   Un sélecteur de saison, réglé sur la saison en cours, mène à la page équivalente d'une autre saison.

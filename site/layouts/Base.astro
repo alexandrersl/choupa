@@ -43,6 +43,8 @@ const nav = [
         var theme = localStorage.getItem('volley37-theme');
         if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
         if (localStorage.getItem('volley37-team')) document.documentElement.dataset.hasTeam = '';
+        var view = localStorage.getItem('volley37-matches-view');
+        if (view === 'list' || (view === 'calendar' && !/^#jour-/.test(location.hash))) document.documentElement.dataset.matchesView = view;
       } catch (e) {}
     </script>
     <title>{pageTitle}</title>

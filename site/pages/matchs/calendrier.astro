@@ -1,0 +1,84 @@
+---
+// Calendar view of the matches page, loaded by that page when the visitor picks it: the whole season
+// would weigh too much in every visit of the page.
+import MatchLines from '../../components/MatchLines.astro';
+import { loadCurrentSeason } from '../../lib/data.ts';
+import { longDay, monthLabel, timeOf } from '../../lib/dates.ts';
+import { badgeLabel } from '../../lib/teams.ts';
+import { calendarMonths, setScore } from '../../lib/views.ts';
+
+export const partial = true;
+
+const season = loadCurrentSeason();
+const teams = new Map([...season.teamById].map(([id, { team }]) => [id, team]));
+const months = calendarMonths(season);
+const WEEKDAYS = ['lun.', 'mar.', 'mer.', 'jeu.', 'ven.', 'sam.', 'dim.'];
+const SHOWN = 3;
+const count = (n: number): string => (n === 1 ? '1 match' : `${n} matchs`);
+const hasResult = (status: string): boolean => status === 'validated' || status === 'played';
+---
+
+<div class="calendar" data-calendar>
+  {
+    months.map(({ month, weeks }, index) => (
+      <section class="cal-month" data-month={month} aria-labelledby={`mois-${month}`}>
+        <header class="cal-head">
+          <button type="button" class="cal-step" data-month-step="-1" disabled={index === 0} aria-label="Mois précédent">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6" /></svg>
+          </button>
+          <h2 id={`mois-${month}`} class="cal-title">{monthLabel(month)}</h2>
+          <button type="button" class="cal-step" data-month-step="1" disabled={index === months.length - 1} aria-label="Mois suivant">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
+          </button>
+          <button type="button" class="cal-today" data-calendar-today>Aujourd’hui</button>
+        </header>
+
+        <div class="cal-grid" role="group" aria-label={`Jours de ${monthLabel(month)}`}>
+          {WEEKDAYS.map((d) => <span class="cal-weekday" aria-hidden="true">{d}</span>)}
+          {weeks.flat().map(({ day, inMonth, matches }) =>
+            !inMonth ? (
+              <span class="cal-cell is-outside" aria-hidden="true">
+                <span class="cal-number">{Number(day.slice(8))}</span>
+              </span>
+            ) : matches.length === 0 ? (
+              <span class="cal-cell" data-day={day}>
+                <span class="cal-number">{Number(day.slice(8))}</span>
+              </span>
+            ) : (
+              <button type="button" class="cal-cell has-matches" data-day={day} data-select-day={day} aria-pressed="false" aria-label={`${longDay(day)}, ${count(matches.length)}`}>
+                <span class="cal-number">{Number(day.slice(8))}</span>
+                <span class="cal-count" aria-hidden="true">{matches.length}</span>
+                <span class="cal-chips" aria-hidden="true">
+                  {matches.slice(0, SHOWN).map(({ match, pool }) => {
+                    const [h, a] = setScore(match);
+                    return (
+                      <span class="cal-chip" data-teams={`${match.home} ${match.away}`}>
+                        <span class="cal-chip-pool">{pool}</span>
+                        <span class="cal-chip-teams">
+                          {badgeLabel(teams.get(match.home)!)}–{badgeLabel(teams.get(match.away)!)}
+                        </span>
+                        <span class="cal-chip-info">{hasResult(match.status) ? `${h}-${a}` : timeOf(match.date)}</span>
+                      </span>
+                    );
+                  })}
+                  {matches.length > SHOWN && <span class="cal-more">+{matches.length - SHOWN}</span>}
+                </span>
+              </button>
+            ),
+          )}
+        </div>
+
+        {weeks
+          .flat()
+          .filter(({ inMonth, matches }) => inMonth && matches.length > 0)
+          .map(({ day, matches }) => (
+            <section class="cal-detail" data-day-detail={day} hidden aria-labelledby={`detail-${day}`}>
+              <h3 id={`detail-${day}`} class="day-title">{longDay(day)}</h3>
+              <MatchLines matches={matches} teams={teams} showPool caption={`Matchs du ${longDay(day)}`} />
+            </section>
+          ))}
+        {weeks.flat().every(({ inMonth, matches }) => !inMonth || matches.length === 0) && <p class="empty">Pas de match ce mois-ci.</p>}
+      </section>
+    ))
+  }
+</div>

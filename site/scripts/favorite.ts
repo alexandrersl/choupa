@@ -203,3 +203,5 @@ document.addEventListener('click', (event) => {
 
 for (const button of document.querySelectorAll<HTMLButtonElement>('button[data-follow]')) button.hidden = false;
 render(read());
+// Content loaded after the page (the calendar of the matches page) is highlighted in turn.
+document.addEventListener('volley37:content', () => highlight(read()));

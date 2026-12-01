@@ -3,6 +3,7 @@ import { dayRange, longDay, parisDay, timeOf, weekOf } from '../site/lib/dates.t
 import { badgeLabel, clubHue } from '../site/lib/teams.ts';
 import {
   buildSeason,
+  calendarMonths,
   clubView,
   clubsByTown,
   clubsOf,
@@ -352,5 +353,39 @@ describe('general home page', () => {
       expect(form).toEqual(Array(s.wins).fill('V'));
     }
     expect(winningStreaks(season, 99)).toEqual([]);
+  });
+});
+
+describe('calendar of the matches', () => {
+  const months = calendarMonths(season);
+  const inMonthDays = months.flatMap((m) => m.weeks.flat().filter((d) => d.inMonth));
+
+  it('covers the months from the first match to the last, as weeks from Monday to Sunday', () => {
+    const dates = season.pools.flatMap((p) => p.matches).map((m) => m.date).sort();
+    expect(months[0]!.month).toBe(dates[0]!.slice(0, 7));
+    expect(months.at(-1)!.month).toBe(dates.at(-1)!.slice(0, 7));
+    for (const { month, weeks } of months) {
+      for (const week of weeks) {
+        expect(week).toHaveLength(7);
+        expect(new Date(`${week[0]!.day}T12:00:00Z`).getUTCDay()).toBe(1);
+      }
+      expect(weeks.flat().filter((d) => d.inMonth).map((d) => d.day)[0]).toBe(`${month}-01`);
+    }
+    expect(new Set(inMonthDays.map((d) => d.day)).size).toBe(inMonthDays.length);
+  });
+
+  it('flags the days of the neighbouring months', () => {
+    const december = months.find((m) => m.month === '2026-12')!;
+    expect(december.weeks[0]![0]).toMatchObject({ day: '2026-11-30', inMonth: false });
+    expect(december.weeks.at(-1)!.at(-1)).toMatchObject({ day: '2027-01-03', inMonth: false });
+  });
+
+  it('puts every dated match once, on its day, by time', () => {
+    const shown = inMonthDays.flatMap((d) => d.matches.map(({ match }) => [d.day, match]) as [string, (typeof d.matches)[number]['match']][]);
+    const expected = season.pools.flatMap((p) => p.matches).filter((m) => !(m.status === 'postponed' && !m.postponed?.rescheduled));
+    expect(shown).toHaveLength(expected.length);
+    expect(new Set(shown.map(([, m]) => m.id)).size).toBe(expected.length);
+    for (const [day, match] of shown) expect(match.date.slice(0, 10)).toBe(day);
+    for (const d of inMonthDays) expect(d.matches.map(({ match }) => match.date)).toEqual(d.matches.map(({ match }) => match.date).sort());
   });
 });
