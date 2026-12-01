@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "B",
-  "fetchedAt": "2026-11-30T17:21:43+01:00",
+  "fetchedAt": "2026-12-01T02:10:09+01:00",
   "teams": [
     {
       "id": "as-luynes-2",
@@ -390,7 +390,7 @@
       "away": "useab-2",
       "venue": "Gymnase Léon Brûlon",
       "venueId": 37,
-      "status": "played",
+      "status": "validated",
       "sets": [
         [25, 10],
         [25, 23],
