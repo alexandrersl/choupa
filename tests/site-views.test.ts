@@ -14,7 +14,11 @@ import {
   poolLeaders,
   seasonProgress,
   winningStreaks,
+  headToHead,
   matchById,
+  matchSummary,
+  standingsExcerpt,
+  standingsImpact,
   matchPreview,
   otherLegOf,
   matchesBetween,
@@ -28,6 +32,7 @@ import {
 } from '../site/lib/views.ts';
 import { buildClubs, parseClubsPage, parsePlansPage } from '../scraper/parse-clubs.ts';
 import { CAPTURED_AT, CURRENT_POOL_FIXTURES, parseFixture, readFixture } from './helpers.ts';
+import { computeStandings } from '../core/standings.ts';
 
 const pools = CURRENT_POOL_FIXTURES.map((name) => parseFixture(name).data);
 const clubsData = buildClubs(pools, parseClubsPage(readFixture('clubs.html')), parsePlansPage(readFixture('plans.html')), CAPTURED_AT).data;
@@ -352,5 +357,47 @@ describe('general home page', () => {
       expect(form).toEqual(Array(s.wins).fill('V'));
     }
     expect(winningStreaks(season, 99)).toEqual([]);
+  });
+});
+
+describe('match page', () => {
+  const archive = buildSeason([parseFixture('archive-2025-poule-e.html').data]);
+  const team = (id: string) => poolE.teams.find((t) => t.id === id)!;
+
+  it('lists the earlier meetings of two teams across seasons, most recent first', () => {
+    const h2h = headToHead([season, archive], 'us-chambray-1', 'esvres-vb-4', '2026-E-A1-us-chambray-1-esvres-vb-4');
+    expect(h2h.meetings.map((m) => [m.season, m.match.id, m.winner])).toEqual([
+      [2025, '2025-E-R8-us-chambray-1-esvres-vb-4', 'away'],
+      [2025, '2025-E-A8-esvres-vb-4-us-chambray-1', 'home'],
+    ]);
+    expect(h2h.wins).toEqual([0, 2]);
+  });
+
+  it('shows the standings around two teams, with gaps for the rows left out', () => {
+    const rows = computeStandings(poolE);
+    expect(standingsExcerpt(rows, [rows[0]!.team, rows[5]!.team]).map((r) => r?.rank ?? null)).toEqual([1, 2, null, 5, 6, 7, null]);
+  });
+
+  it('gives the rank of each side before and after a result, none before the first result of the pool', () => {
+    const at = (id: string) => poolE.matches.find((m) => m.id === id)!;
+    expect(standingsImpact(poolE, at('2026-E-A1-nppvb-3-joue-vb-4'))).toEqual({
+      home: { before: null, after: 1, points: 6 },
+      away: { before: null, after: 2, points: 3 },
+    });
+    expect(standingsImpact(poolE, at('2026-E-A3-loches-vb-2-blere-vb-4'))).toEqual({
+      home: { before: 10, after: 10, points: 1 },
+      away: { before: 11, after: 7, points: 6 },
+    });
+  });
+
+  it('sums up a match for the preview of a shared link', () => {
+    const played = poolE.matches.find((m) => m.id === '2026-E-A3-loches-vb-2-blere-vb-4')!;
+    expect(matchSummary(played, 'E', team('loches-vb-2'), team('blere-vb-4'), null)).toBe(
+      'Loches VB 2 0-3 Bléré VB 4 (19-25, 17-25, 25-27). Poule E, journée 3 aller.',
+    );
+    const coming = poolE.matches.find((m) => m.id === '2026-E-A3-blere-vb-3-ste-maure-vb-1')!;
+    expect(matchSummary(coming, 'E', team('blere-vb-3'), team('ste-maure-vb-1'), { id: 1, name: 'Gymnase X', town: 'Tours' })).toBe(
+      'Jeudi 26 novembre à 20h30, Gymnase X, Tours. Poule E, journée 3 aller.',
+    );
   });
 });

@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import type { Match } from '../core/model.ts';
 import { buildVenues, parseVenues } from '../scraper/parse-clubs.ts';
 import { teamCalendar, type TeamCalendarInput } from '../site/lib/ics.ts';
-import { calendarLinks, directionsLinks } from '../site/lib/links.ts';
+import { calendarLinks, directionsLinks, shareLinks } from '../site/lib/links.ts';
 import { CAPTURED_AT, parseFixture, readFixture } from './helpers.ts';
 
 const pool = parseFixture('poule-e.html').data;
@@ -97,6 +97,27 @@ describe('links', () => {
       ['Waze', `https://waze.com/ul?q=${place}&navigate=yes`, false],
       ['Plans (Apple)', `https://maps.apple.com/?daddr=${place}&dirflg=d`, false],
       ['Autre application', `geo:0,0?q=${place}`, true],
+    ]);
+  });
+
+  it('adds the address of the hall to the search when it is known', () => {
+    const venue = { name: 'Gymnase Louis Stanichit', town: 'Saint-Cyr-sur-Loire' };
+    const place = { id: 22, address: '51 rue de la Gaudinière', lat: 47.41378, lon: 0.655274, precision: 'hall' as const };
+    expect(directionsLinks(venue, place)[0]!.url).toBe(
+      'https://www.google.com/maps/dir/?api=1&destination=Gymnase%20Louis%20Stanichit%2C%2051%20rue%20de%20la%20Gaudini%C3%A8re%2C%20Saint-Cyr-sur-Loire',
+    );
+  });
+});
+
+describe('share links', () => {
+  it('share the address and a message in the main messaging apps and networks', () => {
+    const links = shareLinks('https://example.org/m/', 'A - B', 'A 3-0 B.');
+    expect(links.map((l) => [l.label, l.url])).toEqual([
+      ['WhatsApp', 'https://wa.me/?text=A%203-0%20B.%20https%3A%2F%2Fexample.org%2Fm%2F'],
+      ['Facebook', 'https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fexample.org%2Fm%2F'],
+      ['X', 'https://x.com/intent/post?text=A%203-0%20B.&url=https%3A%2F%2Fexample.org%2Fm%2F'],
+      ['Telegram', 'https://t.me/share/url?url=https%3A%2F%2Fexample.org%2Fm%2F&text=A%203-0%20B.'],
+      ['E-mail', 'mailto:?subject=A%20-%20B&body=A%203-0%20B.%20https%3A%2F%2Fexample.org%2Fm%2F'],
     ]);
   });
 });

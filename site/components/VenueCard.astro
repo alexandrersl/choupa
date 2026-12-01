@@ -1,0 +1,61 @@
+---
+import type { Venue } from '../../core/model.ts';
+import { venuePlace } from '../lib/data.ts';
+import { directionsLinks } from '../lib/links.ts';
+import { precisionNote } from '../lib/places.ts';
+import AppIcon from './AppIcon.astro';
+
+interface Props {
+  /** Hall name as written on the match. */
+  name: string;
+  venue: Venue | null;
+  /** Directions buttons, for a match still to come. */
+  directions: boolean;
+}
+
+const { name, venue, directions } = Astro.props;
+const place = venue ? venuePlace(venue.id) : null;
+const note = place ? precisionNote(place) : null;
+const links = venue && directions ? directionsLinks(venue, place) : [];
+const mapData = place && venue ? { lat: place.lat, lon: place.lon, precision: place.precision, name } : null;
+---
+
+<div class="venue-card">
+  {
+    mapData && (
+      <div class="venue-map" data-venue-map={JSON.stringify(mapData)} hidden>
+        <div class="venue-map-canvas" />
+      </div>
+    )
+  }
+  <div class="venue-info">
+    <svg class="venue-icon" viewBox="0 0 24 24" aria-hidden="true">
+      <path
+        fill-rule="evenodd"
+        d="M12 2a7.5 7.5 0 0 0-7.5 7.5c0 5.3 6.4 11.8 6.9 12.3a.85.85 0 0 0 1.2 0c.5-.5 6.9-7 6.9-12.3A7.5 7.5 0 0 0 12 2Zm0 10.25a2.75 2.75 0 1 1 0-5.5 2.75 2.75 0 0 1 0 5.5Z"
+      />
+    </svg>
+    <div>
+      <p class="venue-name">{name}</p>
+      <p class="venue-address">
+        {place?.address && <span>{place.address}, </span>}
+        {venue?.town}
+      </p>
+      {note && <p class="venue-note">{note}</p>}
+    </div>
+  </div>
+  {
+    links.length > 0 && (
+      <ul class="venue-directions" aria-label={`Itinéraire vers ${name}`}>
+        {links.map((link) => (
+          <li class:list={{ 'android-only': link.androidOnly }}>
+            <a href={link.url} rel="noopener">
+              <AppIcon name={link.app} />
+              {link.label}
+            </a>
+          </li>
+        ))}
+      </ul>
+    )
+  }
+</div>

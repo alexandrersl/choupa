@@ -1,11 +1,13 @@
 ---
 import type { Venue } from '../../core/model.ts';
+import { venuePlace } from '../lib/data.ts';
 import { directionsLinks } from '../lib/links.ts';
+import AppIcon from './AppIcon.astro';
 
 interface Props {
   venue: Venue;
-  /** "link" inside a line of text, "button" for a call to action. */
-  variant?: 'link' | 'button';
+  /** "link" inside a line of text, "button" for a call to action, "icon" for a round icon button. */
+  variant?: 'link' | 'button' | 'icon';
 }
 
 const { venue, variant = 'link' } = Astro.props;
@@ -19,14 +21,15 @@ const { venue, variant = 'link' } = Astro.props;
         d="M12 2a7.5 7.5 0 0 0-7.5 7.5c0 5.3 6.4 11.8 6.9 12.3a.85.85 0 0 0 1.2 0c.5-.5 6.9-7 6.9-12.3A7.5 7.5 0 0 0 12 2Zm0 10.25a2.75 2.75 0 1 1 0-5.5 2.75 2.75 0 0 1 0 5.5Z"
       />
     </svg>
-    Itinéraire
+    {variant === 'icon' ? <span class="directions-label">Itinéraire</span> : 'Itinéraire'}
   </summary>
   <ul class="directions-menu">
     <li class="directions-title" aria-hidden="true">{venue.name}, {venue.town}</li>
     {
-      directionsLinks(venue).map((link) => (
+      directionsLinks(venue, venuePlace(venue.id)).map((link) => (
         <li class:list={{ 'android-only': link.androidOnly }}>
           <a href={link.url} rel="noopener">
+            <AppIcon name={link.app} />
             {link.label}
           </a>
         </li>

@@ -6,6 +6,14 @@
   Le site est en ligne : https://alexandrersl.github.io/choupa/
 - Étape 3 (mon équipe et calendrier) : tout est en ligne ; l'abonnement au calendrier fonctionne sur iPhone
   (essai du propriétaire, 30/11/2026). Reste l'essai dans Google Agenda.
+- Page match redessinée le 01/12/2026 (en ligne, validée par le propriétaire) : tableau de score, bandeau compact
+  au défilement, boutons itinéraire et partage, carte du gymnase (Leaflet) avec adresse et itinéraires,
+  « Au classement », « Face à face » sur toutes les saisons, équipe suivie marquée, aperçu des liens partagés.
+  Question ouverte : le face-à-face suit les équipes par leur nom ; un club qui renumérote ses équipes d'une saison
+  à l'autre mélange des équipes différentes (même limite que l'historique d'une équipe).
+  Positions des gymnases dans `site/lib/gymnases.json` ; position exacte inconnue pour BA 705 (Tours) et le gymnase
+  du collège de Neuillé-Pont-Pierre (centre de la commune, ni l’un ni l’autre utilisé cette saison) ainsi que pour les
+  trois terrains de beach-volley ; position approchée à la rue pour 14 gymnases, dont 10 utilisés cette saison.
 - Étape en cours : 4 (automatisation), mise en place le 30/11/2026. Reste à constater le critère : un résultat
   saisi un soir de match doit apparaître sur le site sans intervention.
 - Collecte automatique (`.github/workflows/collect.yml`) : toutes les 30 minutes les soirs de semaine

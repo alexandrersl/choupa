@@ -3,14 +3,20 @@ import type { PoolData } from '../../core/model.ts';
 import { computeStandings } from '../../core/standings.ts';
 import TeamBadge from './TeamBadge.astro';
 import { href, pageSeason, seasonPath, seasonZones } from '../lib/data.ts';
+import { standingsExcerpt } from '../lib/views.ts';
 
 interface Props {
   pool: PoolData;
-  highlight?: string;
+  /** Teams set apart. */
+  highlight?: string | string[];
+  /** Shows only the rows of the highlighted teams and their neighbours. */
+  excerpt?: boolean;
 }
 
-const { pool, highlight } = Astro.props;
+const { pool, highlight = [], excerpt = false } = Astro.props;
+const highlighted = [highlight].flat();
 const rows = computeStandings(pool);
+const shown = excerpt ? standingsExcerpt(rows, highlighted) : rows;
 const season = pageSeason(Astro.locals);
 const zones = seasonZones(season, pool);
 const teams = new Map(pool.teams.map((t) => [t.id, t]));
@@ -28,13 +34,18 @@ const teams = new Map(pool.teams.map((t) => [t.id, t]));
   </thead>
   <tbody>
     {
-      rows.map((row) => (
+      shown.map((row) =>
+        row === null ? (
+          <tr class="mini-gap" aria-hidden="true">
+            <td colspan="4">…</td>
+          </tr>
+        ) : (
         <tr
           data-team={row.team}
           class:list={{
             'zone-up': row.rank <= zones.up,
             'zone-down': row.rank > rows.length - zones.down,
-            'is-highlight': row.team === highlight,
+            'is-highlight': highlighted.includes(row.team),
           }}
         >
           <td class="c-rank">{row.rank}</td>
@@ -47,7 +58,8 @@ const teams = new Map(pool.teams.map((t) => [t.id, t]));
           <td>{row.played}</td>
           <td class="c-pts">{row.points}</td>
         </tr>
-      ))
+        ),
+      )
     }
   </tbody>
 </table>

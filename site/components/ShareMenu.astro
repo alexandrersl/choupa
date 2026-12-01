@@ -1,0 +1,44 @@
+---
+import { shareLinks } from '../lib/links.ts';
+import AppIcon from './AppIcon.astro';
+
+interface Props {
+  /** Absolute address of the page. */
+  url: string;
+  title: string;
+  /** Message sent with the address. */
+  text: string;
+}
+
+const { url, title, text } = Astro.props;
+---
+
+<details class="directions directions-icon share-menu" data-share-url={url} data-share-title={title} data-share-text={text}>
+  <summary aria-label="Partager ce match">
+    <svg class="share-icon" viewBox="0 0 24 24" aria-hidden="true">
+      <path
+        d="M12 3.5v11M8 7.25l4-3.75 4 3.75M7 11H6a1.5 1.5 0 0 0-1.5 1.5v6A1.5 1.5 0 0 0 6 20h12a1.5 1.5 0 0 0 1.5-1.5v-6A1.5 1.5 0 0 0 18 11h-1"
+      />
+    </svg>
+    <span class="directions-label">Partager</span>
+  </summary>
+  <ul class="directions-menu">
+    <li class="directions-title" aria-hidden="true">Partager ce match</li>
+    {
+      shareLinks(url, title, text).map((link) => (
+        <li>
+          <a href={link.url} target="_blank" rel="noopener">
+            <AppIcon name={link.app} />
+            {link.label}
+          </a>
+        </li>
+      ))
+    }
+    <li hidden data-copy>
+      <button type="button" class="share-copy">
+        <AppIcon name="link" />
+        <span>Copier le lien</span>
+      </button>
+    </li>
+  </ul>
+</details>

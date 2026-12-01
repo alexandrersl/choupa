@@ -1,6 +1,6 @@
 import type { Club, ClubsData, Leg, Match, PoolData, Team, Venue, VenuesData } from '../../core/model.ts';
 import { computeStandings, type StandingRow } from '../../core/standings.ts';
-import { addDays, dayOf, dayRange, weekOf, type DayKey } from './dates.ts';
+import { addDays, dayOf, dayRange, longDay, timeOf, weekOf, type DayKey } from './dates.ts';
 import { slugify } from '../../core/slug.ts';
 
 export interface SeasonView {
@@ -539,4 +539,96 @@ export function winningStreaks(season: SeasonView, min = 3, limit = 5): { team: 
     }
   }
   return streaks.sort((a, b) => b.wins - a.wins || a.team.name.localeCompare(b.team.name, 'fr', { numeric: true })).slice(0, limit);
+}
+
+export interface Meeting {
+  season: number;
+  pool: string;
+  match: Match;
+  home: Team;
+  away: Team;
+  winner: 'home' | 'away' | null;
+}
+
+export interface HeadToHead {
+  /** Played meetings, most recent first. */
+  meetings: Meeting[];
+  /** Wins of the first and of the second team. */
+  wins: [number, number];
+}
+
+/**
+ * Played meetings of two teams in every season, most recent first, without the match being shown.
+ * Teams of earlier seasons are recognised by their name, as in the team histories.
+ */
+export function headToHead(seasons: SeasonView[], first: string, second: string, exceptMatchId: string): HeadToHead {
+  const meetings: Meeting[] = [];
+  for (const season of seasons) {
+    for (const pool of season.pools) {
+      const teams = new Map(pool.teams.map((t) => [t.id, t]));
+      for (const match of pool.matches) {
+        const pair = (match.home === first && match.away === second) || (match.home === second && match.away === first);
+        if (!pair || match.id === exceptMatchId || !hasResult(match)) continue;
+        meetings.push({ season: season.season, pool: pool.pool, match, home: teams.get(match.home)!, away: teams.get(match.away)!, winner: winnerOf(match) });
+      }
+    }
+  }
+  meetings.sort((a, b) => b.match.date.localeCompare(a.match.date));
+  const winsOf = (id: string): number => meetings.filter((m) => m.winner !== null && m[m.winner].id === id).length;
+  return { meetings, wins: [winsOf(first), winsOf(second)] };
+}
+
+/** Rows of the standings around some teams, each with `around` neighbours above and below; `null` marks rows left out. */
+export function standingsExcerpt(rows: StandingRow[], teamIds: string[], around = 1): (StandingRow | null)[] {
+  const kept = new Set<number>();
+  rows.forEach((row, index) => {
+    if (!teamIds.includes(row.team)) return;
+    for (let i = Math.max(0, index - around); i <= Math.min(rows.length - 1, index + around); i++) kept.add(i);
+  });
+  const excerpt: (StandingRow | null)[] = [];
+  rows.forEach((row, index) => {
+    if (kept.has(index)) excerpt.push(row);
+    else if (excerpt.at(-1) !== null) excerpt.push(null);
+  });
+  return excerpt;
+}
+
+export interface RankChange {
+  /** `null` when no result of the pool comes before the match: every team was level and the rank meant nothing. */
+  before: number | null;
+  after: number;
+  /** Points won with this match. */
+  points: number;
+}
+
+/**
+ * Effect of a played match on the standings: the rank of each side among the results dated before it,
+ * then with it, and the points it brought.
+ */
+export function standingsImpact(pool: PoolData, match: Match): { home: RankChange; away: RankChange } {
+  const at = Date.parse(match.date);
+  const earlier = pool.matches.filter((m) => m.id !== match.id && hasResult(m) && Date.parse(m.date) < at);
+  const before = computeStandings({ ...pool, matches: earlier });
+  const after = computeStandings({ ...pool, matches: [...earlier, match] });
+  const change = (team: string): RankChange => {
+    const b = before.find((r) => r.team === team)!;
+    const a = after.find((r) => r.team === team)!;
+    return { before: earlier.length === 0 ? null : b.rank, after: a.rank, points: a.points - b.points };
+  };
+  return { home: change(match.home), away: change(match.away) };
+}
+
+/** One-line summary of a match, for the description shown when its page is shared. */
+export function matchSummary(match: Match, pool: string, home: Team, away: Team, venue: Venue | null): string {
+  const legLabel = match.leg === 'A' ? 'aller' : 'retour';
+  const where = `Poule ${pool}, journée ${match.round} ${legLabel}.`;
+  if (hasResult(match)) {
+    const [h, a] = setScore(match);
+    const sets = match.sets.length > 0 ? ` (${match.sets.map(([x, y]) => `${x}-${y}`).join(', ')})` : '';
+    return `${home.name} ${h}-${a} ${away.name}${sets}. ${where}`;
+  }
+  if (match.status === 'postponed' && !match.postponed?.rescheduled) return `Match reporté, nouvelle date à fixer. ${where}`;
+  const day = longDay(dayOf(match.date));
+  const place = venue ? `${venue.name}, ${venue.town}` : match.venue;
+  return `${day.charAt(0).toUpperCase()}${day.slice(1)} à ${timeOf(match.date)}, ${place}. ${where}`;
 }

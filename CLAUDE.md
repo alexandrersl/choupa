@@ -31,7 +31,11 @@ on remplace `scraper/` et rien d'autre. `site/` et `core/` n'importent jamais ri
 - Astro en sortie statique. CSS natif avec variables, pas de framework CSS ni de framework JS côté client.
 - JavaScript côté client limité à : équipe favorite (localStorage), choix du thème clair / sombre / appareil
   (localStorage ; un bouton qui alterne les trois sur téléphone, trois icônes sur grand écran), bascules
-  d'affichage, simulateur, carte des clubs (Leaflet, chargé seulement à l'ouverture de la carte). Sans JavaScript, toutes les pages restent lisibles.
+  d'affichage, simulateur, carte des clubs (Leaflet, chargé seulement à l'ouverture de la carte), carte du gymnase
+  sur la page d'un match (Leaflet, chargé quand la carte apparaît à l'écran), bandeau compact d'un match (équipes et
+  heure ou score, qui glisse sous la barre du haut quand le tableau de score sort de l'écran), bouton de partage d'un
+  match (panneau de partage du système ; sans lui, menu de liens WhatsApp, Facebook, X, Telegram, e-mail, qui marche
+  aussi sans JavaScript, plus « Copier le lien »). Sans JavaScript, toutes les pages restent lisibles.
 - cheerio pour l'analyse HTML, vitest pour les tests.
 - Hébergement : GitHub Pages, déployé par GitHub Actions. Dépôt public.
 - Avant d'installer une dépendance, vérifie sa version actuelle dans sa documentation. N'ajoute une dépendance que si elle évite un vrai travail.
@@ -141,6 +145,8 @@ sur les copies de référence. Un écart est signalé, jamais corrigé en silenc
 - Accessibilité : HTML sémantique, contrastes suffisants, navigation au clavier, thèmes clair et sombre.
 - Mobile d'abord : la majorité des visites se fera sur téléphone.
 - Mention « Site non officiel » et lien vers le site source dans le pied de chaque page.
+- Partage d'un lien : balises Open Graph sur chaque page (titre, description, icône de l'application en image).
+  Pour un match, la description résume score et sets, ou date, heure et gymnase.
 - Nom affiché : « Volley UFOLEP-FSGT 37 » (le championnat est commun à l'UFOLEP et à la FSGT) ; la barre du
   haut écrit « Volley 37 UFOLEP-FSGT » (choix du propriétaire, 01/12/2026).
   Logo : `site/public/logo.svg` (version « inversée », sans contour, dégradé du rouge à gauche au bleu à droite, fournie par le propriétaire le 30/11/2026),
@@ -167,6 +173,22 @@ sur les copies de référence. Un écart est signalé, jamais corrigé en silenc
   centres des communes dans `site/lib/indre-et-loire.json` (IGN Admin Express et geo.api.gouv.fr, Licence ouverte,
   relevés une fois le 01/12/2026). Les tuiles suivent la politique d'usage d'OpenStreetMap
   (https://operations.osmfoundation.org/policies/tiles/) : mention visible, pas de préchargement.
+  La page d'un match : un tableau de score (équipes, heure ou score, équipe suivie marquée ; pas l'équipe qui a
+  demandé un report, retirée à la demande du propriétaire), le détail des sets en tableau, « Au classement » (avant le match : extrait du classement autour des deux
+  équipes ; après : rang de chaque équipe avant et après, d'après les résultats datés d'avant lui, sans rang « avant »
+  pour le premier match de la poule), « Face à face » (rencontres de toutes les saisons, équipes reconnues à leur nom
+  comme dans l'historique d'une équipe), et une carte « Lieu »
+  (carte du gymnase, adresse, boutons Google Maps, Waze et Plans), après la forme des équipes avant le match, en bas
+  de page après ; une seule colonne, aussi sur grand écran (choix du propriétaire). Sous le tableau de score, le nom
+  du gymnase mène à cette section. En haut à droite, sur la ligne du fil d'Ariane, un bouton itinéraire mis en avant
+  (match à venir, en noir) et un bouton de partage ; icônes rondes sur téléphone, avec leur texte à partir de 48rem.
+  Les menus d'itinéraire et de partage montrent le logo de chaque application, dans la couleur du texte (monochrome) :
+  `site/lib/app-icons.ts`, tirés une fois de Simple Icons (CC0) le 01/12/2026. Pas d'abonnement au
+  calendrier ni d'heure de rendez-vous sur cette page (retirés à la demande du propriétaire le 01/12/2026).
+  Adresse et position des gymnases écrites en dur dans `site/lib/gymnases.json` (relevées une fois le 01/12/2026 :
+  adresses du lien « Afficher le plan » du site source, positions IGN et OpenStreetMap, avec leur précision :
+  gymnase, adresse, rue ou commune). Un gymnase nouveau dans `venues.json` s'y ajoute à la main ; en attendant, sa
+  page match montre son nom et sa commune, sans carte. Les itinéraires cherchent le nom, l'adresse et la commune.
   `/mon-equipe/<équipe>/` est un fragment HTML (sans page autour) que l'accueil charge pour l'équipe suivie :
   le site est statique et ne peut pas savoir à l'avance quelle équipe le visiteur suit. L'identifiant d'un club est le slug de son nom (`rs-saint-cyr`).
   `/choisir-equipe/` est aussi un fragment : la liste du sélecteur d'équipe, chargée à son ouverture.

@@ -1,0 +1,19 @@
+---
+import type { Match, Venue } from '../../core/model.ts';
+import VenueCard from './VenueCard.astro';
+
+interface Props {
+  match: Match;
+  venue: Venue | null;
+  upcoming: boolean;
+}
+
+const { match, venue, upcoming } = Astro.props;
+const waitingForDate = match.status === 'postponed' && !match.postponed?.rescheduled;
+---
+
+<section class="section" aria-labelledby="lieu">
+  <h2 id="lieu">Lieu</h2>
+  <VenueCard name={match.venue} venue={venue} directions={upcoming} />
+  {waitingForDate && <p class="note">La nouvelle date n’est pas encore fixée. Elle apparaîtra ici dès qu’elle sera publiée.</p>}
+</section>

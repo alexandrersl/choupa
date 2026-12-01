@@ -1,0 +1,79 @@
+---
+import type { Match, PoolData, Team } from '../../core/model.ts';
+import { href } from '../lib/data.ts';
+import { standingsImpact } from '../lib/views.ts';
+import StandingsMini from './StandingsMini.astro';
+import TeamBadge from './TeamBadge.astro';
+
+interface Props {
+  pool: PoolData;
+  match: Match;
+  home: Team;
+  away: Team;
+  /** After the match, its effect on the standings; before, the standings around the two teams. */
+  played: boolean;
+}
+
+const { pool, match, home, away, played } = Astro.props;
+const impact = played ? standingsImpact(pool, match) : null;
+const ordinal = (n: number): string => (n === 1 ? '1er' : `${n}e`);
+const sides = impact
+  ? [
+      { team: home, change: impact.home },
+      { team: away, change: impact.away },
+    ]
+  : [];
+---
+
+<section class="section" aria-labelledby="au-classement">
+  <div class="section-head">
+    <h2 id="au-classement">Au classement</h2>
+    <a class="side-link" href={href(`poules/${pool.pool.toLowerCase()}/`)}>Poule {pool.pool}</a>
+  </div>
+  {
+    impact ? (
+      <>
+        <ul class="impact-list">
+          {sides.map(({ team, change }) => {
+            const moved = change.before === null ? 0 : change.before - change.after;
+            return (
+              <li data-team={team.id}>
+                <a class="impact-team" href={href(`equipes/${team.id}/`)}>
+                  <TeamBadge team={team} />
+                  <span>{team.name}</span>
+                </a>
+                <span class="impact-figures">
+                  <span class="impact-rank">
+                    {change.before !== null && (
+                      <>
+                        {ordinal(change.before)}
+                        <span aria-hidden="true"> → </span>
+                        <span class="visually-hidden"> puis </span>
+                      </>
+                    )}
+                    <strong>{ordinal(change.after)}</strong>
+                    {change.before !== null && (
+                      <span class:list={['impact-move', moved > 0 ? 'is-up' : moved < 0 ? 'is-down' : 'is-same']}>
+                        {moved > 0 ? `▲ ${moved}` : moved < 0 ? `▼ ${-moved}` : '='}
+                      </span>
+                    )}
+                  </span>
+                  <span class="impact-points">+{change.points} pts</span>
+                </span>
+              </li>
+            );
+          })}
+        </ul>
+        <p class="note">
+          {impact.home.before === null
+            ? 'Rang après ce match, le premier joué dans la poule.'
+            : 'Rang avant et après ce match, d’après les résultats connus à sa date.'}
+        </p>
+      </>
+    ) : (
+      <div class="table-card">
+        <StandingsMini pool={pool} highlight={[home.id, away.id]} excerpt />
+      </div>
+    )
+  }
+</section>

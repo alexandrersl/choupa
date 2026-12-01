@@ -1,0 +1,98 @@
+---
+import type { Team } from '../../core/model.ts';
+import { href, loadSeasons, matchPath } from '../lib/data.ts';
+import { dayOf, shortDay } from '../lib/dates.ts';
+import { headToHead, seasonLabel, setScore } from '../lib/views.ts';
+import TeamBadge from './TeamBadge.astro';
+
+interface Props {
+  matchId: string;
+  home: Team;
+  away: Team;
+  /** Season of the match: its meetings link to their page, earlier ones have none. */
+  season: number;
+  /** Meetings listed; the tally counts them all. */
+  limit?: number;
+}
+
+const { matchId, home, away, season, limit = 5 } = Astro.props;
+const { meetings, wins } = headToHead(loadSeasons(), home.id, away.id, matchId);
+const since = meetings.at(-1)?.season;
+const plural = (n: number, word: string): string => `${n} ${word}${n > 1 ? 's' : ''}`;
+// Every row reads the same way as the head: the home team of this match on the left.
+const rows = meetings.slice(0, limit).map((m) => {
+  const [h, a] = setScore(m.match);
+  const flipped = m.home.id !== home.id;
+  return {
+    meeting: m,
+    left: flipped ? a : h,
+    right: flipped ? h : a,
+    leftWon: m.winner !== null && m[m.winner].id === home.id,
+    rightWon: m.winner !== null && m[m.winner].id === away.id,
+    when: m.season === season ? shortDay(dayOf(m.match.date)) : seasonLabel(m.season),
+    where: `chez ${m.home.name}${m.match.forfeit ? ', forfait' : ''}`,
+    link: m.season === season ? href(matchPath(m.match.id)) : null,
+  };
+});
+---
+
+<section class="section" aria-labelledby="face-a-face">
+  <h2 id="face-a-face">Face à face</h2>
+  {
+    meetings.length === 0 ? (
+      <p class="empty">Première rencontre entre les deux équipes depuis 2009.</p>
+    ) : (
+      <div class="h2h-card">
+        <div class="h2h-head">
+          <div class="h2h-teams" aria-hidden="true">
+            <span class="h2h-team">
+              <TeamBadge team={home} />
+              <span>{home.name}</span>
+            </span>
+            <span class="h2h-team">
+              <span>{away.name}</span>
+              <TeamBadge team={away} />
+            </span>
+          </div>
+          <p class="h2h-tally">
+            <strong>{wins[0]}</strong>
+            <span>{wins[0] + wins[1] > 1 ? 'victoires' : 'victoire'}</span>
+            <strong>{wins[1]}</strong>
+          </p>
+          <div class="h2h-bar" aria-hidden="true">
+            <span class:list={{ 'is-ahead': wins[0] > wins[1] }} style={`flex-grow: ${wins[0]}`} />
+            <span class:list={{ 'is-ahead': wins[1] > wins[0] }} style={`flex-grow: ${wins[1]}`} />
+          </div>
+          <p class="h2h-caption">
+            <span class="visually-hidden">
+              {home.name} : {plural(wins[0], 'victoire')} ; {away.name} : {plural(wins[1], 'victoire')} ;{' '}
+            </span>
+            {plural(meetings.length, 'match')} depuis {seasonLabel(since!)}
+            {wins[0] + wins[1] < meetings.length && `, dont ${meetings.length - wins[0] - wins[1]} sans vainqueur (forfait)`}
+          </p>
+        </div>
+        <ul class="h2h-list">
+          {rows.map((row) => {
+            const content = (
+              <>
+                <span class:list={['h2h-sets', { 'is-winner': row.leftWon }]}>
+                  <span class="visually-hidden">{home.name} </span>
+                  {row.left}
+                </span>
+                <span class="h2h-meta">
+                  <span class="h2h-when">{row.when}</span>
+                  <span class="h2h-where">{row.where}</span>
+                </span>
+                <span class:list={['h2h-sets', { 'is-winner': row.rightWon }]}>
+                  <span class="visually-hidden">{away.name} </span>
+                  {row.right}
+                </span>
+              </>
+            );
+            return <li>{row.link ? <a href={row.link}>{content}</a> : <div>{content}</div>}</li>;
+          })}
+        </ul>
+      </div>
+    )
+  }
+</section>

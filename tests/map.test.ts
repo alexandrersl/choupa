@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { clubTowns, type GeoData } from '../site/lib/map.ts';
+import { precisionNote, type PlacesFile } from '../site/lib/places.ts';
 import { buildSeason, clubsOf } from '../site/lib/views.ts';
 import { buildClubs, parseClubsPage, parsePlansPage } from '../scraper/parse-clubs.ts';
 import { CAPTURED_AT, CURRENT_POOL_FIXTURES, parseFixture, readFixture } from './helpers.ts';
@@ -43,5 +44,25 @@ describe('map of the clubs', () => {
   it('leaves out a club whose town is not a commune of the département', () => {
     const result = clubTowns([...clubs, { id: 'x', name: 'X', fullName: null, town: 'Orléans', teams: [] }], geo);
     expect(result.missing).toEqual(['Orléans']);
+  });
+});
+
+describe('position of the halls', () => {
+  const file: PlacesFile = JSON.parse(readFileSync(new URL('../site/lib/gymnases.json', import.meta.url), 'utf8'));
+
+  it('places every hall inside or near Indre-et-Loire', () => {
+    for (const place of file.places) {
+      expect(place.lat).toBeGreaterThan(46.6);
+      expect(place.lat).toBeLessThan(48);
+      expect(place.lon).toBeGreaterThan(0);
+      expect(place.lon).toBeLessThan(2.6);
+    }
+  });
+
+  it('says when the map does not show the hall itself', () => {
+    const place = { id: 1, address: null, lat: 47, lon: 0.7, precision: 'hall' as const };
+    expect(precisionNote(place)).toBeNull();
+    expect(precisionNote({ ...place, precision: 'street' })).toContain('rue');
+    expect(precisionNote({ ...place, precision: 'town' })).toContain('commune');
   });
 });
