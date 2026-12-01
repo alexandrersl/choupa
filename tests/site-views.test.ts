@@ -10,6 +10,7 @@ import {
   groupByDay,
   isUpcoming,
   matchById,
+  matchPreview,
   otherLegOf,
   matchesBetween,
   nextMatchDay,
@@ -260,5 +261,36 @@ describe('team history', () => {
 
   it('has no line for a season where the team did not play', () => {
     expect(histories.get('rs-saint-cyr-4')!.map((r) => r.season)).toEqual([2026]);
+  });
+});
+
+describe('form of the two teams before a match', () => {
+  const next = teamView(season, 'rs-saint-cyr-4', CAPTURE_DAY).next!.match;
+  const preview = matchPreview(season, next, CAPTURE_DAY);
+
+  it('gives the last results of each team, oldest first, from the team pages', () => {
+    const own = teamView(season, 'rs-saint-cyr-4', CAPTURE_DAY);
+    expect(preview.home.team.id).toBe('rs-saint-cyr-4');
+    expect(preview.away.team.id).toBe('ste-maure-vb-1');
+    expect(preview.home.form.map((m) => [m.opponent.id, m.outcome, m.score])).toEqual(
+      own.firstLeg.filter((m) => m.outcome !== null).map((m) => [m.opponent.id, m.outcome, m.score]),
+    );
+    expect(preview.home.standing).toEqual(own.standing);
+  });
+
+  it('keeps only the most recent results', () => {
+    const all = preview.home.form;
+    expect(all.length).toBeGreaterThan(2);
+    expect(matchPreview(season, next, CAPTURE_DAY, 2).home.form).toEqual(all.slice(-2));
+  });
+
+  it('marks the better side of each figure, a lower rank being better', () => {
+    const [h, a] = [preview.home.standing, preview.away.standing];
+    const rank = preview.rows.find((r) => r.label === 'Classement')!;
+    expect(rank.better).toBe(h.rank < a.rank ? 'home' : 'away');
+    const points = preview.rows.find((r) => r.label === 'Points')!;
+    expect(points).toMatchObject({ home: String(h.points), away: String(a.points) });
+    expect(points.better).toBe(h.points === a.points ? null : h.points > a.points ? 'home' : 'away');
+    expect(preview.rows.find((r) => r.label === 'Victoires')!.home).toBe(`${h.won} sur ${h.played}`);
   });
 });

@@ -5,9 +5,9 @@ import MatchRow from '../../components/MatchRow.astro';
 import SubscribeMenu from '../../components/SubscribeMenu.astro';
 import TeamBadge from '../../components/TeamBadge.astro';
 import { computeStandings } from '../../../core/standings.ts';
-import { BUILD_DAY, href, loadCurrentSeason } from '../../lib/data.ts';
+import { BUILD_DAY, href, loadCurrentSeason, matchPath } from '../../lib/data.ts';
 import { dayOf, longDay, timeOf } from '../../lib/dates.ts';
-import { isUpcoming, matchById, otherLegOf, seasonLabel, setScore, venueOf, winnerOf } from '../../lib/views.ts';
+import { isUpcoming, matchById, matchPreview, otherLegOf, seasonLabel, setScore, venueOf, winnerOf } from '../../lib/views.ts';
 
 export function getStaticPaths() {
   return loadCurrentSeason().pools.flatMap((pool) => pool.matches.map((match) => ({ params: { match: match.id } })));
@@ -43,6 +43,11 @@ const status = hasResult
         : dayOf(match.date) === BUILD_DAY
           ? 'Aujourd’hui'
           : 'À venir';
+// Before the match, the page leads with the form of the two teams.
+const preview = !hasResult && match.status !== 'missing' ? matchPreview(season, match, BUILD_DAY) : null;
+const hasForm = preview !== null && (preview.home.standing.played > 0 || preview.away.standing.played > 0);
+const formLabel = (form: { outcome: 'V' | 'D' | null }[]): string =>
+  `Derniers résultats, du plus ancien au plus récent : ${form.map((m) => (m.outcome === 'V' ? 'victoire' : 'défaite')).join(', ')}`;
 const sides = [
   { team: home, sets: homeSets, side: 'home', label: 'Domicile' },
   { team: away, sets: awaySets, side: 'away', label: 'Extérieur' },
@@ -105,6 +110,81 @@ const sides = [
   </header>
 
   <div class="wrap match-body">
+    {
+      preview && (
+        <section class="section preview" aria-labelledby="forme">
+          <h2 id="forme">Forme des deux équipes</h2>
+          {hasForm ? (
+            <>
+              <div class="preview-card">
+                <div class="preview-sides">
+                  {[preview.home, preview.away].map((s) => (
+                    <div class="preview-side">
+                      <a class="preview-team" href={href(`equipes/${s.team.id}/`)}>
+                        <TeamBadge team={s.team} />
+                        <span>{s.team.name}</span>
+                      </a>
+                      {s.form.length === 0 ? (
+                        <p class="empty">Pas encore de match joué.</p>
+                      ) : (
+                        <p class="form" aria-label={formLabel(s.form)}>
+                          {s.form.map((m) => (
+                            <span class:list={['form-dot', m.outcome === 'V' ? 'is-won' : 'is-lost']} aria-hidden="true">{m.outcome}</span>
+                          ))}
+                        </p>
+                      )}
+                    </div>
+                  ))}
+                </div>
+                <table class="preview-table">
+                  <caption class="visually-hidden">Comparaison de {home.name} et {away.name} ; la meilleure valeur est en gras.</caption>
+                  <thead class="visually-hidden">
+                    <tr><th scope="col">{home.name}</th><th scope="col">Critère</th><th scope="col">{away.name}</th></tr>
+                  </thead>
+                  <tbody>
+                    {preview.rows.map((row) => (
+                      <tr>
+                        <td class:list={{ 'is-better': row.better === 'home' }}>{row.home}</td>
+                        <th scope="row">{row.label}</th>
+                        <td class:list={{ 'is-better': row.better === 'away' }}>{row.away}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <div class="preview-recent">
+                {[preview.home, preview.away].map((s) => (
+                  <div>
+                    <h3>Derniers matchs de {s.team.name}</h3>
+                    {s.form.length === 0 ? (
+                      <p class="empty">Aucun.</p>
+                    ) : (
+                      <ul>
+                        {[...s.form].reverse().slice(0, 3).map((m) => (
+                          <li>
+                            <a href={href(matchPath(m.match.id))}>
+                              <span class:list={['form-dot', 'form-dot-small', m.outcome === 'V' ? 'is-won' : 'is-lost']} aria-hidden="true">{m.outcome}</span>
+                              <span class="visually-hidden">{m.outcome === 'V' ? 'Victoire' : 'Défaite'}</span>
+                              <span class="preview-score">{m.score}</span>
+                              <span class="preview-against">{m.atHome ? 'contre' : 'chez'}</span>
+                              <TeamBadge team={m.opponent} />
+                              <span class="preview-opponent">{m.opponent.name}</span>
+                            </a>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                  </div>
+                ))}
+              </div>
+            </>
+          ) : (
+            <p class="empty">Les deux équipes n’ont pas encore joué cette saison.</p>
+          )}
+        </section>
+      )
+    }
+
     {
       upcoming && (
         <section class="match-actions" aria-label="Préparer le match">

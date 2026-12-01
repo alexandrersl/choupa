@@ -33,7 +33,10 @@
   Clubs, une carte dépliable de l'Indre-et-Loire et une carte agrandie autour de Tours, un point par commune,
   qui mène à la commune dans la liste. Précision : le centre de la commune, pas le gymnase. Une carte interactive
   (zoom, fond de carte) demanderait une bibliothèque, du JavaScript et des requêtes vers un serveur de tuiles.
-- `npm test` (302 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
+- Page match (01/12/2026, demande du propriétaire) : avant le match, elle s'ouvre sur la forme des deux équipes
+  (5 derniers résultats, classement, points, victoires, différences de sets et de points, meilleure valeur en gras,
+  3 derniers matchs de chacune), puis l'itinéraire et l'abonnement au calendrier.
+- `npm test` (305 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
 - Dernière mise à jour : 01/12/2026
 
 ## Questions ouvertes

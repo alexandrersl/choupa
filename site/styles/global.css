@@ -3301,6 +3301,164 @@ h2 {
   font-weight: 500;
 }
 
+/* Form of the two teams, before a match */
+
+.preview-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.preview-sides {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  padding: 0.9rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.preview-side + .preview-side {
+  text-align: end;
+}
+
+.preview-side + .preview-side .preview-team {
+  flex-direction: row-reverse;
+}
+
+.preview-side + .preview-side .form {
+  justify-content: flex-end;
+}
+
+.preview-team {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 0.6rem;
+  color: inherit;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.preview-team:hover span:last-child {
+  text-decoration: underline;
+}
+
+.preview-side .form {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.preview-side .empty {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+.preview-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.preview-table th,
+.preview-table td {
+  padding: 0.55rem 0.9rem;
+}
+
+.preview-table tbody tr + tr > * {
+  border-top: 1px solid var(--line);
+}
+
+.preview-table th {
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.preview-table td {
+  width: 35%;
+  color: var(--muted);
+}
+
+.preview-table td:last-child {
+  text-align: end;
+}
+
+.preview-table td.is-better {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.preview-recent {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.preview-recent h3 {
+  margin: 0 0 0.5rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 550;
+}
+
+.preview-recent ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.preview-recent li + li {
+  border-top: 1px solid var(--line);
+}
+
+.preview-recent a {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 0.9rem;
+  color: inherit;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.preview-recent a:hover .preview-opponent {
+  text-decoration: underline;
+}
+
+.preview-score {
+  min-width: 2rem;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+
+.preview-against {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.preview-opponent {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.preview + .match-actions {
+  margin-top: 1.5rem;
+}
+
+@media (min-width: 40rem) {
+  .preview-recent {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
 .match-actions {
   display: grid;
   grid-template-columns: 1fr;

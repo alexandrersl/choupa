@@ -410,3 +410,52 @@ export function teamHistories(seasons: SeasonView[]): Map<string, SeasonRecord[]
   }
   return histories;
 }
+
+export interface PreviewSide {
+  team: Team;
+  standing: StandingRow;
+  /** Last results, oldest first, as in the form shown elsewhere. */
+  form: TeamMatch[];
+}
+
+export interface PreviewRow {
+  label: string;
+  home: string;
+  away: string;
+  /** Side with the better figure, or null when they are equal. */
+  better: 'home' | 'away' | null;
+}
+
+/**
+ * Form of the two teams before a match: their last results and their figures side by side,
+ * with the better side of each figure (a lower rank, more points, a better win rate, larger differences).
+ */
+export function matchPreview(season: SeasonView, match: Match, today: DayKey, count = 5): { home: PreviewSide; away: PreviewSide; rows: PreviewRow[] } {
+  const side = (teamId: string): PreviewSide => {
+    const view = teamView(season, teamId, today);
+    const played = [...view.firstLeg, ...view.secondLeg]
+      .filter((m) => m.outcome !== null)
+      .sort((a, b) => a.match.date.localeCompare(b.match.date));
+    return { team: view.team, standing: view.standing, form: played.slice(-count) };
+  };
+  const home = side(match.home);
+  const away = side(match.away);
+  const signed = (n: number): string => (n > 0 ? `+${n}` : n < 0 ? `−${-n}` : '0');
+  const compare = (a: number, b: number, higherIsBetter = true): 'home' | 'away' | null =>
+    a === b ? null : a > b === higherIsBetter ? 'home' : 'away';
+  const rate = (s: StandingRow): number => (s.played === 0 ? 0 : s.won / s.played);
+  const [h, a] = [home.standing, away.standing];
+  const rows: PreviewRow[] = [
+    { label: 'Classement', home: h.rank === 1 ? '1er' : `${h.rank}e`, away: a.rank === 1 ? '1er' : `${a.rank}e`, better: compare(h.rank, a.rank, false) },
+    { label: 'Points', home: String(h.points), away: String(a.points), better: compare(h.points, a.points) },
+    { label: 'Victoires', home: `${h.won} sur ${h.played}`, away: `${a.won} sur ${a.played}`, better: compare(rate(h), rate(a)) },
+    { label: 'Sets', home: signed(h.setsWon - h.setsLost), away: signed(a.setsWon - a.setsLost), better: compare(h.setsWon - h.setsLost, a.setsWon - a.setsLost) },
+    {
+      label: 'Points marqués',
+      home: signed(h.pointsWon - h.pointsLost),
+      away: signed(a.pointsWon - a.pointsLost),
+      better: compare(h.pointsWon - h.pointsLost, a.pointsWon - a.pointsLost),
+    },
+  ];
+  return { home, away, rows };
+}
