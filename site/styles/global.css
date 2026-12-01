@@ -199,6 +199,10 @@ h2 {
   margin: 0;
 }
 
+.section-head .side-link {
+  margin: 0;
+}
+
 .tag {
   display: inline-block;
   padding: 0.1rem 0.5rem;
@@ -3199,6 +3203,7 @@ h2 {
 
 .home-layout .layout-side {
   position: static;
+  margin-top: 0;
 }
 
 .leaders {
