@@ -154,6 +154,8 @@ sur les copies de référence. Un écart est signalé, jamais corrigé en silenc
   grand écran. Pages : `/` mon équipe, `/matchs/` jour par jour, `/poules/<lettre>/` et `.../matchs/`,
   `/clubs/` et `/clubs/<club>/`, `/equipes/<équipe>/`, `/matchs/<match>/`, `/calendriers/<équipe>.ics`
   (abonnement au calendrier complet d'une équipe ; pas d'ajout d'un match seul, choix du 30/11/2026).
+  Pages d'information, liées depuis le pied de page : `/championnat/` (présentation), `/reglement/` (l'essentiel
+  du règlement, avec un lien vers le texte officiel) et `/gymnases/`.
   `/mon-equipe/<équipe>/` est un fragment HTML (sans page autour) que l'accueil charge pour l'équipe suivie :
   le site est statique et ne peut pas savoir à l'avance quelle équipe le visiteur suit. L'identifiant d'un club est le slug de son nom (`rs-saint-cyr`).
   `/choisir-equipe/` est aussi un fragment : la liste du sélecteur d'équipe, chargée à son ouverture.

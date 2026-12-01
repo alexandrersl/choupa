@@ -6,7 +6,7 @@ import StandingsMini from '../components/StandingsMini.astro';
 import TeamBadge from '../components/TeamBadge.astro';
 import { slugify } from '../../core/slug.ts';
 import SeasonSelect from '../components/SeasonSelect.astro';
-import { BUILD_DAY, href, isCurrentSeason, matchPath, pageSeason, seasonPath, seasonZones } from '../lib/data.ts';
+import { BUILD_DAY, href, isCurrentSeason, loadSeasons, loadTeamHistory, matchPath, pageSeason, seasonPath, seasonZones } from '../lib/data.ts';
 import Directions from '../components/Directions.astro';
 import { dayOf, longDay, shortDay, timeOf } from '../lib/dates.ts';
 import { clubsOf, formOf, seasonLabel, teamView, venueOf, type TeamMatch } from '../lib/views.ts';
@@ -41,6 +41,14 @@ const legs: { id: string; label: string; matches: TeamMatch[] }[] = [
 const otherSeason = (s: typeof season): string =>
   s.teamById.has(team.id) ? `equipes/${team.id}/` : clubsOf(s).some((c) => c.id === slugify(team.club)) ? `clubs/${slugify(team.club)}/` : 'clubs/';
 const defaultLeg = next?.match.leg === 'R' || view.firstLeg.every((m) => m.outcome !== null) ? 'retour' : 'aller';
+const history = loadTeamHistory(team.id);
+const historyLink = (year: number): string => href(seasonPath(loadSeasons().find((s) => s.season === year)!, `equipes/${team.id}/`));
+const archivedYears = new Set(loadSeasons().map((s) => s.season));
+const firstYear = Math.min(...history.map((r) => r.season));
+const unarchived: number[] = [];
+for (let year = firstYear + 1; year < Math.max(...history.map((r) => r.season)); year++) {
+  if (!archivedYears.has(year)) unarchived.push(year);
+}
 const statusOf = (m: TeamMatch): string | null => {
   if (m.match.status === 'postponed') return m.match.postponed?.rescheduled ? 'Reporté' : 'Reporté, date à fixer';
   if (m.match.status === 'played') return 'À valider';
@@ -228,5 +236,29 @@ const statusOf = (m: TeamMatch): string | null => {
         <StandingsMini pool={pool} highlight={team.id} />
       </div>
     </section>
+
+    {history.length > 1 && (
+      <section aria-labelledby="saisons" class="section area-history">
+        <h2 id="saisons">Saison par saison</h2>
+        <ol class="history">
+          {history.map((r) => (
+            <li>
+              <a href={historyLink(r.season)} aria-current={r.season === season.season ? 'page' : undefined}>
+                <span class="history-season">{seasonLabel(r.season)}</span>
+                <span class="history-pool">Poule {r.pool}</span>
+                <span class="history-rank">
+                  {ordinal(r.rank)}<small> sur {r.teamsInPool}</small>
+                  {r.season === loadSeasons()[0]!.season && <span class="tag">En cours</span>}
+                </span>
+              </a>
+            </li>
+          ))}
+        </ol>
+        <p class="note">
+          Poule A : la plus relevée. Une équipe est suivie d’une saison à l’autre par son nom.
+          {unarchived.length > 0 && ` Pas d’archives pour ${unarchived.map(seasonLabel).join(' et ')} sur le site du championnat.`}
+        </p>
+      </section>
+    )}
   </div>
 </Base>

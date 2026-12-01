@@ -1,0 +1,80 @@
+---
+import Base from '../../layouts/Base.astro';
+import { SOURCE_URL, href, loadArchivedSeasons, loadCurrentSeason, seasonPath } from '../../lib/data.ts';
+import { clubsOf, seasonLabel } from '../../lib/views.ts';
+
+const season = loadCurrentSeason();
+const letters = season.pools.map((p) => p.pool);
+const archives = loadArchivedSeasons();
+const oldest = archives.at(-1);
+---
+
+<Base
+  title="Le championnat"
+  section="none"
+  description="Présentation du championnat de volley-ball UFOLEP-FSGT d’Indre-et-Loire : poules, montées et descentes, esprit loisir."
+>
+  <div class="page-head wrap">
+    <h1>Le championnat</h1>
+    <p class="page-sub">Volley-ball UFOLEP-FSGT d’Indre-et-Loire, saison {seasonLabel(season.season)}.</p>
+  </div>
+
+  <div class="wrap"><div class="prose">
+    <dl class="key-figures">
+      <div><dt>Équipes</dt><dd>{season.teamById.size}</dd></div>
+      <div><dt>Clubs</dt><dd>{clubsOf(season).length}</dd></div>
+      <div><dt>Poules</dt><dd>{letters.length}</dd></div>
+    </dl>
+
+    <p>
+      L’UFOLEP et la FSGT sont deux fédérations multisports. En Indre-et-Loire, elles organisent ensemble un championnat
+      de volley-ball, souvent appelé « championnat Ufolep ». Toutes les équipes jouent dans le département : équipes de
+      clubs de communes, mais aussi équipes d’entreprise.
+    </p>
+
+    <h2>Des poules de niveau</h2>
+    <ul>
+      <li>
+        Les équipes sont réparties en {letters.length} poules, de la poule {letters[0]} (la plus relevée) à la poule{' '}
+        {letters.at(-1)}.
+      </li>
+      <li>Dans chaque poule, toutes les équipes se rencontrent deux fois : un match aller, un match retour.</li>
+      <li>
+        En fin de saison, les deux premiers montent dans la poule supérieure et les deux derniers descendent dans la poule
+        inférieure. Une nouvelle équipe commence dans la poule la plus faible, quel que soit son niveau.
+      </li>
+      <li>
+        Une victoire rapporte 6 points ; une défaite, 1 point plus 1 par set gagné. Le détail est sur la page{' '}
+        <a href={href('reglement/')}>Règlement</a>.
+      </li>
+    </ul>
+
+    <h2>Un championnat loisir</h2>
+    <p>Le cadre reste compétitif, mais l’esprit est d’abord celui du loisir et de la convivialité.</p>
+    <ul>
+      <li>Les équipes peuvent être mixtes. Le filet reste à la hauteur masculine : 2,43 m.</li>
+      <li>On peut jouer à 5 sur le terrain.</li>
+      <li>Pas d’arbitre officiel : les deux équipes s’arrangent pour arbitrer, et chacune fournit une personne à la table de marque.</li>
+      <li>Pas de pénalité financière en cas de forfait, ni de frais de mutation pour changer de club.</li>
+      <li>Selon la tradition, l’équipe qui reçoit offre un buffet d’après-match à son adversaire.</li>
+    </ul>
+
+    <h2>Ce site</h2>
+    <p>
+      Ce site n’est pas officiel. Il reprend les résultats publiés sur le{' '}
+      <a href={SOURCE_URL}>site du championnat</a>, qui fait foi, et les met à jour automatiquement.
+      Le classement est recalculé à partir des scores des sets, puis comparé à celui du site du championnat.
+    </p>
+    {
+      oldest && (
+        <p>
+          Les saisons précédentes, depuis {seasonLabel(oldest.season)}, se consultent depuis les{' '}
+          <a href={href(seasonPath(archives[0]!, 'poules/'))}>classements</a> avec le sélecteur de saison.
+        </p>
+      )
+    }
+    <p>
+      Présentation complète, commission et tournois : <a href={`${SOURCE_URL}?page_id=66`}>site du championnat</a>.
+    </p>
+  </div></div>
+</Base>

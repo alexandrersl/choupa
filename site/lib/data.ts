@@ -1,6 +1,6 @@
 import type { ClubsData, PoolData, VenuesData } from '../../core/model.ts';
 import { parisDay, type DayKey } from './dates.ts';
-import { buildSeason, NO_ZONES, zonesOf, type SeasonView } from './views.ts';
+import { buildSeason, NO_ZONES, teamHistories, zonesOf, type SeasonRecord, type SeasonView } from './views.ts';
 
 const poolFiles = import.meta.glob<PoolData>('../../data/*/poule-*.json', { eager: true, import: 'default' });
 const clubFiles = import.meta.glob<ClubsData>('../../data/*/clubs.json', { eager: true, import: 'default' });
@@ -24,6 +24,14 @@ export function loadSeasons(): SeasonView[] {
   const venues = Object.values(venueFiles).find((v) => v.season === latest);
   seasons = years.map((year) => buildSeason(pools.filter((p) => p.season === year), clubs, venues));
   return seasons;
+}
+
+let histories: Map<string, SeasonRecord[]> | undefined;
+
+/** Place of a team in every season of data/ where its name appears, most recent first. */
+export function loadTeamHistory(teamId: string): SeasonRecord[] {
+  histories ??= teamHistories(loadSeasons());
+  return histories.get(teamId) ?? [];
 }
 
 /** The season in progress: the most recent one in data/. */

@@ -107,6 +107,13 @@ const nav = [
           Les résultats viennent du <a href={SOURCE_URL}>site du championnat UFOLEP-FSGT d’Indre-et-Loire</a>, qui fait foi.
         </p>
         <p>Dernière mise à jour des résultats : {formatInstant(season.fetchedAt)}.</p>
+        <nav aria-label="Informations">
+          <ul class="footer-links">
+            <li><a href={href('championnat/')}>Le championnat</a></li>
+            <li><a href={href('reglement/')}>Règlement</a></li>
+            <li><a href={href('gymnases/')}>Gymnases</a></li>
+          </ul>
+        </nav>
       </div>
     </footer>
 

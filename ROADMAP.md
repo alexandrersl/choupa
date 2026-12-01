@@ -27,7 +27,9 @@
 - Collecte automatique irrégulière : du 30/11 à 11 h au 01/12 à 9 h, un seul passage planifié sur une douzaine
   attendus (01/12 à 2 h 10, qui a bien publié un résultat de la poule C). La reconstruction du matin passe avec
   8 à 10 h de retard. À observer ; pistes : horaires décalés de l'heure pile, déclenchement par un service extérieur.
-- `npm test` (287 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
+- Étape 5 terminée le 01/12/2026 : pages Le championnat, Règlement et Gymnases, historique de chaque équipe
+  saison par saison. Reste la relecture des deux pages de texte par le propriétaire.
+- `npm test` (296 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
 - Dernière mise à jour : 01/12/2026
 
 ## Questions ouvertes
@@ -60,6 +62,14 @@ Modèle de données :
   un nombre (l'accueil cite une ancienne équipe « CSA BA 705 »). À vérifier avant de collecter les archives (étape 5).
 - Poules à 11 équipes : l'équipe exempte de chaque journée n'est pas enregistrée ; elle se déduit des
   matchs de la journée. À revoir si le site en a besoin à l'étape 2.
+- Historique d'une équipe : elle est suivie d'une saison à l'autre par son nom (son identifiant). Si un club
+  renumérote ses équipes, leurs historiques se mélangent ; si une équipe change de nom, le sien est coupé.
+  Aucun identifiant n'a eu deux noms dans les archives (vérifié le 01/12/2026).
+  Des sauts de plus d'une poule d'une saison à l'autre existent (ESO 1 : poule A en 2024, C en 2025) : réorganisation
+  des poules ou renumérotation, on ne sait pas.
+- Page Règlement : résumé de l'édition 2025-2026, à relire à chaque nouvelle édition du règlement.
+- Communes : la page Gymnases écrit les communes comme la page Plans du site source (« Notre Dame d'Oé »,
+  « Neuillé-Pont-Pierre »), la page Clubs comme la page Clubs (« Notre-Dame d'Oé », « Neuillé Pont-Pierre »).
 - Commentaires libres des équipes (motif d'un report) : non collectés par prudence, ils peuvent contenir des noms.
 - Adresse des gymnases : seuls le nom et la commune sont dans les pages (l'adresse passe par
   `admin-ajax.php`, qu'on n'appelle pas). L'itinéraire est une recherche « gymnase, commune » dans l'appli choisie.
@@ -164,11 +174,17 @@ Critère : un résultat saisi sur le site source apparaît sans intervention.
 
 ## Étape 5 — Contenu et archives
 
-- [ ] Pages éditoriales : présentation, règlement, clubs, gymnases et plans.
+- [x] Pages éditoriales (01/12/2026), liées depuis le pied de page :
+      `/championnat/` (présentation rédigée pour ce site à partir de la page Présentation du site source et du
+      règlement ; chiffres de la saison calculés depuis `data/`), `/reglement/` (l'essentiel de l'édition 2025-2026,
+      article par article, avec un lien vers la page Règlement du site source, qui fait foi) et `/gymnases/` (gymnases
+      des matchs de la saison par commune, équipes qui y reçoivent, itinéraire). La page Clubs existait déjà (étape 2 bis).
+      Non reprises : commission (données personnelles), tournois. À relire par le propriétaire : les textes sont de nous.
 - [x] Archives depuis 2009 (30/11/2026) : classements, matchs des poules, clubs et équipes de chaque saison,
       sous `/saisons/<année>/`, avec un sélecteur de saison sur ces pages. Sans pages match (poids du site).
       Les communes et gymnases des archives sont ceux de la saison en cours (le site source ne les archive pas).
-- [ ] Historique d'une équipe sur plusieurs saisons (classement final de chaque saison sur sa page).
+- [x] Historique d'une équipe sur plusieurs saisons (01/12/2026) : section « Saison par saison » de chaque page
+      équipe, saison en cours et archives (poule, place, lien vers la page de la saison).
 
 ## Étape 6 — Finitions
 

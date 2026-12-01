@@ -370,3 +370,76 @@ export function otherLegOf(pool: PoolData, match: Match): Match | null {
 /** Whether a match is still to be played on a known date: the page then puts directions and calendar first. */
 export const isUpcoming = (match: Match): boolean =>
   match.status === 'scheduled' || (match.status === 'postponed' && match.postponed?.rescheduled === true);
+
+export interface SeasonRecord {
+  season: number;
+  pool: string;
+  /** Name of the team that season. */
+  name: string;
+  rank: number;
+  teamsInPool: number;
+  points: number;
+  won: number;
+  played: number;
+}
+
+/**
+ * Place of every team in each season, by team id, most recent season first. A team is followed
+ * across seasons by its id, that is by its name: a club that renumbers its teams mixes their histories.
+ */
+export function teamHistories(seasons: SeasonView[]): Map<string, SeasonRecord[]> {
+  const histories = new Map<string, SeasonRecord[]>();
+  for (const season of [...seasons].sort((a, b) => b.season - a.season)) {
+    for (const pool of season.pools) {
+      for (const row of computeStandings(pool)) {
+        histories.set(row.team, [
+          ...(histories.get(row.team) ?? []),
+          {
+            season: season.season,
+            pool: pool.pool,
+            name: row.name,
+            rank: row.rank,
+            teamsInPool: pool.teams.length,
+            points: row.points,
+            won: row.won,
+            played: row.played,
+          },
+        ]);
+      }
+    }
+  }
+  return histories;
+}
+
+export interface HallView {
+  venue: Venue;
+  /** Teams playing their home matches there this season, sorted by name. */
+  teams: Team[];
+}
+
+/**
+ * Halls where home matches of the season are played, grouped by town (as written on the source
+ * site's Plans page), towns and halls in alphabetical order. Halls are told apart by id: several
+ * towns have a "Gymnase municipal".
+ */
+export function hallsByTown(season: SeasonView): { town: string; halls: HallView[] }[] {
+  const teamsByHall = new Map<number, Map<string, Team>>();
+  for (const pool of season.pools) {
+    const teams = new Map(pool.teams.map((t) => [t.id, t]));
+    for (const match of pool.matches) {
+      if (match.venueId === null || !season.venueById.has(match.venueId)) continue;
+      const hall = teamsByHall.get(match.venueId) ?? new Map<string, Team>();
+      hall.set(match.home, teams.get(match.home)!);
+      teamsByHall.set(match.venueId, hall);
+    }
+  }
+  const byTown = new Map<string, HallView[]>();
+  for (const [id, teams] of teamsByHall) {
+    const venue = season.venueById.get(id)!;
+    const hall = { venue, teams: [...teams.values()].sort((a, b) => a.name.localeCompare(b.name, 'fr', { numeric: true })) };
+    byTown.set(venue.town, [...(byTown.get(venue.town) ?? []), hall]);
+  }
+  return [...byTown]
+    .sort(([a], [b]) => a.localeCompare(b, 'fr'))
+    .map(([town, halls]) => ({ town, halls: halls.sort((a, b) => a.venue.name.localeCompare(b.venue.name, 'fr')) }));
+}

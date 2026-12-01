@@ -1,0 +1,109 @@
+---
+import Base from '../../layouts/Base.astro';
+import { SOURCE_URL } from '../../lib/data.ts';
+
+const RULES_URL = `${SOURCE_URL}?page_id=68`;
+---
+
+<Base
+  title="Règlement"
+  section="none"
+  description="L’essentiel du règlement du championnat de volley UFOLEP-FSGT d’Indre-et-Loire : points, horaires, reports, renforts."
+>
+  <div class="page-head wrap">
+    <h1>Règlement</h1>
+    <p class="page-sub">L’essentiel du règlement, édition 2025-2026, la dernière publiée. Seul le texte officiel fait foi.</p>
+  </div>
+
+  <div class="wrap"><div class="prose">
+    <p><a class="button" href={RULES_URL}>Lire le règlement complet</a></p>
+
+    <h2>Points au classement <small>art. 13</small></h2>
+    <div class="table-card">
+      <table class="points-table">
+        <caption class="visually-hidden">Points de classement selon le score du match</caption>
+        <thead>
+          <tr><th scope="col">Résultat</th><th scope="col">Points</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Victoire 3-0, 3-1 ou 3-2</th><td>6</td></tr>
+          <tr><th scope="row">Défaite 2-3</th><td>3</td></tr>
+          <tr><th scope="row">Défaite 1-3</th><td>2</td></tr>
+          <tr><th scope="row">Défaite 0-3</th><td>1</td></tr>
+          <tr><th scope="row">Forfait</th><td>0</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>
+      Une victoire vaut 3 points plus 1 par set gagné, une défaite 1 point plus 1 par set gagné. Le classement de ce site
+      suit l’ordre du site du championnat : points, puis nombre de victoires, différence de sets et différence de points
+      marqués.
+    </p>
+
+    <h2>Horaire <small>art. 10</small></h2>
+    <p>
+      Les équipes ont jusqu’à 30 minutes après l’heure du calendrier pour se présenter : l’heure officielle de début du
+      match est donc l’heure du calendrier plus 30 minutes. Une équipe plus en retard peut être déclarée forfait. Un joueur en retard peut entrer
+      au début du set qui suit son arrivée. Les deux équipes peuvent décaler l’horaire d’un commun accord.
+    </p>
+
+    <h2>Résultat et feuille de match <small>art. 11</small></h2>
+    <p>
+      L’équipe qui reçoit saisit la feuille de match sur le site du championnat. Une feuille enregistrée plus de 8 jours
+      après le match vaut forfait pour l’équipe qui reçoit ; l’équipe visiteuse garde les points de son résultat. Une
+      feuille jamais envoyée vaut forfait pour l’équipe qui reçoit et victoire pour l’équipe visiteuse.
+    </p>
+
+    <h2>Reports <small>art. 12</small></h2>
+    <ul>
+      <li>Prévenir l’adversaire au moins 48 heures avant ; sinon, il peut demander le forfait.</li>
+      <li>L’adversaire doit accepter le report.</li>
+      <li>
+        L’équipe qui demande le report et l’équipe qui reçoit préviennent la commission par e-mail avant la date prévue,
+        puis lui donnent la nouvelle date avant que le match ait lieu.
+      </li>
+      <li>
+        Au plus 2 reports par saison, sauf cas exceptionnels : intempéries, épidémie, réquisition du gymnase. Un gymnase
+        à moins de 10 °C donne lieu à un report pour intempérie.
+      </li>
+      <li>
+        Ne comptent pas comme report : un match décalé à un autre jour de la même semaine, et l’inversion des matchs aller
+        et retour.
+      </li>
+    </ul>
+
+    <h2>Match interrompu <small>art. 7</small></h2>
+    <p>
+      Si le gymnase ferme avant la fin du match, les sets terminés restent acquis et le set en cours est rejoué en entier.
+      Les deux équipes s’entendent pour finir le match chez l’une ou l’autre, par exemple le soir du match retour.
+    </p>
+
+    <h2>Jeu, arbitrage et matériel <small>art. 1, 8 et 9</small></h2>
+    <ul>
+      <li>Règles de la FIVB, avec 6 changements par set et un seul libéro par set, annoncé au début du set.</li>
+      <li>Équipes mixtes autorisées, filet à 2,43 m ; on peut jouer à 5 sur le terrain.</li>
+      <li>
+        Chaque équipe fournit une personne à la table de marque. Les capitaines s’arrangent pour l’arbitrage ; un remplaçant
+        peut arbitrer.
+      </li>
+      <li>L’équipe qui reçoit fournit le terrain tracé, le filet, les antennes, un sifflet et une table de marque.</li>
+    </ul>
+
+    <h2>Licences et renforts <small>art. 4 à 6</small></h2>
+    <ul>
+      <li>Faire jouer un joueur sans licence enregistrée est sanctionné par un forfait. Un joueur ne peut être inscrit que dans une seule équipe du championnat.</li>
+      <li>
+        Une équipe peut être complétée par 1 à 3 joueurs d’une poule inférieure, si au moins 4 joueurs de l’équipe d’origine
+        sont présents. Un même joueur peut renforcer au plus 5 matchs par phase. Un joueur ne peut pas descendre en renfort
+        dans une poule inférieure.
+      </li>
+    </ul>
+
+    <h2>Montées et descentes <small>art. 15</small></h2>
+    <p>
+      En fin de saison, les deux premières équipes montent dans la poule supérieure et les deux dernières descendent dans
+      la poule inférieure. Une nouvelle
+      équipe commence dans la poule la plus faible. Une poule compte de 10 à 12 équipes.
+    </p>
+  </div></div>
+</Base>
