@@ -47,7 +47,9 @@
   seulement mise en avant, comme sur les autres pages. On la choisit depuis l'accueil ou la page de l'équipe.
 - Application installée sur iPhone (essai du propriétaire, 01/12/2026) : l'installation fonctionne. La page passait
   sous la barre d'état (heure, batterie) et le haut de la barre du site était masqué : corrigé le même jour avec les
-  marges de sécurité d'iOS, à revérifier sur le téléphone.
+  marges de sécurité d'iOS, sans effet. Cause : iOS 26 floute le haut d'une application installée sauf si une barre
+  collante ou fixe, opaque et sur toute la largeur s'y trouve. La barre du haut reste donc fixée en haut sur
+  téléphone aussi, et opaque. À revérifier sur le téléphone.
 - Page Matchs : des modes d'affichage Liste et Calendrier ont été essayés puis retirés le 01/12/2026 à la demande
   du propriétaire ; la page reste en cartes, jour par jour.
 - `npm test` (308 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.

@@ -89,7 +89,7 @@
 
 html {
   -webkit-text-size-adjust: 100%;
-  scroll-padding-top: 7rem;
+  scroll-padding-top: 10rem;
 }
 
 body {
@@ -103,23 +103,20 @@ body {
   padding-bottom: calc(var(--nav-height) + env(safe-area-inset-bottom));
 }
 
-/* Installed on an iPhone, the page runs under the status bar (viewport-fit=cover): the top bar and the bars
-   stuck to the top start below it, and a plain strip hides what scrolls under it. Zero in a browser tab. */
+/* Installed on an iPhone, iOS 26 blurs the top of the screen unless a sticky or fixed, opaque, full-width bar
+   sits there: the top bar stays stuck and opaque on phones. It starts below the status bar when the page runs
+   under it (viewport-fit=cover); the inset is zero in a browser tab. */
 :root {
   --safe-top: env(safe-area-inset-top, 0px);
 }
 
-body::before {
-  content: '';
-  position: fixed;
-  inset: 0 0 auto;
-  z-index: 30;
-  height: var(--safe-top);
-  background: var(--bg);
-}
-
 .topbar {
+  position: sticky;
+  top: 0;
+  z-index: 25;
   padding-top: var(--safe-top);
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
 }
 
 a {
@@ -547,7 +544,7 @@ h2 {
 .tabs,
 .chips-bar {
   position: sticky;
-  top: var(--safe-top);
+  top: calc(var(--topbar-height) + var(--safe-top));
   z-index: 10;
   background: var(--bar);
   -webkit-backdrop-filter: saturate(180%) blur(20px);
@@ -2086,13 +2083,9 @@ h2 {
 
 @media (min-width: 48rem) {
   .topbar {
-    position: sticky;
-    top: 0;
-    z-index: 25;
     background: var(--bar);
     -webkit-backdrop-filter: saturate(180%) blur(20px);
     backdrop-filter: saturate(180%) blur(20px);
-    border-bottom: 1px solid var(--line);
   }
 
   .topbar-inner {
@@ -2102,11 +2095,6 @@ h2 {
   .mainnav {
     flex: 1;
     margin-left: 1rem;
-  }
-
-  .tabs,
-  .chips-bar {
-    top: calc(var(--topbar-height) + var(--safe-top));
   }
 
   html {
