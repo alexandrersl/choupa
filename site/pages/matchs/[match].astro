@@ -8,8 +8,10 @@ import MatchStandings from '../../components/MatchStandings.astro';
 import MatchVenue from '../../components/MatchVenue.astro';
 import TeamBadge from '../../components/TeamBadge.astro';
 import { computeStandings } from '../../../core/standings.ts';
-import { BUILD_DAY, absoluteUrl, href, loadCurrentSeason, matchPath } from '../../lib/data.ts';
+import { BUILD_DAY, absoluteUrl, href, loadCurrentSeason, matchImagePath, matchPath } from '../../lib/data.ts';
 import { dayOf, longDay, shortDay, timeOf } from '../../lib/dates.ts';
+import { cardVersion, matchCard } from '../../lib/share-card.ts';
+import { IMAGE_HEIGHT, IMAGE_WIDTH } from '../../lib/share-image.ts';
 import { isUpcoming, matchById, matchPreview, matchSummary, otherLegOf, setScore, venueOf, winnerOf } from '../../lib/views.ts';
 
 export function getStaticPaths() {
@@ -54,6 +56,11 @@ const hasForm = preview !== null && (preview.home.standing.played > 0 || preview
 const formLabel = (form: { outcome: 'V' | 'D' | null }[]): string =>
   `Derniers résultats, du plus ancien au plus récent : ${form.map((m) => (m.outcome === 'V' ? 'victoire' : 'défaite')).join(', ')}`;
 const summary = matchSummary(match, pool.pool, home, away, venue);
+const image = {
+  path: `${matchImagePath(match.id)}?v=${cardVersion(matchCard(match, pool.pool, home, away, venue))}`,
+  width: IMAGE_WIDTH,
+  height: IMAGE_HEIGHT,
+};
 const sides = [
   { team: home, sets: homeSets, side: 'home', label: 'Domicile' },
   { team: away, sets: awaySets, side: 'away', label: 'Extérieur' },
@@ -64,6 +71,7 @@ const sides = [
   title={`${home.name} - ${away.name}`}
   section="matchs"
   description={summary}
+  image={image}
 >
   <div class="match-bar" hidden aria-hidden="true">
     <div class="wrap match-bar-inner">

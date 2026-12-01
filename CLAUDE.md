@@ -36,7 +36,7 @@ on remplace `scraper/` et rien d'autre. `site/` et `core/` n'importent jamais ri
   heure ou score, qui glisse sous la barre du haut quand le tableau de score sort de l'écran), bouton de partage d'un
   match (panneau de partage du système ; sans lui, menu de liens WhatsApp, Facebook, X, Telegram, e-mail, qui marche
   aussi sans JavaScript, plus « Copier le lien »). Sans JavaScript, toutes les pages restent lisibles.
-- cheerio pour l'analyse HTML, vitest pour les tests.
+- cheerio pour l'analyse HTML, vitest pour les tests, satori et sharp pour les images d'aperçu des matchs.
 - Hébergement : GitHub Pages, déployé par GitHub Actions. Dépôt public.
 - Avant d'installer une dépendance, vérifie sa version actuelle dans sa documentation. N'ajoute une dépendance que si elle évite un vrai travail.
 
@@ -146,7 +146,10 @@ sur les copies de référence. Un écart est signalé, jamais corrigé en silenc
 - Mobile d'abord : la majorité des visites se fera sur téléphone.
 - Mention « Site non officiel » et lien vers le site source dans le pied de chaque page.
 - Partage d'un lien : balises Open Graph sur chaque page (titre, description, icône de l'application en image).
-  Pour un match, la description résume score et sets, ou date, heure et gymnase.
+  Pour un match, la description résume score et sets, ou date, heure et gymnase, et l'image est un aperçu du match
+  (1200 × 630, `/apercus/<match>.png`, équipes, score et sets ou date et gymnase) dessiné à la construction avec
+  satori et sharp (`site/lib/share-card.ts` pour le contenu, testé ; `site/lib/share-image.ts` pour le dessin).
+  Son adresse porte un `?v=` qui change avec le contenu : les messageries gardent une image par adresse.
 - Nom affiché : « Volley UFOLEP-FSGT 37 » (le championnat est commun à l'UFOLEP et à la FSGT) ; la barre du
   haut écrit « Volley 37 UFOLEP-FSGT » (choix du propriétaire, 01/12/2026).
   Logo : `site/public/logo.svg` (version « inversée », sans contour, dégradé du rouge à gauche au bleu à droite, fournie par le propriétaire le 30/11/2026),

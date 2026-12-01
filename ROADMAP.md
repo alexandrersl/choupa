@@ -60,7 +60,9 @@
   téléphone aussi, et opaque. À revérifier sur le téléphone.
 - Page Matchs : des modes d'affichage Liste et Calendrier ont été essayés puis retirés le 01/12/2026 à la demande
   du propriétaire ; la page reste en cartes, jour par jour.
-- `npm test` (308 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
+- Image d'aperçu de chaque match (01/12/2026) : 770 images de 15 à 30 Ko (19 Mo en tout), dessinées à chaque
+  construction. La construction est réglée sur 4 pages à la fois : 21 s au lieu de 55 s. À essayer dans WhatsApp.
+- `npm test` (334 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
 - Dernière mise à jour : 01/12/2026
 
 ## Questions ouvertes
@@ -229,7 +231,10 @@ Critère : un résultat saisi sur le site source apparaît sans intervention.
       un service worker risquerait de servir des scores périmés.
 - [ ] Essai réel de l'installation sur iPhone (installée le 01/12/2026, barre du haut à revérifier) et sur Android : icône, nom, ouverture sans barres du navigateur,
       boutons d'abonnement et de téléchargement du calendrier, itinéraires, retour depuis une page match.
-- [ ] Partage d'un résultat.
+- [ ] Partage d'un résultat. Bouton de partage de la page match (panneau du système, ou menu de liens et
+      « Copier le lien ») depuis le 01/12/2026 ; image d'aperçu propre à chaque match le même jour (équipes, score,
+      sets, ou date et gymnase), qui remplace l'icône sous un lien partagé. Reste l'essai réel dans WhatsApp, avec un
+      match jamais partagé (les messageries gardent l'ancien aperçu d'un lien déjà partagé).
 - [ ] Démo à la commission.
 
 ## Hors périmètre pour l'instant

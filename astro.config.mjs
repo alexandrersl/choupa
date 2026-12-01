@@ -8,4 +8,5 @@ export default defineConfig({
   srcDir: './site',
   publicDir: './site/public',
   outDir: './dist',
+  build: { concurrency: 4 },
 });

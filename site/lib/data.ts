@@ -94,6 +94,7 @@ export function absoluteUrl(path: string): string {
 
 /** Address of a match page, relative to the site. */
 export const matchPath = (matchId: string): string => `matchs/${matchId}/`;
+export const matchImagePath = (matchId: string): string => `apercus/${matchId}.png`;
 
 /** Address of a team's calendar file, relative to the site. */
 export const calendarPath = (teamId: string): string => `calendriers/${teamId}.ics`;

@@ -44,7 +44,7 @@ export function buildSeason(pools: PoolData[], clubs?: ClubsData, venues?: Venue
 
 export const seasonLabel = (season: number): string => `${season}-${season + 1}`;
 
-const hasResult = (m: Match): boolean => m.status === 'validated' || m.status === 'played';
+export const hasResult = (m: Match): boolean => m.status === 'validated' || m.status === 'played';
 
 /** Sets won by each side as published, e.g. [3, 1]. */
 export function setScore(m: Match): [number, number] {
