@@ -51,11 +51,6 @@ export const longDay = (day: DayKey): string => formatters.long.format(asUtcNoon
 /** "jeu. 26 nov." */
 export const shortDay = (day: DayKey): string => formatters.short.format(asUtcNoon(day));
 
-const monthFormat = new Intl.DateTimeFormat('fr-FR', { timeZone: 'UTC', month: 'long', year: 'numeric' });
-
-/** "décembre 2026", from "2026-12" */
-export const monthLabel = (month: string): string => monthFormat.format(asUtcNoon(`${month}-01`));
-
 /** "2 – 6 nov." or "30 nov. – 4 déc." */
 export function dayRange(first: DayKey, last: DayKey): string {
   if (first === last) {

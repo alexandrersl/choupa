@@ -45,12 +45,9 @@
   moins 3 victoires. Un visiteur qui suit une équipe ne voit plus cet accueil général.
 - Page Clubs (01/12/2026, demande du propriétaire) : plus d'étoile pour choisir une équipe ; l'équipe suivie y est
   seulement mise en avant, comme sur les autres pages. On la choisit depuis l'accueil ou la page de l'équipe.
-- Page Matchs (01/12/2026, demande du propriétaire) : choix d'affichage Cartes, Liste ou Calendrier, gardé dans le
-  navigateur. La liste (une ligne par match, sets entre les équipes et le score) n'est proposée qu'à partir de
-  48 rem de large. Le calendrier couvre toute la saison mois par mois ; sur ordinateur chaque jour montre ses
-  3 premiers matchs, sur téléphone leur nombre ; un jour touché affiche tous ses matchs dessous. Un lien vers un
-  jour précis (`#jour-…`) affiche ce jour même si le calendrier est choisi.
-- `npm test` (314 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
+- Page Matchs : des modes d'affichage Liste et Calendrier ont été essayés puis retirés le 01/12/2026 à la demande
+  du propriétaire ; la page reste en cartes, jour par jour.
+- `npm test` (308 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
 - Dernière mise à jour : 01/12/2026
 
 ## Questions ouvertes
