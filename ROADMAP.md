@@ -43,6 +43,8 @@
   suivie, rien ne change. Sans équipe : chiffres de la saison, carte « Suivez votre équipe », 8 derniers
   résultats et 8 prochains matchs (toutes poules, avec leur date), trois premiers de chaque poule, séries d'au
   moins 3 victoires. Un visiteur qui suit une équipe ne voit plus cet accueil général.
+- Page Clubs (01/12/2026, demande du propriétaire) : plus d'étoile pour choisir une équipe ; l'équipe suivie y est
+  seulement mise en avant, comme sur les autres pages. On la choisit depuis l'accueil ou la page de l'équipe.
 - `npm test` (308 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
 - Dernière mise à jour : 01/12/2026
 
@@ -145,7 +147,7 @@ Critère : le propriétaire valide le rendu sur le site en ligne.
 
 - [x] Choix de l'équipe favorite, mémorisé dans le navigateur, mis en avant dès l'accueil.
       Choix en un geste : sélecteur avec recherche (« Choisir mon équipe » sur l'accueil, « Changer d'équipe »
-      sur la carte), étoile devant chaque équipe de la page Clubs, bouton sur la page équipe.
+      sur la carte), étoile devant chaque équipe de la page Clubs (retirée le 01/12/2026), bouton sur la page équipe.
       L'accueil devient la page « Mon équipe » : prochain match mis en avant, les 2 suivants, les 3 derniers
       résultats, carte d'abonnement au calendrier, classement de la poule avec l'équipe surlignée.
       Sans équipe choisie, il invite à en choisir une. Les matchs jour par jour passent sur `/matchs/`.

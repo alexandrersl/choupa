@@ -1,8 +1,8 @@
 /// <reference lib="dom" />
 /**
  * Followed team, kept in the browser (localStorage). The home page shows its block and it is
- * highlighted in standings and match lists. It is chosen from the team picker (dialog), the
- * stars of the clubs page or the button of a team page. Without JavaScript nothing changes and
+ * highlighted in standings, match lists and the clubs page. It is chosen from the team picker
+ * (dialog) or the button of a team page. Without JavaScript nothing changes and
  * the "choose my team" links lead to the clubs page.
  */
 const KEY = 'volley37-team';
