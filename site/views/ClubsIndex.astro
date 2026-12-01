@@ -27,14 +27,6 @@ const clubCount = clubsOf(season).length;
     </p>
   </div>
 
-  {
-    current && (
-      <div class="wrap">
-        <ClubMap />
-      </div>
-    )
-  }
-
   <div class="wrap club-list">
     {
       towns.map(({ town, clubs }) => (
@@ -78,4 +70,11 @@ const clubCount = clubsOf(season).length;
       ))
     }
   </div>
+  {
+    current && (
+      <div class="wrap">
+        <ClubMap />
+      </div>
+    )
+  }
 </Base>

@@ -1735,7 +1735,7 @@ h2 {
 /* Map of the clubs */
 
 .club-map {
-  margin-bottom: 1.5rem;
+  margin: 0.5rem 0 0;
 }
 
 .club-map summary {
