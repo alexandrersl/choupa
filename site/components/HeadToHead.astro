@@ -80,12 +80,12 @@ const rows = meetings.slice(0, limit).map((m) => {
                   <span class="visually-hidden">{home.name} </span>
                   {row.left}
                 </span>
-                <span class="h2h-side">{row.leftAtHome ? 'Domicile' : 'Extérieur'}</span>
+                <span class="h2h-host">{row.leftAtHome && <span class="h2h-side">Domicile</span>}</span>
                 <span class="h2h-meta">
                   <span class="h2h-when">{row.when}</span>
                   {row.forfeit && <span class="h2h-where">forfait</span>}
                 </span>
-                <span class="h2h-side">{row.leftAtHome ? 'Extérieur' : 'Domicile'}</span>
+                <span class="h2h-host">{!row.leftAtHome && <span class="h2h-side">Domicile</span>}</span>
                 <span class:list={['h2h-sets', { 'is-winner': row.rightWon }]}>
                   <span class="visually-hidden">{away.name} </span>
                   {row.right}
