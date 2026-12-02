@@ -709,68 +709,61 @@ h2 {
   }
 }
 
-/* Matches page: all pools, or a single one */
+/* Matches page: all pools, or a single one, chosen in a menu beside the season selector. */
 
-.match-filter-wrap {
-  padding-top: 0.6rem;
+.head-selects {
+  display: flex;
+  flex: none;
+  gap: 0.4rem;
+  margin: calc((1.15 * var(--head-size, 2.25rem) - 1.95rem) / 2) 0 0;
 }
 
-.match-filter {
+.head-selects .season-select {
+  margin: 0;
+}
+
+.pool-select summary {
+  font-variant-numeric: normal;
+}
+
+.pool-select button {
   display: flex;
   align-items: center;
-  width: fit-content;
-  max-width: 100%;
-  margin: 0 auto;
-  padding: 0.2rem;
-  border-radius: 999px;
-  background: var(--fill);
-}
-
-.match-filter button {
-  display: inline-flex;
-  flex: 1 0 auto;
-  align-items: center;
-  justify-content: center;
-  gap: 0.3rem;
-  min-width: 1.75rem;
-  height: 2rem;
-  padding: 0 0.45rem;
+  gap: 1rem;
+  width: 100%;
+  padding: 0.6rem 0.75rem;
   border: 0;
-  border-radius: 999px;
+  border-radius: 8px;
   background: none;
-  color: var(--muted);
+  color: var(--ink);
   font: inherit;
-  font-size: 0.88rem;
-  font-weight: 600;
+  text-align: left;
+  white-space: nowrap;
   cursor: pointer;
 }
 
-.match-filter button:hover {
-  color: var(--ink);
+.pool-select button:hover {
+  background: var(--hover);
 }
 
-.match-filter button[aria-pressed='true'] {
-  background: var(--segment);
-  color: var(--ink);
-  box-shadow: var(--segment-shadow);
+.pool-select button[aria-pressed='true'] {
+  background: var(--hover);
+  font-weight: 650;
 }
 
-/* The pool filter makes the sticky bar taller: a day reached by its link stays clear of it. */
-[data-match-days] .day-panel {
-  scroll-margin-top: 2rem;
+.pool-select .my-tag {
+  margin-left: auto;
 }
 
-/* The followed team's pool, marked in the filter: the label sticks to its letter, apart from the next one. */
-.match-filter button.is-my-pool {
-  gap: 0.2rem;
-  padding-right: 0.25rem;
-  margin-right: 0.3rem;
-}
+@media (max-width: 47.99rem) {
+  .pool-select button {
+    padding: 0.85rem 0.8rem;
+    font-size: 1.05rem;
+  }
 
-.match-filter .my-tag {
-  margin-left: 0;
-  padding: 0.05rem 0.45rem;
-  font-size: 0.65rem;
+  .pool-select li + li:not(.directions-title) {
+    border-top: 1px solid var(--line);
+  }
 }
 
 /* A single pool shown: no need to highlight the followed team's pool. */

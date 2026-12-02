@@ -37,8 +37,9 @@ if (root) {
   const chips = [...strip.querySelectorAll<HTMLAnchorElement>('a.chip-day')];
   const calendar = root.querySelector<HTMLDialogElement>('dialog[data-calendar]')!;
   const calendarDays = [...calendar.querySelectorAll<HTMLAnchorElement>('a.cal-day')];
-  const control = root.querySelector<HTMLElement>('[data-match-filter]')!;
+  const control = document.querySelector<HTMLDetailsElement>('[data-match-filter]')!;
   const buttons = [...control.querySelectorAll<HTMLButtonElement>('button[data-filter]')];
+  const filterLabel = control.querySelector<HTMLElement>('[data-filter-label]')!;
   const panels = (): HTMLElement[] => [...panelsBox.querySelectorAll<HTMLElement>('[data-panel]')];
   const panelOf = (day: string): HTMLElement | null => document.getElementById(`jour-${day}`);
   const loads = new Map<string, Promise<void>>();
@@ -69,6 +70,7 @@ if (root) {
     if (pool) root.dataset.filter = pool;
     else delete root.dataset.filter;
     for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.filter === pool));
+    filterLabel.textContent = pool ? `Poule ${pool}` : 'Poules';
     filterLists();
     const count = (pools: string | undefined): number => (pools ?? '').split(' ').filter((p) => p && (!pool || p === pool)).length;
     for (const link of [...chips, ...calendarDays]) {
@@ -188,6 +190,7 @@ if (root) {
     button.addEventListener('click', () => {
       save(button.dataset.filter ?? '');
       applyFilter(button.dataset.filter ?? '');
+      control.open = false;
     });
   }
 
@@ -215,7 +218,8 @@ if (root) {
     void select(day).then(() => reveal(panelOf(day)));
   });
 
-  for (const el of root.querySelectorAll<HTMLElement>('[data-match-filter], [data-open-calendar], [data-strip-scroll]')) el.hidden = false;
+  control.hidden = false;
+  for (const el of root.querySelectorAll<HTMLElement>('[data-open-calendar], [data-strip-scroll]')) el.hidden = false;
   const initial = saved();
   applyFilter(buttons.some((button) => button.dataset.filter === initial) ? initial : '');
   const asked = /^#jour-(\d{4}-\d{2}-\d{2})$/.exec(location.hash)?.[1];

@@ -14,6 +14,7 @@ interface Props {
 
 const { week } = Astro.props;
 const season = pageSeason(Astro.locals);
+const pools = season.pools.map((p) => p.pool);
 const current = isCurrentSeason(season);
 // The main page holds the previous, current and next weeks; the other weeks are loaded when one of their days is chosen.
 const { first, last } = week ? { first: week, last: addDays(week, 6) } : matchDaysWindow(matchesAnchor(season));
@@ -27,7 +28,31 @@ const description = week
   <div class="page-head wrap">
     <div class="head-row">
       <h1>Matchs</h1>
-      <SeasonSelect target={() => 'matchs/'} />
+      <div class="head-selects">
+        <details class="directions season-select pool-select" data-match-filter hidden>
+          <summary>
+            <span class="visually-hidden">Poules affichées : </span>
+            <span data-filter-label>Poules</span>
+          </summary>
+          <ul class="directions-menu season-menu">
+            <li class="directions-title" aria-hidden="true">Afficher les matchs</li>
+            <li>
+              <button type="button" data-filter="" aria-pressed="true">Toutes les poules</button>
+            </li>
+            {
+              pools.map((pool) => (
+                <li>
+                  <button type="button" data-filter={pool} aria-pressed="false" data-pool-group={pool} data-keep-place>
+                    Poule {pool}
+                    <span class="my-tag">Ma poule</span>
+                  </button>
+                </li>
+              ))
+            }
+          </ul>
+        </details>
+        <SeasonSelect target={() => 'matchs/'} />
+      </div>
     </div>
     {
       week && (

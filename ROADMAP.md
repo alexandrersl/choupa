@@ -83,8 +83,9 @@
   saison en cours. Semaines sans match retirées de la barre. 900 pages de plus, site de 128 à 198 Mo : si c'est
   trop, retirer les pages `semaine/` des archives (elles ne servent que sans JavaScript). Liens vérifiés sur
   toutes les pages Matchs construites.
-- Filtre de la page Matchs (02/12/2026, demande du propriétaire) : commande segmentée « Toutes », A à F, dans la
-  barre collante au-dessus des jours, étiquette « Ma poule » collée à la lettre de la poule de l'équipe suivie. Une seule poule affichée : plus de cadre ni d'étiquette
+- Filtre de la page Matchs (02/12/2026, demande du propriétaire) : menu déroulant « Poules » à côté du
+  sélecteur de saison (panneau en bas de l'écran sur téléphone), étiquette « Ma poule » sur la poule de l'équipe
+  suivie ; bouton calendrier à droite de la barre des jours. Essayé avant : commande segmentée dans la barre collante. Une seule poule affichée : plus de cadre ni d'étiquette
   « Ma poule » sur sa liste. Un choix « Mon équipe » a été essayé puis retiré le même jour.
 - Rappel des matchs déplacés (02/12/2026, demande du propriétaire) : au jour d'origine, une ligne grisée « Reporté »
   avec un lien « Déplacé au … » vers la nouvelle date, puis « Joué le … » une fois le match rejoué (rappel gardé).

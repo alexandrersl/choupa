@@ -12,7 +12,6 @@ interface Props {
 }
 
 const { season, days } = Astro.props;
-const pools = season.pools.map((p) => p.pool);
 const current = isCurrentSeason(season);
 const anchor = matchesAnchor(season);
 // Weeks without matches are left out of the bar, except those in the page (the Christmas break when it is now).
@@ -38,24 +37,7 @@ const icon = {
 
 <div class="match-days" data-match-days data-today={BUILD_DAY} data-opening={opening ?? ''} data-fragments={href(seasonPath(season, 'matchs/jours/'))}>
   <div class="chips-bar">
-    <div class="wrap match-filter-wrap" data-match-filter hidden>
-      <div class="match-filter" role="group" aria-label="Poules affichées">
-        <button type="button" data-filter="" aria-pressed="true">Toutes</button>
-        {
-          pools.map((pool) => (
-            <button type="button" data-filter={pool} aria-pressed="false" data-pool-group={pool} data-keep-place>
-              <span class="visually-hidden">Poule </span>
-              {pool}
-              <span class="my-tag">Ma poule</span>
-            </button>
-          ))
-        }
-      </div>
-    </div>
     <div class="wrap day-strip">
-      <button type="button" class="strip-button" data-open-calendar aria-label="Choisir une date dans le calendrier" hidden>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d={icon.calendar} /></svg>
-      </button>
       <button type="button" class="strip-button strip-arrow" data-strip-scroll="-1" aria-label="Jours précédents" hidden>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d={icon.previous} /></svg>
       </button>
@@ -100,6 +82,9 @@ const icon = {
       </nav>
       <button type="button" class="strip-button strip-arrow" data-strip-scroll="1" aria-label="Jours suivants" hidden>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d={icon.next} /></svg>
+      </button>
+      <button type="button" class="strip-button" data-open-calendar aria-label="Choisir une date dans le calendrier" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d={icon.calendar} /></svg>
       </button>
     </div>
   </div>
