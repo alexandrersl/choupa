@@ -4179,15 +4179,46 @@ h2 {
   justify-content: flex-end;
 }
 
+.h2h-side svg {
+  width: 0.75rem;
+  height: 0.75rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.25;
+  stroke-linejoin: round;
+}
+
 .h2h-side {
-  padding: 0.15rem 0.45rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  padding: 0.15rem 0.45rem 0.15rem 0.35rem;
   border-radius: 999px;
   background: var(--fill);
   color: var(--muted);
-  font-size: 0.62rem;
+  font-size: 0.7rem;
   font-weight: 600;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* Narrow phones: the house alone, its word kept for screen readers. */
+.h2h-list {
+  container-type: inline-size;
+}
+
+@container (max-width: 21.5rem) {
+  .h2h-side {
+    padding: 0.25rem;
+  }
+
+  .h2h-side-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
 }
 
 .h2h-meta {
