@@ -4140,7 +4140,7 @@ h2 {
   grid-template-columns: 2rem minmax(0, 1fr) auto minmax(0, 1fr) 2rem;
   align-items: center;
   gap: 0.5rem;
-  padding: 0.55rem 0.9rem;
+  padding: 0.55rem 0.75rem;
   color: inherit;
 }
 
@@ -4173,30 +4173,29 @@ h2 {
 /* The team that hosted that meeting, like the labels of the scoreboard. */
 .h2h-host {
   display: flex;
+  padding-left: 0.3rem;
 }
 
 .h2h-meta + .h2h-host {
   justify-content: flex-end;
+  padding: 0 0.3rem 0 0;
 }
 
 .h2h-side svg {
-  width: 0.75rem;
-  height: 0.75rem;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 2.25;
-  stroke-linejoin: round;
+  width: 0.72rem;
+  height: 0.72rem;
+  fill: currentColor;
 }
 
 .h2h-side {
   display: inline-flex;
   align-items: center;
   gap: 0.2rem;
-  padding: 0.15rem 0.45rem 0.15rem 0.35rem;
+  padding: 0.15rem 0.4rem 0.15rem 0.3rem;
   border-radius: 999px;
   background: var(--fill);
   color: var(--muted);
-  font-size: 0.7rem;
+  font-size: 0.68rem;
   font-weight: 600;
   white-space: nowrap;
 }
@@ -4206,7 +4205,7 @@ h2 {
   container-type: inline-size;
 }
 
-@container (max-width: 21.5rem) {
+@container (max-width: 22rem) {
   .h2h-side {
     padding: 0.25rem;
   }
@@ -4231,7 +4230,7 @@ h2 {
 }
 
 .h2h-when {
-  font-size: 0.88rem;
+  font-size: 0.84rem;
   font-weight: 550;
 }
 
