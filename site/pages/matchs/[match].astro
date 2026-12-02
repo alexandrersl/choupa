@@ -43,15 +43,13 @@ const status = hasResult
   ? match.status === 'played'
     ? 'Résultat à valider'
     : 'Terminé'
-  : waitingForDate
-    ? 'Reporté, date à fixer'
+  : match.status === 'postponed'
+    ? 'Reporté'
     : match.status === 'missing'
       ? 'Résultat non connu'
-      : match.postponed
-        ? 'Reporté à une nouvelle date'
-        : dayOf(match.date) === BUILD_DAY
-          ? 'Aujourd’hui'
-          : 'À venir';
+      : dayOf(match.date) === BUILD_DAY
+        ? 'Aujourd’hui'
+        : 'À venir';
 // Before the match, the page leads with the form of the two teams.
 const preview = !hasResult && match.status !== 'missing' ? matchPreview(season, match, BUILD_DAY) : null;
 const hasForm = preview !== null && (preview.home.standing.played > 0 || preview.away.standing.played > 0);
@@ -121,7 +119,7 @@ const sides = [
 
       <div class="scoreboard">
         <p class="scoreboard-meta">
-          <span class:list={['tag', { 'tag-warn': waitingForDate || match.status === 'missing', 'tag-today': status === 'Aujourd’hui' }]}>{status}</span>
+          <span class:list={['tag', { 'tag-warn': match.status === 'postponed' || match.status === 'missing', 'tag-today': status === 'Aujourd’hui' }]}>{status}</span>
           {
             plannedOn && (
               <del class="scoreboard-was">
