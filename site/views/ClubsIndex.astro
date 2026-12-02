@@ -2,11 +2,12 @@
 import Base from '../layouts/Base.astro';
 import ClubBadge from '../components/ClubBadge.astro';
 import TeamBadge from '../components/TeamBadge.astro';
+import PoolFilter from '../components/PoolFilter.astro';
 import SeasonSelect from '../components/SeasonSelect.astro';
 import { href, isCurrentSeason, pageSeason, seasonPath } from '../lib/data.ts';
 import ClubMap from '../components/ClubMap.astro';
 import { slugify } from '../../core/slug.ts';
-import { clubsByTown, clubsOf } from '../lib/views.ts';
+import { clubsByTown, clubsCount, clubsOf } from '../lib/views.ts';
 
 const season = pageSeason(Astro.locals);
 const current = isCurrentSeason(season);
@@ -19,14 +20,15 @@ const clubCount = clubsOf(season).length;
   <div class="page-head wrap">
     <div class="head-row">
       <h1>Clubs</h1>
-      <SeasonSelect target={() => 'clubs/'} />
+      <div class="head-selects">
+        <PoolFilter pools={season.pools.map((p) => p.pool)} title="Afficher les clubs" />
+        <SeasonSelect target={() => 'clubs/'} />
+      </div>
     </div>
-    <p class="page-sub">
-      {clubCount} clubs et {season.teamById.size} équipes, rangés par commune.
-    </p>
+    <p class="page-sub" data-clubs-count>{clubsCount(clubCount, season.teamById.size)}</p>
   </div>
 
-  <div class="wrap club-list">
+  <div class="wrap club-list" data-club-list>
     {
       towns.map(({ town, clubs }) => (
         <section class="town" id={slugify(town ?? 'autres')} aria-labelledby={`commune-${slugify(town ?? 'autres')}`} data-town-group>
@@ -49,7 +51,7 @@ const clubCount = clubsOf(season).length;
               </h3>
               <ul class="team-list">
                 {club.teams.map(({ team, pool }) => (
-                  <li class="team-list-item" data-team={team.id}>
+                  <li class="team-list-item" data-team={team.id} data-pool={pool.pool}>
                     <a href={link(`equipes/${team.id}/`)}>
                       <TeamBadge team={team} />
                       <span class="team-list-name">{team.name}</span>
@@ -72,3 +74,7 @@ const clubCount = clubsOf(season).length;
     )
   }
 </Base>
+
+<script>
+  import '../scripts/club-filter.ts';
+</script>

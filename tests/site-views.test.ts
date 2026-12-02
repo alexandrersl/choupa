@@ -5,6 +5,7 @@ import {
   buildSeason,
   clubView,
   clubsByTown,
+  clubsCount,
   clubsOf,
   formOf,
   groupByDay,
@@ -203,6 +204,11 @@ describe('clubs by town', () => {
     expect(towns.find((t) => t.town === 'Saint-Cyr-sur-Loire')?.clubs.map((c) => c.name)).toEqual(['Gazélec', 'RS Saint-Cyr']);
     expect(clubsOf(season).find((c) => c.id === 'eso')).toMatchObject({ fullName: 'Etoile Sportive Oésienne', town: "Notre-Dame d'Oé" });
     expect(clubsOf(season).find((c) => c.id === 'rs-saint-cyr')?.fullName).toBeNull();
+  });
+
+  it('counts the clubs and teams shown, for all pools or a single one', () => {
+    expect(clubsCount(28, 47)).toBe('28 clubs et 47 équipes, rangés par commune.');
+    expect(clubsCount(1, 1, 'E')).toBe('1 club et 1 équipe de la poule E, rangés par commune.');
   });
 
   it('puts every club under "unknown town" when the clubs file is missing', () => {

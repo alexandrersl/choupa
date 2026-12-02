@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import MatchDays from '../components/MatchDays.astro';
+import PoolFilter from '../components/PoolFilter.astro';
 import SeasonSelect from '../components/SeasonSelect.astro';
 import { href, isCurrentSeason, matchesAnchor, pageSeason, seasonPath } from '../lib/data.ts';
 import { addDays, longDay, type DayKey } from '../lib/dates.ts';
@@ -29,28 +30,7 @@ const description = week
     <div class="head-row">
       <h1>Matchs</h1>
       <div class="head-selects">
-        <details class="directions season-select pool-select" data-match-filter hidden>
-          <summary>
-            <span class="visually-hidden">Poules affichées : </span>
-            <span data-filter-label>Poules</span>
-          </summary>
-          <ul class="directions-menu season-menu">
-            <li class="directions-title" aria-hidden="true">Afficher les matchs</li>
-            <li>
-              <button type="button" data-filter="" aria-pressed="true">Toutes les poules</button>
-            </li>
-            {
-              pools.map((pool) => (
-                <li>
-                  <button type="button" data-filter={pool} aria-pressed="false" data-pool-group={pool} data-keep-place>
-                    Poule {pool}
-                    <span class="my-tag">Ma poule</span>
-                  </button>
-                </li>
-              ))
-            }
-          </ul>
-        </details>
+        <PoolFilter pools={pools} title="Afficher les matchs" />
         <SeasonSelect target={() => 'matchs/'} />
       </div>
     </div>

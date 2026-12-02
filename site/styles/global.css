@@ -709,7 +709,7 @@ h2 {
   }
 }
 
-/* Matches page: all pools, or a single one, chosen in a menu beside the season selector. */
+/* Matches and clubs pages: all pools, or a single one, chosen in a menu beside the season selector. */
 
 .head-selects {
   display: flex;
@@ -1391,7 +1391,8 @@ h2 {
   font-weight: 550;
 }
 
-.club-card + .club-card {
+/* Siblings hidden by the pool menu do not count. */
+.club-card:not([hidden]) ~ .club-card {
   margin-top: 1rem;
 }
 
@@ -1438,7 +1439,7 @@ h2 {
   stroke-linejoin: round;
 }
 
-.team-list li + li {
+.team-list li:not([hidden]) ~ li {
   border-top: 1px solid var(--line);
 }
 
@@ -1476,6 +1477,19 @@ h2 {
 .team-list-pool {
   color: var(--muted);
   font-size: 0.85rem;
+}
+
+/* A single pool shown: the first and last teams left take the rounded corners. */
+[data-club-list][data-filter] .team-list > li:not([hidden]):not(li:not([hidden]) ~ li),
+[data-club-list][data-filter] .team-list > li:not([hidden]):not(li:not([hidden]) ~ li) a {
+  border-top-left-radius: calc(var(--radius) - 1px);
+  border-top-right-radius: calc(var(--radius) - 1px);
+}
+
+[data-club-list][data-filter] .team-list > li:not([hidden]):not(:has(~ li:not([hidden]))),
+[data-club-list][data-filter] .team-list > li:not([hidden]):not(:has(~ li:not([hidden]))) a {
+  border-bottom-left-radius: calc(var(--radius) - 1px);
+  border-bottom-right-radius: calc(var(--radius) - 1px);
 }
 
 /* Club page */

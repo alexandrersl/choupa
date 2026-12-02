@@ -2,31 +2,13 @@
 /**
  * Matches page, day by day. The day bar holds every day of the season and scrolls sideways; choosing a day
  * (bar, calendar, links between days, swipe) shows its matches, loading its week (/matchs/jours/<monday>/)
- * when the page does not have it. A pool filter (kept for the visit in sessionStorage, all pools by default)
- * applies to the lists, the day bar and the calendar.
+ * when the page does not have it. The pool menu (pool-filter.ts) applies to the lists, the day bar and the calendar.
  * Without JavaScript every day in the page is shown and the other days link to the page of their week.
  */
 import { dayFigure, dayLabel } from '../lib/match-days.ts';
+import { poolFilter } from './pool-filter.ts';
 
-const KEY = 'volley37-pool-filter';
 const root = document.querySelector<HTMLElement>('[data-match-days]');
-
-function saved(): string {
-  try {
-    return sessionStorage.getItem(KEY) ?? '';
-  } catch {
-    return '';
-  }
-}
-
-function save(pool: string): void {
-  try {
-    if (pool) sessionStorage.setItem(KEY, pool);
-    else sessionStorage.removeItem(KEY);
-  } catch {
-    // Private browsing: the choice lasts for this page only.
-  }
-}
 
 if (root) {
   const today = root.dataset.today ?? '';
@@ -37,9 +19,6 @@ if (root) {
   const chips = [...strip.querySelectorAll<HTMLAnchorElement>('a.chip-day')];
   const calendar = root.querySelector<HTMLDialogElement>('dialog[data-calendar]')!;
   const calendarDays = [...calendar.querySelectorAll<HTMLAnchorElement>('a.cal-day')];
-  const control = document.querySelector<HTMLDetailsElement>('[data-match-filter]')!;
-  const buttons = [...control.querySelectorAll<HTMLButtonElement>('button[data-filter]')];
-  const filterLabel = control.querySelector<HTMLElement>('[data-filter-label]')!;
   const panels = (): HTMLElement[] => [...panelsBox.querySelectorAll<HTMLElement>('[data-panel]')];
   const panelOf = (day: string): HTMLElement | null => document.getElementById(`jour-${day}`);
   const loads = new Map<string, Promise<void>>();
@@ -69,8 +48,6 @@ if (root) {
     pool = value;
     if (pool) root.dataset.filter = pool;
     else delete root.dataset.filter;
-    for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.filter === pool));
-    filterLabel.textContent = pool ? `Poule ${pool}` : 'Poules';
     filterLists();
     const count = (pools: string | undefined): number => (pools ?? '').split(' ').filter((p) => p && (!pool || p === pool)).length;
     for (const link of [...chips, ...calendarDays]) {
@@ -186,14 +163,6 @@ if (root) {
     arrow.addEventListener('click', () => strip.scrollBy({ left: Number(arrow.dataset.stripScroll) * strip.clientWidth * 0.8, behavior: 'smooth' }));
   }
 
-  for (const button of buttons) {
-    button.addEventListener('click', () => {
-      save(button.dataset.filter ?? '');
-      applyFilter(button.dataset.filter ?? '');
-      control.open = false;
-    });
-  }
-
   // A clear horizontal swipe over the list shows the previous or next day.
   let start: { x: number; y: number } | null = null;
   panelsBox.addEventListener(
@@ -218,10 +187,8 @@ if (root) {
     void select(day).then(() => reveal(panelOf(day)));
   });
 
-  control.hidden = false;
   for (const el of root.querySelectorAll<HTMLElement>('[data-open-calendar], [data-strip-scroll]')) el.hidden = false;
-  const initial = saved();
-  applyFilter(buttons.some((button) => button.dataset.filter === initial) ? initial : '');
+  poolFilter(applyFilter);
   const asked = /^#jour-(\d{4}-\d{2}-\d{2})$/.exec(location.hash)?.[1];
   void select(asked && chips.some((c) => c.dataset.gotoDay === asked) ? asked : (root.dataset.opening ?? ''), {
     scroll: 'instant',

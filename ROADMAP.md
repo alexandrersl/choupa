@@ -87,6 +87,9 @@
   sélecteur de saison (panneau en bas de l'écran sur téléphone), étiquette « Ma poule » sur la poule de l'équipe
   suivie ; bouton calendrier à droite de la barre des jours. Essayé avant : commande segmentée dans la barre collante. Une seule poule affichée : plus de cadre ni d'étiquette
   « Ma poule » sur sa liste. Un choix « Mon équipe » a été essayé puis retiré le même jour.
+  Le même menu sur la page Clubs (02/12/2026, demande du propriétaire), choix partagé avec la page Matchs :
+  seules restent les équipes de la poule, leurs clubs et communes ; la carte et le nombre d'équipes d'un club
+  (« 4 équipes ») ne sont pas filtrés.
 - Rappel des matchs déplacés (02/12/2026, demande du propriétaire) : au jour d'origine, une ligne grisée avec l'heure d'origine et « Reporté »
   avec un lien « Déplacé au … » vers la nouvelle date, puis « Joué le … » une fois le match rejoué (rappel gardé).
 - Image d'aperçu de chaque match (01/12/2026) : 770 images de 15 à 30 Ko (19 Mo en tout), dessinées à chaque

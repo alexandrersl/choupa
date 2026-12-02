@@ -1,0 +1,33 @@
+---
+interface Props {
+  pools: string[];
+  /** Title of the menu: what is shown, « les matchs », « les clubs ». */
+  title: string;
+}
+
+/** Menu to show all pools or a single one, beside the season selector. Shown by its page's script. */
+const { pools, title } = Astro.props;
+---
+
+<details class="directions season-select pool-select" data-pool-filter hidden>
+  <summary>
+    <span class="visually-hidden">Poules affichées : </span>
+    <span data-filter-label>Poules</span>
+  </summary>
+  <ul class="directions-menu season-menu">
+    <li class="directions-title" aria-hidden="true">{title}</li>
+    <li>
+      <button type="button" data-filter="" aria-pressed="true">Toutes les poules</button>
+    </li>
+    {
+      pools.map((pool) => (
+        <li>
+          <button type="button" data-filter={pool} aria-pressed="false" data-pool-group={pool} data-keep-place>
+            Poule {pool}
+            <span class="my-tag">Ma poule</span>
+          </button>
+        </li>
+      ))
+    }
+  </ul>
+</details>

@@ -31,8 +31,9 @@ on remplace `scraper/` et rien d'autre. `site/` et `core/` n'importent jamais ri
 - Astro en sortie statique. CSS natif avec variables, pas de framework CSS ni de framework JS côté client.
 - JavaScript côté client limité à : équipe favorite (localStorage), choix du thème clair / sombre / appareil
   (localStorage ; un bouton qui alterne les trois sur téléphone, trois icônes sur grand écran), bascules
-  d'affichage, page Matchs (choix d'un jour dans la barre ou le calendrier, chargement de sa semaine, filtre par
-  poule gardé pour la visite en sessionStorage, toutes les poules par défaut, glissement d'un jour à l'autre), simulateur, carte des clubs (Leaflet, chargé seulement à l'ouverture de la carte), carte du gymnase
+  d'affichage, page Matchs (choix d'un jour dans la barre ou le calendrier, chargement de sa semaine, glissement
+  d'un jour à l'autre), filtre par poule des pages Matchs et Clubs (menu « Poules », choix commun aux deux pages gardé
+  pour la visite en sessionStorage, toutes les poules par défaut), simulateur, carte des clubs (Leaflet, chargé seulement à l'ouverture de la carte), carte du gymnase
   sur la page d'un match (Leaflet, chargé quand la carte apparaît à l'écran), bandeau compact d'un match (équipes et
   heure ou score, qui glisse sous la barre du haut quand le tableau de score sort de l'écran), bouton de partage d'un
   match (panneau de partage du système ; sans lui, menu de liens WhatsApp, Facebook, X, Telegram, e-mail, qui marche
@@ -181,6 +182,8 @@ sur les copies de référence. Un écart est signalé, jamais corrigé en silenc
   le 01/12/2026) : `/championnat/` (présentation) et `/reglement/` (l'essentiel
   du règlement, avec un lien vers le texte officiel). Pas de page des gymnases (retirée à la demande du propriétaire
   le 01/12/2026) : ils restent sur les pages club et match.
+  La page Clubs, comme la page Matchs, a un menu « Poules » à côté du sélecteur de saison : une seule poule ne laisse
+  que ses équipes, leurs clubs et leurs communes (la carte n'est pas filtrée).
   La page Clubs de la saison en cours propose une carte navigable (dépliable, Leaflet et tuiles OpenStreetMap
   passées en gris, chargés à l'ouverture ; absente sans JavaScript, la liste reste) : un point par commune de
   club, au centre de la commune faute d'adresse, zoom limité au niveau de la commune. Contour du département et
