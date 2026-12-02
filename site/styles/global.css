@@ -3018,6 +3018,80 @@ h2 {
   --head-size: 1.9rem;
 }
 
+/* Club page: badge and season on the first line of a phone, the name below with the whole width. */
+.club-hero {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-areas: 'badge . select' 'text text text';
+  align-items: center;
+  row-gap: 0.75rem;
+}
+
+.club-hero > .badge {
+  grid-area: badge;
+  margin-top: 0;
+}
+
+.club-hero > .season-select {
+  grid-area: select;
+  margin: 0;
+}
+
+.club-hero > .club-hero-text {
+  grid-area: text;
+}
+
+.club-switch {
+  margin-top: 2rem;
+}
+
+.club-switch .segmented {
+  margin: 0;
+}
+
+@media (min-width: 48rem) {
+  .club-hero {
+    grid-template-areas: 'badge text select';
+    align-items: start;
+  }
+
+  .club-hero > .badge {
+    margin-top: 0.35rem;
+  }
+
+  .club-hero .season-menu {
+    left: auto;
+    right: 0;
+  }
+}
+
+/* Phones: upcoming matches and results one at a time, named by the switch. */
+@media (max-width: 63.99rem) {
+  .club-columns.is-enhanced > [data-panel] {
+    margin-top: 1rem;
+  }
+
+  .club-columns.is-enhanced > [data-panel] > h2 {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
+/* Large screens: both side by side. */
+@media (min-width: 64rem) {
+  .club-switch {
+    display: none;
+  }
+
+  .club-columns > [data-panel][hidden] {
+    display: block !important;
+  }
+}
+
 /* On phones the selector shows the season only: the title keeps the room. */
 @media (max-width: 47.99rem) {
   .season-select summary .season-word,

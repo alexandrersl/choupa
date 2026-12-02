@@ -333,6 +333,33 @@ export function clubView(season: SeasonView, clubId: string, today: DayKey, limi
   };
 }
 
+export interface ClubFigures {
+  won: number;
+  played: number;
+  /** Teams in a promotion or relegation place (none without zones, as in archives). */
+  up: number;
+  down: number;
+  /** Best rank among the club's teams, with its pool. */
+  best: { rank: number; pool: string };
+}
+
+/** Season record of a club: its teams' wins (a match between two of them counts a win and a loss), zones, best rank. */
+export function clubFigures(club: ClubView, zonesOf: (pool: PoolData) => { up: number; down: number }): ClubFigures {
+  let won = 0;
+  let played = 0;
+  let up = 0;
+  let down = 0;
+  for (const { pool, standing } of club.clubTeams) {
+    won += standing.won;
+    played += standing.played;
+    const zones = zonesOf(pool);
+    if (standing.rank <= zones.up) up++;
+    else if (standing.rank > pool.teams.length - zones.down) down++;
+  }
+  const best = [...club.clubTeams].sort((a, b) => a.standing.rank - b.standing.rank || a.pool.pool.localeCompare(b.pool.pool))[0]!;
+  return { won, played, up, down, best: { rank: best.standing.rank, pool: best.pool.pool } };
+}
+
 /** Clubs grouped by town, towns in alphabetical order; clubs without a known town come last. */
 export function clubsByTown(season: SeasonView): { town: string | null; clubs: ClubSummary[] }[] {
   const groups = new Map<string | null, ClubSummary[]>();

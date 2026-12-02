@@ -3,6 +3,7 @@ import { dayRange, longDay, parisDay, timeOf, weekOf } from '../site/lib/dates.t
 import { badgeLabel, clubHue } from '../site/lib/teams.ts';
 import {
   buildSeason,
+  clubFigures,
   clubView,
   clubsByTown,
   clubsCount,
@@ -186,6 +187,16 @@ describe('clubs', () => {
     expect(recent).toEqual([...recent].sort().reverse());
     expect(club.recent.every(({ match }) => match.status === 'validated' || match.status === 'played')).toBe(true);
     expect(club.venues[0]?.name).toBe('Gymnase Louis Stanichit');
+  });
+
+  it('sums up the season of a club', () => {
+    const club = clubView(season, 'rs-saint-cyr', CAPTURE_DAY);
+    const figures = clubFigures(club, (pool) => zonesOf(season, pool));
+    expect(figures.won).toBe(club.clubTeams.reduce((n, t) => n + t.standing.won, 0));
+    expect(figures.played).toBe(club.clubTeams.reduce((n, t) => n + t.standing.played, 0));
+    expect(figures.best.rank).toBe(Math.min(...club.clubTeams.map((t) => t.standing.rank)));
+    expect(clubFigures(club, () => ({ up: 0, down: 0 }))).toMatchObject({ up: 0, down: 0 });
+    expect(clubFigures(club, () => ({ up: 12, down: 0 }))).toMatchObject({ up: 4, down: 0 });
   });
 
   it('counts a match between two teams of the same club once', () => {

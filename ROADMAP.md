@@ -96,6 +96,8 @@
   « Parcours ». L'écart compte les points seulement : les matchs en retard et le départage aux victoires n'y sont pas.
 - Page Clubs retouchée (02/12/2026, propositions acceptées par le propriétaire) : recherche, tri par commune ou
   par nom, carte remontée en haut de la liste, rang de chaque équipe, équipes en pastilles sur téléphone.
+- Page d'un club retouchée (02/12/2026, propositions acceptées par le propriétaire) : sélecteur de saison en haut
+  à droite, bilan du club (équipes, victoires, places de montée et de descente), « À venir / Résultats » sur téléphone.
 - Rappel des matchs déplacés (02/12/2026, demande du propriétaire) : au jour d'origine, une ligne grisée avec l'heure d'origine et « Reporté »
   avec un lien « Déplacé au … » vers la nouvelle date, puis « Joué le … » une fois le match rejoué (rappel gardé).
 - Image d'aperçu de chaque match (01/12/2026) : 770 images de 15 à 30 Ko (19 Mo en tout), dessinées à chaque
