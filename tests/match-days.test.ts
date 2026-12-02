@@ -1,0 +1,76 @@
+import { describe, expect, it } from 'vitest';
+import { buildSeason } from '../site/lib/views.ts';
+import { dayFigure, dayLabel, dayPath, matchDays, openingDay, seasonWeeks, waitingForDate, weekPath } from '../site/lib/match-days.ts';
+import { CURRENT_POOL_FIXTURES, parseFixture } from './helpers.ts';
+
+const pools = CURRENT_POOL_FIXTURES.map((name) => parseFixture(name).data);
+const season = buildSeason(pools);
+const TODAY = '2026-11-26';
+
+/** The same season with one match of pool E moved to a Saturday and another postponed without a date. */
+function editedSeason() {
+  const edited = structuredClone(pools);
+  const poolE = edited.find((p) => p.pool === 'E')!;
+  const [moved, waiting] = poolE.matches.filter((m) => m.date.startsWith('2026-12'));
+  moved!.date = '2026-12-05T15:00:00+01:00';
+  waiting!.status = 'postponed';
+  waiting!.postponed = { rescheduled: false, requestedBy: null };
+  return { season: buildSeason(edited), moved: moved!, waiting: waiting! };
+}
+
+describe('days of the matches page', () => {
+  it('leaves out weekends without matches', () => {
+    const days = matchDays(season, '2026-11-23', '2026-11-29').map(({ day }) => day);
+    expect(days).toEqual(['2026-11-23', '2026-11-24', '2026-11-25', '2026-11-26', '2026-11-27']);
+  });
+
+  it('keeps a weekend day with a match, and leaves out a match waiting for its new date', () => {
+    const { season: edited, moved, waiting } = editedSeason();
+    const days = matchDays(edited, '2026-11-30', '2026-12-13');
+    expect(days.map(({ day }) => day)).toContain('2026-12-05');
+    expect(days.find(({ day }) => day === '2026-12-05')!.matches.map(({ match }) => match.id)).toEqual([moved.id]);
+    expect(days.flatMap(({ matches }) => matches).some(({ match }) => match.id === waiting.id)).toBe(false);
+    const before = waitingForDate(season).map(({ match }) => match.id);
+    const after = waitingForDate(edited);
+    expect(after.map(({ match }) => match.id).filter((id) => !before.includes(id))).toEqual([waiting.id]);
+    expect(after.find(({ match }) => match.id === waiting.id)!.pool).toBe('E');
+    expect(after.map(({ match }) => match.date)).toEqual(after.map(({ match }) => match.date).sort());
+  });
+
+  it('lists every week of the season, Monday first', () => {
+    const weeks = seasonWeeks(season);
+    expect(weeks.every((week) => new Date(`${week}T12:00:00Z`).getUTCDay() === 1)).toBe(true);
+    expect(weeks).toContain('2026-11-23');
+    expect(new Set(weeks.map((week, i) => (i === 0 ? 7 : (Date.parse(week) - Date.parse(weeks[i - 1]!)) / 86_400_000)))).toEqual(new Set([7]));
+  });
+
+  it('links the weeks of the main page to it, the others to their own page', () => {
+    // The main page shows the previous, current and next weeks: 16 November to 6 December.
+    expect(weekPath('2026-11-16', TODAY)).toBe('matchs/#jour-2026-11-16');
+    expect(weekPath('2026-11-30', TODAY)).toBe('matchs/#jour-2026-11-30');
+    expect(weekPath('2026-11-09', TODAY)).toBe('matchs/semaine/2026-11-09/');
+    expect(weekPath('2026-12-07', TODAY)).toBe('matchs/semaine/2026-12-07/');
+    expect(dayPath('2026-12-03', TODAY)).toBe('matchs/#jour-2026-12-03');
+    expect(dayPath('2026-12-10', TODAY)).toBe('matchs/semaine/2026-12-07/#jour-2026-12-10');
+  });
+
+  it('opens on today, the next day shown on a weekend, or the first day with matches of another week', () => {
+    const week = matchDays(season, '2026-11-23', '2026-11-29');
+    expect(openingDay(week, '2026-11-26')).toBe('2026-11-26');
+    expect(openingDay(matchDays(season, '2026-11-23', '2026-12-06'), '2026-11-28')).toBe('2026-11-30');
+    expect(openingDay(week, '2026-11-29')).toBe('2026-11-27');
+    const later = matchDays(season, '2026-12-07', '2026-12-13');
+    expect(openingDay(later, TODAY)).toBe(later.find(({ matches }) => matches.length > 0)!.day);
+    expect(openingDay([], TODAY)).toBeNull();
+  });
+
+  it('counts the matches of a day, and the results still missing on a past day', () => {
+    expect(dayFigure('2026-11-25', TODAY, 0, 0)).toBe('');
+    expect(dayFigure('2026-11-25', TODAY, 12, 12)).toBe('12');
+    expect(dayFigure('2026-11-25', TODAY, 12, 10)).toBe('10/12');
+    expect(dayFigure('2026-11-26', TODAY, 12, 0)).toBe('12');
+    expect(dayLabel('2026-11-25', TODAY, 12, 10)).toBe('mercredi 25 novembre, 12 matchs, 10 résultats');
+    expect(dayLabel('2026-11-26', TODAY, 1, 0)).toBe('jeudi 26 novembre, aujourd’hui, 1 match');
+    expect(dayLabel('2026-11-29', TODAY, 0, 0)).toBe('dimanche 29 novembre, aucun match');
+  });
+});

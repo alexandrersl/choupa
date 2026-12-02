@@ -3,7 +3,7 @@ import type { Match, Team } from '../../core/model.ts';
 import TeamBadge from './TeamBadge.astro';
 import { dayOf, shortDay, timeOf } from '../lib/dates.ts';
 import { href, isCurrentSeason, matchPath, pageSeason, seasonPath } from '../lib/data.ts';
-import { setScore, winnerOf } from '../lib/views.ts';
+import { setScore, venueOf, winnerOf } from '../lib/views.ts';
 
 interface Props {
   match: Match;
@@ -21,6 +21,7 @@ const hasResult = match.status === 'validated' || match.status === 'played';
 const waitingForDate = match.status === 'postponed' && !match.postponed?.rescheduled;
 const season = pageSeason(Astro.locals);
 const link = (path: string): string => href(seasonPath(season, path));
+const town = venueOf(season, match)?.town;
 // Match pages exist for the current season only.
 const matchPage = isCurrentSeason(season) ? href(matchPath(match.id)) : null;
 const sides = [
@@ -40,7 +41,10 @@ const sides = [
   <div class="m-when">
     {
       waitingForDate ? (
-        <span class="m-status m-status-warn">Reporté</span>
+        <>
+          {showDay && <span class="m-day">{shortDay(dayOf(match.date))}</span>}
+          <span class="m-status m-status-warn">Reporté</span>
+        </>
       ) : (
         <>
           {showDay && <span class="m-day">{shortDay(dayOf(match.date))}</span>}
@@ -80,7 +84,10 @@ const sides = [
       </p>
     ) : (
       !hasResult && (
-        <div class="m-foot">{match.venue}</div>
+        <div class="m-foot">
+          {match.venue}
+          {town && <span class="m-town"> · {town}</span>}
+        </div>
       )
     )
   }

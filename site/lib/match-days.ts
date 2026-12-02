@@ -1,0 +1,83 @@
+import { addDays, dayOf, longDay, weekOf, type DayKey } from './dates.ts';
+import { matchesBetween, matchDaysWindow, type DatedMatch, type SeasonView } from './views.ts';
+
+export interface MatchDay {
+  day: DayKey;
+  matches: DatedMatch[];
+}
+
+const isWaitingForDate = ({ match }: DatedMatch): boolean => match.status === 'postponed' && !match.postponed?.rescheduled;
+const isWeekend = (day: DayKey): boolean => [0, 6].includes(new Date(`${day}T12:00:00Z`).getUTCDay());
+
+/**
+ * Days of the matches page between two days, with their matches. Weekends only appear when a match is
+ * played on them (none this season). A postponed match without a new date belongs to no day.
+ */
+export function matchDays(season: SeasonView, first: DayKey, last: DayKey): MatchDay[] {
+  const matches = matchesBetween(season, first, last).filter((m) => !isWaitingForDate(m));
+  const days: MatchDay[] = [];
+  for (let day = first; day <= last; day = addDays(day, 1)) {
+    const ofDay = matches.filter(({ match }) => dayOf(match.date) === day);
+    if (ofDay.length > 0 || !isWeekend(day)) days.push({ day, matches: ofDay });
+  }
+  return days;
+}
+
+/** Postponed matches still waiting for a new date, by date then pool. */
+export function waitingForDate(season: SeasonView): DatedMatch[] {
+  return season.pools
+    .flatMap((pool) => pool.matches.map((match) => ({ match, pool: pool.pool })))
+    .filter(isWaitingForDate)
+    .sort((a, b) => a.match.date.localeCompare(b.match.date) || a.pool.localeCompare(b.pool));
+}
+
+/** Monday of every week from the first to the last match of the season. */
+export function seasonWeeks(season: SeasonView): DayKey[] {
+  const days = season.pools.flatMap((p) => p.matches.map((m) => dayOf(m.date))).sort();
+  if (days.length === 0) return [];
+  const weeks: DayKey[] = [];
+  for (let week = weekOf(days[0]!).start; week <= days.at(-1)!; week = addDays(week, 7)) weeks.push(week);
+  return weeks;
+}
+
+/** Path of the week starting on `monday`: the main matches page when that week is shown there. */
+export function weekPath(monday: DayKey, today: DayKey): string {
+  const { first, last } = matchDaysWindow(today);
+  return monday >= first && monday <= last ? `matchs/#jour-${monday}` : `matchs/semaine/${monday}/`;
+}
+
+/** Path of the matches of a day, on the main matches page or on the page of its week. */
+export function dayPath(day: DayKey, today: DayKey): string {
+  const { first, last } = matchDaysWindow(today);
+  return day >= first && day <= last ? `matchs/#jour-${day}` : `matchs/semaine/${weekOf(day).start}/#jour-${day}`;
+}
+
+/**
+ * Day selected when the page opens: today, or the next day shown when today is not (a weekend),
+ * or for a week without today its first day with matches.
+ */
+export function openingDay(days: MatchDay[], today: DayKey): DayKey | null {
+  if (days.length === 0) return null;
+  if (today >= days[0]!.day && today <= weekOf(days.at(-1)!.day).end) {
+    return (days.find(({ day }) => day >= today) ?? days.at(-1)!).day;
+  }
+  return (days.find(({ matches }) => matches.length > 0) ?? days[0]!).day;
+}
+
+/**
+ * Figure under a day: its number of matches, or "results/matches" for a past day still missing results.
+ * Shared with the script that recounts the days when a single pool is shown.
+ */
+export function dayFigure(day: DayKey, today: DayKey, matches: number, results: number): string {
+  if (matches === 0) return '';
+  return day < today && results < matches ? `${results}/${matches}` : String(matches);
+}
+
+const plural = (count: number, word: string): string => `${count} ${word}${count > 1 ? 's' : ''}`;
+
+/** Spoken name of a day chip: "mercredi 2 décembre, aujourd’hui, 12 matchs". */
+export function dayLabel(day: DayKey, today: DayKey, matches: number, results: number): string {
+  const figure =
+    matches === 0 ? 'aucun match' : day < today && results < matches ? `${plural(matches, 'match')}, ${plural(results, 'résultat')}` : plural(matches, 'match');
+  return `${longDay(day)}${day === today ? ', aujourd’hui' : ''}, ${figure}`;
+}

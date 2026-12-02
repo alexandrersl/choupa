@@ -60,10 +60,15 @@
   téléphone aussi, et opaque. À revérifier sur le téléphone.
 - Page Matchs : des modes d'affichage Liste et Calendrier ont été essayés puis retirés le 01/12/2026 à la demande
   du propriétaire ; la page reste en cartes, jour par jour.
+- Page Matchs (02/12/2026, demande du propriétaire) : commune du gymnase sous chaque match (aussi sur les autres
+  listes), plus de samedi ni de dimanche sans match dans la barre des jours, mois écrit dans la barre, matchs
+  reportés sans nouvelle date en bas de page, « 10/12 » sous un jour passé dont des résultats manquent, une page par
+  semaine de la saison avec flèches, boutons de poule (toutes par défaut, le choix tient pendant la visite),
+  glissement du doigt d'un jour à l'autre. Le glissement n'a pas pu être essayé sur un vrai téléphone.
 - Image d'aperçu de chaque match (01/12/2026) : 770 images de 15 à 30 Ko (19 Mo en tout), dessinées à chaque
   construction. La construction est réglée sur 4 pages à la fois : 21 s au lieu de 55 s. À essayer dans WhatsApp.
-- `npm test` (334 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
-- Dernière mise à jour : 01/12/2026
+- `npm test` (344 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
+- Dernière mise à jour : 02/12/2026
 
 ## Questions ouvertes
 

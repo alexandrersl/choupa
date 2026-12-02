@@ -1,0 +1,168 @@
+---
+import MatchRow from './MatchRow.astro';
+import { BUILD_DAY, href } from '../lib/data.ts';
+import { longDay, weekOf } from '../lib/dates.ts';
+import { dayFigure, dayLabel, dayPath, openingDay, type MatchDay } from '../lib/match-days.ts';
+import { nextMatchDay, type DatedMatch, type SeasonView } from '../lib/views.ts';
+
+interface Props {
+  season: SeasonView;
+  days: MatchDay[];
+  /** Links to the weeks before and after the days shown. */
+  previous: { path: string; label: string } | null;
+  next: { path: string; label: string } | null;
+  /** Postponed matches waiting for a new date, listed after the days. */
+  waiting?: DatedMatch[];
+}
+
+const { season, days, previous, next, waiting = [] } = Astro.props;
+const teams = new Map([...season.teamById].map(([id, { team }]) => [id, team]));
+const pools = season.pools.map((p) => p.pool);
+const weekday = new Intl.DateTimeFormat('fr-FR', { timeZone: 'UTC', weekday: 'short' });
+const month = new Intl.DateTimeFormat('fr-FR', { timeZone: 'UTC', month: 'short' });
+const noon = (day: string): Date => new Date(`${day}T12:00:00Z`);
+const panelId = (day: string): string => `jour-${day}`;
+const opening = openingDay(days, BUILD_DAY);
+const results = (list: DatedMatch[]): number => list.filter(({ match }) => match.status === 'validated' || match.status === 'played').length;
+const byPool = (list: DatedMatch[]) =>
+  [...new Set(list.map((m) => m.pool))].sort().map((pool) => ({ pool, matches: list.filter((m) => m.pool === pool) }));
+---
+
+<div class="match-days" data-switcher={opening ? panelId(opening) : ''} data-match-days data-today={BUILD_DAY}>
+  <div class="wrap pool-filter" role="group" aria-label="Poules affichées" data-pool-filter hidden>
+    <button type="button" data-pool="" aria-pressed="true">Toutes</button>
+    {
+      pools.map((pool) => (
+        <button type="button" data-pool={pool} aria-pressed="false" aria-label={`Poule ${pool} seulement`}>
+          {pool}
+        </button>
+      ))
+    }
+  </div>
+
+  <nav class="chips-bar" aria-label="Choisir un jour">
+    <ul class="chips chips-days wrap">
+      {
+        previous && (
+          <li>
+            <a class="chip-week" href={href(previous.path)} aria-label={previous.label}>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6" /></svg>
+            </a>
+          </li>
+        )
+      }
+      {
+        days.map(({ day, matches }, i) => (
+          <>
+            {(i === 0 || day.slice(0, 7) !== days[i - 1]!.day.slice(0, 7)) && (
+              <li class="chips-label" aria-hidden="true">{month.format(noon(day))}</li>
+            )}
+            <li>
+              <a
+                href={`#${panelId(day)}`}
+                data-switch
+                data-day={day}
+                class:list={[
+                  'chip-day',
+                  { 'is-today': day === BUILD_DAY, 'is-empty': matches.length === 0, 'is-week-start': i > 0 && weekOf(day).start !== weekOf(days[i - 1]!.day).start },
+                ]}
+                aria-label={dayLabel(day, BUILD_DAY, matches.length, results(matches))}
+              >
+                <span class="chip-weekday">{day === BUILD_DAY ? 'Auj.' : weekday.format(noon(day))}</span>
+                <span class="chip-number">{String(Number(day.slice(8, 10)))}</span>
+                <span class="chip-count" aria-hidden="true">{dayFigure(day, BUILD_DAY, matches.length, results(matches))}</span>
+              </a>
+            </li>
+          </>
+        ))
+      }
+      {
+        next && (
+          <li>
+            <a class="chip-week" href={href(next.path)} aria-label={next.label}>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
+            </a>
+          </li>
+        )
+      }
+    </ul>
+  </nav>
+
+  <div class="wrap" data-day-panels>
+    {
+      days.map(({ day, matches }) => {
+        const following = matches.length === 0 ? nextMatchDay(season, day) : null;
+        return (
+          <section id={panelId(day)} data-panel class="day-panel" aria-labelledby={`${panelId(day)}-titre`}>
+            <h2 id={`${panelId(day)}-titre`} class="day-title">
+              {longDay(day)}
+            </h2>
+            {matches.length === 0 && (
+              <p class="empty">
+                Pas de match ce jour-là.
+                {following && (
+                  <>
+                    {' '}Prochains matchs le{' '}
+                    {days.some((d) => d.day === following) ? (
+                      <a href={`#${panelId(following)}`} data-switch>
+                        {longDay(following)}
+                      </a>
+                    ) : (
+                      <a href={href(dayPath(following, BUILD_DAY))}>{longDay(following)}</a>
+                    )}
+                    .
+                  </>
+                )}
+              </p>
+            )}
+            {matches.length > 0 && <p class="empty" data-pool-empty hidden />}
+            <div class="pool-groups">
+              {byPool(matches).map(({ pool, matches: list }) => (
+                <div class="pool-group" data-pool-group={pool}>
+                  <h3 class="pool-group-title">
+                    <a href={href(`poules/${pool.toLowerCase()}/`)}>Poule {pool}</a>
+                    <span class="my-tag">Ma poule</span>
+                  </h3>
+                  <ul class="match-list">
+                    {list.map(({ match }) => (
+                      <MatchRow match={match} teams={teams} />
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          </section>
+        );
+      })
+    }
+  </div>
+
+  {
+    waiting.length > 0 && (
+      <section class="wrap waiting" aria-labelledby="date-a-fixer" data-waiting>
+        <h2 id="date-a-fixer" class="day-title">
+          Reportés, date à fixer
+        </h2>
+        <div class="pool-groups">
+          {byPool(waiting).map(({ pool, matches: list }) => (
+            <div class="pool-group" data-pool-group={pool}>
+              <h3 class="pool-group-title">
+                <a href={href(`poules/${pool.toLowerCase()}/`)}>Poule {pool}</a>
+                <span class="my-tag">Ma poule</span>
+              </h3>
+              <ul class="match-list">
+                {list.map(({ match }) => (
+                  <MatchRow match={match} teams={teams} showDay />
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </section>
+    )
+  }
+</div>
+
+<script>
+  import '../scripts/match-days.ts';
+</script>

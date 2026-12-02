@@ -31,7 +31,8 @@ on remplace `scraper/` et rien d'autre. `site/` et `core/` n'importent jamais ri
 - Astro en sortie statique. CSS natif avec variables, pas de framework CSS ni de framework JS côté client.
 - JavaScript côté client limité à : équipe favorite (localStorage), choix du thème clair / sombre / appareil
   (localStorage ; un bouton qui alterne les trois sur téléphone, trois icônes sur grand écran), bascules
-  d'affichage, simulateur, carte des clubs (Leaflet, chargé seulement à l'ouverture de la carte), carte du gymnase
+  d'affichage, filtre par poule et glissement d'un jour à l'autre sur la page Matchs (choix de poule gardé pour la
+  visite, sessionStorage ; toutes les poules par défaut), simulateur, carte des clubs (Leaflet, chargé seulement à l'ouverture de la carte), carte du gymnase
   sur la page d'un match (Leaflet, chargé quand la carte apparaît à l'écran), bandeau compact d'un match (équipes et
   heure ou score, qui glisse sous la barre du haut quand le tableau de score sort de l'écran), bouton de partage d'un
   match (panneau de partage du système ; sans lui, menu de liens WhatsApp, Facebook, X, Telegram, e-mail, qui marche
@@ -163,7 +164,10 @@ sur les copies de référence. Un écart est signalé, jamais corrigé en silenc
 - Navigation : barre en bas de l'écran sur téléphone (Accueil, Matchs, Classements, Clubs), en haut sur
   grand écran. Pages : `/` accueil (le bloc de l'équipe suivie s'il y en a une ; sinon un accueil général :
   chiffres de la saison, carte « Suivez votre équipe », derniers résultats, prochains matchs, têtes des poules,
-  séries de victoires), `/matchs/` jour par jour, `/poules/<lettre>/` et `.../matchs/`,
+  séries de victoires), `/matchs/` jour par jour
+  (semaine passée, en cours et suivante ; samedi et dimanche seulement s'ils ont un match ; sous chaque jour passé,
+  « résultats/matchs » tant que des résultats manquent ; en bas, les matchs reportés sans nouvelle date) et
+  `/matchs/semaine/<lundi>/` (chaque semaine de la saison, flèches vers les semaines voisines), `/poules/<lettre>/` et `.../matchs/`,
   `/clubs/` et `/clubs/<club>/`, `/equipes/<équipe>/`, `/matchs/<match>/`, `/calendriers/<équipe>.ics`
   (abonnement au calendrier complet d'une équipe ; pas d'ajout d'un match seul, choix du 30/11/2026).
   Pages d'information, sans lien dans le site (accessibles par leur adresse seulement, choix du propriétaire

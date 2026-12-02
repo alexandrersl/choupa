@@ -1,101 +1,31 @@
 ---
 import Base from '../../layouts/Base.astro';
-import MatchRow from '../../components/MatchRow.astro';
-import { BUILD_DAY, href, loadCurrentSeason } from '../../lib/data.ts';
-import { addDays, dayOf, longDay, weekOf } from '../../lib/dates.ts';
-import { matchDaysWindow, matchesBetween, nextMatchDay } from '../../lib/views.ts';
+import MatchDays from '../../components/MatchDays.astro';
+import { BUILD_DAY, loadCurrentSeason } from '../../lib/data.ts';
+import { addDays, longDay } from '../../lib/dates.ts';
+import { matchDays, seasonWeeks, waitingForDate, weekPath } from '../../lib/match-days.ts';
+import { matchDaysWindow } from '../../lib/views.ts';
 
 const season = loadCurrentSeason();
-const teams = new Map([...season.teamById].map(([id, { team }]) => [id, team]));
+const weeks = seasonWeeks(season);
 
 // Previous, current and next week, so that last results and next matches are one tap away.
-const { first } = matchDaysWindow(BUILD_DAY);
-const days = Array.from({ length: 21 }, (_, i) => addDays(first, i));
-const matches = matchesBetween(season, days[0]!, days.at(-1)!).filter(
-  ({ match }) => !(match.status === 'postponed' && !match.postponed?.rescheduled),
-);
-const weekday = new Intl.DateTimeFormat('fr-FR', { timeZone: 'UTC', weekday: 'short' });
-const dayNumber = (day: string): string => String(Number(day.slice(8, 10)));
-const panelId = (day: string): string => `jour-${day}`;
-
-const byDay = days.map((day) => {
-  const ofDay = matches.filter(({ match }) => dayOf(match.date) === day);
-  const pools = [...new Set(ofDay.map((m) => m.pool))].sort();
-  return { day, count: ofDay.length, groups: pools.map((pool) => ({ pool, matches: ofDay.filter((m) => m.pool === pool) })) };
-});
+const { first, last } = matchDaysWindow(BUILD_DAY);
+const before = addDays(first, -7);
+const after = addDays(last, 1);
+const week = (monday: string) => ({ path: weekPath(monday, BUILD_DAY), label: `Semaine du ${longDay(monday)}` });
 ---
 
 <Base title="Matchs" section="matchs" description="Tous les matchs du championnat de volley UFOLEP-FSGT d’Indre-et-Loire, jour par jour.">
   <div class="page-head wrap">
     <h1>Matchs</h1>
-    <p class="page-sub">Toutes les poules, jour par jour.</p>
   </div>
 
-
-  <div data-switcher={panelId(BUILD_DAY)}>
-    <nav class="chips-bar" aria-label="Choisir un jour">
-      <ul class="chips chips-days wrap">
-        {
-          byDay.map(({ day, count }) => (
-            <li>
-              <a
-                href={`#${panelId(day)}`}
-                data-switch
-                class:list={['chip-day', { 'is-today': day === BUILD_DAY, 'is-empty': count === 0, 'is-week-start': day !== days[0] && weekOf(day).start === day }]}
-                aria-label={`${longDay(day)}${day === BUILD_DAY ? ', aujourd’hui' : ''}, ${count === 0 ? 'aucun match' : count === 1 ? '1 match' : `${count} matchs`}`}
-              >
-                <span class="chip-weekday">{day === BUILD_DAY ? 'Auj.' : weekday.format(new Date(`${day}T12:00:00Z`))}</span>
-                <span class="chip-number">{dayNumber(day)}</span>
-                <span class="chip-count" aria-hidden="true">{count > 0 ? count : ''}</span>
-              </a>
-            </li>
-          ))
-        }
-      </ul>
-    </nav>
-
-    <div class="wrap">
-      <div>
-        {
-          byDay.map(({ day, count, groups }) => {
-            const next = count === 0 ? nextMatchDay(season, day) : null;
-            return (
-              <section id={panelId(day)} data-panel class="day-panel" aria-labelledby={`${panelId(day)}-titre`}>
-                <h2 id={`${panelId(day)}-titre`} class="day-title">
-                  {longDay(day)}
-                </h2>
-                {count === 0 && (
-                  <p class="empty">
-                    Pas de match ce jour-là.
-                    {next && (
-                      <>
-                        {' '}Prochains matchs le{' '}
-                        {days.includes(next) ? <a href={`#${panelId(next)}`} data-switch>{longDay(next)}</a> : longDay(next)}.
-                      </>
-                    )}
-                  </p>
-                )}
-                <div class="pool-groups">
-                  {groups.map(({ pool, matches: list }) => (
-                    <div class="pool-group" data-pool-group={pool}>
-                      <h3 class="pool-group-title">
-                        <a href={href(`poules/${pool.toLowerCase()}/`)}>Poule {pool}</a>
-                        <span class="my-tag">Ma poule</span>
-                      </h3>
-                      <ul class="match-list">
-                        {list.map(({ match }) => (
-                          <MatchRow match={match} teams={teams} />
-                        ))}
-                      </ul>
-                    </div>
-                  ))}
-                </div>
-              </section>
-            );
-          })
-        }
-      </div>
-
-    </div>
-  </div>
+  <MatchDays
+    season={season}
+    days={matchDays(season, first, last)}
+    previous={weeks.includes(before) ? week(before) : null}
+    next={weeks.includes(after) ? week(after) : null}
+    waiting={waitingForDate(season)}
+  />
 </Base>
