@@ -2,13 +2,13 @@
 import Base from '../layouts/Base.astro';
 import MatchRow from '../components/MatchRow.astro';
 import PoolHeader from '../components/PoolHeader.astro';
+import RankChart from '../components/RankChart.astro';
 import StandingsTable from '../components/StandingsTable.astro';
 import type { PoolData } from '../../core/model.ts';
 import { computeStandings } from '../../core/standings.ts';
 import { BUILD_DAY, href, pageSeason, seasonPath, seasonZones } from '../lib/data.ts';
 import { formOf, roundsOf, seasonLabel } from '../lib/views.ts';
-
-
+import { rankHistory, zoneGap } from '../lib/pool-insights.ts';
 interface Props {
   pool: PoolData;
 }
@@ -20,6 +20,8 @@ const standings = computeStandings(pool);
 const zones = seasonZones(season, pool);
 const forms = new Map(pool.teams.map((t) => [t.id, formOf(pool, t.id)]));
 const current = roundsOf(pool, BUILD_DAY).find((r) => r.isCurrent)!;
+const history = rankHistory(pool, BUILD_DAY);
+const gaps = standings.map((row) => ({ team: row.team, text: zoneGap(standings, zones, row.team) })).filter((g) => g.text);
 const currentId = `j${current.round}-${current.leg === 'A' ? 'aller' : 'retour'}`;
 const views = [
   { id: 'aux-points', label: 'Points', mode: 'points' },
@@ -58,14 +60,27 @@ const views = [
           </section>
         ))
       }
+      {gaps.map(({ team, text }) => <p class="zone-gap" data-team={team}>{text}</p>)}
       <ul class="legend">
         {zones.up > 0 && <li class="legend-up">Les 2 premiers montent en poule {zones.upTo}.</li>}
         {zones.down > 0 && <li class="legend-down">Les 2 derniers descendent en poule {zones.downTo}.</li>}
       </ul>
-      <p class="note">
-        Victoire 6 points, défaite 1 point plus 1 par set gagné, forfait 0. Les matchs joués mais pas encore validés
-        sont comptés, comme sur le site officiel. Montées et descentes selon l’article 15 du règlement.
-      </p>
+      <details class="note-details">
+        <summary>Comment est calculé le classement ?</summary>
+        <p class="note">
+          Victoire 6 points, défaite 1 point plus 1 par set gagné, forfait 0. À égalité de points, le nombre de
+          victoires départage, puis la différence de sets. Les matchs joués mais pas encore validés sont comptés,
+          comme sur le site officiel. Montées et descentes selon l’article 15 du règlement.
+        </p>
+      </details>
+      {
+        history.labels.length >= 2 && (
+          <section class="section" aria-labelledby="parcours">
+            <h2 id="parcours">Parcours</h2>
+            <RankChart history={history} teams={teams} zones={zones} />
+          </section>
+        )
+      }
     </div>
 
     <aside class="layout-side section" aria-labelledby="journee-en-cours">

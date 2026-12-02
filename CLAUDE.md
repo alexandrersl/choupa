@@ -175,7 +175,12 @@ sur les copies de référence. Un écart est signalé, jamais corrigé en silenc
   pas de nouvelle date, puis passe à la nouvelle, avec la date d'origine sous « Reporté », précédée d'une icône d'historique, quand on la connaît ;
   à ce jour d'origine reste alors un rappel grisé (heure d'origine, « Reporté »), hors du compte du jour, avec un lien « Déplacé au … » puis
   « Joué le … » vers la nouvelle date) et
-  `/matchs/semaine/<lundi>/` (la même page ouverte sur une semaine : lien d'un jour sans JavaScript), `/poules/<lettre>/` et `.../matchs/`,
+  `/matchs/semaine/<lundi>/` (la même page ouverte sur une semaine : lien d'un jour sans JavaScript), `/poules/`
+  (une carte par poule : rang, matchs joués et points, places de montée et de descente marquées ; sur téléphone le
+  podium et l'équipe suivie, et des pastilles A à F pour sauter à une poule), `/poules/<lettre>/` (classement ; pour
+  l'équipe suivie, son écart en points aux places de montée et de descente ; barème replié ; « Parcours » : le rang
+  de chaque équipe à la fin de chaque journée, en SVG dessiné à la construction, lignes grises, celle de l'équipe
+  suivie en couleur, celle d'une équipe touchée en noir, `site/lib/pool-insights.ts`) et `.../matchs/`,
   `/clubs/` et `/clubs/<club>/`, `/equipes/<équipe>/`, `/matchs/<match>/`, `/calendriers/<équipe>.ics`
   (abonnement au calendrier complet d'une équipe ; pas d'ajout d'un match seul, choix du 30/11/2026).
   Pages d'information, sans lien dans le site (accessibles par leur adresse seulement, choix du propriétaire

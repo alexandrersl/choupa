@@ -1,0 +1,81 @@
+---
+import type { Team } from '../../core/model.ts';
+import TeamBadge from './TeamBadge.astro';
+import type { RankHistory } from '../lib/pool-insights.ts';
+
+interface Props {
+  history: RankHistory;
+  teams: Map<string, Team>;
+  zones: { up: number; down: number };
+}
+
+/**
+ * Rank of each team round after round, drawn at build time. Lines are grey; the followed team's line stands out,
+ * and so does the line of a team whose name is pointed at or touched.
+ */
+const { history, teams, zones } = Astro.props;
+const { labels, series } = history;
+const rows = series.length;
+const x = (i: number): number => (labels.length === 1 ? 50 : (i * 100) / (labels.length - 1));
+const points = (ranks: number[]): string =>
+  (ranks.length === 1 ? [ranks[0]!, ranks[0]!] : ranks).map((rank, i) => `${ranks.length === 1 ? i * 100 : x(i)},${rank - 0.5}`).join(' ');
+// A whole season has more rounds than a phone can label: one label every few rounds, and the last one.
+const step = labels.length > 8 ? Math.ceil(labels.length / 6) : 1;
+const ordinal = (rank: number): string => (rank === 1 ? '1er' : `${rank}e`);
+// Team ids are slugs: safe inside attribute selectors.
+const focus = series
+  .map(({ team }) => `.rank-chart:has([data-rank-label="${team}"]:is(:hover, :focus)) [data-rank-line="${team}"]`)
+  .join(',\n');
+---
+
+<figure class="rank-chart" style={`--rows: ${rows}`}>
+  <div class="rank-plot" aria-hidden="true">
+    <ol class="rank-axis">
+      {series.map((_, i) => <li class={i < zones.up ? 'zone-up' : i >= rows - zones.down ? 'zone-down' : undefined}>{i + 1}</li>)}
+    </ol>
+    <svg viewBox={`0 0 100 ${rows}`} preserveAspectRatio="none">
+      {series.map((_, i) => <line class="rank-grid" x1="0" x2="100" y1={i + 0.5} y2={i + 0.5} />)}
+      {
+        series.map(({ team, name, ranks }) => (
+          <polyline class="rank-line" data-team={team} data-rank-line={team} points={points(ranks)}>
+            <title>{`${name} : ${ranks.map(ordinal).join(', ')}`}</title>
+          </polyline>
+        ))
+      }
+    </svg>
+    <ol class="rank-labels">
+      {
+        series.map(({ team, name }) => (
+          <li data-team={team} data-rank-label={team} tabindex="-1">
+            <TeamBadge team={teams.get(team)!} />
+            <span>{name}</span>
+          </li>
+        ))
+      }
+    </ol>
+    <div class="rank-x">
+      {labels.map((label, i) => (i === labels.length - 1 || (i % step === 0 && labels.length - 1 - i >= step / 2)) && <span style={`--x: ${x(i)}%`}>{label}</span>)}
+    </div>
+  </div>
+  <figcaption class="note">Place au classement à la fin de chaque journée. Touchez une équipe pour suivre sa ligne.</figcaption>
+  <table class="visually-hidden">
+    <caption>Classement à la fin de chaque journée</caption>
+    <thead>
+      <tr>
+        <th scope="col">Équipe</th>
+        {labels.map((label) => <th scope="col">{label}</th>)}
+      </tr>
+    </thead>
+    <tbody>
+      {
+        series.map(({ name, ranks }) => (
+          <tr>
+            <th scope="row">{name}</th>
+            {ranks.map((rank) => <td>{ordinal(rank)}</td>)}
+          </tr>
+        ))
+      }
+    </tbody>
+  </table>
+  <style set:html={`${focus} { stroke: var(--ink); stroke-width: 3px; opacity: 1; }`}></style>
+</figure>

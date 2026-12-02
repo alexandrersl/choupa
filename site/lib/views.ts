@@ -108,6 +108,8 @@ export interface RoundView {
   /** Days of the round, from its matches that were not moved to another date. */
   dates: string;
   matches: Match[];
+  /** Last day of the round, without the matches moved to another date. */
+  lastDay: DayKey;
   isCurrent: boolean;
 }
 
@@ -138,7 +140,7 @@ export function roundsOf(pool: PoolData, today: DayKey): RoundView[] {
     })
     .sort((a, b) => a.leg.localeCompare(b.leg) || a.round - b.round);
   const current = rounds.find((r) => r.lastDay >= today) ?? rounds.at(-1);
-  return rounds.map(({ lastDay: _, ...round }, index) => ({ ...round, isCurrent: rounds[index] === current }));
+  return rounds.map((round) => ({ ...round, isCurrent: round === current }));
 }
 
 export interface TeamMatch {
