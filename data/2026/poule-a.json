@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "A",
-  "fetchedAt": "2026-11-30T17:21:43+01:00",
+  "fetchedAt": "2026-12-02T17:35:37+01:00",
   "teams": [
     {
       "id": "amboise-vb-1",
@@ -512,10 +512,13 @@
       "away": "as-monts-1",
       "venue": "Gymnase Claude Ménard",
       "venueId": 17,
-      "status": "scheduled",
+      "status": "postponed",
       "sets": [],
       "score": null,
-      "postponed": null,
+      "postponed": {
+        "rescheduled": false,
+        "requestedBy": "as-monts-1"
+      },
       "forfeit": null
     },
     {

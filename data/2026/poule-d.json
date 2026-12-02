@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "D",
-  "fetchedAt": "2026-12-02T02:19:59+01:00",
+  "fetchedAt": "2026-12-02T17:35:37+01:00",
   "teams": [
     {
       "id": "as-montlouis-2",
@@ -443,7 +443,7 @@
       "away": "eso-3",
       "venue": "Gymnase municipal",
       "venueId": 10,
-      "status": "played",
+      "status": "validated",
       "sets": [
         [18, 25],
         [7, 25],

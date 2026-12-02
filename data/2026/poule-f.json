@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "F",
-  "fetchedAt": "2026-11-30T17:21:43+01:00",
+  "fetchedAt": "2026-12-02T17:35:37+01:00",
   "teams": [
     {
       "id": "amboise-vb-3",
@@ -368,7 +368,7 @@
       "away": "astut-3",
       "venue": "Gymnase Danguillaume (Chambray)",
       "venueId": 11,
-      "status": "scheduled",
+      "status": "missing",
       "sets": [],
       "score": null,
       "postponed": null,
@@ -398,10 +398,13 @@
       "away": "pl-paul-bert-4",
       "venue": "Gymnase de Bois-Foucher",
       "venueId": 20,
-      "status": "scheduled",
+      "status": "postponed",
       "sets": [],
       "score": null,
-      "postponed": null,
+      "postponed": {
+        "rescheduled": false,
+        "requestedBy": "pl-paul-bert-4"
+      },
       "forfeit": null
     },
     {

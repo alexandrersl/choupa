@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "E",
-  "fetchedAt": "2026-12-02T02:19:59+01:00",
+  "fetchedAt": "2026-12-02T17:35:37+01:00",
   "teams": [
     {
       "id": "as-luynes-3",
@@ -451,9 +451,15 @@
       "away": "blere-vb-4",
       "venue": "Gymnase Beaulieu",
       "venueId": 15,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "validated",
+      "sets": [
+        [18, 25],
+        [25, 23],
+        [25, 21],
+        [11, 25],
+        [11, 15]
+      ],
+      "score": [2, 3],
       "postponed": null,
       "forfeit": null
     },
