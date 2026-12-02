@@ -51,6 +51,9 @@ export const longDay = (day: DayKey): string => formatters.long.format(asUtcNoon
 /** "jeu. 26 nov." */
 export const shortDay = (day: DayKey): string => formatters.short.format(asUtcNoon(day));
 
+/** "26 nov." */
+export const dayMonth = (day: DayKey): string => formatters.dayMonth.format(asUtcNoon(day));
+
 /** "2 – 6 nov." or "30 nov. – 4 déc." */
 export function dayRange(first: DayKey, last: DayKey): string {
   if (first === last) {

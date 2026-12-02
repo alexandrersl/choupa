@@ -1,7 +1,7 @@
 ---
 import type { Match, Team } from '../../core/model.ts';
 import TeamBadge from './TeamBadge.astro';
-import { dayOf, shortDay, timeOf } from '../lib/dates.ts';
+import { dayMonth, dayOf, shortDay, timeOf } from '../lib/dates.ts';
 import { href, isCurrentSeason, matchPath, pageSeason, seasonPath } from '../lib/data.ts';
 import { isMissingResult } from '../lib/match-days.ts';
 import { setScore, venueOf, winnerOf } from '../lib/views.ts';
@@ -61,6 +61,12 @@ const sides = [
           )}
           {match.status === 'missing' && <span class="m-status m-status-warn">Résultat non connu</span>}
           {match.postponed && match.status === 'postponed' && <span class="m-status m-status-warn">Reporté</span>}
+          {movedFrom && (
+            <del class="m-was">
+              <span class="visually-hidden">Initialement le </span>
+              <time datetime={movedFrom}>{dayMonth(dayOf(movedFrom))}</time>
+            </del>
+          )}
         </>
       )
     }
@@ -93,7 +99,6 @@ const sides = [
         <div class="m-foot">
           {match.venue}
           {town && <span class="m-town"> · {town}</span>}
-          {movedFrom && <span class="m-moved">Initialement le {shortDay(dayOf(movedFrom))}</span>}
         </div>
       )
     )

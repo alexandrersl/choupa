@@ -1002,8 +1002,9 @@ h2 {
   font-size: 0.8rem;
 }
 
-.m-moved {
-  display: block;
+.m-was {
+  text-decoration: line-through 1.5px;
+  white-space: nowrap;
 }
 
 /* Reminder of a moved match on its original day: greyed, with a link to its new day. */
