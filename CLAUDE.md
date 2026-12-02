@@ -31,8 +31,8 @@ on remplace `scraper/` et rien d'autre. `site/` et `core/` n'importent jamais ri
 - Astro en sortie statique. CSS natif avec variables, pas de framework CSS ni de framework JS côté client.
 - JavaScript côté client limité à : équipe favorite (localStorage), choix du thème clair / sombre / appareil
   (localStorage ; un bouton qui alterne les trois sur téléphone, trois icônes sur grand écran), bascules
-  d'affichage, filtre par poule et glissement d'un jour à l'autre sur la page Matchs (choix de poule gardé pour la
-  visite, sessionStorage ; toutes les poules par défaut), simulateur, carte des clubs (Leaflet, chargé seulement à l'ouverture de la carte), carte du gymnase
+  d'affichage, filtre de la page Matchs (une poule, ou les matchs de l'équipe suivie ; choix gardé pour la
+  visite, sessionStorage ; tout par défaut) et glissement d'un jour à l'autre, simulateur, carte des clubs (Leaflet, chargé seulement à l'ouverture de la carte), carte du gymnase
   sur la page d'un match (Leaflet, chargé quand la carte apparaît à l'écran), bandeau compact d'un match (équipes et
   heure ou score, qui glisse sous la barre du haut quand le tableau de score sort de l'écran), bouton de partage d'un
   match (panneau de partage du système ; sans lui, menu de liens WhatsApp, Facebook, X, Telegram, e-mail, qui marche

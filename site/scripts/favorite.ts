@@ -89,6 +89,9 @@ function render(teamId: string | null): void {
   highlight(teamId);
   if (teamId) document.documentElement.dataset.hasTeam = '';
   else delete document.documentElement.dataset.hasTeam;
+  // For other scripts (the matches page's "my team" filter): the team now, and an event when it changes.
+  document.documentElement.dataset.team = teamId ?? '';
+  document.dispatchEvent(new CustomEvent('volley37:team', { detail: teamId }));
 
   for (const slot of document.querySelectorAll<HTMLElement>('[data-my-team-slot]')) {
     if (teamId) void loadMyTeam(slot, teamId);

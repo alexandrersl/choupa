@@ -683,37 +683,94 @@ h2 {
   margin-left: 0.3rem;
 }
 
-/* Matches page: all pools, or a single one */
+/* Matches page: all pools, a single one, or the followed team's matches */
 
-.pool-filter {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem;
+.match-filter-wrap {
+  container-type: inline-size;
   padding-bottom: 1rem;
 }
 
-.pool-filter button {
-  min-width: 2.4rem;
-  height: 2.25rem;
-  padding: 0 0.75rem;
-  border: 1px solid var(--line);
+.match-filter {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  max-width: 100%;
+  padding: 0.2rem;
   border-radius: 999px;
-  background: var(--surface);
-  color: var(--ink);
+  background: var(--fill);
+}
+
+.match-filter button {
+  display: inline-flex;
+  flex: 1 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  min-width: 1.75rem;
+  height: 2rem;
+  padding: 0 0.45rem;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: var(--muted);
   font: inherit;
-  font-size: 0.9rem;
+  font-size: 0.88rem;
   font-weight: 600;
   cursor: pointer;
 }
 
-.pool-filter button:hover {
-  border-color: var(--muted);
+.match-filter button:hover {
+  color: var(--ink);
 }
 
-.pool-filter button[aria-pressed='true'] {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: var(--bg);
+.match-filter button[aria-pressed='true'] {
+  background: var(--segment);
+  color: var(--ink);
+  box-shadow: var(--segment-shadow);
+}
+
+.match-filter svg {
+  width: 0.95rem;
+  height: 0.95rem;
+  fill: currentColor;
+}
+
+.match-filter-divider {
+  flex: none;
+  width: 1px;
+  height: 1.1rem;
+  margin: 0 0.2rem;
+  background: var(--muted);
+  opacity: 0.35;
+}
+
+/* Narrow phones: the star alone for the followed team. */
+@container (max-width: 21.75rem) {
+  .match-filter-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
+/* A single pool or the followed team shown: its pool and matches need no highlight. */
+[data-match-days][data-filter]:not([data-filter='']) .is-my-pool .match-list {
+  border-color: var(--line);
+}
+
+[data-match-days][data-filter]:not([data-filter='']) .is-my-pool .my-tag {
+  display: none;
+}
+
+[data-match-days][data-filter]:not([data-filter='']) .is-my-pool .pool-group-title a {
+  color: var(--muted);
+}
+
+[data-match-days][data-filter='mine'] .match.is-mine {
+  background: none;
 }
 
 .chips-label {

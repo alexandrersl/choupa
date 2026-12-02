@@ -39,15 +39,22 @@ const newDay = (date: string) => {
 ---
 
 <div class="match-days" data-switcher={opening ? panelId(opening) : ''} data-match-days data-today={BUILD_DAY}>
-  <div class="wrap pool-filter" role="group" aria-label="Poules affichées" data-pool-filter hidden>
-    <button type="button" data-pool="" aria-pressed="true">Toutes</button>
-    {
-      pools.map((pool) => (
-        <button type="button" data-pool={pool} aria-pressed="false" aria-label={`Poule ${pool} seulement`}>
-          {pool}
-        </button>
-      ))
-    }
+  <div class="wrap match-filter-wrap">
+    <div class="match-filter" role="group" aria-label="Matchs affichés" data-match-filter hidden>
+      <button type="button" data-filter="" aria-pressed="true">Toutes</button>
+      {
+        pools.map((pool) => (
+          <button type="button" data-filter={pool} aria-pressed="false" aria-label={`Poule ${pool}`}>
+            {pool}
+          </button>
+        ))
+      }
+      <span class="match-filter-divider" data-mine-only hidden />
+      <button type="button" data-filter="mine" aria-pressed="false" aria-label="Mon équipe" data-mine-only hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9L12 3.5Z" /></svg>
+        <span class="match-filter-label">Mon équipe</span>
+      </button>
+    </div>
   </div>
 
   <nav class="chips-bar" aria-label="Choisir un jour">
