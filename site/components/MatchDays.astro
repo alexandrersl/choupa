@@ -1,7 +1,8 @@
 ---
 import MatchRow from './MatchRow.astro';
+import MovedMatchRow from './MovedMatchRow.astro';
 import { BUILD_DAY, href } from '../lib/data.ts';
-import { longDay, weekOf } from '../lib/dates.ts';
+import { dayOf, longDay, weekOf } from '../lib/dates.ts';
 import { dayFigure, dayLabel, dayPath, isMissingResult, openingDay, type MatchDay } from '../lib/match-days.ts';
 import { nextMatchDay, type DatedMatch, type SeasonView } from '../lib/views.ts';
 
@@ -22,8 +23,19 @@ const noon = (day: string): Date => new Date(`${day}T12:00:00Z`);
 const panelId = (day: string): string => `jour-${day}`;
 const opening = openingDay(days, BUILD_DAY);
 const missing = (list: DatedMatch[]): number => list.filter(({ match }) => isMissingResult(match)).length;
-const byPool = (list: DatedMatch[]) =>
-  [...new Set(list.map((m) => m.pool))].sort().map((pool) => ({ pool, matches: list.filter((m) => m.pool === pool) }));
+// The reminder of a moved match sits among the others at its original time.
+const byPool = (matches: DatedMatch[], moved: DatedMatch[]) => {
+  const rows = [
+    ...matches.map((m) => ({ ...m, time: m.match.date, moved: false })),
+    ...moved.map((m) => ({ ...m, time: m.match.postponed!.originalDate!, moved: true })),
+  ].sort((a, b) => a.time.localeCompare(b.time));
+  return [...new Set(rows.map((m) => m.pool))].sort().map((pool) => ({ pool, rows: rows.filter((m) => m.pool === pool) }));
+};
+const inPage = (day: string): boolean => days.some((d) => d.day === day);
+const newDay = (date: string) => {
+  const day = dayOf(date);
+  return inPage(day) ? { href: `#${panelId(day)}`, inPage: true } : { href: href(dayPath(day, BUILD_DAY)), inPage: false };
+};
 ---
 
 <div class="match-days" data-switcher={opening ? panelId(opening) : ''} data-match-days data-today={BUILD_DAY}>
@@ -88,7 +100,7 @@ const byPool = (list: DatedMatch[]) =>
 
   <div class="wrap" data-day-panels>
     {
-      days.map(({ day, matches }) => {
+      days.map(({ day, matches, moved }) => {
         const following = matches.length === 0 ? nextMatchDay(season, day) : null;
         return (
           <section id={panelId(day)} data-panel class="day-panel" aria-labelledby={`${panelId(day)}-titre`}>
@@ -101,7 +113,7 @@ const byPool = (list: DatedMatch[]) =>
                 {following && (
                   <>
                     {' '}Prochains matchs le{' '}
-                    {days.some((d) => d.day === following) ? (
+                    {inPage(following) ? (
                       <a href={`#${panelId(following)}`} data-switch>
                         {longDay(following)}
                       </a>
@@ -115,16 +127,16 @@ const byPool = (list: DatedMatch[]) =>
             )}
             {matches.length > 0 && <p class="empty" data-pool-empty hidden />}
             <div class="pool-groups">
-              {byPool(matches).map(({ pool, matches: list }) => (
+              {byPool(matches, moved).map(({ pool, rows }) => (
                 <div class="pool-group" data-pool-group={pool}>
                   <h3 class="pool-group-title">
                     <a href={href(`poules/${pool.toLowerCase()}/`)}>Poule {pool}</a>
                     <span class="my-tag">Ma poule</span>
                   </h3>
                   <ul class="match-list">
-                    {list.map(({ match }) => (
-                      <MatchRow match={match} teams={teams} />
-                    ))}
+                    {rows.map(({ match, moved: isMoved }) =>
+                      isMoved ? <MovedMatchRow match={match} teams={teams} newDay={newDay(match.date)} /> : <MatchRow match={match} teams={teams} />,
+                    )}
                   </ul>
                 </div>
               ))}

@@ -943,6 +943,37 @@ h2 {
   display: block;
 }
 
+/* Reminder of a moved match on its original day: greyed, with a link to its new day. */
+.match.is-moved .m-name,
+.match.is-moved .m-status {
+  color: var(--muted);
+}
+
+.match.is-moved .badge {
+  filter: grayscale(1);
+  opacity: 0.55;
+}
+
+.m-moved-link {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.15rem;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.m-moved-link svg {
+  width: 0.95rem;
+  height: 0.95rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.25;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
 .m-set-scores {
   display: flex;
   flex-wrap: wrap;

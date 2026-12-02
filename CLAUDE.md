@@ -169,7 +169,9 @@ sur les copies de référence. Un écart est signalé, jamais corrigé en silenc
   séries de victoires), `/matchs/` jour par jour
   (semaine passée, en cours et suivante ; samedi et dimanche seulement s'ils ont un match ; sous chaque jour passé,
   « résultats/matchs » tant que des résultats manquent ; un match reporté reste à son jour d'origine tant qu'il n'a
-  pas de nouvelle date, puis passe à la nouvelle, avec « Initialement le … » quand on connaît la date d'origine) et
+  pas de nouvelle date, puis passe à la nouvelle, avec « Initialement le … » quand on connaît la date d'origine ;
+  à ce jour d'origine reste alors un rappel grisé, hors du compte du jour, avec un lien « Déplacé au … » puis
+  « Joué le … » vers la nouvelle date) et
   `/matchs/semaine/<lundi>/` (chaque semaine de la saison, flèches vers les semaines voisines), `/poules/<lettre>/` et `.../matchs/`,
   `/clubs/` et `/clubs/<club>/`, `/equipes/<équipe>/`, `/matchs/<match>/`, `/calendriers/<équipe>.ics`
   (abonnement au calendrier complet d'une équipe ; pas d'ajout d'un match seul, choix du 30/11/2026).

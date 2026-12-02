@@ -69,9 +69,11 @@
   « Initialement le … » dans les listes et sur la page du match. Retrouvée dans l'historique git pour 3 des 6 matchs
   déjà déplacés ; les 3 autres (B J6A, C J1A, E J9A RS Saint-Cyr 4 – US Chambray 1) l'avaient été avant notre
   première collecte.
+- Rappel des matchs déplacés (02/12/2026, demande du propriétaire) : au jour d'origine, une ligne grisée « Reporté »
+  avec un lien « Déplacé au … » vers la nouvelle date, puis « Joué le … » une fois le match rejoué (rappel gardé).
 - Image d'aperçu de chaque match (01/12/2026) : 770 images de 15 à 30 Ko (19 Mo en tout), dessinées à chaque
   construction. La construction est réglée sur 4 pages à la fois : 21 s au lieu de 55 s. À essayer dans WhatsApp.
-- `npm test` (347 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
+- `npm test` (349 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
 - Dernière mise à jour : 02/12/2026
 
 ## Questions ouvertes

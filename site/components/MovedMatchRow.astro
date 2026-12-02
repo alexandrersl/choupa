@@ -1,0 +1,47 @@
+---
+import type { Match, Team } from '../../core/model.ts';
+import TeamBadge from './TeamBadge.astro';
+import { dayOf, shortDay } from '../lib/dates.ts';
+import { href, matchPath } from '../lib/data.ts';
+
+interface Props {
+  match: Match;
+  teams: Map<string, Team>;
+  /** Where the matches of its new day are listed. */
+  newDay: { href: string; inPage: boolean };
+}
+
+/** Reminder of a moved match on the day it was first planned, greyed, leading to its new day. */
+const { match, teams, newDay } = Astro.props;
+const played = match.status === 'validated' || match.status === 'played';
+const home = teams.get(match.home)!;
+const away = teams.get(match.away)!;
+const when = shortDay(dayOf(match.date));
+---
+
+<li class="match is-moved" data-teams={`${match.home} ${match.away}`}>
+  <a class="m-link" href={href(matchPath(match.id))}>
+    <span class="visually-hidden">Voir le match reporté {home.name} contre {away.name}</span>
+  </a>
+  <div class="m-when">
+    <span class="m-status">Reporté</span>
+  </div>
+  <div class="m-teams">
+    {
+      [home, away].map((team) => (
+        <div class="m-team">
+          <a class="m-team-link" href={href(`equipes/${team.id}/`)}>
+            <TeamBadge team={team} />
+            <span class="m-name">{team.name}</span>
+          </a>
+        </div>
+      ))
+    }
+  </div>
+  <div class="m-foot">
+    <a class="m-moved-link" href={newDay.href} data-switch={newDay.inPage ? '' : undefined}>
+      {played ? `Joué le ${when}` : `Déplacé au ${when}`}
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
+    </a>
+  </div>
+</li>

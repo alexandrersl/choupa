@@ -40,7 +40,7 @@ if (root) {
       const day = chip.dataset.day ?? '';
       const panel = document.getElementById(chip.hash.slice(1));
       if (!panel) continue;
-      const matches = [...panel.querySelectorAll<HTMLElement>('.pool-group:not([hidden]) .match')];
+      const matches = [...panel.querySelectorAll<HTMLElement>('.pool-group:not([hidden]) .match:not(.is-moved)')];
       const missing = matches.filter((match) => 'missingResult' in match.dataset).length;
       chip.querySelector('.chip-count')!.textContent = dayFigure(day, today, matches.length, missing);
       chip.setAttribute('aria-label', dayLabel(day, today, matches.length, missing));
@@ -64,9 +64,19 @@ if (root) {
   const pool = saved();
   show(buttons.some((button) => button.dataset.pool === pool) ? pool : '');
 
+  const bar = root.querySelector<HTMLElement>('.chips-bar')!;
+  /** Brings the top of a day just under the day bar when it is out of sight above it. */
+  const reveal = (panel: HTMLElement | null): void => {
+    const gap = panel ? panel.getBoundingClientRect().top - bar.getBoundingClientRect().bottom : 0;
+    if (gap < 0) window.scrollBy({ top: gap });
+  };
+  // Links to another day within the list (next matches, moved match): show it from its top.
+  for (const link of root.querySelectorAll<HTMLAnchorElement>('[data-day-panels] a[data-switch]')) {
+    link.addEventListener('click', () => requestAnimationFrame(() => reveal(document.getElementById(link.hash.slice(1)))));
+  }
+
   // A clear horizontal swipe over the day shows the previous or next day, like a tap on its chip.
   const panels = root.querySelector<HTMLElement>('[data-day-panels]')!;
-  const bar = root.querySelector<HTMLElement>('.chips-bar')!;
   let start: { x: number; y: number } | null = null;
   panels.addEventListener(
     'touchstart',
@@ -87,8 +97,6 @@ if (root) {
     const target = chips[current + (dx < 0 ? 1 : -1)];
     if (current < 0 || !target) return;
     target.click();
-    const panel = document.getElementById(target.hash.slice(1));
-    const gap = panel ? panel.getBoundingClientRect().top - bar.getBoundingClientRect().bottom : 0;
-    if (gap < 0) window.scrollBy({ top: gap });
+    reveal(document.getElementById(target.hash.slice(1)));
   });
 }

@@ -5,20 +5,27 @@ import { matchesBetween, matchDaysWindow, type DatedMatch, type SeasonView } fro
 export interface MatchDay {
   day: DayKey;
   matches: DatedMatch[];
+  /** Matches first planned on this day and moved to another one, shown as a reminder. */
+  moved: DatedMatch[];
 }
 
 const isWeekend = (day: DayKey): boolean => [0, 6].includes(new Date(`${day}T12:00:00Z`).getUTCDay());
 
 /**
  * Days of the matches page between two days, with their matches. Weekends only appear when a match is
- * played on them (none this season). A postponed match without a new date stays on its original day.
+ * played on them (none this season). A postponed match without a new date stays on its original day; once
+ * moved, it is on its new day, and recalled on its original day when we know it.
  */
 export function matchDays(season: SeasonView, first: DayKey, last: DayKey): MatchDay[] {
   const matches = matchesBetween(season, first, last);
+  const moved = season.pools
+    .flatMap((pool) => pool.matches.map((match) => ({ match, pool: pool.pool })))
+    .filter(({ match }) => match.postponed?.originalDate && dayOf(match.postponed.originalDate) !== dayOf(match.date));
   const days: MatchDay[] = [];
   for (let day = first; day <= last; day = addDays(day, 1)) {
     const ofDay = matches.filter(({ match }) => dayOf(match.date) === day);
-    if (ofDay.length > 0 || !isWeekend(day)) days.push({ day, matches: ofDay });
+    const movedFrom = moved.filter(({ match }) => dayOf(match.postponed!.originalDate!) === day);
+    if (ofDay.length > 0 || movedFrom.length > 0 || !isWeekend(day)) days.push({ day, matches: ofDay, moved: movedFrom });
   }
   return days;
 }

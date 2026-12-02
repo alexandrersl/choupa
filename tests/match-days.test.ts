@@ -33,6 +33,22 @@ describe('days of the matches page', () => {
     expect(day.matches.some(({ match }) => match.id === waiting.id)).toBe(true);
   });
 
+  it('recalls a moved match on its original day, when we know it, and lists it on its new day', () => {
+    const edited = structuredClone(pools);
+    const match = edited.find((p) => p.pool === 'E')!.matches.find((m) => m.date.startsWith('2026-12-0'))!;
+    const original = match.date;
+    match.status = 'postponed';
+    match.date = '2027-02-15T20:30:00+01:00';
+    match.postponed = { rescheduled: true, requestedBy: null, originalDate: original };
+    const moved = buildSeason(edited);
+    const originalDay = matchDays(moved, original.slice(0, 10), original.slice(0, 10))[0]!;
+    expect(originalDay.moved.map(({ match: m }) => m.id)).toEqual([match.id]);
+    expect(originalDay.matches.some(({ match: m }) => m.id === match.id)).toBe(false);
+    expect(matchDays(moved, '2027-02-15', '2027-02-15')[0]!.matches.some(({ match: m }) => m.id === match.id)).toBe(true);
+    delete match.postponed.originalDate;
+    expect(matchDays(buildSeason(edited), original.slice(0, 10), original.slice(0, 10))[0]!.moved).toEqual([]);
+  });
+
   it('lists every week of the season, Monday first', () => {
     const weeks = seasonWeeks(season);
     expect(weeks.every((week) => new Date(`${week}T12:00:00Z`).getUTCDay() === 1)).toBe(true);
