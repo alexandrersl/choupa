@@ -66,7 +66,7 @@
   semaine de la saison avec flèches, boutons de poule (toutes par défaut, le choix tient pendant la visite),
   glissement du doigt d'un jour à l'autre. Le glissement n'a pas pu être essayé sur un vrai téléphone.
 - Date d'origine des reports (02/12/2026, demande du propriétaire) : gardée par la collecte (`originalDate`), affichée
-  « Initialement le … » dans les listes et sur la page du match. Retrouvée dans l'historique git pour 3 des 6 matchs
+  « Initialement le … » dans les listes, date d'origine barrée sur la page du match. Retrouvée dans l'historique git pour 3 des 6 matchs
   déjà déplacés ; les 3 autres (B J6A, C J1A, E J9A RS Saint-Cyr 4 – US Chambray 1) l'avaient été avant notre
   première collecte.
 - Rappel des matchs déplacés (02/12/2026, demande du propriétaire) : au jour d'origine, une ligne grisée « Reporté »

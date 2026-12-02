@@ -3627,8 +3627,14 @@ h2 {
   font-weight: 550;
 }
 
-.scoreboard-meta > time::first-letter {
+.scoreboard-meta time::first-letter {
   text-transform: uppercase;
+}
+
+/* Inline-block so that its first letter is capitalised; a line-through does not reach inside one. */
+.scoreboard-was time {
+  display: inline-block;
+  text-decoration: line-through 1.5px;
 }
 
 .tag-today {

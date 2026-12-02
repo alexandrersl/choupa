@@ -122,8 +122,15 @@ const sides = [
       <div class="scoreboard">
         <p class="scoreboard-meta">
           <span class:list={['tag', { 'tag-warn': waitingForDate || match.status === 'missing', 'tag-today': status === 'Aujourd’hui' }]}>{status}</span>
+          {
+            plannedOn && (
+              <del class="scoreboard-was">
+                <span class="visually-hidden">Initialement le </span>
+                <time datetime={plannedOn}>{longDay(dayOf(plannedOn))} {plannedOn.slice(0, 4)}</time>
+              </del>
+            )
+          }
           {!waitingForDate && <time datetime={match.date}>{longDay(dayOf(match.date))} {match.date.slice(0, 4)}</time>}
-          {plannedOn && <span>Initialement le <time datetime={plannedOn}>{longDay(dayOf(plannedOn))}</time></span>}
         </p>
         <div class="scoreboard-main">
           {
