@@ -24,7 +24,7 @@ const step = labels.length > 8 ? Math.ceil(labels.length / 6) : 1;
 const ordinal = (rank: number): string => (rank === 1 ? '1er' : `${rank}e`);
 // Team ids are slugs: safe inside attribute selectors.
 const focus = series
-  .map(({ team }) => `.rank-chart:has([data-rank-label="${team}"]:is(:hover, :focus)) [data-rank-line="${team}"]`)
+  .map(({ team }) => `.rank-chart.rank-chart:has([data-rank-label="${team}"]:is(:hover, :focus)) [data-rank-line="${team}"]`)
   .join(',\n');
 ---
 

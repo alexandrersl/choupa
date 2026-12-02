@@ -57,10 +57,10 @@ const views = [
               zones={zones}
               forms={forms}
             />
+            {v.mode === 'points' && gaps.map(({ team, text }) => <p class="zone-gap" data-team={team}>{text}</p>)}
           </section>
         ))
       }
-      {gaps.map(({ team, text }) => <p class="zone-gap" data-team={team}>{text}</p>)}
       <ul class="legend">
         {zones.up > 0 && <li class="legend-up">Les 2 premiers montent en poule {zones.upTo}.</li>}
         {zones.down > 0 && <li class="legend-down">Les 2 derniers descendent en poule {zones.downTo}.</li>}

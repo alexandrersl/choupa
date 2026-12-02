@@ -63,10 +63,9 @@ const figures = clubFigures(club, (pool) => seasonZones(season, pool));
         {
           current ? (
             <div>
-              <dt>En montée</dt>
-              <dd>
-                {figures.up}
-                {figures.down > 0 && <small> · {figures.down} en descente</small>}
+              <dt>Montée / descente</dt>
+              <dd aria-label={`${figures.up} en place de montée, ${figures.down} en place de descente`}>
+                {figures.up}<small> / </small>{figures.down}
               </dd>
             </div>
           ) : (

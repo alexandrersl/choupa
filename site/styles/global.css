@@ -1330,7 +1330,7 @@ h2 {
   min-width: 0;
   white-space: nowrap;
   outline: none;
-  cursor: default;
+  cursor: pointer;
 }
 
 .rank-labels li span:last-child {
@@ -1361,7 +1361,8 @@ h2 {
 
 @media (max-width: 39.99rem) {
   .rank-labels li span:last-child {
-    display: none;
+    max-width: 5.5rem;
+    font-size: 0.75rem;
   }
 }
 
@@ -1670,6 +1671,11 @@ h2 {
 
 .club-card {
   break-inside: avoid;
+}
+
+/* By name, the single list flows over the columns. */
+.club-list .club-flat {
+  break-inside: auto;
 }
 
 .club-list > .empty {
