@@ -686,7 +686,7 @@ h2 {
 /* Matches page: all pools, or a single one */
 
 .match-filter-wrap {
-  padding-bottom: 1rem;
+  padding-top: 0.6rem;
 }
 
 .match-filter {
@@ -694,6 +694,7 @@ h2 {
   align-items: center;
   width: fit-content;
   max-width: 100%;
+  margin: 0 auto;
   padding: 0.2rem;
   border-radius: 999px;
   background: var(--fill);
@@ -728,9 +729,20 @@ h2 {
   box-shadow: var(--segment-shadow);
 }
 
-/* The followed team's pool, marked in the filter. */
+/* The pool filter makes the sticky bar taller: a day reached by its link stays clear of it. */
+[data-match-days] .day-panel {
+  scroll-margin-top: 2rem;
+}
+
+/* The followed team's pool, marked in the filter: the label sticks to its letter, apart from the next one. */
+.match-filter button.is-my-pool {
+  gap: 0.2rem;
+  padding-right: 0.25rem;
+  margin-right: 0.3rem;
+}
+
 .match-filter .my-tag {
-  margin-left: 0.3rem;
+  margin-left: 0;
   padding: 0.05rem 0.45rem;
   font-size: 0.65rem;
 }

@@ -39,68 +39,69 @@ const newDay = (date: string) => {
 ---
 
 <div class="match-days" data-switcher={opening ? panelId(opening) : ''} data-match-days data-today={BUILD_DAY}>
-  <div class="wrap match-filter-wrap">
-    <div class="match-filter" role="group" aria-label="Poules affichées" data-match-filter hidden>
-      <button type="button" data-filter="" aria-pressed="true">Toutes</button>
-      {
-        pools.map((pool) => (
-          <button type="button" data-filter={pool} aria-pressed="false" data-pool-group={pool} data-keep-place>
-            <span class="visually-hidden">Poule </span>
-            {pool}
-            <span class="my-tag">Ma poule</span>
-          </button>
-        ))
-      }
+  <div class="chips-bar">
+    <div class="wrap match-filter-wrap" data-match-filter hidden>
+      <div class="match-filter" role="group" aria-label="Poules affichées">
+        <button type="button" data-filter="" aria-pressed="true">Toutes</button>
+        {
+          pools.map((pool) => (
+            <button type="button" data-filter={pool} aria-pressed="false" data-pool-group={pool} data-keep-place>
+              <span class="visually-hidden">Poule </span>
+              {pool}
+              <span class="my-tag">Ma poule</span>
+            </button>
+          ))
+        }
+      </div>
     </div>
-  </div>
-
-  <nav class="chips-bar" aria-label="Choisir un jour">
-    <ul class="chips chips-days wrap">
-      {
-        previous && (
-          <li>
-            <a class="chip-week" href={href(previous.path)} aria-label={previous.label}>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6" /></svg>
-            </a>
-          </li>
-        )
-      }
-      {
-        days.map(({ day, matches }, i) => (
-          <>
-            {(i === 0 || day.slice(0, 7) !== days[i - 1]!.day.slice(0, 7)) && (
-              <li class="chips-label" aria-hidden="true">{month.format(noon(day))}</li>
-            )}
+    <nav aria-label="Choisir un jour">
+      <ul class="chips chips-days wrap">
+        {
+          previous && (
             <li>
-              <a
-                href={`#${panelId(day)}`}
-                data-switch
-                data-day={day}
-                class:list={[
-                  'chip-day',
-                  { 'is-today': day === BUILD_DAY, 'is-empty': matches.length === 0, 'is-week-start': i > 0 && weekOf(day).start !== weekOf(days[i - 1]!.day).start },
-                ]}
-                aria-label={dayLabel(day, BUILD_DAY, matches.length, missing(matches))}
-              >
-                <span class="chip-weekday">{day === BUILD_DAY ? 'Auj.' : weekday.format(noon(day))}</span>
-                <span class="chip-number">{String(Number(day.slice(8, 10)))}</span>
-                <span class="chip-count" aria-hidden="true">{dayFigure(day, BUILD_DAY, matches.length, missing(matches))}</span>
+              <a class="chip-week" href={href(previous.path)} aria-label={previous.label}>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6" /></svg>
               </a>
             </li>
-          </>
-        ))
-      }
-      {
-        next && (
-          <li>
-            <a class="chip-week" href={href(next.path)} aria-label={next.label}>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
-            </a>
-          </li>
-        )
-      }
-    </ul>
-  </nav>
+          )
+        }
+        {
+          days.map(({ day, matches }, i) => (
+            <>
+              {(i === 0 || day.slice(0, 7) !== days[i - 1]!.day.slice(0, 7)) && (
+                <li class="chips-label" aria-hidden="true">{month.format(noon(day))}</li>
+              )}
+              <li>
+                <a
+                  href={`#${panelId(day)}`}
+                  data-switch
+                  data-day={day}
+                  class:list={[
+                    'chip-day',
+                    { 'is-today': day === BUILD_DAY, 'is-empty': matches.length === 0, 'is-week-start': i > 0 && weekOf(day).start !== weekOf(days[i - 1]!.day).start },
+                  ]}
+                  aria-label={dayLabel(day, BUILD_DAY, matches.length, missing(matches))}
+                >
+                  <span class="chip-weekday">{day === BUILD_DAY ? 'Auj.' : weekday.format(noon(day))}</span>
+                  <span class="chip-number">{String(Number(day.slice(8, 10)))}</span>
+                  <span class="chip-count" aria-hidden="true">{dayFigure(day, BUILD_DAY, matches.length, missing(matches))}</span>
+                </a>
+              </li>
+            </>
+          ))
+        }
+        {
+          next && (
+            <li>
+              <a class="chip-week" href={href(next.path)} aria-label={next.label}>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
+              </a>
+            </li>
+          )
+        }
+      </ul>
+    </nav>
+  </div>
 
   <div class="wrap" data-day-panels>
     {
