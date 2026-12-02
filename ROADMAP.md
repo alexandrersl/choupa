@@ -91,7 +91,7 @@
   seules restent les équipes de la poule, leurs clubs et communes ; la carte et le nombre d'équipes d'un club
   (« 4 équipes ») ne sont pas filtrés.
 - Pages Classements et Poule retouchées (02/12/2026, propositions acceptées par le propriétaire) : colonne des
-  matchs joués et places de montée/descente sur les cartes, pastilles A à F sur téléphone, en-tête de carte cliquable ;
+  matchs joués et places de montée/descente sur les cartes, pastilles A à F sur téléphone, deux boutons « Voir le classement » et « Voir les matchs » au pied de chaque carte (demande du propriétaire, à la place d'un en-tête cliquable jugé peu clair) ;
   sur la page d'une poule, écart de l'équipe suivie aux places de montée et de descente, barème replié, graphique
   « Parcours ». L'écart compte les points seulement : les matchs en retard et le départage aux victoires n'y sont pas.
 - Page Clubs retouchée (02/12/2026, propositions acceptées par le propriétaire) : recherche, tri par commune ou

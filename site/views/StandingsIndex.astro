@@ -52,8 +52,6 @@ const letters = season.pools.map((p) => p.pool);
                 <span class="pool-letter" aria-hidden="true">{pool.pool}</span>
                 <span>Poule {pool.pool}</span>
                 <span class="my-tag">Ma poule</span>
-                <span class="pool-card-more">Classement complet</span>
-                <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
               </a>
             </h2>
             <div class="podium-head" aria-hidden="true">
@@ -75,9 +73,17 @@ const letters = season.pools.map((p) => p.pool);
                 </li>
               ))}
             </ol>
-            <p class="pool-card-links">
-              <a href={link(`poules/${pool.pool.toLowerCase()}/matchs/`)}>Matchs de la poule {pool.pool}</a>
-            </p>
+            <div class="pool-card-actions">
+              {[
+                { label: 'Voir le classement', path: '' },
+                { label: 'Voir les matchs', path: 'matchs/' },
+              ].map(({ label, path }) => (
+                <a href={link(`poules/${pool.pool.toLowerCase()}/${path}`)}>
+                  {label}
+                  <span class="visually-hidden"> de la poule {pool.pool}</span>
+                </a>
+              ))}
+            </div>
           </section>
         );
       })

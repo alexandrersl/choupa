@@ -177,7 +177,8 @@ sur les copies de référence. Un écart est signalé, jamais corrigé en silenc
   « Joué le … » vers la nouvelle date) et
   `/matchs/semaine/<lundi>/` (la même page ouverte sur une semaine : lien d'un jour sans JavaScript), `/poules/`
   (une carte par poule : rang, matchs joués et points, places de montée et de descente marquées ; sur téléphone le
-  podium et l'équipe suivie, et des pastilles A à F pour sauter à une poule), `/poules/<lettre>/` (classement ; pour
+  podium et l'équipe suivie, et des pastilles A à F pour sauter à une poule ; au pied de chaque carte, les boutons
+  « Voir le classement » et « Voir les matchs »), `/poules/<lettre>/` (classement ; pour
   l'équipe suivie, son écart en points aux places de montée et de descente ; barème replié ; « Parcours » : le rang
   de chaque équipe à la fin de chaque journée, en SVG dessiné à la construction, lignes grises, celle de l'équipe
   suivie en couleur, celle d'une équipe touchée en noir, `site/lib/pool-insights.ts`) et `.../matchs/`,

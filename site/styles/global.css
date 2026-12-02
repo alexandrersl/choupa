@@ -1467,25 +1467,11 @@ h2 {
   background: var(--hover);
 }
 
-.pool-card-more {
-  margin-left: auto;
-  color: var(--muted);
-  font-size: 0.85rem;
-  font-weight: 500;
-}
-
 .pool-card h2 a > span:nth-child(2) {
   white-space: nowrap;
 }
 
-/* The followed pool shows its label instead. */
-.pool-card.is-my-pool .pool-card-more {
-  display: none;
-}
 
-.pool-card.is-my-pool .chevron {
-  margin-left: auto;
-}
 
 .pool-card {
   scroll-margin-top: calc(var(--topbar-height) + var(--safe-top) + 1rem);
@@ -1589,13 +1575,35 @@ h2 {
   font-weight: 650;
 }
 
-.pool-card-links {
-  display: flex;
-  gap: 1.25rem;
-  margin: 0.6rem 0 0;
-  font-size: 0.9rem;
-  font-weight: 550;
+/* The two ways into a pool, as buttons at the foot of its card. */
+.pool-card-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+  margin: 0.85rem 0 0;
 }
+
+.pool-card-actions a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  min-height: 2.6rem;
+  padding: 0.4rem 0.5rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.pool-card-actions a:hover {
+  text-decoration: none;
+  background: var(--hover);
+}
+
 
 /* Clubs index */
 
