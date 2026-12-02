@@ -87,7 +87,7 @@
   sélecteur de saison (panneau en bas de l'écran sur téléphone), étiquette « Ma poule » sur la poule de l'équipe
   suivie ; bouton calendrier à droite de la barre des jours. Essayé avant : commande segmentée dans la barre collante. Une seule poule affichée : plus de cadre ni d'étiquette
   « Ma poule » sur sa liste. Un choix « Mon équipe » a été essayé puis retiré le même jour.
-- Rappel des matchs déplacés (02/12/2026, demande du propriétaire) : au jour d'origine, une ligne grisée « Reporté »
+- Rappel des matchs déplacés (02/12/2026, demande du propriétaire) : au jour d'origine, une ligne grisée avec l'heure d'origine et « Reporté »
   avec un lien « Déplacé au … » vers la nouvelle date, puis « Joué le … » une fois le match rejoué (rappel gardé).
 - Image d'aperçu de chaque match (01/12/2026) : 770 images de 15 à 30 Ko (19 Mo en tout), dessinées à chaque
   construction. La construction est réglée sur 4 pages à la fois : 21 s au lieu de 55 s. À essayer dans WhatsApp.

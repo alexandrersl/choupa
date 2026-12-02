@@ -1,7 +1,7 @@
 ---
 import type { Match, Team } from '../../core/model.ts';
 import TeamBadge from './TeamBadge.astro';
-import { dayOf, shortDay } from '../lib/dates.ts';
+import { dayOf, shortDay, timeOf } from '../lib/dates.ts';
 import { href, isCurrentSeason, matchPath, pageSeason } from '../lib/data.ts';
 
 interface Props {
@@ -17,6 +17,7 @@ const played = match.status === 'validated' || match.status === 'played';
 const home = teams.get(match.home)!;
 const away = teams.get(match.away)!;
 const when = shortDay(dayOf(match.date));
+const planned = match.postponed!.originalDate!;
 // Match pages exist for the current season only.
 const matchPage = isCurrentSeason(pageSeason(Astro.locals)) ? href(matchPath(match.id)) : null;
 ---
@@ -30,6 +31,7 @@ const matchPage = isCurrentSeason(pageSeason(Astro.locals)) ? href(matchPath(mat
     )
   }
   <div class="m-when">
+    <time class="m-time" datetime={planned}>{timeOf(planned)}</time>
     <span class="m-status">Reporté</span>
   </div>
   <div class="m-teams">

@@ -1023,6 +1023,7 @@ h2 {
 
 /* Reminder of a moved match on its original day: greyed, with a link to its new day. */
 .match.is-moved .m-name,
+.match.is-moved .m-time,
 .match.is-moved .m-status {
   color: var(--muted);
 }
