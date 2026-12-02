@@ -40,10 +40,10 @@ if (root) {
       const day = chip.dataset.day ?? '';
       const panel = document.getElementById(chip.hash.slice(1));
       if (!panel) continue;
-      const matches = [...panel.querySelectorAll('.pool-group:not([hidden]) .match')];
-      const results = matches.filter((match) => match.classList.contains('has-result')).length;
-      chip.querySelector('.chip-count')!.textContent = dayFigure(day, today, matches.length, results);
-      chip.setAttribute('aria-label', dayLabel(day, today, matches.length, results));
+      const matches = [...panel.querySelectorAll<HTMLElement>('.pool-group:not([hidden]) .match')];
+      const missing = matches.filter((match) => 'missingResult' in match.dataset).length;
+      chip.querySelector('.chip-count')!.textContent = dayFigure(day, today, matches.length, missing);
+      chip.setAttribute('aria-label', dayLabel(day, today, matches.length, missing));
       chip.classList.toggle('is-empty', matches.length === 0);
       const note = panel.querySelector<HTMLElement>('[data-pool-empty]');
       if (note) {
@@ -51,8 +51,6 @@ if (root) {
         note.textContent = `Pas de match de la poule ${pool} ce jour-là.`;
       }
     }
-    const waiting = root.querySelector<HTMLElement>('[data-waiting]');
-    if (waiting) waiting.hidden = !waiting.querySelector('[data-pool-group]:not([hidden])');
   };
 
   for (const button of buttons) {

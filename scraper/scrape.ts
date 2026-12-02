@@ -117,13 +117,38 @@ const withoutFetchedAt = (text: string): string => {
 };
 
 /**
- * Writes one file per pool, the clubs file and the halls file. A file whose content is unchanged apart from
- * `fetchedAt` is left untouched, so that `data/` only changes in git when the championship does.
+ * Keeps the date a postponed match was planned on once the source site shows its new date instead:
+ * from the previous file of the pool, either the date it had before being moved or the original date
+ * already kept there.
+ */
+export function keepOriginalDates(previous: PoolData | null, current: PoolData): PoolData {
+  const before = new Map((previous?.matches ?? []).map((match) => [match.id, match]));
+  return {
+    ...current,
+    matches: current.matches.map((match) => {
+      const old = before.get(match.id);
+      if (!match.postponed || !old) return match;
+      const originalDate =
+        old.postponed?.originalDate ?? (match.postponed.rescheduled && !old.postponed?.rescheduled && old.date !== match.date ? old.date : undefined);
+      return originalDate ? { ...match, postponed: { ...match.postponed, originalDate } } : match;
+    }),
+  };
+}
+
+/**
+ * Writes one file per pool (keeping the original dates of postponed matches), the clubs file and the halls file.
+ * A file whose content is unchanged apart from `fetchedAt` is left untouched, so that `data/` only changes in git when the championship does.
  * Returns the paths actually written.
  */
 export async function writeSeason(dataDir: string, season: Pick<Season, 'pools' | 'clubs' | 'venues'>): Promise<string[]> {
   const files = [
-    ...season.pools.map((data) => ({ path: poolFilePath(dataDir, data), data })),
+    ...(await Promise.all(
+      season.pools.map(async (data) => {
+        const path = poolFilePath(dataDir, data);
+        const previous = await readFile(path, 'utf8').catch(() => null);
+        return { path, data: keepOriginalDates(previous === null ? null : (JSON.parse(previous) as PoolData), data) };
+      }),
+    )),
     { path: clubsFilePath(dataDir, season.clubs), data: season.clubs },
     { path: venuesFilePath(dataDir, season.venues), data: season.venues },
   ];

@@ -3,7 +3,7 @@ import Base from '../../layouts/Base.astro';
 import MatchDays from '../../components/MatchDays.astro';
 import { BUILD_DAY, loadCurrentSeason } from '../../lib/data.ts';
 import { addDays, longDay } from '../../lib/dates.ts';
-import { matchDays, seasonWeeks, waitingForDate, weekPath } from '../../lib/match-days.ts';
+import { matchDays, seasonWeeks, weekPath } from '../../lib/match-days.ts';
 import { matchDaysWindow } from '../../lib/views.ts';
 
 const season = loadCurrentSeason();
@@ -26,6 +26,5 @@ const week = (monday: string) => ({ path: weekPath(monday, BUILD_DAY), label: `S
     days={matchDays(season, first, last)}
     previous={weeks.includes(before) ? week(before) : null}
     next={weeks.includes(after) ? week(after) : null}
-    waiting={waitingForDate(season)}
   />
 </Base>

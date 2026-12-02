@@ -3,6 +3,7 @@ import type { Match, Team } from '../../core/model.ts';
 import TeamBadge from './TeamBadge.astro';
 import { dayOf, shortDay, timeOf } from '../lib/dates.ts';
 import { href, isCurrentSeason, matchPath, pageSeason, seasonPath } from '../lib/data.ts';
+import { isMissingResult } from '../lib/match-days.ts';
 import { setScore, venueOf, winnerOf } from '../lib/views.ts';
 
 interface Props {
@@ -22,6 +23,7 @@ const waitingForDate = match.status === 'postponed' && !match.postponed?.resched
 const season = pageSeason(Astro.locals);
 const link = (path: string): string => href(seasonPath(season, path));
 const town = venueOf(season, match)?.town;
+const movedFrom = match.status === 'postponed' ? match.postponed?.originalDate : undefined;
 // Match pages exist for the current season only.
 const matchPage = isCurrentSeason(season) ? href(matchPath(match.id)) : null;
 const sides = [
@@ -30,7 +32,11 @@ const sides = [
 ] as const;
 ---
 
-<li class:list={['match', { 'has-result': hasResult, 'has-day': showDay }]} data-teams={`${match.home} ${match.away}`}>
+<li
+  class:list={['match', { 'has-result': hasResult, 'has-day': showDay }]}
+  data-teams={`${match.home} ${match.away}`}
+  data-missing-result={isMissingResult(match) ? '' : undefined}
+>
   {
     matchPage && (
       <a class="m-link" href={matchPage}>
@@ -87,6 +93,7 @@ const sides = [
         <div class="m-foot">
           {match.venue}
           {town && <span class="m-town"> · {town}</span>}
+          {movedFrom && <span class="m-moved">Initialement le {shortDay(dayOf(movedFrom))}</span>}
         </div>
       )
     )

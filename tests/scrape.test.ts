@@ -11,11 +11,13 @@ import {
   clubsFilePath,
   venuesFilePath,
   formatDataFile,
+  keepOriginalDates,
   politeFetcher,
   poolFilePath,
   scrapeCurrentSeason,
   writeSeason,
 } from '../scraper/scrape.ts';
+import type { Match, PoolData } from '../core/model.ts';
 import { CAPTURED_AT, readFixture } from './helpers.ts';
 
 const fixtureByUrl = new Map<string, string>([
@@ -88,6 +90,45 @@ describe('writeSeason', () => {
 
     const changed = later.map((p) => (p.pool === 'E' ? { ...p, matches: p.matches.slice(1) } : p));
     expect(await writeSeason(dataDir, { pools: changed, clubs, venues })).toEqual([path]);
+  });
+
+  it('keeps the original date of a postponed match once its new date is set, from one collection to the next', async () => {
+    const dataDir = await mkdtemp(join(tmpdir(), 'volley37-data-'));
+    const { pools, clubs, venues } = await scrapeCurrentSeason(fromFixtures, CAPTURED_AT);
+    const poolE = pools.find((p) => p.pool === 'E')!;
+    const target = poolE.matches.find((m) => m.status === 'scheduled' && !m.postponed)!;
+    const withTarget = (change: (m: Match) => Match) =>
+      pools.map((p) => (p === poolE ? { ...p, matches: p.matches.map((m) => (m.id === target.id ? change(m) : m)) } : p));
+    const read = async () =>
+      (JSON.parse(await readFile(poolFilePath(dataDir, poolE), 'utf8')) as PoolData).matches.find((m) => m.id === target.id)!;
+
+    await writeSeason(dataDir, { pools: withTarget((m) => ({ ...m, status: 'postponed', postponed: { rescheduled: false, requestedBy: null } })), clubs, venues });
+    expect((await read()).postponed).toEqual({ rescheduled: false, requestedBy: null });
+
+    const moved = { status: 'postponed' as const, date: '2027-02-15T20:30:00+01:00', postponed: { rescheduled: true, requestedBy: null } };
+    await writeSeason(dataDir, { pools: withTarget((m) => ({ ...m, ...moved })), clubs, venues });
+    expect((await read()).postponed?.originalDate).toBe(target.date);
+
+    // Moved again, then played: the first date stays.
+    await writeSeason(dataDir, { pools: withTarget((m) => ({ ...m, ...moved, date: '2027-03-01T20:30:00+01:00' })), clubs, venues });
+    await writeSeason(dataDir, { pools: withTarget((m) => ({ ...m, ...moved, status: 'validated' })), clubs, venues });
+    expect((await read()).postponed?.originalDate).toBe(target.date);
+  });
+
+  it('does not guess an original date it never saw', () => {
+    const pool = (date: string, postponed: Match['postponed']): PoolData => ({
+      season: 2026,
+      pool: 'E',
+      fetchedAt: CAPTURED_AT,
+      teams: [],
+      matches: [{ id: 'm', leg: 'A', round: 1, date, home: 'a', away: 'b', venue: 'G', venueId: null, status: 'postponed', sets: [], score: null, postponed, forfeit: null }],
+    });
+    const moved = pool('2027-02-15T20:30:00+01:00', { rescheduled: true, requestedBy: null });
+    expect(keepOriginalDates(null, moved).matches[0]!.postponed).toEqual({ rescheduled: true, requestedBy: null });
+    // Already moved the first time we saw it.
+    expect(keepOriginalDates(moved, pool('2027-02-16T20:30:00+01:00', { rescheduled: true, requestedBy: null })).matches[0]!.postponed?.originalDate).toBeUndefined();
+    // Postponed without a new date yet: its date is still the original one.
+    expect(keepOriginalDates(pool('2026-11-16T20:30:00+01:00', null), pool('2026-11-16T20:30:00+01:00', { rescheduled: false, requestedBy: null })).matches[0]!.postponed?.originalDate).toBeUndefined();
   });
 
   it('formats a file with a final newline', async () => {

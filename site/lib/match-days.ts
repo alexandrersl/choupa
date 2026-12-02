@@ -1,3 +1,4 @@
+import type { Match } from '../../core/model.ts';
 import { addDays, dayOf, longDay, weekOf, type DayKey } from './dates.ts';
 import { matchesBetween, matchDaysWindow, type DatedMatch, type SeasonView } from './views.ts';
 
@@ -6,29 +7,20 @@ export interface MatchDay {
   matches: DatedMatch[];
 }
 
-const isWaitingForDate = ({ match }: DatedMatch): boolean => match.status === 'postponed' && !match.postponed?.rescheduled;
 const isWeekend = (day: DayKey): boolean => [0, 6].includes(new Date(`${day}T12:00:00Z`).getUTCDay());
 
 /**
  * Days of the matches page between two days, with their matches. Weekends only appear when a match is
- * played on them (none this season). A postponed match without a new date belongs to no day.
+ * played on them (none this season). A postponed match without a new date stays on its original day.
  */
 export function matchDays(season: SeasonView, first: DayKey, last: DayKey): MatchDay[] {
-  const matches = matchesBetween(season, first, last).filter((m) => !isWaitingForDate(m));
+  const matches = matchesBetween(season, first, last);
   const days: MatchDay[] = [];
   for (let day = first; day <= last; day = addDays(day, 1)) {
     const ofDay = matches.filter(({ match }) => dayOf(match.date) === day);
     if (ofDay.length > 0 || !isWeekend(day)) days.push({ day, matches: ofDay });
   }
   return days;
-}
-
-/** Postponed matches still waiting for a new date, by date then pool. */
-export function waitingForDate(season: SeasonView): DatedMatch[] {
-  return season.pools
-    .flatMap((pool) => pool.matches.map((match) => ({ match, pool: pool.pool })))
-    .filter(isWaitingForDate)
-    .sort((a, b) => a.match.date.localeCompare(b.match.date) || a.pool.localeCompare(b.pool));
 }
 
 /** Monday of every week from the first to the last match of the season. */
@@ -66,18 +58,27 @@ export function openingDay(days: MatchDay[], today: DayKey): DayKey | null {
 
 /**
  * Figure under a day: its number of matches, or "results/matches" for a past day still missing results.
- * Shared with the script that recounts the days when a single pool is shown.
+ * A match postponed without a new date is not missing a result. Shared with the script that recounts the
+ * days when a single pool is shown.
  */
-export function dayFigure(day: DayKey, today: DayKey, matches: number, results: number): string {
+export function dayFigure(day: DayKey, today: DayKey, matches: number, missing: number): string {
   if (matches === 0) return '';
-  return day < today && results < matches ? `${results}/${matches}` : String(matches);
+  return day < today && missing > 0 ? `${matches - missing}/${matches}` : String(matches);
 }
 
 const plural = (count: number, word: string): string => `${count} ${word}${count > 1 ? 's' : ''}`;
 
 /** Spoken name of a day chip: "mercredi 2 décembre, aujourd’hui, 12 matchs". */
-export function dayLabel(day: DayKey, today: DayKey, matches: number, results: number): string {
+export function dayLabel(day: DayKey, today: DayKey, matches: number, missing: number): string {
   const figure =
-    matches === 0 ? 'aucun match' : day < today && results < matches ? `${plural(matches, 'match')}, ${plural(results, 'résultat')}` : plural(matches, 'match');
+    matches === 0
+      ? 'aucun match'
+      : day < today && missing > 0
+        ? `${plural(matches, 'match')}, ${missing} sans résultat`
+        : plural(matches, 'match');
   return `${longDay(day)}${day === today ? ', aujourd’hui' : ''}, ${figure}`;
 }
+
+/** A match of a past day whose result should be known: neither entered nor postponed without a new date. */
+export const isMissingResult = (match: Match): boolean =>
+  match.status !== 'validated' && match.status !== 'played' && !(match.status === 'postponed' && !match.postponed?.rescheduled);

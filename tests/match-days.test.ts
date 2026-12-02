@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { buildSeason } from '../site/lib/views.ts';
-import { dayFigure, dayLabel, dayPath, matchDays, openingDay, seasonWeeks, waitingForDate, weekPath } from '../site/lib/match-days.ts';
+import { dayFigure, dayLabel, dayPath, isMissingResult, matchDays, openingDay, seasonWeeks, weekPath } from '../site/lib/match-days.ts';
 import { CURRENT_POOL_FIXTURES, parseFixture } from './helpers.ts';
 
 const pools = CURRENT_POOL_FIXTURES.map((name) => parseFixture(name).data);
@@ -24,17 +24,13 @@ describe('days of the matches page', () => {
     expect(days).toEqual(['2026-11-23', '2026-11-24', '2026-11-25', '2026-11-26', '2026-11-27']);
   });
 
-  it('keeps a weekend day with a match, and leaves out a match waiting for its new date', () => {
+  it('keeps a weekend day with a match, and a match waiting for its new date on its original day', () => {
     const { season: edited, moved, waiting } = editedSeason();
     const days = matchDays(edited, '2026-11-30', '2026-12-13');
     expect(days.map(({ day }) => day)).toContain('2026-12-05');
     expect(days.find(({ day }) => day === '2026-12-05')!.matches.map(({ match }) => match.id)).toEqual([moved.id]);
-    expect(days.flatMap(({ matches }) => matches).some(({ match }) => match.id === waiting.id)).toBe(false);
-    const before = waitingForDate(season).map(({ match }) => match.id);
-    const after = waitingForDate(edited);
-    expect(after.map(({ match }) => match.id).filter((id) => !before.includes(id))).toEqual([waiting.id]);
-    expect(after.find(({ match }) => match.id === waiting.id)!.pool).toBe('E');
-    expect(after.map(({ match }) => match.date)).toEqual(after.map(({ match }) => match.date).sort());
+    const day = days.find(({ day }) => day === waiting.date.slice(0, 10))!;
+    expect(day.matches.some(({ match }) => match.id === waiting.id)).toBe(true);
   });
 
   it('lists every week of the season, Monday first', () => {
@@ -66,11 +62,19 @@ describe('days of the matches page', () => {
 
   it('counts the matches of a day, and the results still missing on a past day', () => {
     expect(dayFigure('2026-11-25', TODAY, 0, 0)).toBe('');
-    expect(dayFigure('2026-11-25', TODAY, 12, 12)).toBe('12');
-    expect(dayFigure('2026-11-25', TODAY, 12, 10)).toBe('10/12');
-    expect(dayFigure('2026-11-26', TODAY, 12, 0)).toBe('12');
-    expect(dayLabel('2026-11-25', TODAY, 12, 10)).toBe('mercredi 25 novembre, 12 matchs, 10 résultats');
-    expect(dayLabel('2026-11-26', TODAY, 1, 0)).toBe('jeudi 26 novembre, aujourd’hui, 1 match');
+    expect(dayFigure('2026-11-25', TODAY, 12, 0)).toBe('12');
+    expect(dayFigure('2026-11-25', TODAY, 12, 2)).toBe('10/12');
+    expect(dayFigure('2026-11-26', TODAY, 12, 12)).toBe('12');
+    expect(dayLabel('2026-11-25', TODAY, 12, 2)).toBe('mercredi 25 novembre, 12 matchs, 2 sans résultat');
+    expect(dayLabel('2026-11-26', TODAY, 1, 1)).toBe('jeudi 26 novembre, aujourd’hui, 1 match');
     expect(dayLabel('2026-11-29', TODAY, 0, 0)).toBe('dimanche 29 novembre, aucun match');
+  });
+
+  it('does not count a match postponed without a new date as missing its result', () => {
+    const { waiting, moved } = editedSeason();
+    expect(isMissingResult(waiting)).toBe(false);
+    expect(isMissingResult(moved)).toBe(true);
+    expect(isMissingResult({ ...moved, status: 'postponed', postponed: { rescheduled: true, requestedBy: null } })).toBe(true);
+    expect(isMissingResult({ ...moved, status: 'played' })).toBe(false);
   });
 });

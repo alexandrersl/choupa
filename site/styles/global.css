@@ -716,10 +716,6 @@ h2 {
   color: var(--bg);
 }
 
-.waiting {
-  padding-top: 2rem;
-}
-
 .chips-label {
   flex: none;
   padding: 0 0.3rem 0 0.6rem;
@@ -941,6 +937,10 @@ h2 {
   margin: 0.25rem 0 0;
   color: var(--muted);
   font-size: 0.8rem;
+}
+
+.m-moved {
+  display: block;
 }
 
 .m-set-scores {
@@ -3596,7 +3596,7 @@ h2 {
   font-weight: 550;
 }
 
-.scoreboard-meta time::first-letter {
+.scoreboard-meta > time::first-letter {
   text-transform: uppercase;
 }
 

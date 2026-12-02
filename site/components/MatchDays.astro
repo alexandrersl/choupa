@@ -2,7 +2,7 @@
 import MatchRow from './MatchRow.astro';
 import { BUILD_DAY, href } from '../lib/data.ts';
 import { longDay, weekOf } from '../lib/dates.ts';
-import { dayFigure, dayLabel, dayPath, openingDay, type MatchDay } from '../lib/match-days.ts';
+import { dayFigure, dayLabel, dayPath, isMissingResult, openingDay, type MatchDay } from '../lib/match-days.ts';
 import { nextMatchDay, type DatedMatch, type SeasonView } from '../lib/views.ts';
 
 interface Props {
@@ -11,11 +11,9 @@ interface Props {
   /** Links to the weeks before and after the days shown. */
   previous: { path: string; label: string } | null;
   next: { path: string; label: string } | null;
-  /** Postponed matches waiting for a new date, listed after the days. */
-  waiting?: DatedMatch[];
 }
 
-const { season, days, previous, next, waiting = [] } = Astro.props;
+const { season, days, previous, next } = Astro.props;
 const teams = new Map([...season.teamById].map(([id, { team }]) => [id, team]));
 const pools = season.pools.map((p) => p.pool);
 const weekday = new Intl.DateTimeFormat('fr-FR', { timeZone: 'UTC', weekday: 'short' });
@@ -23,7 +21,7 @@ const month = new Intl.DateTimeFormat('fr-FR', { timeZone: 'UTC', month: 'short'
 const noon = (day: string): Date => new Date(`${day}T12:00:00Z`);
 const panelId = (day: string): string => `jour-${day}`;
 const opening = openingDay(days, BUILD_DAY);
-const results = (list: DatedMatch[]): number => list.filter(({ match }) => match.status === 'validated' || match.status === 'played').length;
+const missing = (list: DatedMatch[]): number => list.filter(({ match }) => isMissingResult(match)).length;
 const byPool = (list: DatedMatch[]) =>
   [...new Set(list.map((m) => m.pool))].sort().map((pool) => ({ pool, matches: list.filter((m) => m.pool === pool) }));
 ---
@@ -66,11 +64,11 @@ const byPool = (list: DatedMatch[]) =>
                   'chip-day',
                   { 'is-today': day === BUILD_DAY, 'is-empty': matches.length === 0, 'is-week-start': i > 0 && weekOf(day).start !== weekOf(days[i - 1]!.day).start },
                 ]}
-                aria-label={dayLabel(day, BUILD_DAY, matches.length, results(matches))}
+                aria-label={dayLabel(day, BUILD_DAY, matches.length, missing(matches))}
               >
                 <span class="chip-weekday">{day === BUILD_DAY ? 'Auj.' : weekday.format(noon(day))}</span>
                 <span class="chip-number">{String(Number(day.slice(8, 10)))}</span>
-                <span class="chip-count" aria-hidden="true">{dayFigure(day, BUILD_DAY, matches.length, results(matches))}</span>
+                <span class="chip-count" aria-hidden="true">{dayFigure(day, BUILD_DAY, matches.length, missing(matches))}</span>
               </a>
             </li>
           </>
@@ -137,30 +135,6 @@ const byPool = (list: DatedMatch[]) =>
     }
   </div>
 
-  {
-    waiting.length > 0 && (
-      <section class="wrap waiting" aria-labelledby="date-a-fixer" data-waiting>
-        <h2 id="date-a-fixer" class="day-title">
-          Reportés, date à fixer
-        </h2>
-        <div class="pool-groups">
-          {byPool(waiting).map(({ pool, matches: list }) => (
-            <div class="pool-group" data-pool-group={pool}>
-              <h3 class="pool-group-title">
-                <a href={href(`poules/${pool.toLowerCase()}/`)}>Poule {pool}</a>
-                <span class="my-tag">Ma poule</span>
-              </h3>
-              <ul class="match-list">
-                {list.map(({ match }) => (
-                  <MatchRow match={match} teams={teams} showDay />
-                ))}
-              </ul>
-            </div>
-          ))}
-        </div>
-      </section>
-    )
-  }
 </div>
 
 <script>

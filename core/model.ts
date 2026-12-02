@@ -12,6 +12,11 @@ export interface Team {
 export interface Postponement {
   rescheduled: boolean;
   requestedBy: string | null;
+  /**
+   * Date the match was planned on before the new one was set. The source site stops showing it then: our
+   * collection keeps it from its previous file. Absent when unknown (moved before we first saw it, archives).
+   */
+  originalDate?: string;
 }
 
 export interface Match {

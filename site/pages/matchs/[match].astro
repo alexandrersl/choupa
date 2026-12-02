@@ -27,6 +27,8 @@ const venue = venueOf(season, match);
 const upcoming = isUpcoming(match);
 const hasResult = match.status === 'validated' || match.status === 'played';
 const waitingForDate = match.status === 'postponed' && !match.postponed?.rescheduled;
+// Until a new date is set, the date shown is the original one.
+const plannedOn = waitingForDate ? match.date : match.postponed?.originalDate;
 const winner = winnerOf(match);
 const [homeSets, awaySets] = setScore(match);
 const other = otherLegOf(pool, match);
@@ -121,6 +123,7 @@ const sides = [
         <p class="scoreboard-meta">
           <span class:list={['tag', { 'tag-warn': waitingForDate || match.status === 'missing', 'tag-today': status === 'Aujourd’hui' }]}>{status}</span>
           {!waitingForDate && <time datetime={match.date}>{longDay(dayOf(match.date))} {match.date.slice(0, 4)}</time>}
+          {plannedOn && <span>Initialement le <time datetime={plannedOn}>{longDay(dayOf(plannedOn))}</time></span>}
         </p>
         <div class="scoreboard-main">
           {

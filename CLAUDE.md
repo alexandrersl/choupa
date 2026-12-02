@@ -99,8 +99,10 @@ Un fichier par poule et par saison : `data/<saison>/poule-<lettre>.json`, plus `
   `{ "rescheduled": true, "requestedBy": "rs-saint-cyr-4" }`.
   `rescheduled` dit si une nouvelle date est fixée. `requestedBy` est l'équipe qui a pris le report,
   ou `null` quand le site ne le dit pas (archives, report non imputé à une équipe).
-  L'objet reste présent une fois le match rejoué. La date d'origine n'est pas enregistrée :
-  le site ne l'affiche plus après un changement de date.
+  L'objet reste présent une fois le match rejoué. `originalDate` : la date prévue avant la nouvelle. Le site ne
+  l'affiche plus après un changement de date : la collecte la reprend du fichier précédent de la poule
+  (`keepOriginalDates`). Absente quand on ne l'a jamais vue (match déplacé avant notre première collecte, archives).
+  Les dates des reports antérieurs au 02/12/2026 ont été retrouvées dans l'historique git de `data/`.
 - `forfeit` : `"home"`, `"away"` ou `"both"` (double forfait) pour l'équipe déclarée forfait, sinon `null`.
 - `score` : sets gagnés par chaque équipe tels que publiés (colonne « sets gagnés » du site), `null` sans résultat.
   Égal au détail des sets, sauf après un forfait prononcé une fois le match joué : il fait alors foi.
@@ -166,7 +168,8 @@ sur les copies de référence. Un écart est signalé, jamais corrigé en silenc
   chiffres de la saison, carte « Suivez votre équipe », derniers résultats, prochains matchs, têtes des poules,
   séries de victoires), `/matchs/` jour par jour
   (semaine passée, en cours et suivante ; samedi et dimanche seulement s'ils ont un match ; sous chaque jour passé,
-  « résultats/matchs » tant que des résultats manquent ; en bas, les matchs reportés sans nouvelle date) et
+  « résultats/matchs » tant que des résultats manquent ; un match reporté reste à son jour d'origine tant qu'il n'a
+  pas de nouvelle date, puis passe à la nouvelle, avec « Initialement le … » quand on connaît la date d'origine) et
   `/matchs/semaine/<lundi>/` (chaque semaine de la saison, flèches vers les semaines voisines), `/poules/<lettre>/` et `.../matchs/`,
   `/clubs/` et `/clubs/<club>/`, `/equipes/<équipe>/`, `/matchs/<match>/`, `/calendriers/<équipe>.ics`
   (abonnement au calendrier complet d'une équipe ; pas d'ajout d'un match seul, choix du 30/11/2026).

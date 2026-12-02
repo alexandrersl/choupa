@@ -471,7 +471,8 @@
       "score": null,
       "postponed": {
         "rescheduled": true,
-        "requestedBy": "eso-2"
+        "requestedBy": "eso-2",
+        "originalDate": "2026-12-02T20:15:00+01:00"
       },
       "forfeit": null
     },
@@ -564,7 +565,8 @@
       "score": null,
       "postponed": {
         "rescheduled": true,
-        "requestedBy": "esvres-vb-2"
+        "requestedBy": "esvres-vb-2",
+        "originalDate": "2026-12-09T20:15:00+01:00"
       },
       "forfeit": null
     },

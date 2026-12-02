@@ -198,7 +198,8 @@
       "score": null,
       "postponed": {
         "rescheduled": true,
-        "requestedBy": "useab-4"
+        "requestedBy": "useab-4",
+        "originalDate": "2026-11-16T20:15:00+01:00"
       },
       "forfeit": null
     },
