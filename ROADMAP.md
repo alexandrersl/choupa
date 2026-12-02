@@ -72,9 +72,9 @@
 - Page match (02/12/2026, demande du propriétaire) : statut « Reporté » seul, en orange comme dans les listes ;
   dans le face à face, pastille « Domicile » (avec une maison ; la maison seule sur les téléphones étroits) du côté de
   l'équipe qui recevait, au lieu de « chez … ».
-- Filtre de la page Matchs (02/12/2026, demande du propriétaire) : commande segmentée « Toutes », A à F et, avec une
-  équipe suivie, « Mon équipe » (étoile seule sur les téléphones étroits). Une seule poule ou l'équipe affichée :
-  plus de cadre ni d'étiquette « Ma poule », plus de fond sur les matchs de l'équipe.
+- Filtre de la page Matchs (02/12/2026, demande du propriétaire) : commande segmentée « Toutes », A à F, étiquette
+  « Ma poule » à côté de la poule de l'équipe suivie. Une seule poule affichée : plus de cadre ni d'étiquette
+  « Ma poule » sur sa liste. Un choix « Mon équipe » a été essayé puis retiré le même jour.
 - Rappel des matchs déplacés (02/12/2026, demande du propriétaire) : au jour d'origine, une ligne grisée « Reporté »
   avec un lien « Déplacé au … » vers la nouvelle date, puis « Joué le … » une fois le match rejoué (rappel gardé).
 - Image d'aperçu de chaque match (01/12/2026) : 770 images de 15 à 30 Ko (19 Mo en tout), dessinées à chaque

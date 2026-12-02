@@ -683,10 +683,9 @@ h2 {
   margin-left: 0.3rem;
 }
 
-/* Matches page: all pools, a single one, or the followed team's matches */
+/* Matches page: all pools, or a single one */
 
 .match-filter-wrap {
-  container-type: inline-size;
   padding-bottom: 1rem;
 }
 
@@ -729,48 +728,24 @@ h2 {
   box-shadow: var(--segment-shadow);
 }
 
-.match-filter svg {
-  width: 0.95rem;
-  height: 0.95rem;
-  fill: currentColor;
+/* The followed team's pool, marked in the filter. */
+.match-filter .my-tag {
+  margin-left: 0.3rem;
+  padding: 0.05rem 0.45rem;
+  font-size: 0.65rem;
 }
 
-.match-filter-divider {
-  flex: none;
-  width: 1px;
-  height: 1.1rem;
-  margin: 0 0.2rem;
-  background: var(--muted);
-  opacity: 0.35;
-}
-
-/* Narrow phones: the star alone for the followed team. */
-@container (max-width: 21.75rem) {
-  .match-filter-label {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
-  }
-}
-
-/* A single pool or the followed team shown: its pool and matches need no highlight. */
-[data-match-days][data-filter]:not([data-filter='']) .is-my-pool .match-list {
+/* A single pool shown: no need to highlight the followed team's pool. */
+[data-match-days][data-filter] .is-my-pool .match-list {
   border-color: var(--line);
 }
 
-[data-match-days][data-filter]:not([data-filter='']) .is-my-pool .my-tag {
+[data-match-days][data-filter] .pool-group.is-my-pool .my-tag {
   display: none;
 }
 
-[data-match-days][data-filter]:not([data-filter='']) .is-my-pool .pool-group-title a {
+[data-match-days][data-filter] .is-my-pool .pool-group-title a {
   color: var(--muted);
-}
-
-[data-match-days][data-filter='mine'] .match.is-mine {
-  background: none;
 }
 
 .chips-label {

@@ -1,13 +1,11 @@
 /// <reference lib="dom" />
 /**
- * Matches page, day by day: showing a single pool or the followed team's matches (kept for the visit in
- * sessionStorage; everything by default), and swiping between days on touch screens. Without JavaScript
- * every match is shown.
+ * Matches page, day by day: showing a single pool (kept for the visit in sessionStorage; all pools by
+ * default) and swiping between days on touch screens. Without JavaScript every pool is shown.
  */
 import { dayFigure, dayLabel } from '../lib/match-days.ts';
 
 const KEY = 'volley37-pool-filter';
-const MINE = 'mine';
 const root = document.querySelector<HTMLElement>('[data-match-days]');
 
 function saved(): string {
@@ -18,9 +16,9 @@ function saved(): string {
   }
 }
 
-function save(value: string): void {
+function save(pool: string): void {
   try {
-    if (value) sessionStorage.setItem(KEY, value);
+    if (pool) sessionStorage.setItem(KEY, pool);
     else sessionStorage.removeItem(KEY);
   } catch {
     // Private browsing: the choice lasts for this page only.
@@ -32,30 +30,19 @@ if (root) {
   const control = root.querySelector<HTMLElement>('[data-match-filter]')!;
   const buttons = [...control.querySelectorAll<HTMLButtonElement>('button[data-filter]')];
   const chips = [...root.querySelectorAll<HTMLAnchorElement>('a.chip-day')];
-  // Set by the followed-team script, which may run before or after this one.
-  let team = document.documentElement.dataset.team ?? '';
-  let current = '';
 
-  const show = (wanted: string): void => {
-    const value = (wanted === MINE && !team) || !buttons.some((b) => b.dataset.filter === wanted) ? '' : wanted;
-    current = value;
-    if (value) root.dataset.filter = value;
+  const show = (pool: string): void => {
+    if (pool) root.dataset.filter = pool;
     else delete root.dataset.filter;
-    for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.filter === value));
-    for (const el of control.querySelectorAll<HTMLElement>('[data-mine-only]')) el.hidden = !team;
-
-    for (const row of root.querySelectorAll<HTMLElement>('[data-day-panels] .match')) {
-      row.hidden = value === MINE && !(row.dataset.teams ?? '').split(' ').includes(team);
-    }
-    for (const group of root.querySelectorAll<HTMLElement>('[data-pool-group]')) {
-      group.hidden =
-        (value !== '' && value !== MINE && group.dataset.poolGroup !== value) || (value === MINE && !group.querySelector('.match:not([hidden])'));
+    for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.filter === pool));
+    for (const group of root.querySelectorAll<HTMLElement>('[data-day-panels] [data-pool-group]')) {
+      group.hidden = pool !== '' && group.dataset.poolGroup !== pool;
     }
     for (const chip of chips) {
       const day = chip.dataset.day ?? '';
       const panel = document.getElementById(chip.hash.slice(1));
       if (!panel) continue;
-      const matches = [...panel.querySelectorAll<HTMLElement>('.pool-group:not([hidden]) .match:not([hidden], .is-moved)')];
+      const matches = [...panel.querySelectorAll<HTMLElement>('.pool-group:not([hidden]) .match:not(.is-moved)')];
       const missing = matches.filter((match) => 'missingResult' in match.dataset).length;
       chip.querySelector('.chip-count')!.textContent = dayFigure(day, today, matches.length, missing);
       chip.setAttribute('aria-label', dayLabel(day, today, matches.length, missing));
@@ -63,7 +50,7 @@ if (root) {
       const note = panel.querySelector<HTMLElement>('[data-pool-empty]');
       if (note) {
         note.hidden = matches.length > 0;
-        note.textContent = value === MINE ? 'Pas de match de votre équipe ce jour-là.' : `Pas de match de la poule ${value} ce jour-là.`;
+        note.textContent = `Pas de match de la poule ${pool} ce jour-là.`;
       }
     }
   };
@@ -74,12 +61,9 @@ if (root) {
       show(button.dataset.filter ?? '');
     });
   }
-  document.addEventListener('volley37:team', (event) => {
-    team = (event as CustomEvent<string | null>).detail ?? '';
-    show(current === '' && saved() === MINE ? MINE : current);
-  });
   control.hidden = false;
-  show(saved());
+  const pool = saved();
+  show(buttons.some((button) => button.dataset.filter === pool) ? pool : '');
 
   const bar = root.querySelector<HTMLElement>('.chips-bar')!;
   /** Brings the top of a day just under the day bar when it is out of sight above it. */
