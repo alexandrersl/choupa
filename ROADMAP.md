@@ -78,6 +78,11 @@
   bouton « Aujourd'hui »). La page garde trois semaines, les autres sont chargées à la demande (fragments
   `/matchs/jours/<lundi>/`, 31 de 15 à 40 Ko). Essayé dans un navigateur piloté : choix d'un jour lointain,
   calendrier, glissement vers une semaine non chargée. À essayer sur un vrai téléphone.
+- Page Matchs des saisons passées (02/12/2026, demande du propriétaire) : sélecteur de saison sur la page Matchs,
+  `/saisons/<année>/matchs/` ouverte au même moment de la saison, semaines chargées à la demande comme pour la
+  saison en cours. Semaines sans match retirées de la barre. 900 pages de plus, site de 128 à 198 Mo : si c'est
+  trop, retirer les pages `semaine/` des archives (elles ne servent que sans JavaScript). Liens vérifiés sur
+  toutes les pages Matchs construites.
 - Filtre de la page Matchs (02/12/2026, demande du propriétaire) : commande segmentée « Toutes », A à F, dans la
   barre collante au-dessus des jours, étiquette « Ma poule » collée à la lettre de la poule de l'équipe suivie. Une seule poule affichée : plus de cadre ni d'étiquette
   « Ma poule » sur sa liste. Un choix « Mon équipe » a été essayé puis retiré le même jour.
@@ -85,7 +90,7 @@
   avec un lien « Déplacé au … » vers la nouvelle date, puis « Joué le … » une fois le match rejoué (rappel gardé).
 - Image d'aperçu de chaque match (01/12/2026) : 770 images de 15 à 30 Ko (19 Mo en tout), dessinées à chaque
   construction. La construction est réglée sur 4 pages à la fois : 21 s au lieu de 55 s. À essayer dans WhatsApp.
-- `npm test` (353 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
+- `npm test` (359 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
 - Dernière mise à jour : 02/12/2026
 
 ## Questions ouvertes

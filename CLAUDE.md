@@ -206,9 +206,12 @@ sur les copies de référence. Un écart est signalé, jamais corrigé en silenc
   `/mon-equipe/<équipe>/` est un fragment HTML (sans page autour) que l'accueil charge pour l'équipe suivie :
   le site est statique et ne peut pas savoir à l'avance quelle équipe le visiteur suit. L'identifiant d'un club est le slug de son nom (`rs-saint-cyr`).
   `/choisir-equipe/` est aussi un fragment : la liste du sélecteur d'équipe, chargée à son ouverture.
-- Saisons : la saison en cours est à la racine ; les archives reprennent les pages classements, poules, clubs
-  et équipes sous `/saisons/<année>/` (mêmes vues dans `site/views/`, saison passée par `Astro.locals.season`).
+- Saisons : la saison en cours est à la racine ; les archives reprennent les pages classements, poules, clubs,
+  équipes et matchs (jour par jour, mêmes routes `matchs/`, `matchs/semaine/` et `matchs/jours/`) sous `/saisons/<année>/` (mêmes vues dans `site/views/`, saison passée par `Astro.locals.season`).
   Un sélecteur de saison, réglé sur la saison en cours, mène à la page équivalente d'une autre saison.
+  La page Matchs d'une saison passée s'ouvre au même moment de la saison (même date, un an ou plus avant),
+  sur le premier jour de match qui suit. La barre des jours saute les semaines sans match (certaines saisons
+  passées ont un match isolé en juin, des mois avant les autres).
   Pas de pages match, d'équipe suivie, de calendrier, de prochain match ni de zones de montée et de descente
   dans les archives. Les archives (2009 à 2025) sont collectées une fois par `npm run scrape:archives`,
   pas par la collecte automatique.

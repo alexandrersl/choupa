@@ -1,19 +1,5 @@
 ---
-import Base from '../../layouts/Base.astro';
-import MatchDays from '../../components/MatchDays.astro';
-import { BUILD_DAY, loadCurrentSeason } from '../../lib/data.ts';
-import { matchDays } from '../../lib/match-days.ts';
-import { matchDaysWindow } from '../../lib/views.ts';
-
-const season = loadCurrentSeason();
-// Previous, current and next week are in the page; the other weeks are loaded when one of their days is chosen.
-const { first, last } = matchDaysWindow(BUILD_DAY);
+import MatchesPage from '../../views/MatchesPage.astro';
 ---
 
-<Base title="Matchs" section="matchs" description="Tous les matchs du championnat de volley UFOLEP-FSGT d’Indre-et-Loire, jour par jour.">
-  <div class="page-head wrap">
-    <h1>Matchs</h1>
-  </div>
-
-  <MatchDays season={season} days={matchDays(season, first, last)} />
-</Base>
+<MatchesPage />

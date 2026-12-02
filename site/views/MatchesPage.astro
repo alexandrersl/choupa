@@ -1,0 +1,42 @@
+---
+import Base from '../layouts/Base.astro';
+import MatchDays from '../components/MatchDays.astro';
+import SeasonSelect from '../components/SeasonSelect.astro';
+import { href, isCurrentSeason, matchesAnchor, pageSeason, seasonPath } from '../lib/data.ts';
+import { addDays, longDay, type DayKey } from '../lib/dates.ts';
+import { matchDays } from '../lib/match-days.ts';
+import { matchDaysWindow } from '../lib/views.ts';
+
+interface Props {
+  /** Monday of the week the page opens on; without it, the main page of the season. */
+  week?: DayKey;
+}
+
+const { week } = Astro.props;
+const season = pageSeason(Astro.locals);
+const current = isCurrentSeason(season);
+// The main page holds the previous, current and next weeks; the other weeks are loaded when one of their days is chosen.
+const { first, last } = week ? { first: week, last: addDays(week, 6) } : matchDaysWindow(matchesAnchor(season));
+const title = week ? `Matchs de la semaine du ${longDay(week)}` : 'Matchs';
+const description = week
+  ? `Les matchs du championnat de volley UFOLEP-FSGT d’Indre-et-Loire de la semaine du ${longDay(week)}.`
+  : 'Tous les matchs du championnat de volley UFOLEP-FSGT d’Indre-et-Loire, jour par jour.';
+---
+
+<Base title={title} section="matchs" description={description}>
+  <div class="page-head wrap">
+    <div class="head-row">
+      <h1>Matchs</h1>
+      <SeasonSelect target={() => 'matchs/'} />
+    </div>
+    {
+      week && (
+        <p class="page-sub">
+          Semaine du {longDay(week)} · <a href={href(seasonPath(season, 'matchs/'))}>{current ? 'Cette semaine' : 'Toute la saison'}</a>
+        </p>
+      )
+    }
+  </div>
+
+  <MatchDays season={season} days={matchDays(season, first, last)} />
+</Base>

@@ -1,7 +1,7 @@
 ---
 import MatchRow from './MatchRow.astro';
 import MovedMatchRow from './MovedMatchRow.astro';
-import { BUILD_DAY, href } from '../lib/data.ts';
+import { href, matchesAnchor, seasonPath } from '../lib/data.ts';
 import { dayOf, longDay } from '../lib/dates.ts';
 import { dayPath, type MatchDay } from '../lib/match-days.ts';
 import { nextMatchDay, type DatedMatch, type SeasonView } from '../lib/views.ts';
@@ -15,9 +15,10 @@ interface Props {
 const { season, days } = Astro.props;
 const teams = new Map([...season.teamById].map(([id, { team }]) => [id, team]));
 const panelId = (day: string): string => `jour-${day}`;
+const anchor = matchesAnchor(season);
 // Links to another day: within these days, or to the page of that day (without JavaScript).
 const dayLink = (day: string) => ({
-  href: days.some((d) => d.day === day) ? `#${panelId(day)}` : href(dayPath(day, BUILD_DAY)),
+  href: days.some((d) => d.day === day) ? `#${panelId(day)}` : href(seasonPath(season, dayPath(day, anchor))),
   day,
 });
 // The reminder of a moved match sits among the others at its original time.
@@ -57,7 +58,7 @@ const byPool = (matches: DatedMatch[], moved: DatedMatch[]) => {
           {byPool(matches, moved).map(({ pool, rows }) => (
             <div class="pool-group" data-pool-group={pool}>
               <h3 class="pool-group-title">
-                <a href={href(`poules/${pool.toLowerCase()}/`)}>Poule {pool}</a>
+                <a href={href(seasonPath(season, `poules/${pool.toLowerCase()}/`))}>Poule {pool}</a>
                 <span class="my-tag">Ma poule</span>
               </h3>
               <ul class="match-list">

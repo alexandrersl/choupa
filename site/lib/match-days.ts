@@ -30,19 +30,18 @@ export function matchDays(season: SeasonView, first: DayKey, last: DayKey): Matc
   return days;
 }
 
-/** Monday of every week from the first to the last match of the season. */
-export function seasonWeeks(season: SeasonView): DayKey[] {
-  const days = season.pools.flatMap((p) => p.matches.map((m) => dayOf(m.date))).sort();
-  if (days.length === 0) return [];
-  const weeks: DayKey[] = [];
-  for (let week = weekOf(days[0]!).start; week <= days.at(-1)!; week = addDays(week, 7)) weeks.push(week);
-  return weeks;
+/**
+ * Monday of every week of the season with a match (or a match first planned then), plus those of `keep`.
+ * Weeks without any match are left out: some archived seasons hold a single match months before the others.
+ */
+export function seasonWeeks(season: SeasonView, keep: DayKey[] = []): DayKey[] {
+  const days = season.pools.flatMap((p) => p.matches.flatMap((m) => [m.date, m.postponed?.originalDate ?? m.date]));
+  return [...new Set([...days.map((date) => weekOf(dayOf(date)).start), ...keep.map((day) => weekOf(day).start)])].sort();
 }
 
-/** Every day of the season in the day bar: whole weeks, from the first to the last match. */
-export function seasonDays(season: SeasonView): MatchDay[] {
-  const weeks = seasonWeeks(season);
-  return weeks.length === 0 ? [] : matchDays(season, weeks[0]!, addDays(weeks.at(-1)!, 6));
+/** Every day in the day bar: whole weeks of the season (see `seasonWeeks`). */
+export function seasonDays(season: SeasonView, keep: DayKey[] = []): MatchDay[] {
+  return seasonWeeks(season, keep).flatMap((week) => matchDays(season, week, addDays(week, 6)));
 }
 
 export interface CalendarMonth {
@@ -57,27 +56,39 @@ export interface CalendarMonth {
 
 const monthName = new Intl.DateTimeFormat('fr-FR', { timeZone: 'UTC', month: 'long', year: 'numeric' });
 
-/** Months of a calendar covering two days, each with all its days. */
-export function calendarMonths(first: DayKey, last: DayKey): CalendarMonth[] {
+/** Months of a calendar holding some days, each with all its days. */
+export function calendarMonths(days: DayKey[]): CalendarMonth[] {
   const months: CalendarMonth[] = [];
-  for (let start = `${first.slice(0, 7)}-01`; start <= last; ) {
-    const days: DayKey[] = [];
-    let day = start;
-    for (; day.slice(0, 7) === start.slice(0, 7); day = addDays(day, 1)) days.push(day);
+  for (const key of [...new Set(days.map((day) => day.slice(0, 7)))].sort()) {
+    const start = `${key}-01`;
+    const monthDays: DayKey[] = [];
+    for (let day = start; day.slice(0, 7) === key; day = addDays(day, 1)) monthDays.push(day);
     months.push({
-      key: start.slice(0, 7),
+      key,
       label: monthName.format(new Date(`${start}T12:00:00Z`)),
       offset: (new Date(`${start}T12:00:00Z`).getUTCDay() + 6) % 7,
-      days,
+      days: monthDays,
     });
-    start = day;
   }
   return months;
 }
 
-/** Path of the matches of a day, on the main matches page or on the page of its week. */
-export function dayPath(day: DayKey, today: DayKey): string {
-  const { first, last } = matchDaysWindow(today);
+/**
+ * Day the main matches page of a season is built around (see `matchDaysWindow`): today for the current season;
+ * for an earlier one, the first day with matches from the same date of that season, so that changing season
+ * keeps the same moment of the season.
+ */
+export function anchorDay(season: SeasonView, today: DayKey, currentSeason: number): DayKey {
+  if (season.season === currentSeason) return today;
+  const [year, month, day] = today.split('-').map(Number) as [number, number, number];
+  const sameDate = new Date(Date.UTC(year - (currentSeason - season.season), month - 1, day)).toISOString().slice(0, 10);
+  const days = [...new Set(season.pools.flatMap((p) => p.matches.map((m) => dayOf(m.date))))].sort();
+  return days.find((d) => d >= sameDate) ?? days.at(-1) ?? sameDate;
+}
+
+/** Path of a day in the matches pages of a season (without the season prefix): the main page or the page of its week. */
+export function dayPath(day: DayKey, anchor: DayKey): string {
+  const { first, last } = matchDaysWindow(anchor);
   return day >= first && day <= last ? `matchs/#jour-${day}` : `matchs/semaine/${weekOf(day).start}/#jour-${day}`;
 }
 

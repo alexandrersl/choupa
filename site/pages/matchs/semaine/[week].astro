@@ -1,29 +1,11 @@
 ---
-import Base from '../../../layouts/Base.astro';
-import MatchDays from '../../../components/MatchDays.astro';
-import { href, loadCurrentSeason } from '../../../lib/data.ts';
-import { addDays, longDay } from '../../../lib/dates.ts';
-import { matchDays, seasonWeeks } from '../../../lib/match-days.ts';
+import MatchesPage from '../../../views/MatchesPage.astro';
+import { loadCurrentSeason } from '../../../lib/data.ts';
+import { seasonWeeks } from '../../../lib/match-days.ts';
 
 export function getStaticPaths() {
   return seasonWeeks(loadCurrentSeason()).map((week) => ({ params: { week } }));
 }
-
-const monday = Astro.params.week!;
-const season = loadCurrentSeason();
 ---
 
-<Base
-  title={`Matchs de la semaine du ${longDay(monday)}`}
-  section="matchs"
-  description={`Les matchs du championnat de volley UFOLEP-FSGT d’Indre-et-Loire de la semaine du ${longDay(monday)}.`}
->
-  <div class="page-head wrap">
-    <h1>Matchs</h1>
-    <p class="page-sub">
-      Semaine du {longDay(monday)} · <a href={href('matchs/')}>Cette semaine</a>
-    </p>
-  </div>
-
-  <MatchDays season={season} days={matchDays(season, monday, addDays(monday, 6))} />
-</Base>
+<MatchesPage week={Astro.params.week!} />

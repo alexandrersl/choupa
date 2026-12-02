@@ -92,6 +92,7 @@ if (root) {
       panelsBox.insertBefore(panel, panels().find((other) => other.id > panel.id) ?? null);
     }
     filterLists();
+    document.dispatchEvent(new Event('volley37:content'));
   };
 
   const load = (week: string): Promise<void> => {
@@ -158,7 +159,7 @@ if (root) {
     calendar.querySelector<HTMLElement>(`[data-month="${current.slice(0, 7)}"]`)?.scrollIntoView({ block: 'start' });
   });
   calendar.querySelector('[data-close-calendar]')!.addEventListener('click', () => calendar.close());
-  calendar.querySelector('[data-calendar-today]')!.addEventListener('click', () => {
+  calendar.querySelector('[data-calendar-today]')?.addEventListener('click', () => {
     calendar.close();
     const day = chips.find((chip) => (chip.dataset.gotoDay ?? '') >= today)?.dataset.gotoDay;
     if (day) void select(day).then(() => reveal(panelOf(day)));

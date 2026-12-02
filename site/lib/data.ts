@@ -1,6 +1,7 @@
 import type { ClubsData, PoolData, VenuesData } from '../../core/model.ts';
 import { parisDay, type DayKey } from './dates.ts';
 import type { GeoData } from './map.ts';
+import { anchorDay } from './match-days.ts';
 import type { PlacesFile, VenuePlace } from './places.ts';
 import { buildSeason, NO_ZONES, teamHistories, zonesOf, type SeasonRecord, type SeasonView } from './views.ts';
 
@@ -106,3 +107,6 @@ export const SOURCE_URL = 'https://volley37-ufolep-fsgt.fr/';
  * so the site has to be rebuilt every day (roadmap step 4); pages always print the date they mean.
  */
 export const BUILD_DAY: DayKey = parisDay(new Date());
+
+/** Day the matches pages of a season are built around: today, or the same moment of an earlier season. */
+export const matchesAnchor = (season: SeasonView): DayKey => anchorDay(season, BUILD_DAY, loadCurrentSeason().season);

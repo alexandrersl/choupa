@@ -202,4 +202,6 @@ document.addEventListener('click', (event) => {
 });
 
 for (const button of document.querySelectorAll<HTMLButtonElement>('button[data-follow]')) button.hidden = false;
+// Content added to a page after it loaded, such as a week of the matches page.
+document.addEventListener('volley37:content', () => highlight(read()));
 render(read());

@@ -1,6 +1,6 @@
 ---
 import DayPanels from './DayPanels.astro';
-import { BUILD_DAY, href } from '../lib/data.ts';
+import { BUILD_DAY, href, isCurrentSeason, matchesAnchor, seasonPath } from '../lib/data.ts';
 import { weekOf } from '../lib/dates.ts';
 import { calendarMonths, dayFigure, dayLabel, dayPath, isMissingResult, openingDay, seasonDays, type MatchDay } from '../lib/match-days.ts';
 import type { DatedMatch, SeasonView } from '../lib/views.ts';
@@ -13,19 +13,22 @@ interface Props {
 
 const { season, days } = Astro.props;
 const pools = season.pools.map((p) => p.pool);
-const allDays = seasonDays(season);
+const current = isCurrentSeason(season);
+const anchor = matchesAnchor(season);
+// Weeks without matches are left out of the bar, except those in the page (the Christmas break when it is now).
+const allDays = seasonDays(season, days.map(({ day }) => day));
 const weekday = new Intl.DateTimeFormat('fr-FR', { timeZone: 'UTC', weekday: 'short' });
 const month = new Intl.DateTimeFormat('fr-FR', { timeZone: 'UTC', month: 'short' });
 const noon = (day: string): Date => new Date(`${day}T12:00:00Z`);
-const opening = openingDay(days, BUILD_DAY);
+const opening = openingDay(days, anchor);
 const inPage = (day: string): boolean => days.some((d) => d.day === day);
-const dayHref = (day: string): string => (inPage(day) ? `#jour-${day}` : href(dayPath(day, BUILD_DAY)));
+const dayHref = (day: string): string => (inPage(day) ? `#jour-${day}` : href(seasonPath(season, dayPath(day, anchor))));
 const missing = (list: DatedMatch[]): number => list.filter(({ match }) => isMissingResult(match)).length;
 // What the script needs to recount a day for a single pool: the pool of each match, and of each one missing its result.
 const poolsOf = (list: DatedMatch[]): string => list.map((m) => m.pool).join(' ');
 const missingPoolsOf = (list: DatedMatch[]): string => list.filter(({ match }) => isMissingResult(match)).map((m) => m.pool).join(' ');
 const byDay = new Map(allDays.map((d) => [d.day, d]));
-const months = allDays.length > 0 ? calendarMonths(allDays[0]!.day, allDays.at(-1)!.day) : [];
+const months = calendarMonths(allDays.map(({ day }) => day));
 const icon = {
   calendar: 'M7 3v3M17 3v3M4 9h16M5.5 5h13A1.5 1.5 0 0 1 20 6.5v12a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 18.5v-12A1.5 1.5 0 0 1 5.5 5Z',
   previous: 'm15 6-6 6 6 6',
@@ -33,7 +36,7 @@ const icon = {
 };
 ---
 
-<div class="match-days" data-match-days data-today={BUILD_DAY} data-opening={opening ?? ''} data-fragments={href('matchs/jours/')}>
+<div class="match-days" data-match-days data-today={BUILD_DAY} data-opening={opening ?? ''} data-fragments={href(seasonPath(season, 'matchs/jours/'))}>
   <div class="chips-bar">
     <div class="wrap match-filter-wrap" data-match-filter hidden>
       <div class="match-filter" role="group" aria-label="Poules affichées">
@@ -110,7 +113,13 @@ const icon = {
     <div class="picker-inner">
       <div class="picker-head">
         <h2 id="calendrier-titre">Choisir une date</h2>
-        <button type="button" class="calendar-today" data-calendar-today>Aujourd’hui</button>
+        {
+          current && (
+            <button type="button" class="calendar-today" data-calendar-today>
+              Aujourd’hui
+            </button>
+          )
+        }
         <button type="button" class="picker-close" data-close-calendar aria-label="Fermer">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
         </button>

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { addDays } from '../site/lib/dates.ts';
-import { buildSeason } from '../site/lib/views.ts';
-import { calendarMonths, dayFigure, dayLabel, dayPath, isMissingResult, matchDays, openingDay, seasonDays, seasonWeeks } from '../site/lib/match-days.ts';
+import { buildSeason, matchDaysWindow } from '../site/lib/views.ts';
+import { anchorDay, calendarMonths, dayFigure, dayLabel, dayPath, isMissingResult, matchDays, openingDay, seasonDays, seasonWeeks } from '../site/lib/match-days.ts';
 import { CURRENT_POOL_FIXTURES, parseFixture } from './helpers.ts';
 
 const pools = CURRENT_POOL_FIXTURES.map((name) => parseFixture(name).data);
@@ -50,14 +50,17 @@ describe('days of the matches page', () => {
     expect(matchDays(buildSeason(edited), original.slice(0, 10), original.slice(0, 10))[0]!.moved).toEqual([]);
   });
 
-  it('lists every week of the season, Monday first', () => {
+  it('lists the weeks of the season with matches, Monday first', () => {
     const weeks = seasonWeeks(season);
     expect(weeks.every((week) => new Date(`${week}T12:00:00Z`).getUTCDay() === 1)).toBe(true);
     expect(weeks).toContain('2026-11-23');
-    expect(new Set(weeks.map((week, i) => (i === 0 ? 7 : (Date.parse(week) - Date.parse(weeks[i - 1]!)) / 86_400_000)))).toEqual(new Set([7]));
+    expect(weeks).toEqual([...weeks].sort());
+    // A week without any match is left out, unless asked for.
+    expect(weeks).not.toContain('2026-12-21');
+    expect(seasonWeeks(season, ['2026-12-23'])).toContain('2026-12-21');
   });
 
-  it('puts every day of the season in the day bar, whole weeks, weekends left out', () => {
+  it('puts every day of those weeks in the day bar, weekends left out', () => {
     const days = seasonDays(season).map(({ day }) => day);
     const weeks = seasonWeeks(season);
     expect(days[0]).toBe(weeks[0]);
@@ -66,7 +69,7 @@ describe('days of the matches page', () => {
   });
 
   it('lays out calendar months, Monday first', () => {
-    const months = calendarMonths('2026-11-23', '2027-01-05');
+    const months = calendarMonths(['2026-11-23', '2026-12-01', '2027-01-05', '2027-01-06']);
     expect(months.map(({ key, label }) => [key, label])).toEqual([
       ['2026-11', 'novembre 2026'],
       ['2026-12', 'décembre 2026'],
@@ -75,6 +78,26 @@ describe('days of the matches page', () => {
     // 1 November 2026 is a Sunday, 1 December a Tuesday.
     expect(months.map(({ offset }) => offset)).toEqual([6, 1, 4]);
     expect(months.map(({ days }) => days.length)).toEqual([30, 31, 31]);
+    // Months without any of the days are left out.
+    expect(calendarMonths(['2026-06-10', '2026-11-04']).map(({ key }) => key)).toEqual(['2026-06', '2026-11']);
+  });
+
+  it('keeps a day with chip during a break without matches', () => {
+    const { first, last } = matchDaysWindow('2026-12-23');
+    const inPage = matchDays(season, first, last);
+    const opening = openingDay(inPage, '2026-12-23')!;
+    expect(seasonDays(season, inPage.map(({ day }) => day)).map(({ day }) => day)).toContain(opening);
+  });
+
+  it('opens an earlier season at the same moment, on its next day with matches', () => {
+    expect(anchorDay(season, '2027-01-14', 2026)).toBe('2027-01-14');
+    // The fixtures stand for the 2026 season: seen from 2027, the same date one year later.
+    const days = season.pools.flatMap((p) => p.matches.map((m) => m.date.slice(0, 10))).sort();
+    const later = anchorDay(season, '2027-11-26', 2027);
+    expect(later).toBe(days.find((d) => d >= '2026-11-26'));
+    // In the summer after the current season, an earlier season opens on its last day.
+    expect(anchorDay(season, '2028-07-01', 2027)).toBe(days.at(-1));
+    expect(anchorDay(season, '2027-09-01', 2027)).toBe(days[0]);
   });
 
   it('links the days of the main page to it, the others to the page of their week', () => {

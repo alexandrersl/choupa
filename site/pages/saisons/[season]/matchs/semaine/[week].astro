@@ -1,0 +1,15 @@
+---
+import MatchesPage from '../../../../../views/MatchesPage.astro';
+import { loadArchivedSeasons } from '../../../../../lib/data.ts';
+import { seasonWeeks } from '../../../../../lib/match-days.ts';
+
+export function getStaticPaths() {
+  return loadArchivedSeasons().flatMap((season) =>
+    seasonWeeks(season).map((week) => ({ params: { season: String(season.season), week }, props: { season } })),
+  );
+}
+
+Astro.locals.season = Astro.props.season;
+---
+
+<MatchesPage week={Astro.params.week!} />

@@ -1,0 +1,21 @@
+---
+// The matches of one week of an earlier season, without a page around them (see /matchs/jours/).
+import DayPanels from '../../../../../components/DayPanels.astro';
+import { loadArchivedSeasons } from '../../../../../lib/data.ts';
+import { addDays } from '../../../../../lib/dates.ts';
+import { matchDays, seasonWeeks } from '../../../../../lib/match-days.ts';
+
+export const partial = true;
+
+export function getStaticPaths() {
+  return loadArchivedSeasons().flatMap((season) =>
+    seasonWeeks(season).map((week) => ({ params: { season: String(season.season), week }, props: { season } })),
+  );
+}
+
+const { season } = Astro.props;
+Astro.locals.season = season;
+const monday = Astro.params.week!;
+---
+
+<DayPanels season={season} days={matchDays(season, monday, addDays(monday, 6))} />
