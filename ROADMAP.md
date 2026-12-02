@@ -69,6 +69,8 @@
   « Initialement le … » dans les listes, date d'origine barrée sur la page du match. Retrouvée dans l'historique git pour 3 des 6 matchs
   déjà déplacés ; les 3 autres (B J6A, C J1A, E J9A RS Saint-Cyr 4 – US Chambray 1) l'avaient été avant notre
   première collecte.
+- Page match (02/12/2026, demande du propriétaire) : statut « Reporté » seul, en orange comme dans les listes ;
+  dans le face à face, pastilles « Domicile » / « Extérieur » de chaque côté au lieu de « chez … ».
 - Rappel des matchs déplacés (02/12/2026, demande du propriétaire) : au jour d'origine, une ligne grisée « Reporté »
   avec un lien « Déplacé au … » vers la nouvelle date, puis « Joué le … » une fois le match rejoué (rappel gardé).
 - Image d'aperçu de chaque match (01/12/2026) : 770 images de 15 à 30 Ko (19 Mo en tout), dessinées à chaque
