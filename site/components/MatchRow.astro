@@ -62,10 +62,11 @@ const sides = [
           {match.status === 'missing' && <span class="m-status m-status-warn">Résultat non connu</span>}
           {match.postponed && match.status === 'postponed' && <span class="m-status m-status-warn">Reporté</span>}
           {movedFrom && (
-            <del class="m-was">
+            <span class="m-was" title="Date d’origine">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 2.6-6.4L3 8.2M3 3.5v4.7h4.7M12 7.5V12l3 2" /></svg>
               <span class="visually-hidden">Initialement le </span>
               <time datetime={movedFrom}>{dayMonth(dayOf(movedFrom))}</time>
-            </del>
+            </span>
           )}
         </>
       )

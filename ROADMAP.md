@@ -66,7 +66,7 @@
   semaine de la saison, boutons de poule (toutes par défaut, le choix tient pendant la visite),
   glissement du doigt d'un jour à l'autre. Le glissement n'a pas pu être essayé sur un vrai téléphone.
 - Date d'origine des reports (02/12/2026, demande du propriétaire) : gardée par la collecte (`originalDate`), affichée
-  date d'origine barrée sous « Reporté » dans les listes (le gymnase reste en dessous des équipes) et sur la page du match. Retrouvée dans l'historique git pour 3 des 6 matchs
+  date d'origine sous « Reporté » dans les listes, précédée d'une icône d'historique (barrée, elle se lisait mal), barrée sur la page du match. Retrouvée dans l'historique git pour 3 des 6 matchs
   déjà déplacés ; les 3 autres (B J6A, C J1A, E J9A RS Saint-Cyr 4 – US Chambray 1) l'avaient été avant notre
   première collecte.
 - Page match (02/12/2026, demande du propriétaire) : statut « Reporté » seul, en orange comme dans les listes ;

@@ -171,7 +171,7 @@ sur les copies de référence. Un écart est signalé, jamais corrigé en silenc
   semaine passée, en cours et suivante, les autres semaines sont chargées au choix d'un de leurs jours depuis
   `/matchs/jours/<lundi>/`, fragment sans page autour ; samedi et dimanche seulement s'ils ont un match ; sous chaque jour passé,
   « résultats/matchs » tant que des résultats manquent ; un match reporté reste à son jour d'origine tant qu'il n'a
-  pas de nouvelle date, puis passe à la nouvelle, avec la date d'origine barrée sous « Reporté » quand on la connaît ;
+  pas de nouvelle date, puis passe à la nouvelle, avec la date d'origine sous « Reporté », précédée d'une icône d'historique, quand on la connaît ;
   à ce jour d'origine reste alors un rappel grisé, hors du compte du jour, avec un lien « Déplacé au … » puis
   « Joué le … » vers la nouvelle date) et
   `/matchs/semaine/<lundi>/` (la même page ouverte sur une semaine : lien d'un jour sans JavaScript), `/poules/<lettre>/` et `.../matchs/`,
