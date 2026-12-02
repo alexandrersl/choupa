@@ -209,6 +209,7 @@ describe('clubs by town', () => {
   it('counts the clubs and teams shown, for all pools or a single one', () => {
     expect(clubsCount(28, 47)).toBe('28 clubs et 47 équipes, rangés par commune.');
     expect(clubsCount(1, 1, 'E')).toBe('1 club et 1 équipe de la poule E, rangés par commune.');
+    expect(clubsCount(3, 4, '', 'name')).toBe('3 clubs et 4 équipes, par ordre alphabétique.');
   });
 
   it('puts every club under "unknown town" when the clubs file is missing', () => {

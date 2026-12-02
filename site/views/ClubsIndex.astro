@@ -8,12 +8,22 @@ import { href, isCurrentSeason, pageSeason, seasonPath } from '../lib/data.ts';
 import ClubMap from '../components/ClubMap.astro';
 import { slugify } from '../../core/slug.ts';
 import { clubsByTown, clubsCount, clubsOf } from '../lib/views.ts';
+import { computeStandings } from '../../core/standings.ts';
 
 const season = pageSeason(Astro.locals);
 const current = isCurrentSeason(season);
 const link = (path: string): string => href(seasonPath(season, path));
 const towns = clubsByTown(season);
 const clubCount = clubsOf(season).length;
+const rankOf = new Map(season.pools.flatMap((pool) => computeStandings(pool).map((row) => [row.team, row.rank] as const)));
+const ordinal = (n: number): string => (n === 1 ? '1er' : `${n}e`);
+const searchable = (...parts: (string | null)[]): string =>
+  parts
+    .filter(Boolean)
+    .join(' ')
+    .normalize('NFD')
+    .replace(/\p{Diacritic}/gu, '')
+    .toLowerCase();
 ---
 
 <Base title="Clubs" section="clubs">
@@ -26,7 +36,25 @@ const clubCount = clubsOf(season).length;
       </div>
     </div>
     <p class="page-sub" data-clubs-count>{clubsCount(clubCount, season.teamById.size)}</p>
+    <div class="club-tools" data-club-tools hidden>
+      <label class="search-field">
+        <span class="visually-hidden">Rechercher un club, une équipe ou une commune</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.5 4.5" /></svg>
+        <input type="search" placeholder="Club, équipe ou commune" autocomplete="off" data-club-search />
+      </label>
+      <div class="segmented segmented-small" role="group" aria-label="Ranger les clubs">
+        <button type="button" data-club-sort="town" aria-pressed="true">Par commune</button>
+        <button type="button" data-club-sort="name" aria-pressed="false">Par nom</button>
+      </div>
+    </div>
   </div>
+  {
+    current && (
+      <div class="wrap">
+        <ClubMap />
+      </div>
+    )
+  }
 
   <div class="wrap club-list" data-club-list>
     {
@@ -36,7 +64,7 @@ const clubCount = clubsOf(season).length;
             {town ?? (current ? 'Commune non renseignée' : 'Clubs absents de la saison en cours, commune inconnue')}
           </h2>
           {clubs.map((club) => (
-            <div class="club-card" data-club-group={club.id}>
+            <div class="club-card" data-club-group={club.id} data-name={club.name} data-search={searchable(club.name, club.fullName, club.town, ...club.teams.map(({ team }) => team.name))}>
               <h3 class="club-card-head">
                 <a href={link(`clubs/${club.id}/`)}>
                   <ClubBadge club={club.name} />
@@ -55,7 +83,10 @@ const clubCount = clubsOf(season).length;
                     <a href={link(`equipes/${team.id}/`)}>
                       <TeamBadge team={team} />
                       <span class="team-list-name">{team.name}</span>
-                      <span class="team-list-pool">Poule {pool.pool}</span>
+                      <span class="team-list-pool">
+                        {ordinal(rankOf.get(team.id)!)}{' '}
+                        <span aria-hidden="true">·</span> Poule {pool.pool}
+                      </span>
                     </a>
                   </li>
                 ))}
@@ -65,16 +96,10 @@ const clubCount = clubsOf(season).length;
         </section>
       ))
     }
+    <p class="empty" data-clubs-empty hidden>Aucun club ne correspond.</p>
   </div>
-  {
-    current && (
-      <div class="wrap">
-        <ClubMap />
-      </div>
-    )
-  }
 </Base>
 
 <script>
-  import '../scripts/club-filter.ts';
+  import '../scripts/clubs-list.ts';
 </script>

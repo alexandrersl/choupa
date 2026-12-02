@@ -94,11 +94,13 @@
   matchs joués et places de montée/descente sur les cartes, pastilles A à F sur téléphone, en-tête de carte cliquable ;
   sur la page d'une poule, écart de l'équipe suivie aux places de montée et de descente, barème replié, graphique
   « Parcours ». L'écart compte les points seulement : les matchs en retard et le départage aux victoires n'y sont pas.
+- Page Clubs retouchée (02/12/2026, propositions acceptées par le propriétaire) : recherche, tri par commune ou
+  par nom, carte remontée en haut de la liste, rang de chaque équipe, équipes en pastilles sur téléphone.
 - Rappel des matchs déplacés (02/12/2026, demande du propriétaire) : au jour d'origine, une ligne grisée avec l'heure d'origine et « Reporté »
   avec un lien « Déplacé au … » vers la nouvelle date, puis « Joué le … » une fois le match rejoué (rappel gardé).
 - Image d'aperçu de chaque match (01/12/2026) : 770 images de 15 à 30 Ko (19 Mo en tout), dessinées à chaque
   construction. La construction est réglée sur 4 pages à la fois : 21 s au lieu de 55 s. À essayer dans WhatsApp.
-- `npm test` (369 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
+- `npm test` (370 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
 - Dernière mise à jour : 02/12/2026
 
 ## Questions ouvertes

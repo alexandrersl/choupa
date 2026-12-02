@@ -345,9 +345,10 @@ export function clubsByTown(season: SeasonView): { town: string | null; clubs: C
 }
 
 /** Head line of the clubs page, for all pools or a single one. */
-export function clubsCount(clubs: number, teams: number, pool = ''): string {
+export function clubsCount(clubs: number, teams: number, pool = '', order: 'town' | 'name' = 'town'): string {
   const plural = (n: number, word: string): string => `${n} ${word}${n > 1 ? 's' : ''}`;
-  return `${plural(clubs, 'club')} et ${plural(teams, 'équipe')}${pool ? ` de la poule ${pool}` : ''}, rangés par commune.`;
+  const sorted = order === 'town' ? 'rangés par commune' : 'par ordre alphabétique';
+  return `${plural(clubs, 'club')} et ${plural(teams, 'équipe')}${pool ? ` de la poule ${pool}` : ''}, ${sorted}.`;
 }
 
 /** Hall of a match, with its town, when the halls file knows it. */

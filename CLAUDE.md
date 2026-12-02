@@ -33,7 +33,7 @@ on remplace `scraper/` et rien d'autre. `site/` et `core/` n'importent jamais ri
   (localStorage ; un bouton qui alterne les trois sur téléphone, trois icônes sur grand écran), bascules
   d'affichage, page Matchs (choix d'un jour dans la barre ou le calendrier, chargement de sa semaine, glissement
   d'un jour à l'autre), filtre par poule des pages Matchs et Clubs (menu « Poules », choix commun aux deux pages gardé
-  pour la visite en sessionStorage, toutes les poules par défaut), simulateur, carte des clubs (Leaflet, chargé seulement à l'ouverture de la carte), carte du gymnase
+  pour la visite en sessionStorage, toutes les poules par défaut), recherche et tri de la page Clubs, simulateur, carte des clubs (Leaflet, chargé seulement à l'ouverture de la carte), carte du gymnase
   sur la page d'un match (Leaflet, chargé quand la carte apparaît à l'écran), bandeau compact d'un match (équipes et
   heure ou score, qui glisse sous la barre du haut quand le tableau de score sort de l'écran), bouton de partage d'un
   match (panneau de partage du système ; sans lui, menu de liens WhatsApp, Facebook, X, Telegram, e-mail, qui marche
@@ -188,8 +188,11 @@ sur les copies de référence. Un écart est signalé, jamais corrigé en silenc
   du règlement, avec un lien vers le texte officiel). Pas de page des gymnases (retirée à la demande du propriétaire
   le 01/12/2026) : ils restent sur les pages club et match.
   La page Clubs, comme la page Matchs, a un menu « Poules » à côté du sélecteur de saison : une seule poule ne laisse
-  que ses équipes, leurs clubs et leurs communes (la carte n'est pas filtrée).
-  La page Clubs de la saison en cours propose une carte navigable (dépliable, Leaflet et tuiles OpenStreetMap
+  que ses équipes, leurs clubs et leurs communes (la carte n'est pas filtrée). Avec JavaScript, une recherche (club,
+  équipe, commune) et un choix « Par commune / Par nom » (`site/scripts/clubs-list.ts`). Chaque équipe montre son
+  rang et sa poule ; sur téléphone, les équipes d'un club sont des pastilles (initiale, rang, poule), leur nom
+  reste sur les pages club et équipe.
+  La page Clubs de la saison en cours propose, en haut de la liste, une carte navigable (dépliable, Leaflet et tuiles OpenStreetMap
   passées en gris, chargés à l'ouverture ; absente sans JavaScript, la liste reste) : un point par commune de
   club, au centre de la commune faute d'adresse, zoom limité au niveau de la commune. Contour du département et
   centres des communes dans `site/lib/indre-et-loire.json` (IGN Admin Express et geo.api.gouv.fr, Licence ouverte,
