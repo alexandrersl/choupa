@@ -39,10 +39,40 @@ export function seasonWeeks(season: SeasonView): DayKey[] {
   return weeks;
 }
 
-/** Path of the week starting on `monday`: the main matches page when that week is shown there. */
-export function weekPath(monday: DayKey, today: DayKey): string {
-  const { first, last } = matchDaysWindow(today);
-  return monday >= first && monday <= last ? `matchs/#jour-${monday}` : `matchs/semaine/${monday}/`;
+/** Every day of the season in the day bar: whole weeks, from the first to the last match. */
+export function seasonDays(season: SeasonView): MatchDay[] {
+  const weeks = seasonWeeks(season);
+  return weeks.length === 0 ? [] : matchDays(season, weeks[0]!, addDays(weeks.at(-1)!, 6));
+}
+
+export interface CalendarMonth {
+  /** "2026-11" */
+  key: string;
+  /** "novembre 2026" */
+  label: string;
+  /** Empty cells before the 1st, weeks starting on Monday. */
+  offset: number;
+  days: DayKey[];
+}
+
+const monthName = new Intl.DateTimeFormat('fr-FR', { timeZone: 'UTC', month: 'long', year: 'numeric' });
+
+/** Months of a calendar covering two days, each with all its days. */
+export function calendarMonths(first: DayKey, last: DayKey): CalendarMonth[] {
+  const months: CalendarMonth[] = [];
+  for (let start = `${first.slice(0, 7)}-01`; start <= last; ) {
+    const days: DayKey[] = [];
+    let day = start;
+    for (; day.slice(0, 7) === start.slice(0, 7); day = addDays(day, 1)) days.push(day);
+    months.push({
+      key: start.slice(0, 7),
+      label: monthName.format(new Date(`${start}T12:00:00Z`)),
+      offset: (new Date(`${start}T12:00:00Z`).getUTCDay() + 6) % 7,
+      days,
+    });
+    start = day;
+  }
+  return months;
 }
 
 /** Path of the matches of a day, on the main matches page or on the page of its week. */

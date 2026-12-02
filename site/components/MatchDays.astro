@@ -1,44 +1,39 @@
 ---
-import MatchRow from './MatchRow.astro';
-import MovedMatchRow from './MovedMatchRow.astro';
+import DayPanels from './DayPanels.astro';
 import { BUILD_DAY, href } from '../lib/data.ts';
-import { dayOf, longDay, weekOf } from '../lib/dates.ts';
-import { dayFigure, dayLabel, dayPath, isMissingResult, openingDay, type MatchDay } from '../lib/match-days.ts';
-import { nextMatchDay, type DatedMatch, type SeasonView } from '../lib/views.ts';
+import { weekOf } from '../lib/dates.ts';
+import { calendarMonths, dayFigure, dayLabel, dayPath, isMissingResult, openingDay, seasonDays, type MatchDay } from '../lib/match-days.ts';
+import type { DatedMatch, SeasonView } from '../lib/views.ts';
 
 interface Props {
   season: SeasonView;
+  /** Days whose matches are in the page; the others are loaded a week at a time when chosen. */
   days: MatchDay[];
-  /** Links to the weeks before and after the days shown. */
-  previous: { path: string; label: string } | null;
-  next: { path: string; label: string } | null;
 }
 
-const { season, days, previous, next } = Astro.props;
-const teams = new Map([...season.teamById].map(([id, { team }]) => [id, team]));
+const { season, days } = Astro.props;
 const pools = season.pools.map((p) => p.pool);
+const allDays = seasonDays(season);
 const weekday = new Intl.DateTimeFormat('fr-FR', { timeZone: 'UTC', weekday: 'short' });
 const month = new Intl.DateTimeFormat('fr-FR', { timeZone: 'UTC', month: 'short' });
 const noon = (day: string): Date => new Date(`${day}T12:00:00Z`);
-const panelId = (day: string): string => `jour-${day}`;
 const opening = openingDay(days, BUILD_DAY);
-const missing = (list: DatedMatch[]): number => list.filter(({ match }) => isMissingResult(match)).length;
-// The reminder of a moved match sits among the others at its original time.
-const byPool = (matches: DatedMatch[], moved: DatedMatch[]) => {
-  const rows = [
-    ...matches.map((m) => ({ ...m, time: m.match.date, moved: false })),
-    ...moved.map((m) => ({ ...m, time: m.match.postponed!.originalDate!, moved: true })),
-  ].sort((a, b) => a.time.localeCompare(b.time));
-  return [...new Set(rows.map((m) => m.pool))].sort().map((pool) => ({ pool, rows: rows.filter((m) => m.pool === pool) }));
-};
 const inPage = (day: string): boolean => days.some((d) => d.day === day);
-const newDay = (date: string) => {
-  const day = dayOf(date);
-  return inPage(day) ? { href: `#${panelId(day)}`, inPage: true } : { href: href(dayPath(day, BUILD_DAY)), inPage: false };
+const dayHref = (day: string): string => (inPage(day) ? `#jour-${day}` : href(dayPath(day, BUILD_DAY)));
+const missing = (list: DatedMatch[]): number => list.filter(({ match }) => isMissingResult(match)).length;
+// What the script needs to recount a day for a single pool: the pool of each match, and of each one missing its result.
+const poolsOf = (list: DatedMatch[]): string => list.map((m) => m.pool).join(' ');
+const missingPoolsOf = (list: DatedMatch[]): string => list.filter(({ match }) => isMissingResult(match)).map((m) => m.pool).join(' ');
+const byDay = new Map(allDays.map((d) => [d.day, d]));
+const months = allDays.length > 0 ? calendarMonths(allDays[0]!.day, allDays.at(-1)!.day) : [];
+const icon = {
+  calendar: 'M7 3v3M17 3v3M4 9h16M5.5 5h13A1.5 1.5 0 0 1 20 6.5v12a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 18.5v-12A1.5 1.5 0 0 1 5.5 5Z',
+  previous: 'm15 6-6 6 6 6',
+  next: 'm9 6 6 6-6 6',
 };
 ---
 
-<div class="match-days" data-switcher={opening ? panelId(opening) : ''} data-match-days data-today={BUILD_DAY}>
+<div class="match-days" data-match-days data-today={BUILD_DAY} data-opening={opening ?? ''} data-fragments={href('matchs/jours/')}>
   <div class="chips-bar">
     <div class="wrap match-filter-wrap" data-match-filter hidden>
       <div class="match-filter" role="group" aria-label="Poules affichées">
@@ -54,104 +49,109 @@ const newDay = (date: string) => {
         }
       </div>
     </div>
-    <nav aria-label="Choisir un jour">
-      <ul class="chips chips-days wrap">
-        {
-          previous && (
-            <li>
-              <a class="chip-week" href={href(previous.path)} aria-label={previous.label}>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6" /></svg>
-              </a>
-            </li>
-          )
-        }
-        {
-          days.map(({ day, matches }, i) => (
-            <>
-              {(i === 0 || day.slice(0, 7) !== days[i - 1]!.day.slice(0, 7)) && (
-                <li class="chips-label" aria-hidden="true">{month.format(noon(day))}</li>
-              )}
-              <li>
-                <a
-                  href={`#${panelId(day)}`}
-                  data-switch
-                  data-day={day}
-                  class:list={[
-                    'chip-day',
-                    { 'is-today': day === BUILD_DAY, 'is-empty': matches.length === 0, 'is-week-start': i > 0 && weekOf(day).start !== weekOf(days[i - 1]!.day).start },
-                  ]}
-                  aria-label={dayLabel(day, BUILD_DAY, matches.length, missing(matches))}
-                >
-                  <span class="chip-weekday">{day === BUILD_DAY ? 'Auj.' : weekday.format(noon(day))}</span>
-                  <span class="chip-number">{String(Number(day.slice(8, 10)))}</span>
-                  <span class="chip-count" aria-hidden="true">{dayFigure(day, BUILD_DAY, matches.length, missing(matches))}</span>
-                </a>
-              </li>
-            </>
-          ))
-        }
-        {
-          next && (
-            <li>
-              <a class="chip-week" href={href(next.path)} aria-label={next.label}>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
-              </a>
-            </li>
-          )
-        }
-      </ul>
-    </nav>
+    <div class="wrap day-strip">
+      <button type="button" class="strip-button" data-open-calendar aria-label="Choisir une date dans le calendrier" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d={icon.calendar} /></svg>
+      </button>
+      <button type="button" class="strip-button strip-arrow" data-strip-scroll="-1" aria-label="Jours précédents" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d={icon.previous} /></svg>
+      </button>
+      <nav aria-label="Choisir un jour">
+        <ul class="chips chips-days">
+          {
+            allDays.map(({ day, matches }, i) => (
+              <>
+                {(i === 0 || day.slice(0, 7) !== allDays[i - 1]!.day.slice(0, 7)) && (
+                  <li class="chips-label" aria-hidden="true">
+                    {month.format(noon(day))}
+                  </li>
+                )}
+                <li>
+                  <a
+                    href={dayHref(day)}
+                    data-goto-day={day}
+                    data-week={weekOf(day).start}
+                    data-pools={poolsOf(matches)}
+                    data-missing={missingPoolsOf(matches)}
+                    class:list={[
+                      'chip-day',
+                      {
+                        'is-today': day === BUILD_DAY,
+                        'is-empty': matches.length === 0,
+                        'is-week-start': i > 0 && weekOf(day).start !== weekOf(allDays[i - 1]!.day).start,
+                      },
+                    ]}
+                    aria-label={dayLabel(day, BUILD_DAY, matches.length, missing(matches))}
+                  >
+                    <span class="chip-weekday">{day === BUILD_DAY ? 'Auj.' : weekday.format(noon(day))}</span>
+                    <span class="chip-number">{String(Number(day.slice(8, 10)))}</span>
+                    <span class="chip-count" aria-hidden="true">
+                      {dayFigure(day, BUILD_DAY, matches.length, missing(matches))}
+                    </span>
+                  </a>
+                </li>
+              </>
+            ))
+          }
+        </ul>
+      </nav>
+      <button type="button" class="strip-button strip-arrow" data-strip-scroll="1" aria-label="Jours suivants" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d={icon.next} /></svg>
+      </button>
+    </div>
   </div>
 
   <div class="wrap" data-day-panels>
-    {
-      days.map(({ day, matches, moved }) => {
-        const following = matches.length === 0 ? nextMatchDay(season, day) : null;
-        return (
-          <section id={panelId(day)} data-panel class="day-panel" aria-labelledby={`${panelId(day)}-titre`}>
-            <h2 id={`${panelId(day)}-titre`} class="day-title">
-              {longDay(day)}
-            </h2>
-            {matches.length === 0 && (
-              <p class="empty">
-                Pas de match ce jour-là.
-                {following && (
-                  <>
-                    {' '}Prochains matchs le{' '}
-                    {inPage(following) ? (
-                      <a href={`#${panelId(following)}`} data-switch>
-                        {longDay(following)}
-                      </a>
-                    ) : (
-                      <a href={href(dayPath(following, BUILD_DAY))}>{longDay(following)}</a>
-                    )}
-                    .
-                  </>
-                )}
-              </p>
-            )}
-            {matches.length > 0 && <p class="empty" data-pool-empty hidden />}
-            <div class="pool-groups">
-              {byPool(matches, moved).map(({ pool, rows }) => (
-                <div class="pool-group" data-pool-group={pool}>
-                  <h3 class="pool-group-title">
-                    <a href={href(`poules/${pool.toLowerCase()}/`)}>Poule {pool}</a>
-                    <span class="my-tag">Ma poule</span>
-                  </h3>
-                  <ul class="match-list">
-                    {rows.map(({ match, moved: isMoved }) =>
-                      isMoved ? <MovedMatchRow match={match} teams={teams} newDay={newDay(match.date)} /> : <MatchRow match={match} teams={teams} />,
-                    )}
-                  </ul>
-                </div>
-              ))}
-            </div>
-          </section>
-        );
-      })
-    }
+    <p class="empty day-status" data-day-status hidden></p>
+    <DayPanels season={season} days={days} />
   </div>
 
+  <dialog class="picker calendar" data-calendar aria-labelledby="calendrier-titre" tabindex="-1">
+    <div class="picker-inner">
+      <div class="picker-head">
+        <h2 id="calendrier-titre">Choisir une date</h2>
+        <button type="button" class="calendar-today" data-calendar-today>Aujourd’hui</button>
+        <button type="button" class="picker-close" data-close-calendar aria-label="Fermer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
+        </button>
+      </div>
+      <div class="calendar-weekdays" aria-hidden="true">
+        {['L', 'M', 'M', 'J', 'V', 'S', 'D'].map((letter) => <span>{letter}</span>)}
+      </div>
+      <div class="calendar-months">
+        {
+          months.map(({ key, label, offset, days: monthDays }) => (
+            <section class="calendar-month" data-month={key} aria-label={label}>
+              <h3>{label}</h3>
+              <div class="calendar-grid">
+                {Array.from({ length: offset }, () => (
+                  <span aria-hidden="true" />
+                ))}
+                {monthDays.map((day) => {
+                  const matches = byDay.get(day)?.matches ?? [];
+                  const number = String(Number(day.slice(8, 10)));
+                  return matches.length > 0 ? (
+                    <a
+                      class:list={['cal-day', { 'is-today': day === BUILD_DAY }]}
+                      href={dayHref(day)}
+                      data-goto-day={day}
+                      data-pools={poolsOf(matches)}
+                      data-missing={missingPoolsOf(matches)}
+                      aria-label={dayLabel(day, BUILD_DAY, matches.length, missing(matches))}
+                    >
+                      {number}
+                    </a>
+                  ) : (
+                    <span class:list={['cal-day', 'is-empty', { 'is-today': day === BUILD_DAY }]}>{number}</span>
+                  );
+                })}
+              </div>
+            </section>
+          ))
+        }
+      </div>
+    </div>
+  </dialog>
 </div>
 
 <script>

@@ -1,0 +1,18 @@
+---
+// The matches of one week, without a page around them: the matches page loads them when a day of that week is chosen.
+import DayPanels from '../../../components/DayPanels.astro';
+import { loadCurrentSeason } from '../../../lib/data.ts';
+import { addDays } from '../../../lib/dates.ts';
+import { matchDays, seasonWeeks } from '../../../lib/match-days.ts';
+
+export const partial = true;
+
+export function getStaticPaths() {
+  return seasonWeeks(loadCurrentSeason()).map((week) => ({ params: { week } }));
+}
+
+const season = loadCurrentSeason();
+const monday = Astro.params.week!;
+---
+
+<DayPanels season={season} days={matchDays(season, monday, addDays(monday, 6))} />

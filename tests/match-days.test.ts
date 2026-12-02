@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
+import { addDays } from '../site/lib/dates.ts';
 import { buildSeason } from '../site/lib/views.ts';
-import { dayFigure, dayLabel, dayPath, isMissingResult, matchDays, openingDay, seasonWeeks, weekPath } from '../site/lib/match-days.ts';
+import { calendarMonths, dayFigure, dayLabel, dayPath, isMissingResult, matchDays, openingDay, seasonDays, seasonWeeks } from '../site/lib/match-days.ts';
 import { CURRENT_POOL_FIXTURES, parseFixture } from './helpers.ts';
 
 const pools = CURRENT_POOL_FIXTURES.map((name) => parseFixture(name).data);
@@ -56,12 +57,28 @@ describe('days of the matches page', () => {
     expect(new Set(weeks.map((week, i) => (i === 0 ? 7 : (Date.parse(week) - Date.parse(weeks[i - 1]!)) / 86_400_000)))).toEqual(new Set([7]));
   });
 
-  it('links the weeks of the main page to it, the others to their own page', () => {
+  it('puts every day of the season in the day bar, whole weeks, weekends left out', () => {
+    const days = seasonDays(season).map(({ day }) => day);
+    const weeks = seasonWeeks(season);
+    expect(days[0]).toBe(weeks[0]);
+    expect(days.at(-1)).toBe(addDays(weeks.at(-1)!, 4));
+    expect(days.length).toBe(weeks.length * 5);
+  });
+
+  it('lays out calendar months, Monday first', () => {
+    const months = calendarMonths('2026-11-23', '2027-01-05');
+    expect(months.map(({ key, label }) => [key, label])).toEqual([
+      ['2026-11', 'novembre 2026'],
+      ['2026-12', 'décembre 2026'],
+      ['2027-01', 'janvier 2027'],
+    ]);
+    // 1 November 2026 is a Sunday, 1 December a Tuesday.
+    expect(months.map(({ offset }) => offset)).toEqual([6, 1, 4]);
+    expect(months.map(({ days }) => days.length)).toEqual([30, 31, 31]);
+  });
+
+  it('links the days of the main page to it, the others to the page of their week', () => {
     // The main page shows the previous, current and next weeks: 16 November to 6 December.
-    expect(weekPath('2026-11-16', TODAY)).toBe('matchs/#jour-2026-11-16');
-    expect(weekPath('2026-11-30', TODAY)).toBe('matchs/#jour-2026-11-30');
-    expect(weekPath('2026-11-09', TODAY)).toBe('matchs/semaine/2026-11-09/');
-    expect(weekPath('2026-12-07', TODAY)).toBe('matchs/semaine/2026-12-07/');
     expect(dayPath('2026-12-03', TODAY)).toBe('matchs/#jour-2026-12-03');
     expect(dayPath('2026-12-10', TODAY)).toBe('matchs/semaine/2026-12-07/#jour-2026-12-10');
   });

@@ -63,7 +63,7 @@
 - Page Matchs (02/12/2026, demande du propriétaire) : commune du gymnase sous chaque match (aussi sur les autres
   listes), plus de samedi ni de dimanche sans match dans la barre des jours, mois écrit dans la barre, matchs
   reportés à leur jour d'origine tant qu'ils n'ont pas de nouvelle date, « 10/12 » sous un jour passé dont des résultats manquent, une page par
-  semaine de la saison avec flèches, boutons de poule (toutes par défaut, le choix tient pendant la visite),
+  semaine de la saison, boutons de poule (toutes par défaut, le choix tient pendant la visite),
   glissement du doigt d'un jour à l'autre. Le glissement n'a pas pu être essayé sur un vrai téléphone.
 - Date d'origine des reports (02/12/2026, demande du propriétaire) : gardée par la collecte (`originalDate`), affichée
   « Initialement le … » dans les listes, date d'origine barrée sur la page du match. Retrouvée dans l'historique git pour 3 des 6 matchs
@@ -72,6 +72,12 @@
 - Page match (02/12/2026, demande du propriétaire) : statut « Reporté » seul, en orange comme dans les listes ;
   dans le face à face, pastille « Domicile » (avec une maison ; la maison seule sur les téléphones étroits) du côté de
   l'équipe qui recevait, au lieu de « chez … ».
+- Navigation dans les jours (02/12/2026, demande du propriétaire : les flèches qui changeaient de page et ne
+  montraient plus que 5 jours étaient pénibles) : une seule barre qui défile sur toute la saison (flèches et molette
+  à la souris), un calendrier des mois de la saison (jours de match marqués d'un point, suivant le filtre de poule,
+  bouton « Aujourd'hui »). La page garde trois semaines, les autres sont chargées à la demande (fragments
+  `/matchs/jours/<lundi>/`, 31 de 15 à 40 Ko). Essayé dans un navigateur piloté : choix d'un jour lointain,
+  calendrier, glissement vers une semaine non chargée. À essayer sur un vrai téléphone.
 - Filtre de la page Matchs (02/12/2026, demande du propriétaire) : commande segmentée « Toutes », A à F, dans la
   barre collante au-dessus des jours, étiquette « Ma poule » collée à la lettre de la poule de l'équipe suivie. Une seule poule affichée : plus de cadre ni d'étiquette
   « Ma poule » sur sa liste. Un choix « Mon équipe » a été essayé puis retiré le même jour.
@@ -79,7 +85,7 @@
   avec un lien « Déplacé au … » vers la nouvelle date, puis « Joué le … » une fois le match rejoué (rappel gardé).
 - Image d'aperçu de chaque match (01/12/2026) : 770 images de 15 à 30 Ko (19 Mo en tout), dessinées à chaque
   construction. La construction est réglée sur 4 pages à la fois : 21 s au lieu de 55 s. À essayer dans WhatsApp.
-- `npm test` (349 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
+- `npm test` (353 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
 - Dernière mise à jour : 02/12/2026
 
 ## Questions ouvertes

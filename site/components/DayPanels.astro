@@ -1,0 +1,74 @@
+---
+import MatchRow from './MatchRow.astro';
+import MovedMatchRow from './MovedMatchRow.astro';
+import { BUILD_DAY, href } from '../lib/data.ts';
+import { dayOf, longDay } from '../lib/dates.ts';
+import { dayPath, type MatchDay } from '../lib/match-days.ts';
+import { nextMatchDay, type DatedMatch, type SeasonView } from '../lib/views.ts';
+
+interface Props {
+  season: SeasonView;
+  days: MatchDay[];
+}
+
+/** The matches of some days, one section per day. Also served alone, a week at a time, for the matches page to load. */
+const { season, days } = Astro.props;
+const teams = new Map([...season.teamById].map(([id, { team }]) => [id, team]));
+const panelId = (day: string): string => `jour-${day}`;
+// Links to another day: within these days, or to the page of that day (without JavaScript).
+const dayLink = (day: string) => ({
+  href: days.some((d) => d.day === day) ? `#${panelId(day)}` : href(dayPath(day, BUILD_DAY)),
+  day,
+});
+// The reminder of a moved match sits among the others at its original time.
+const byPool = (matches: DatedMatch[], moved: DatedMatch[]) => {
+  const rows = [
+    ...matches.map((m) => ({ ...m, time: m.match.date, moved: false })),
+    ...moved.map((m) => ({ ...m, time: m.match.postponed!.originalDate!, moved: true })),
+  ].sort((a, b) => a.time.localeCompare(b.time));
+  return [...new Set(rows.map((m) => m.pool))].sort().map((pool) => ({ pool, rows: rows.filter((m) => m.pool === pool) }));
+};
+---
+
+{
+  days.map(({ day, matches, moved }) => {
+    const following = matches.length === 0 ? nextMatchDay(season, day) : null;
+    return (
+      <section id={panelId(day)} data-panel class="day-panel" aria-labelledby={`${panelId(day)}-titre`}>
+        <h2 id={`${panelId(day)}-titre`} class="day-title">
+          {longDay(day)}
+        </h2>
+        {matches.length === 0 && (
+          <p class="empty">
+            Pas de match ce jour-là.
+            {following && (
+              <>
+                {' '}Prochains matchs le{' '}
+                <a href={dayLink(following).href} data-goto-day={following}>
+                  {longDay(following)}
+                </a>
+                .
+              </>
+            )}
+          </p>
+        )}
+        {matches.length > 0 && <p class="empty" data-pool-empty hidden />}
+        <div class="pool-groups">
+          {byPool(matches, moved).map(({ pool, rows }) => (
+            <div class="pool-group" data-pool-group={pool}>
+              <h3 class="pool-group-title">
+                <a href={href(`poules/${pool.toLowerCase()}/`)}>Poule {pool}</a>
+                <span class="my-tag">Ma poule</span>
+              </h3>
+              <ul class="match-list">
+                {rows.map(({ match, moved: isMoved }) =>
+                  isMoved ? <MovedMatchRow match={match} teams={teams} newDay={dayLink(dayOf(match.date))} /> : <MatchRow match={match} teams={teams} />,
+                )}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </section>
+    );
+  })
+}

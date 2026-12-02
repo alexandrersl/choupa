@@ -655,17 +655,44 @@ h2 {
   margin-left: 0.5rem;
 }
 
-.chip-week {
+/* Matches page: the day bar scrolls through the whole season, faded at its edges. */
+
+.day-strip {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.day-strip nav {
+  flex: 1;
+  min-width: 0;
+}
+
+.chips-days {
+  position: relative;
+  padding-inline: 0.75rem;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 1rem, #000 calc(100% - 1rem), transparent);
+  mask-image: linear-gradient(to right, transparent, #000 1rem, #000 calc(100% - 1rem), transparent);
+}
+
+.strip-button {
   display: grid;
+  flex: none;
   place-items: center;
   width: 2.25rem;
   height: 2.25rem;
-  border-radius: 999px;
   border: 1px solid var(--line);
+  border-radius: 999px;
   background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
 }
 
-.chip-week svg {
+.strip-button:hover {
+  border-color: var(--muted);
+}
+
+.strip-button svg {
   width: 1.1rem;
   height: 1.1rem;
   fill: none;
@@ -675,12 +702,11 @@ h2 {
   stroke-linejoin: round;
 }
 
-.chips li:has(.chip-week):first-child {
-  margin-right: 0.3rem;
-}
-
-.chips li:has(.chip-week):last-child {
-  margin-left: 0.3rem;
+/* On touch screens the bar is swiped: no arrows. */
+@media (hover: none) {
+  .strip-arrow {
+    display: none;
+  }
 }
 
 /* Matches page: all pools, or a single one */
@@ -2995,6 +3021,112 @@ h2 {
   .picker-foot {
     padding-bottom: calc(0.9rem + env(safe-area-inset-bottom));
   }
+}
+
+/* Calendar of the matches page: the months of the season one under the other, days with matches marked. */
+
+@media (min-width: 48rem) {
+  .calendar {
+    width: min(24rem, 100% - 1.5rem);
+  }
+}
+
+.calendar-today {
+  margin-left: auto;
+  margin-right: 0.5rem;
+  padding: 0.45rem 0.85rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--fill);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.calendar-weekdays,
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.2rem;
+}
+
+.calendar-weekdays {
+  padding: 0.25rem 1rem 0.5rem;
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.calendar-months {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 0 1rem 1.5rem;
+  overscroll-behavior: contain;
+}
+
+.calendar-month {
+  padding-top: 1.25rem;
+}
+
+.calendar-month h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.calendar-month h3::first-letter {
+  text-transform: uppercase;
+}
+
+.cal-day {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border-radius: 999px;
+  color: var(--ink);
+  font-size: 0.95rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+a.cal-day:hover {
+  text-decoration: none;
+  background: var(--fill);
+}
+
+/* A dot under the days with matches. */
+a.cal-day::after {
+  content: '';
+  position: absolute;
+  bottom: 18%;
+  width: 0.3rem;
+  height: 0.3rem;
+  border-radius: 999px;
+  background: currentColor;
+}
+
+.cal-day.is-empty {
+  color: var(--muted);
+  font-weight: 450;
+}
+
+a.cal-day.is-empty::after {
+  display: none;
+}
+
+.cal-day.is-today {
+  box-shadow: inset 0 0 0 1.5px var(--accent);
+}
+
+a.cal-day.is-selected {
+  background: var(--ink);
+  color: var(--bg);
 }
 
 /* Stars of the clubs page */

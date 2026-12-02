@@ -1,9 +1,9 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import MatchDays from '../../../components/MatchDays.astro';
-import { BUILD_DAY, href, loadCurrentSeason } from '../../../lib/data.ts';
+import { href, loadCurrentSeason } from '../../../lib/data.ts';
 import { addDays, longDay } from '../../../lib/dates.ts';
-import { matchDays, seasonWeeks, weekPath } from '../../../lib/match-days.ts';
+import { matchDays, seasonWeeks } from '../../../lib/match-days.ts';
 
 export function getStaticPaths() {
   return seasonWeeks(loadCurrentSeason()).map((week) => ({ params: { week } }));
@@ -11,9 +11,6 @@ export function getStaticPaths() {
 
 const monday = Astro.params.week!;
 const season = loadCurrentSeason();
-const weeks = seasonWeeks(season);
-const neighbour = (day: string) =>
-  weeks.includes(day) ? { path: weekPath(day, BUILD_DAY), label: `Semaine du ${longDay(day)}` } : null;
 ---
 
 <Base
@@ -28,10 +25,5 @@ const neighbour = (day: string) =>
     </p>
   </div>
 
-  <MatchDays
-    season={season}
-    days={matchDays(season, monday, addDays(monday, 6))}
-    previous={neighbour(addDays(monday, -7))}
-    next={neighbour(addDays(monday, 7))}
-  />
+  <MatchDays season={season} days={matchDays(season, monday, addDays(monday, 6))} />
 </Base>

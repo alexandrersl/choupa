@@ -7,8 +7,8 @@ import { href, matchPath } from '../lib/data.ts';
 interface Props {
   match: Match;
   teams: Map<string, Team>;
-  /** Where the matches of its new day are listed. */
-  newDay: { href: string; inPage: boolean };
+  /** Link to the matches of its new day. */
+  newDay: { href: string; day: string };
 }
 
 /** Reminder of a moved match on the day it was first planned, greyed, leading to its new day. */
@@ -39,7 +39,7 @@ const when = shortDay(dayOf(match.date));
     }
   </div>
   <div class="m-foot">
-    <a class="m-moved-link" href={newDay.href} data-switch={newDay.inPage ? '' : undefined}>
+    <a class="m-moved-link" href={newDay.href} data-goto-day={newDay.day}>
       {played ? `Joué le ${when}` : `Déplacé au ${when}`}
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
     </a>
