@@ -17,7 +17,13 @@ if (root && data) {
   const down = Number(body.dataset.down);
   const count = root.querySelector<HTMLElement>('[data-sim-count]')!;
   const reset = root.querySelector<HTMLButtonElement>('[data-sim-reset]')!;
-  const mine = localStorage.getItem('volley37-team');
+  const mine = (() => {
+    try {
+      return localStorage.getItem('volley37-team');
+    } catch {
+      return null;
+    }
+  })();
   const mineRank = root.querySelector<HTMLElement>('[data-sim-mine-rank]')!;
   const ordinal = (n: number): string => (n === 1 ? '1er' : `${n}e`);
 
