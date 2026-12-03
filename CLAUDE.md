@@ -137,7 +137,9 @@ Le barème est celui de l'article 13 du règlement 2025-2026 (`docs/rules-2025-2
 départage ensuite, constaté sur 10 égalités des archives).
 Le classement affiché par le site source est collecté séparément et sert uniquement de contrôle :
 `npm run scrape` le compare au nôtre et échoue sans rien écrire au moindre écart, et un test fait de même
-sur les copies de référence. Un écart est signalé, jamais corrigé en silence.
+sur les copies de référence. Un écart est signalé, jamais corrigé en silence. Seule exception : l'ordre d'équipes
+égales sur tous les critères connus (au début de la saison, toutes les équipes à 0 point, rangées chez nous par
+nom), un avertissement tant qu'elles occupent les mêmes places.
 
 ## Tests
 

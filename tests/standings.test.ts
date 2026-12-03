@@ -25,6 +25,26 @@ describe('recomputed standings against the standings shown by the source site', 
     expect(compareWithSite(computeStandings(data), swapped).differences).toHaveLength(2);
   });
 
+  it('still stops on a real difference of the points ranking', () => {
+    const { data, siteStandings } = parseFixture('poule-e.html');
+    const first = siteStandings.find((row) => row.rank === 1)!.name;
+    const last = siteStandings.find((row) => row.rank === siteStandings.length)!.name;
+    const swapped = siteStandings.map((row) =>
+      row.name === first ? { ...row, rank: siteStandings.length } : row.name === last ? { ...row, rank: 1 } : row,
+    );
+    expect(compareWithSite(computeStandings(data), swapped).differences).toHaveLength(2);
+  });
+
+  it('before the first result, another order of the fully tied teams is a warning', () => {
+    const { data } = parseFixture('poule-e.html');
+    const notStarted = { ...data, matches: data.matches.map((m) => ({ ...m, status: 'scheduled' as const, sets: [], score: null, forfeit: null })) };
+    const ours = computeStandings(notStarted);
+    const reversed = ours.map((row) => ({ ...row, rank: ours.length + 1 - row.rank, ratioRank: ours.length + 1 - row.ratioRank }));
+    const { differences, warnings } = compareWithSite(ours, reversed);
+    expect(differences).toEqual([]);
+    expect(warnings).toEqual([expect.stringMatching(/^égalité parfaite aux points entre /), expect.stringMatching(/^égalité à la moyenne entre /)]);
+  });
+
   // Two 2009 forfeits were declared after the match: the published score (0-3) contradicts the set details.
   it('archive-2009-poule-a.html: identical, the published score of forfeits prevailing over the set details', () => {
     const { data, siteStandings } = parseFixture('archive-2009-poule-a.html');
