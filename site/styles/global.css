@@ -221,12 +221,13 @@ h2 {
 
 .tag {
   display: inline-block;
-  padding: 0.1rem 0.5rem;
+  padding: 0.15rem 0.5rem;
   border-radius: 999px;
   background: var(--fill);
   color: var(--muted);
   font-size: 0.75rem;
   font-weight: 550;
+  line-height: 1.2;
   white-space: nowrap;
 }
 
@@ -5359,7 +5360,8 @@ a:has(> .badge):hover > span:not(.badge, .scoreboard-side) {
 .my-tag {
   display: none;
   margin-left: 0.5rem;
-  padding: 0.1rem 0.55rem;
+  padding: 0.15rem 0.55rem;
+  line-height: 1.2;
   border-radius: 999px;
   background: var(--accent);
   color: var(--surface);
@@ -5371,6 +5373,18 @@ a:has(> .badge):hover > span:not(.badge, .scoreboard-side) {
 
 .hero-title .my-tag {
   font-size: 0.8rem;
+}
+
+/*
+ * Small labels (`.tag` and `.my-tag`): their own line height, whatever the text around, and where supported the box trimmed to the
+ * capitals and the baseline, so that the text sits in the middle whatever the font metrics.
+ */
+@supports (text-box: trim-both cap alphabetic) {
+  .tag,
+  .my-tag {
+    padding-block: 0.45em;
+    text-box: trim-both cap alphabetic;
+  }
 }
 
 /* Titles holding a label: label and text centred on one line. */
