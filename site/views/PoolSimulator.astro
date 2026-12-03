@@ -41,12 +41,12 @@ const when = (date: string, waiting: boolean): string =>
       Choisissez le résultat des matchs restants : le classement se recalcule avec le barème du championnat. C’est un
       jeu, rien n’est envoyé ni publié.
     </p>
-    <p class="empty" data-sim-nojs>Le simulateur a besoin de JavaScript.</p>
-
     {
       rounds.length === 0 ? (
         <p class="empty">Tous les matchs de la poule ont un résultat.</p>
       ) : (
+        <>
+        <p class="empty" data-sim-nojs>Le simulateur a besoin de JavaScript.</p>
         <div class="sim-layout" data-simulator={pool.pool} hidden>
           <section class="sim-table" aria-labelledby="sim-classement">
             <div class="section-head">
@@ -149,6 +149,7 @@ const when = (date: string, waiting: boolean): string =>
           </section>
           <p class="sim-mine-rank" data-sim-mine-rank aria-hidden="true" hidden></p>
         </div>
+        </>
       )
     }
     <script type="application/json" data-sim-pool set:html={JSON.stringify(simulatorData(pool))} />
