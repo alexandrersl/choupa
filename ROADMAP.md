@@ -17,13 +17,13 @@
 - Étape en cours : 4 (automatisation), mise en place le 30/11/2026. Reste à constater le critère : un résultat
   saisi un soir de match doit apparaître sur le site sans intervention.
 - Collecte automatique (`.github/workflows/collect.yml`) : toutes les 30 minutes les soirs de semaine
-  (22 h à 0 h 30 en hiver), toutes les 2 heures en journée. Commit et redéploiement seulement si `data/` change.
+  (22 h 07 à 0 h 37 en hiver), toutes les 2 heures en journée (7 h 17 à 21 h 17). Commit et redéploiement seulement si `data/` change.
   En cas d'échec, une issue « La collecte automatique échoue » est ouverte (e-mail de GitHub au propriétaire)
   et se ferme seule à la collecte réussie suivante.
 - Déploiement : les fichiers CSS et JavaScript des 7 derniers jours sont gardés à côté des nouveaux (cache
   d'Actions). Sans eux, une page gardée en cache par le navigateur (10 min sur GitHub Pages) juste avant un
   déploiement s'affichait sans mise en forme : son ancienne feuille de style n'existait plus (constaté le 01/12/2026).
-- Le site est aussi reconstruit chaque matin à 5 h 30 (heure d'hiver) : « aujourd'hui » et « cette semaine »
+- Le site est aussi reconstruit chaque matin à 5 h 43 (heure d'hiver) : « aujourd'hui » et « cette semaine »
   sont calculés au moment de la construction.
 - Le projet tourne sur Node 26 (LTS en cours, `.nvmrc`). Astro 7 exige Node 22.23 ou plus.
   Sur la machine de développement, Node 26 est installé avec nvm sans changer la version par défaut :
@@ -37,7 +37,9 @@
   un changement d'adresse obligera à réinstaller.
 - Collecte automatique irrégulière : du 30/11 à 11 h au 01/12 à 9 h, un seul passage planifié sur une douzaine
   attendus (01/12 à 2 h 10, qui a bien publié un résultat de la poule C). La reconstruction du matin passe avec
-  8 à 10 h de retard. À observer ; pistes : horaires décalés de l'heure pile, déclenchement par un service extérieur.
+  8 à 10 h de retard. Du 30/11 à 12 h au 03/12 à 7 h : 6 collectes sur une quarantaine attendues, et un retard
+  du matin passé à 23 h 30. Essai le 03/12/2026 : horaires décalés de l'heure pile et de la demie, les plus
+  demandées sur GitHub (minutes 7, 17, 37 et 43). Si ça ne suffit pas : déclenchement par un service extérieur.
 - Étape 5 terminée le 01/12/2026 : pages Le championnat et Règlement, historique de chaque équipe
   saison par saison. Reste la relecture des deux pages de texte par le propriétaire.
 - Carte des clubs (01/12/2026, demande du propriétaire hors étapes, à la place de la page Gymnases) : sur la page
@@ -247,8 +249,8 @@ Critère : l'abonnement fonctionne dans Google Agenda et sur iPhone, et un repor
 - [x] Workflow planifié : collecte, commit seulement si `data/` change, déploiement.
       Le déploiement est appelé par la collecte : un push fait par un workflow ne déclenche pas les autres.
 - [x] Fréquence : plus souvent les soirs de match, rarement le reste du temps. Les matchs se jouent du lundi
-      au vendredi (20 h à 21 h) : toutes les 30 min de 22 h à 0 h 30 (heure d'hiver) du lundi au vendredi,
-      toutes les 2 h de 7 h à 21 h tous les jours. Au plus 14 collectes de 8 pages par jour.
+      au vendredi (20 h à 21 h) : toutes les 30 min de 22 h 07 à 0 h 37 (heure d'hiver) du lundi au vendredi,
+      toutes les 2 h de 7 h 17 à 21 h 17 tous les jours. Au plus 14 collectes de 8 pages par jour.
 - [x] Alerte en cas d'échec de la collecte : une seule issue ouverte à la fois, mise à jour, fermée au retour
       à la normale. Les avertissements (égalité à la moyenne…) n'ouvrent pas d'issue.
 - [x] Parade à la désactivation des workflows planifiés après 60 jours sans activité : le 1er de chaque mois,

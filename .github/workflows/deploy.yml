@@ -5,7 +5,7 @@ on:
     branches: [main]
   # "Today" and "this week" on the pages are computed at build time: rebuild every morning.
   schedule:
-    - cron: '30 4 * * *'
+    - cron: '43 4 * * *'
   workflow_dispatch:
   # Called by the collection workflow after it commits new data: pushes made by a workflow
   # do not trigger other workflows, so the "push" trigger above would not fire.
