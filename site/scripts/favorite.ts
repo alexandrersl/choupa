@@ -5,6 +5,8 @@
  * (dialog) or the button of a team page. Without JavaScript nothing changes and
  * the "choose my team" links lead to the clubs page.
  */
+import { followedTeam } from '../lib/followed.ts';
+
 const KEY = 'volley37-team';
 
 /** Pool and club of each team of the current season, written in every page by the team picker. */
@@ -12,12 +14,18 @@ const teamIndex: Record<string, [string, string]> = JSON.parse(
   document.querySelector('script[data-team-index]')?.textContent || '{}',
 );
 
-function read(): string | null {
+function stored(): string | null {
   try {
     return localStorage.getItem(KEY);
   } catch {
     return null;
   }
+}
+
+function read(): string | null {
+  const teamId = followedTeam(stored(), teamIndex);
+  if (teamId !== stored()) write(teamId);
+  return teamId;
 }
 
 function write(teamId: string | null): void {
@@ -68,20 +76,31 @@ function highlight(followed: string | null): void {
   mark('[data-club-group]', club, 'clubGroup', 'is-my-club');
 }
 
-/** The home page loads the "my team" block of the followed team (one static file per team). */
+/**
+ * The home page loads the "my team" block of the followed team (one static file per team). A team
+ * without a block (404) is forgotten and the general home page comes back.
+ */
 async function loadMyTeam(slot: HTMLElement, teamId: string): Promise<void> {
   if (slot.dataset.loaded === teamId) return;
   slot.dataset.loaded = teamId;
   try {
     const response = await fetch(`${slot.dataset.src}${encodeURIComponent(teamId)}/`);
+    if (slot.dataset.loaded !== teamId) return;
+    if (response.status === 404) {
+      choose(null);
+      return;
+    }
     if (!response.ok) throw new Error(String(response.status));
     const html = await response.text();
     if (slot.dataset.loaded !== teamId) return;
     slot.innerHTML = html;
     document.dispatchEvent(new Event('volley37:content'));
   } catch {
+    if (slot.dataset.loaded !== teamId) return;
     slot.dataset.loaded = '';
-    slot.innerHTML = '<p class="mine-loading">Impossible d’afficher votre équipe pour le moment. <a href="">Réessayer</a></p>';
+    slot.innerHTML =
+      '<p class="mine-loading">Impossible d’afficher votre équipe pour le moment. <a href="">Réessayer</a> · ' +
+      '<button type="button" class="link-button" data-open-picker>Changer d’équipe</button></p>';
   }
   highlight(teamId);
 }
