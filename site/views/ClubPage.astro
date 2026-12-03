@@ -106,7 +106,7 @@ const figures = clubFigures(club, (pool) => seasonZones(season, pool));
                     {form.length === 0 ? (
                       <small>Aucun match</small>
                     ) : (
-                      <span class="form" aria-label={form.map((r) => (r === 'V' ? 'victoire' : 'défaite')).join(', ')}>
+                      <span class="form" aria-label={`du plus ancien au plus récent : ${form.map((r) => (r === 'V' ? 'victoire' : 'défaite')).join(', ')}`} title="Du plus ancien au plus récent (souligné)">
                         {form.map((r) => (
                           <span class:list={['form-dot', 'form-dot-small', r === 'V' ? 'is-won' : 'is-lost']} aria-hidden="true">{r}</span>
                         ))}
