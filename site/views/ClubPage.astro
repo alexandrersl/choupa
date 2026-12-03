@@ -23,6 +23,13 @@ const teams = new Map([...season.teamById].map(([id, { team }]) => [id, team]));
 const ordinal = (n: number): string => (n === 1 ? '1er' : `${n}e`);
 const pools = [...new Set(club.teams.map(({ pool }) => pool.pool))].sort();
 const figures = clubFigures(club, (pool) => seasonZones(season, pool));
+const teamsWord = (n: number): string => (n === 1 ? '1 équipe' : `${n} équipes`);
+const zoneLine = [
+  figures.up > 0 && `${teamsWord(figures.up)} en place de montée`,
+  figures.down > 0 && `${teamsWord(figures.down)} en place de descente`,
+]
+  .filter(Boolean)
+  .join(', ');
 ---
 
 <Base
@@ -60,22 +67,14 @@ const figures = clubFigures(club, (pool) => seasonZones(season, pool));
           <dt>Victoires</dt>
           <dd>{figures.won}<small> sur {figures.played}</small></dd>
         </div>
-        {
-          current ? (
-            <div>
-              <dt>Montée / descente</dt>
-              <dd aria-label={`${figures.up} en place de montée, ${figures.down} en place de descente`}>
-                {figures.up}<small> / </small>{figures.down}
-              </dd>
-            </div>
-          ) : (
-            <div>
-              <dt>Meilleur rang</dt>
-              <dd>{ordinal(figures.best.rank)}<small> poule {figures.best.pool}</small></dd>
-            </div>
-          )
-        }
+        <div>
+          <dt>Meilleur rang</dt>
+          <dd>{ordinal(figures.best.rank)}<small> poule {figures.best.pool}</small></dd>
+        </div>
       </dl>
+      {
+        current && zoneLine && <p class="hero-note">{zoneLine}</p>
+      }
     </div>
   </header>
 

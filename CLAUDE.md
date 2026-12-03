@@ -190,10 +190,10 @@ sur les copies de référence. Un écart est signalé, jamais corrigé en silenc
   « Voir le classement » et « Voir les matchs »), `/poules/<lettre>/` (classement ; pour
   l'équipe suivie, son écart en points aux places de montée et de descente ; barème replié ; « Parcours » : le rang
   de chaque équipe à la fin de chaque journée, en SVG dessiné à la construction, lignes grises, celle de l'équipe
-  suivie en couleur, celle d'une équipe touchée en noir, `site/lib/pool-insights.ts`) et `.../matchs/`,
+  suivie en couleur (sans équipe suivie, celle du premier en noir), celle d'une équipe touchée en noir, `site/lib/pool-insights.ts`) et `.../matchs/`,
   `/clubs/` et `/clubs/<club>/` (sélecteur de saison en haut à droite, sur la ligne de la pastille du club sur
-  téléphone ; bilan : équipes, victoires, équipes en place de montée et de descente, ou meilleur rang dans les
-  archives ; prochains matchs et derniers résultats côte à côte sur grand écran, l'un ou l'autre sur téléphone avec
+  téléphone ; bilan : équipes, victoires, meilleur rang, et une phrase sur les équipes en place de montée ou de
+  descente (saison en cours, s'il y en a) ; prochains matchs et derniers résultats côte à côte sur grand écran, l'un ou l'autre sur téléphone avec
   « À venir / Résultats »), `/equipes/<équipe>/`, `/matchs/<match>/`, `/calendriers/<équipe>.ics`
   (abonnement au calendrier complet d'une équipe ; pas d'ajout d'un match seul, choix du 30/11/2026).
   Pages d'information, sans lien dans le site (accessibles par leur adresse seulement, choix du propriétaire

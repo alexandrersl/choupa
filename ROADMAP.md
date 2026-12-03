@@ -105,7 +105,9 @@
   numéro « (2058) » masqué dans les noms ; libellés « Ce soir », « Demain », « Dans 4 jours », « Résultat en attente »
   (prochain match, accueil) et prochains matchs avant les résultats à l'accueil un jour de match ; carte d'abonnement
   au calendrier descendue en bas et repliée une fois utilisée ; forme lue du plus ancien au plus récent, le plus
-  récent souligné, avec une phrase sur la page équipe et la vue Forme d'une poule.
+  récent souligné, avec une phrase sur la page équipe et la vue Forme d'une poule ; page club : « Meilleur rang » à la
+  place de « Montée / descente 0 / 0 », les places de montée et de descente en une phrase s'il y en a ; « Parcours » : la
+  ligne du premier en noir sans équipe suivie ; page équipe rattachée à l'onglet Classements.
 - Rappel des matchs déplacés (02/12/2026, demande du propriétaire) : au jour d'origine, une ligne grisée avec l'heure d'origine et « Reporté »
   avec un lien « Déplacé au … » vers la nouvelle date, puis « Joué le … » une fois le match rejoué (rappel gardé).
 - Image d'aperçu de chaque match (01/12/2026) : 770 images de 15 à 30 Ko (19 Mo en tout), dessinées à chaque

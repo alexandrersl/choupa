@@ -10,8 +10,8 @@ interface Props {
 }
 
 /**
- * Rank of each team round after round, drawn at build time. Lines are grey; the followed team's line stands out,
- * and so does the line of a team whose name is pointed at or touched.
+ * Rank of each team round after round, drawn at build time. Lines are grey; the followed team's line stands out
+ * (the leader's, without a followed team), and so does the line of a team whose name is pointed at or touched.
  */
 const { history, teams, zones } = Astro.props;
 const { labels, series } = history;
@@ -36,8 +36,8 @@ const focus = series
     <svg viewBox={`0 0 100 ${rows}`} preserveAspectRatio="none">
       {series.map((_, i) => <line class="rank-grid" x1="0" x2="100" y1={i + 0.5} y2={i + 0.5} />)}
       {
-        series.map(({ team, name, ranks }) => (
-          <polyline class="rank-line" data-team={team} data-rank-line={team} points={points(ranks)}>
+        series.map(({ team, name, ranks }, i) => (
+          <polyline class:list={['rank-line', { 'is-leader': i === 0 }]} data-team={team} data-rank-line={team} points={points(ranks)}>
             <title>{`${name} : ${ranks.map(ordinal).join(', ')}`}</title>
           </polyline>
         ))
@@ -45,8 +45,8 @@ const focus = series
     </svg>
     <ol class="rank-labels">
       {
-        series.map(({ team, name }) => (
-          <li data-team={team} data-rank-label={team} tabindex="-1">
+        series.map(({ team, name }, i) => (
+          <li class:list={{ 'is-leader': i === 0 }} data-team={team} data-rank-label={team} tabindex="-1">
             <TeamBadge team={teams.get(team)!} />
             <span>{name}</span>
           </li>

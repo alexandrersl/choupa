@@ -1319,6 +1319,15 @@ h2 {
   stroke-width: 3px;
 }
 
+.rank-chart:not(:has(.rank-line.is-mine)) .rank-line.is-leader {
+  stroke: var(--ink);
+  stroke-width: 2.5px;
+}
+
+.rank-chart:not(:has(.rank-line.is-mine)) .rank-labels li.is-leader span:last-child {
+  font-weight: 650;
+}
+
 .rank-chart:has(.rank-labels li:is(:hover, :focus)) .rank-line {
   opacity: 0.35;
 }
@@ -5523,4 +5532,10 @@ a:has(> .badge):hover > span:not(.badge, .scoreboard-side) {
 
 .form-hint {
   margin-top: 0.5rem;
+}
+
+.hero-note {
+  margin: 0.6rem 0 0;
+  color: var(--muted);
+  font-size: 0.88rem;
 }
