@@ -1,5 +1,6 @@
 ---
 import { href, loadCurrentSeason } from '../lib/data.ts';
+import { scriptJson } from '../lib/json.ts';
 import { clubsOf } from '../lib/views.ts';
 
 // The list of teams is loaded when the picker opens (/choisir-equipe/), so that every page does not
@@ -9,7 +10,7 @@ const index = Object.fromEntries(
 );
 ---
 
-<script type="application/json" data-team-index set:html={JSON.stringify(index)} />
+<script type="application/json" data-team-index set:html={scriptJson(index)} />
 
 
 <dialog class="picker" data-team-picker aria-labelledby="picker-title" tabindex="-1">

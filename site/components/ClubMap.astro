@@ -1,5 +1,6 @@
 ---
 import { href, loadCurrentSeason, loadGeo } from '../lib/data.ts';
+import { scriptJson } from '../lib/json.ts';
 import { clubTowns, type ClubMapData } from '../lib/map.ts';
 import { clubsOf } from '../lib/views.ts';
 
@@ -10,8 +11,7 @@ const data: ClubMapData = {
   markers,
   clubsUrl: href('clubs/'),
 };
-// Inside <script>, "</" would end the element early.
-const json = JSON.stringify(data).replace(/</g, '\\u003c');
+const json = scriptJson(data);
 ---
 
 <details class="club-map" data-club-map hidden>
