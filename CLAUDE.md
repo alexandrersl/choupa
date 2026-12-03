@@ -190,7 +190,11 @@ sur les copies de référence. Un écart est signalé, jamais corrigé en silenc
   « Voir le classement » et « Voir les matchs »), `/poules/<lettre>/` (classement ; pour
   l'équipe suivie, son écart en points aux places de montée et de descente ; barème replié ; « Parcours » : le rang
   de chaque équipe à la fin de chaque journée, en SVG dessiné à la construction, lignes grises, celle de l'équipe
-  suivie en couleur (sans équipe suivie, celle du premier en noir), celle d'une équipe touchée en noir, `site/lib/pool-insights.ts`) et `.../matchs/`,
+  suivie en couleur (sans équipe suivie, celle du premier en noir), celle d'une équipe touchée en noir, `site/lib/pool-insights.ts`), `.../matchs/`
+  et `.../simulateur/` (saison en cours seulement : on choisit le résultat des matchs restants, 3-0 à 0-3, et le
+  classement se recalcule dans la page avec `computeStandings` de `core/`, un match simulé compté sans détail des
+  sets ; choix gardés pour la visite en sessionStorage ; « Mon équipe seulement » et rang de l'équipe suivie en bas
+  de l'écran sur téléphone ; `site/lib/simulator.ts`, `site/scripts/simulator.ts`),
   `/clubs/` et `/clubs/<club>/` (sélecteur de saison en haut à droite, sur la ligne de la pastille du club sur
   téléphone ; bilan : équipes, victoires, meilleur rang, et une phrase sur les équipes en place de montée ou de
   descente (saison en cours, s'il y en a) ; prochains matchs et derniers résultats côte à côte sur grand écran, l'un ou l'autre sur téléphone avec

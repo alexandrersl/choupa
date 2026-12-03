@@ -5545,3 +5545,200 @@ a:has(> .badge):hover > span:not(.badge, .scoreboard-side) {
   color: var(--muted);
   font-size: 0.8rem;
 }
+
+/* Standings simulator */
+.sim {
+  padding-top: 1.25rem;
+}
+
+.sim-intro {
+  margin: 0 0 1rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.sim-layout {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.sim-count {
+  margin: -0.4rem 0 0.75rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.link-button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 550;
+  cursor: pointer;
+}
+
+.link-button:disabled {
+  color: var(--muted);
+  cursor: default;
+}
+
+.sim-standings .sim-move {
+  width: 2.2rem;
+  color: var(--muted);
+  font-size: 0.75rem;
+  text-align: right;
+}
+
+.sim-standings tr.is-mine > * {
+  background: var(--hover);
+  font-weight: 650;
+}
+
+.sim-mine-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.sim-round {
+  margin-bottom: 0.75rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.sim-round > summary {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.8rem 1rem;
+  font-weight: 650;
+  cursor: pointer;
+  list-style: none;
+}
+
+.sim-round > summary::-webkit-details-marker {
+  display: none;
+}
+
+.sim-round > summary small {
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.sim-match {
+  margin: 0;
+  padding: 0.75rem 1rem 0.85rem;
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+
+.sim-match.is-mine {
+  background: var(--hover);
+}
+
+.sim-match legend {
+  display: contents;
+}
+
+.sim-side {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.92rem;
+}
+
+.sim-side + .sim-side {
+  margin-top: 0.3rem;
+}
+
+.sim-match legend small {
+  display: block;
+  margin-top: 0.3rem;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.sim-picks {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.25rem;
+  margin-top: 0.6rem;
+}
+
+.sim-picks label {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 2.3rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+
+.sim-picks .is-home-win + .is-away-win {
+  margin-left: 0.3rem;
+}
+
+.sim-picks input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.sim-picks label:has(input:checked) {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--surface);
+}
+
+.sim-picks label:first-child:has(input:checked) {
+  background: var(--fill);
+  border-color: var(--line);
+  color: var(--muted);
+}
+
+.sim-mine-rank {
+  position: sticky;
+  bottom: calc(var(--nav-height) + env(safe-area-inset-bottom) + 0.5rem);
+  justify-self: center;
+  margin: 0;
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--surface);
+  font-size: 0.85rem;
+  font-weight: 600;
+  box-shadow: 0 4px 16px rgb(0 0 0 / 0.18);
+}
+
+.sim-picks label:has(input:focus-visible) {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (min-width: 64rem) {
+  .sim-layout {
+    grid-template-columns: minmax(0, 1fr) 24rem;
+    align-items: start;
+  }
+
+  .sim-table {
+    position: sticky;
+    top: 5rem;
+    order: 2;
+  }
+
+  .sim-mine-rank {
+    display: none;
+  }
+}

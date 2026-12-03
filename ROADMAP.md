@@ -110,6 +110,7 @@
   ligne du premier en noir sans équipe suivie ; page équipe rattachée à l'onglet Classements. À l'essai (« je demande
   à voir ») : « Mis à jour le 3 déc. à 07h20 » sous les derniers résultats de l'accueil et du bloc « mon équipe »
   (commit séparé, facile à retirer). Date du dernier changement des données, pas de la dernière collecte.
+  Simulateur de classement en ligne (voir étape 6).
 - Rappel des matchs déplacés (02/12/2026, demande du propriétaire) : au jour d'origine, une ligne grisée avec l'heure d'origine et « Reporté »
   avec un lien « Déplacé au … » vers la nouvelle date, puis « Joué le … » une fois le match rejoué (rappel gardé).
 - Image d'aperçu de chaque match (01/12/2026) : 770 images de 15 à 30 Ko (19 Mo en tout), dessinées à chaque
@@ -275,7 +276,9 @@ Critère : un résultat saisi sur le site source apparaît sans intervention.
 
 ## Étape 6 — Finitions
 
-- [ ] Simulateur de classement.
+- [x] Simulateur de classement (03/12/2026) : onglet « Simulateur » des poules de la saison en cours, résultats
+      3-0 à 0-3 pour chaque match restant, classement recalculé par `core/` dans la page. Reste l'essai sur un vrai
+      téléphone.
 - [x] Installation sur téléphone (01/12/2026) : manifeste `site/public/manifest.webmanifest`, icônes tirées du logo
       dans `site/public/icons/` (générées une fois avec sharp ; ImageMagick rend le logo vide). Sans service worker :
       l'installation passe par le menu du navigateur (Chrome : « Installer l'application » ; Safari : Partager,

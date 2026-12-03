@@ -5,25 +5,28 @@ import { href, isCurrentSeason, pageSeason, seasonPath } from '../lib/data.ts';
 
 interface Props {
   pool: PoolData;
-  tab: 'classement' | 'matchs';
+  tab: 'classement' | 'matchs' | 'simulateur';
 }
 
 const { pool, tab } = Astro.props;
 const season = pageSeason(Astro.locals);
 const current = isCurrentSeason(season);
 const link = (path: string): string => href(seasonPath(season, path));
-const tabs = [
+const tabs: { id: Props['tab']; label: string; path: string }[] = [
   { id: 'classement', label: 'Classement', path: '' },
   { id: 'matchs', label: 'Matchs', path: 'matchs/' },
-] as const;
+  ...(current ? [{ id: 'simulateur' as const, label: 'Simulateur', path: 'simulateur/' }] : []),
+];
 const currentTab = tabs.find((t) => t.id === tab)!;
+// Archives have no simulator: the season selector leads to their standings.
+const archivePath = currentTab.id === 'simulateur' ? '' : currentTab.path;
 ---
 
 <header class="hero">
 <div class="wrap">
   <div class="head-row">
   <h1 class="hero-title" data-pool-group={current ? pool.pool : undefined} data-keep-place>Poule {pool.pool} <span class="my-tag">Ma poule</span></h1>
-  <SeasonSelect target={(s) => (s.pools.some((p) => p.pool === pool.pool) ? `poules/${pool.pool.toLowerCase()}/${currentTab.path}` : 'poules/')} />
+  <SeasonSelect target={(s) => (s.pools.some((p) => p.pool === pool.pool) ? `poules/${pool.pool.toLowerCase()}/${s.season === season.season ? currentTab.path : archivePath}` : 'poules/')} />
   </div>
   <p class="hero-sub">{pool.teams.length} équipes, matchs aller et retour</p>
   <nav aria-label="Autres poules">

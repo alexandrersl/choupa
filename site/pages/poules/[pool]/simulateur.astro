@@ -1,0 +1,10 @@
+---
+import PoolSimulator from '../../../views/PoolSimulator.astro';
+import { loadCurrentSeason } from '../../../lib/data.ts';
+
+export function getStaticPaths() {
+  return loadCurrentSeason().pools.map((pool) => ({ params: { pool: pool.pool.toLowerCase() }, props: { pool } }));
+}
+---
+
+<PoolSimulator pool={Astro.props.pool} />
