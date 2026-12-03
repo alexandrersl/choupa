@@ -156,7 +156,6 @@ const statusOf = (m: TeamMatch): string | null => {
           </p>
         )
       }
-      {form.length > 1 && <p class="note form-hint" aria-hidden="true">Du plus ancien au plus récent (souligné).</p>}
       {zone && <p class="zone-note">{zone}.</p>}
       <dl class="figures">
         <div><dt>Sets</dt><dd>{standing.setsWon} gagnés, {standing.setsLost} perdus ({signed(standing.setsWon - standing.setsLost)})</dd></div>

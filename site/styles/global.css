@@ -1411,7 +1411,6 @@ h2 {
 }
 
 .form-dot {
-  position: relative;
   display: inline-grid;
   place-items: center;
   width: 1.5rem;
@@ -1419,18 +1418,6 @@ h2 {
   border-radius: 7px;
   font-size: 0.75rem;
   font-weight: 700;
-}
-
-/* The most recent result, on the right, is underlined. */
-.form > .form-dot:last-child::after {
-  content: '';
-  position: absolute;
-  right: 20%;
-  bottom: -4px;
-  left: 20%;
-  height: 2px;
-  border-radius: 1px;
-  background: currentColor;
 }
 
 .form-dot.is-won {
@@ -5528,10 +5515,6 @@ a:has(> .badge):hover > span:not(.badge, .scoreboard-side) {
 
 .mine-label-row .mine-label {
   margin-bottom: 0;
-}
-
-.form-hint {
-  margin-top: 0.5rem;
 }
 
 .hero-note {

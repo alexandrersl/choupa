@@ -102,7 +102,7 @@ const nextSides = next
           <h2 id="mine-results">Derniers résultats</h2>
           {
             form.length > 0 && (
-              <span class="form" aria-label={`Forme, du plus ancien au plus récent : ${form.map((r) => (r === 'V' ? 'victoire' : 'défaite')).join(', ')}`} title="Du plus ancien au plus récent (souligné)">
+              <span class="form" aria-label={`Forme, du plus ancien au plus récent : ${form.map((r) => (r === 'V' ? 'victoire' : 'défaite')).join(', ')}`}>
                 {form.map((r) => (
                   <span class:list={['form-dot', 'form-dot-small', r === 'V' ? 'is-won' : 'is-lost']} aria-hidden="true">{r}</span>
                 ))}

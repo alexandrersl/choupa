@@ -105,7 +105,7 @@ const zoneLine = [
                     {form.length === 0 ? (
                       <small>Aucun match</small>
                     ) : (
-                      <span class="form" aria-label={`du plus ancien au plus récent : ${form.map((r) => (r === 'V' ? 'victoire' : 'défaite')).join(', ')}`} title="Du plus ancien au plus récent (souligné)">
+                      <span class="form" aria-label={`du plus ancien au plus récent : ${form.map((r) => (r === 'V' ? 'victoire' : 'défaite')).join(', ')}`}>
                         {form.map((r) => (
                           <span class:list={['form-dot', 'form-dot-small', r === 'V' ? 'is-won' : 'is-lost']} aria-hidden="true">{r}</span>
                         ))}

@@ -58,7 +58,6 @@ const views = [
               forms={forms}
             />
             {v.mode === 'points' && gaps.map(({ team, text }) => <p class="zone-gap" data-team={team}>{text}</p>)}
-            {v.mode === 'form' && <p class="note form-hint" aria-hidden="true">Cinq derniers matchs, du plus ancien au plus récent (souligné).</p>}
           </section>
         ))
       }

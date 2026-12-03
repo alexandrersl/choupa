@@ -87,7 +87,7 @@ const zoneOf = (row: StandingRow): string | undefined => {
                   <td>{signed(row.setsWon - row.setsLost)}</td>
                   <td class="c-wide">{signed(row.pointsWon - row.pointsLost)}</td>
                   <td class="c-wide c-form">
-                    <span class="form" aria-label={form.length === 0 ? 'aucun match' : `du plus ancien au plus récent : ${form.map((r) => (r === 'V' ? 'victoire' : 'défaite')).join(', ')}`} title="Du plus ancien au plus récent (souligné)">
+                    <span class="form" aria-label={form.length === 0 ? 'aucun match' : `du plus ancien au plus récent : ${form.map((r) => (r === 'V' ? 'victoire' : 'défaite')).join(', ')}`}>
                       {form.map((r) => (
                         <span class:list={['form-dot', 'form-dot-small', r === 'V' ? 'is-won' : 'is-lost']} aria-hidden="true">{r}</span>
                       ))}
@@ -108,7 +108,7 @@ const zoneOf = (row: StandingRow): string | undefined => {
                   {form.length === 0 ? (
                     <span class="muted">Aucun match</span>
                   ) : (
-                    <span class="form" aria-label={`du plus ancien au plus récent : ${form.map((r) => (r === 'V' ? 'victoire' : 'défaite')).join(', ')}`} title="Du plus ancien au plus récent (souligné)">
+                    <span class="form" aria-label={`du plus ancien au plus récent : ${form.map((r) => (r === 'V' ? 'victoire' : 'défaite')).join(', ')}`}>
                       {form.map((r) => (
                         <span class:list={['form-dot', r === 'V' ? 'is-won' : 'is-lost']} aria-hidden="true">{r}</span>
                       ))}
