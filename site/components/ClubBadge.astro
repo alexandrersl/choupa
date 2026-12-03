@@ -1,5 +1,6 @@
 ---
-import { clubHue } from '../lib/teams.ts';
+import { pageSeason } from '../lib/data.ts';
+import { clubCode, clubHue } from '../lib/teams.ts';
 
 interface Props {
   club: string;
@@ -9,4 +10,4 @@ interface Props {
 const { club, size = 'small' } = Astro.props;
 ---
 
-<span class:list={['badge', `badge-${size}`]} style={`--hue: ${clubHue(club)}`} aria-hidden="true">{club.charAt(0).toUpperCase()}</span>
+<span class:list={['badge', `badge-${size}`]} style={`--hue: ${clubHue(club)}`} aria-hidden="true">{clubCode(pageSeason(Astro.locals).season, club)}</span>

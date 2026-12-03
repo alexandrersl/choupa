@@ -100,6 +100,9 @@
   par nom, carte remontée en haut de la liste, rang de chaque équipe, équipes en pastilles sur téléphone.
 - Page d'un club retouchée (02/12/2026, propositions acceptées par le propriétaire) : sélecteur de saison en haut
   à droite, bilan du club (équipes, victoires, places de montée et de descente), « À venir / Résultats » sur téléphone.
+- Tour de l'application et propositions acceptées (03/12/2026) : pastilles sans doublon dans une poule (deux lettres
+  pour les clubs de même initiale, « Lu », « Ml », « Ms », « Am »… ; « L1 » proposé au départ aurait heurté Loches),
+  numéro « (2058) » masqué dans les noms.
 - Rappel des matchs déplacés (02/12/2026, demande du propriétaire) : au jour d'origine, une ligne grisée avec l'heure d'origine et « Reporté »
   avec un lien « Déplacé au … » vers la nouvelle date, puis « Joué le … » une fois le match rejoué (rappel gardé).
 - Image d'aperçu de chaque match (01/12/2026) : 770 images de 15 à 30 Ko (19 Mo en tout), dessinées à chaque

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { dayRange, longDay, parisDay, timeOf, weekOf } from '../site/lib/dates.ts';
-import { badgeLabel, clubHue } from '../site/lib/teams.ts';
+import { clubHue } from '../site/lib/teams.ts';
 import {
   buildSeason,
   clubFigures,
@@ -148,14 +148,6 @@ describe('standings decorations', () => {
 });
 
 describe('team badges', () => {
-  const team = (name: string, club: string) => ({ id: 'x', name, club });
-
-  it('shows the club initial and the team number', () => {
-    expect(badgeLabel(team('RS Saint-Cyr 4', 'RS Saint-Cyr'))).toBe('R4');
-    expect(badgeLabel(team('Volley Azay Club 2 (2058)', 'Volley Azay Club'))).toBe('V2');
-    expect(badgeLabel(team('MC Mettray', 'MC Mettray'))).toBe('M');
-  });
-
   it('gives every team of a club the same colour', () => {
     expect(clubHue('RS Saint-Cyr')).toBe(clubHue('RS Saint-Cyr'));
     expect(clubHue('RS Saint-Cyr')).toBeGreaterThanOrEqual(0);

@@ -161,7 +161,12 @@ sur les copies de référence. Un écart est signalé, jamais corrigé en silenc
   vives de l'interface.
 - Design : interface monochrome et sobre (gris neutres, noir et blanc), police Geist. La couleur ne sert qu'à
   porter une information : victoire et défaite, zones de montée et de descente, jour sélectionné.
-  Une équipe est représentée par une pastille teintée avec l'initiale du club et son numéro (« R4 »).
+  Une équipe est représentée par une pastille teintée avec le code du club et son numéro (« R4 »). Le code est
+  l'initiale du club, sauf quand un club de même initiale joue dans une de ses poules de la saison : deux lettres du mot
+  qui le distingue (« Lu1 » pour AS Luynes 1, « Ml » AS Montlouis, « Ms » AS Monts, « Es » Esvres VB ; un acronyme seul
+  garde l'initiale, ESO reste « E »), les mêmes dans toutes ses poules (`clubCodes`, `site/lib/teams.ts`, testé sur
+  toutes les saisons de `data/`). Le numéro fédéral entre parenthèses d'un nom (« Volley Azay Club 1 (2058) ») n'est
+  pas affiché ; identifiants et données le gardent.
   Pas d'imagerie liée au volley : l'identité « terrain et ballon » a été essayée puis refusée le 27/11/2026.
   Tout est dans `site/styles/global.css`.
 - Navigation : barre en bas de l'écran sur téléphone (Accueil, Matchs, Classements, Clubs), en haut sur

@@ -2,6 +2,7 @@ import type { Club, ClubsData, Leg, Match, PoolData, Team, Venue, VenuesData } f
 import { computeStandings, type StandingRow } from '../../core/standings.ts';
 import { addDays, dayOf, dayRange, longDay, timeOf, weekOf, type DayKey } from './dates.ts';
 import { slugify } from '../../core/slug.ts';
+import { displayName, registerBadges } from './teams.ts';
 
 export interface SeasonView {
   season: number;
@@ -23,6 +24,8 @@ export function buildSeason(pools: PoolData[], clubs?: ClubsData, venues?: Venue
   if (seasons.size !== 1) {
     throw new Error(`Plusieurs saisons mélangées : ${[...seasons].join(', ')}`);
   }
+  pools = pools.map((pool) => ({ ...pool, teams: pool.teams.map((team) => ({ ...team, name: displayName(team.name) })) }));
+  registerBadges(pools);
   const teamById = new Map<string, { team: Team; pool: PoolData }>();
   for (const pool of pools) {
     for (const team of pool.teams) {
