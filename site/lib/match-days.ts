@@ -41,8 +41,17 @@ export function seasonWeeks(season: SeasonView, keep: DayKey[] = []): DayKey[] {
 
 /** Every day in the day bar: whole weeks of the season (see `seasonWeeks`). */
 export function seasonDays(season: SeasonView, keep: DayKey[] = []): MatchDay[] {
-  return seasonWeeks(season, keep).flatMap((week) => matchDays(season, week, addDays(week, 6)));
+  let weeks = weeksOf.get(season);
+  if (!weeks) weeksOf.set(season, (weeks = new Map()));
+  return seasonWeeks(season, keep).flatMap((week) => {
+    let days = weeks.get(week);
+    if (!days) weeks.set(week, (days = matchDays(season, week, addDays(week, 6))));
+    return days;
+  });
 }
+
+/** Days of each week of a season, computed once per build: every page of the matches page repeats the day bar. */
+const weeksOf = new WeakMap<SeasonView, Map<DayKey, MatchDay[]>>();
 
 export interface CalendarMonth {
   /** "2026-11" */
