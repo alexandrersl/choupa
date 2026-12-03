@@ -135,6 +135,37 @@ export function keepOriginalDates(previous: PoolData | null, current: PoolData):
   };
 }
 
+/** Start of the warning of `vanishedMatches`, looked for by the collection workflow to open an issue. */
+export const VANISHED_MATCHES = 'Identifiants de matchs changés';
+
+/**
+ * Matches of the previous file of a pool missing from the new one, as a warning. Match ids come from
+ * team names: a team renamed on the source site changes the ids of all its matches, so subscribed
+ * calendars see them deleted and created again, shared links break and the original dates of their
+ * postponements are lost (they remain in the git history of data/). Only reported: matching the old
+ * ids with the new ones would be a guess.
+ */
+export function vanishedMatches(previous: PoolData | null, current: PoolData): string | null {
+  if (!previous) return null;
+  const ids = new Set(current.matches.map((match) => match.id));
+  const gone = previous.matches.filter((match) => !ids.has(match.id));
+  if (gone.length === 0) return null;
+  const teams = new Set(current.teams.map((team) => team.id));
+  const goneTeams = previous.teams.filter((team) => !teams.has(team.id)).map((team) => team.name);
+  const cause = goneTeams.length > 0 ? `équipes disparues ou renommées : ${goneTeams.join(', ')}` : 'aucune équipe disparue';
+  return `${VANISHED_MATCHES}, poule ${current.pool} : ${gone.length} match(s) du fichier précédent n'existent plus (${cause}).`;
+}
+
+/** The pool files of data/ before this collection, `null` for a pool not collected yet. */
+export async function previousPools(dataDir: string, pools: PoolData[]): Promise<(PoolData | null)[]> {
+  return Promise.all(
+    pools.map(async (data) => {
+      const text = await readFile(poolFilePath(dataDir, data), 'utf8').catch(() => null);
+      return text === null ? null : (JSON.parse(text) as PoolData);
+    }),
+  );
+}
+
 /**
  * Writes one file per pool (keeping the original dates of postponed matches), the clubs file and the halls file.
  * A file whose content is unchanged apart from `fetchedAt` is left untouched, so that `data/` only changes in git when the championship does.

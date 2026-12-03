@@ -56,6 +56,19 @@ jobs:
           git push origin HEAD:main
           echo "changed=true" >> "$GITHUB_OUTPUT"
 
+      # Changed match ids (vanishedMatches in scraper/scrape.ts) are only visible on the run where they happen.
+      # Its own label: the step below closes the issues labelled "collecte" on success.
+      - name: Report changed match ids
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          grep -q 'Identifiants de matchs changés' scrape.log || exit 0
+          gh label create identifiants --color FBCA04 --description 'Des matchs ont changé d’identifiant' 2>/dev/null || true
+          body="$(printf 'La collecte du %s (UTC) a publié les données, mais des matchs ont changé d’identifiant, sans doute une équipe renommée sur le site source.\n\nLes calendriers abonnés voient ces matchs supprimés puis recréés, les liens partagés vers eux ne marchent plus, et les dates d’origine de leurs reports sont perdues (elles restent dans l’historique git de data/).\n\nJournal : %s\n\n```\n%s\n```' \
+            "$(date -u '+%d/%m/%Y à %H:%M')" "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" "$(grep 'Identifiants de matchs changés' scrape.log)")"
+          gh issue create --title 'Des matchs ont changé d’identifiant' --label identifiants --body "$body"
+
       # One open issue at most: opened on the first failure, updated on the next ones, closed on success.
       # GitHub notifies the repository owner by e-mail when it is opened.
       - name: Report a failed collection

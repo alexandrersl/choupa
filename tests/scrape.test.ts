@@ -15,6 +15,8 @@ import {
   politeFetcher,
   poolFilePath,
   scrapeCurrentSeason,
+  VANISHED_MATCHES,
+  vanishedMatches,
   writeSeason,
 } from '../scraper/scrape.ts';
 import type { Match, PoolData } from '../core/model.ts';
@@ -162,4 +164,33 @@ describe('politeFetcher', () => {
     expect(starts).toEqual([0, 1_500, 3_000]);
     expect(agents.every((a) => a === USER_AGENT)).toBe(true);
   });
+});
+
+describe('vanishedMatches', () => {
+  const current = async (): Promise<PoolData> => (await scrapeCurrentSeason(fromFixtures, CAPTURED_AT)).pools.find((p) => p.pool === 'E')!;
+
+  it('reports nothing for a first collection or unchanged ids', async () => {
+    const pool = await current();
+    expect(vanishedMatches(null, pool)).toBeNull();
+    expect(vanishedMatches(pool, pool)).toBeNull();
+  });
+
+  it('names the team whose matches changed id, e.g. after a rename on the source site', async () => {
+    const pool = await current();
+    const renamed = 'rs-saint-cyr-4';
+    const after: PoolData = {
+      ...pool,
+      teams: pool.teams.map((t) => (t.id === renamed ? { ...t, id: 'rs-st-cyr-4', name: 'RS St-Cyr 4' } : t)),
+      matches: pool.matches.map((m) => ({ ...m, id: m.id.replace(renamed, 'rs-st-cyr-4') })),
+    };
+    const played = pool.matches.filter((m) => m.home === renamed || m.away === renamed).length;
+    expect(vanishedMatches(pool, after)).toBe(
+      `${VANISHED_MATCHES}, poule E : ${played} match(s) du fichier précédent n'existent plus (équipes disparues ou renommées : RS Saint-Cyr 4).`,
+    );
+  });
+});
+
+it('the collection workflow looks for the warning of vanishedMatches', async () => {
+  const workflow = await readFile(new URL('../.github/workflows/collect.yml', import.meta.url), 'utf8');
+  expect(workflow).toContain(`grep -q '${VANISHED_MATCHES}' scrape.log`);
 });
