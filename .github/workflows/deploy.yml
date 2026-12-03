@@ -34,8 +34,21 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
+      # Preview images of the matches already drawn by earlier builds (site/lib/image-cache.ts): about half
+      # of the build time. An image whose match or drawing changed is drawn again.
+      - uses: actions/cache/restore@v6
+        with:
+          path: .cache/apercus
+          key: apercus-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: apercus-
       - run: npm test
       - run: npm run build
+      - name: Keep the preview images used in the last 14 days
+        run: find .cache/apercus -type f -mtime +14 -delete 2>/dev/null || true
+      - uses: actions/cache/save@v6
+        with:
+          path: .cache/apercus
+          key: apercus-${{ github.run_id }}-${{ github.run_attempt }}
       # Browsers may keep a page up to 10 minutes (GitHub Pages sends max-age=600): a page cached before
       # a deployment still asks for the stylesheet and scripts of the previous build, whose names carry
       # a content hash. Without them it shows unstyled. The files of the last 7 days are kept alongside.
