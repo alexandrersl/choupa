@@ -4,10 +4,10 @@ import PoolHeader from '../components/PoolHeader.astro';
 import TeamBadge from '../components/TeamBadge.astro';
 import type { PoolData } from '../../core/model.ts';
 import { computeStandings } from '../../core/standings.ts';
-import { BUILD_DAY, href, loadCurrentSeason, seasonZones } from '../lib/data.ts';
+import { BUILD_DAY, href, loadCurrentSeason } from '../lib/data.ts';
 import { shortDay, dayOf, timeOf } from '../lib/dates.ts';
 import { SIMULATED_SCORES, openMatches, simulatorData } from '../lib/simulator.ts';
-import { roundsOf } from '../lib/views.ts';
+import { roundsOf, zonesOf } from '../lib/views.ts';
 
 interface Props {
   pool: PoolData;
@@ -15,7 +15,7 @@ interface Props {
 
 const { pool } = Astro.props;
 const season = loadCurrentSeason();
-const zones = seasonZones(season, pool);
+const zones = zonesOf(season, pool);
 const rows = computeStandings(pool);
 const teams = new Map(pool.teams.map((t) => [t.id, t]));
 const open = new Set(openMatches(pool).map((m) => m.id));

@@ -274,6 +274,8 @@ describe('seasons', () => {
     expect(seasonPath(archives[0]!, 'poules/e/')).toBe(`saisons/${archives[0]!.season}/poules/e/`);
     expect(seasonZones(archives[0]!, archives[0]!.pools[0]!)).toMatchObject({ up: 0, down: 0 });
     expect(seasonZones(current, current.pools[1]!)).toMatchObject({ up: 2, down: 2 });
+    const notStarted = { ...current.pools[1]!, matches: current.pools[1]!.matches.map((m) => ({ ...m, status: 'scheduled' as const, sets: [], score: null })) };
+    expect(seasonZones(current, notStarted)).toMatchObject({ up: 0, down: 0 });
   });
 });
 

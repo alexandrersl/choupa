@@ -7,9 +7,9 @@ import StandingsTable from '../../components/StandingsTable.astro';
 import TeamBadge from '../../components/TeamBadge.astro';
 import { computeStandings } from '../../../core/standings.ts';
 import { slugify } from '../../../core/slug.ts';
-import { BUILD_DAY, href, loadCurrentSeason, matchPath } from '../../lib/data.ts';
+import { BUILD_DAY, href, loadCurrentSeason, matchPath, seasonZones } from '../../lib/data.ts';
 import { dayOf, longDay, timeOf, updatedAt } from '../../lib/dates.ts';
-import { formOf, teamHighlights, teamView, venueOf, zonesOf } from '../../lib/views.ts';
+import { formOf, teamHighlights, teamView, venueOf } from '../../lib/views.ts';
 
 export const partial = true;
 
@@ -137,7 +137,7 @@ const nextSides = next
           mode="points"
           caption={`Classement de la poule ${pool.pool}`}
           teams={teams}
-          zones={zonesOf(season, pool)}
+          zones={seasonZones(season, pool)}
           highlight={team.id}
           compact
         />

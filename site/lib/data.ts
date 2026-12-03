@@ -3,7 +3,7 @@ import { parisDay, type DayKey } from './dates.ts';
 import type { GeoData } from './map.ts';
 import { anchorDay } from './match-days.ts';
 import type { PlacesFile, VenuePlace } from './places.ts';
-import { buildSeason, NO_ZONES, teamHistories, zonesOf, type SeasonRecord, type SeasonView } from './views.ts';
+import { buildSeason, hasResult, NO_ZONES, teamHistories, zonesOf, type SeasonRecord, type SeasonView } from './views.ts';
 
 const poolFiles = import.meta.glob<PoolData>('../../data/*/poule-*.json', { eager: true, import: 'default' });
 const clubFiles = import.meta.glob<ClubsData>('../../data/*/clubs.json', { eager: true, import: 'default' });
@@ -71,9 +71,12 @@ export function pageSeason(locals: App.Locals): SeasonView {
   return locals.season ?? loadCurrentSeason();
 }
 
-/** Promotion and relegation zones, shown for the current season only. */
+/**
+ * Promotion and relegation zones, shown for the current season only, once the pool has a result:
+ * before that, ranks only follow team names.
+ */
 export function seasonZones(season: SeasonView, pool: PoolData): ReturnType<typeof zonesOf> {
-  return isCurrentSeason(season) ? zonesOf(season, pool) : NO_ZONES;
+  return isCurrentSeason(season) && pool.matches.some(hasResult) ? zonesOf(season, pool) : NO_ZONES;
 }
 
 /** Path of a page within a season: the current season at the root, archives under /saisons/<year>/. */
