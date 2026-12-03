@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "E",
-  "fetchedAt": "2026-12-02T17:35:37+01:00",
+  "fetchedAt": "2026-12-03T07:20:41+01:00",
   "teams": [
     {
       "id": "as-luynes-3",
@@ -472,9 +472,14 @@
       "away": "as-luynes-3",
       "venue": "Gymnases M. Kobzik et S.Barc",
       "venueId": 1,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "played",
+      "sets": [
+        [18, 25],
+        [30, 28],
+        [25, 18],
+        [25, 20]
+      ],
+      "score": [3, 1],
       "postponed": null,
       "forfeit": null
     },
@@ -502,9 +507,13 @@
       "away": "us-chambray-1",
       "venue": "Salle Omnisports USEAB",
       "venueId": 28,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "played",
+      "sets": [
+        [13, 25],
+        [15, 25],
+        [19, 25]
+      ],
+      "score": [0, 3],
       "postponed": null,
       "forfeit": null
     },

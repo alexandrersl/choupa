@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "A",
-  "fetchedAt": "2026-12-02T17:35:37+01:00",
+  "fetchedAt": "2026-12-03T07:20:41+01:00",
   "teams": [
     {
       "id": "amboise-vb-1",
@@ -452,9 +452,15 @@
       "away": "useab-1",
       "venue": "Gymnase Vaucanson",
       "venueId": 27,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "played",
+      "sets": [
+        [25, 17],
+        [25, 16],
+        [29, 31],
+        [14, 25],
+        [15, 17]
+      ],
+      "score": [2, 3],
       "postponed": null,
       "forfeit": null
     },
@@ -467,9 +473,13 @@
       "away": "asv-poceen",
       "venue": "Gymnase Louis Stanichit",
       "venueId": 22,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "validated",
+      "sets": [
+        [25, 22],
+        [25, 13],
+        [25, 13]
+      ],
+      "score": [3, 0],
       "postponed": null,
       "forfeit": null
     },

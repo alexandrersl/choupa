@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "B",
-  "fetchedAt": "2026-12-02T17:35:37+01:00",
+  "fetchedAt": "2026-12-03T07:20:41+01:00",
   "teams": [
     {
       "id": "as-luynes-2",
@@ -449,9 +449,13 @@
       "away": "pl-paul-bert-2",
       "venue": "Gymnase Rousier 1",
       "venueId": 47,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 22],
+        [25, 21]
+      ],
+      "score": [3, 0],
       "postponed": null,
       "forfeit": null
     },
