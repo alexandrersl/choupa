@@ -5539,3 +5539,9 @@ a:has(> .badge):hover > span:not(.badge, .scoreboard-side) {
   color: var(--muted);
   font-size: 0.88rem;
 }
+
+.section-meta {
+  margin: -0.4rem 0 0.75rem;
+  color: var(--muted);
+  font-size: 0.8rem;
+}

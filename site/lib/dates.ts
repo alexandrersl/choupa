@@ -76,6 +76,14 @@ const instantFormat = new Intl.DateTimeFormat('fr-FR', {
 /** "26 novembre 2026 à 17:47" */
 export const formatInstant = (isoDate: string): string => instantFormat.format(new Date(isoDate));
 
+const parisTime = new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', hour: '2-digit', minute: '2-digit' });
+
+/** "3 déc. à 07h20", for the last change of the data. */
+export function updatedAt(isoDate: string): string {
+  const instant = new Date(isoDate);
+  return `${dayMonth(parisDay(instant))} à ${parisTime.format(instant).replace(':', 'h')}`;
+}
+
 /** A match lasts about two hours: past that, a match without a result is waiting for it. */
 const MATCH_LENGTH_MS = 150 * 60 * 1000;
 

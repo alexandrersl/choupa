@@ -107,7 +107,9 @@
   au calendrier descendue en bas et repliée une fois utilisée ; forme lue du plus ancien au plus récent, le plus
   récent souligné, avec une phrase sur la page équipe et la vue Forme d'une poule ; page club : « Meilleur rang » à la
   place de « Montée / descente 0 / 0 », les places de montée et de descente en une phrase s'il y en a ; « Parcours » : la
-  ligne du premier en noir sans équipe suivie ; page équipe rattachée à l'onglet Classements.
+  ligne du premier en noir sans équipe suivie ; page équipe rattachée à l'onglet Classements. À l'essai (« je demande
+  à voir ») : « Mis à jour le 3 déc. à 07h20 » sous les derniers résultats de l'accueil et du bloc « mon équipe »
+  (commit séparé, facile à retirer). Date du dernier changement des données, pas de la dernière collecte.
 - Rappel des matchs déplacés (02/12/2026, demande du propriétaire) : au jour d'origine, une ligne grisée avec l'heure d'origine et « Reporté »
   avec un lien « Déplacé au … » vers la nouvelle date, puis « Joué le … » une fois le match rejoué (rappel gardé).
 - Image d'aperçu de chaque match (01/12/2026) : 770 images de 15 à 30 Ko (19 Mo en tout), dessinées à chaque
