@@ -143,12 +143,6 @@ const statusOf = (m: TeamMatch): string | null => {
       }
     </section>}
 
-    {current && (
-      <div class="section area-agenda" id="agenda">
-        <CalendarCard team={team} headingId="agenda-titre" />
-      </div>
-    )}
-
     <section aria-labelledby="forme" class="section area-form">
       <h2 id="forme">{current ? 'Forme' : 'Fin de saison'}</h2>
       {
@@ -237,6 +231,12 @@ const statusOf = (m: TeamMatch): string | null => {
         <StandingsMini pool={pool} highlight={team.id} />
       </div>
     </section>
+
+    {current && (
+      <div class="section area-agenda" id="agenda">
+        <CalendarCard team={team} headingId="agenda-titre" />
+      </div>
+    )}
 
     {history.length > 1 && (
       <section aria-labelledby="saisons" class="section area-history">

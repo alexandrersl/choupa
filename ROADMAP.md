@@ -103,7 +103,8 @@
 - Tour de l'application et propositions acceptées (03/12/2026) : pastilles sans doublon dans une poule (deux lettres
   pour les clubs de même initiale, « Lu », « Ml », « Ms », « Am »… ; « L1 » proposé au départ aurait heurté Loches),
   numéro « (2058) » masqué dans les noms ; libellés « Ce soir », « Demain », « Dans 4 jours », « Résultat en attente »
-  (prochain match, accueil) et prochains matchs avant les résultats à l'accueil un jour de match.
+  (prochain match, accueil) et prochains matchs avant les résultats à l'accueil un jour de match ; carte d'abonnement
+  au calendrier descendue en bas et repliée une fois utilisée.
 - Rappel des matchs déplacés (02/12/2026, demande du propriétaire) : au jour d'origine, une ligne grisée avec l'heure d'origine et « Reporté »
   avec un lien « Déplacé au … » vers la nouvelle date, puis « Joué le … » une fois le match rejoué (rappel gardé).
 - Image d'aperçu de chaque match (01/12/2026) : 770 images de 15 à 30 Ko (19 Mo en tout), dessinées à chaque

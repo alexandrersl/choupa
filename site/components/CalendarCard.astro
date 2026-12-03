@@ -13,8 +13,8 @@ const { team, headingId } = Astro.props;
 const links = calendarLinks(absoluteUrl(calendarPath(team.id)), `${team.name} (volley)`);
 ---
 
-<section class="calendar-card" aria-labelledby={headingId}>
-  <div class="calendar-card-head">
+<details class="calendar-card" open data-calendar-card={team.id}>
+  <summary class="calendar-card-head">
     <svg viewBox="0 0 24 24" aria-hidden="true">
       <rect x="3.5" y="5" width="17" height="15" rx="2.5" />
       <path d="M3.5 10h17M8 3v4M16 3v4M9 15l2 2 4-4" />
@@ -25,11 +25,12 @@ const links = calendarLinks(absoluteUrl(calendarPath(team.id)), `${team.name} (v
         Abonnez-vous au calendrier de {team.name} : les nouveaux horaires et les reports s’y mettent à jour tout seuls.
       </p>
     </div>
-  </div>
+    <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+  </summary>
   <ul class="agenda-buttons">
     <li><a class="agenda-button" href={links.apple}>iPhone, iPad et Mac</a></li>
     <li><a class="agenda-button" href={links.google} rel="noopener">Google Agenda</a></li>
     <li><a class="agenda-button" href={links.outlook} rel="noopener">Outlook</a></li>
     <li><a class="agenda-button agenda-download" href={links.file} download={`${team.id}.ics`}>Télécharger (.ics)</a></li>
   </ul>
-</section>
+</details>

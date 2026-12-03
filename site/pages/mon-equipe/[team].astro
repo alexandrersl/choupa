@@ -126,8 +126,6 @@ const nextSides = next
     </div>
 
     <div class="mine-side">
-      <CalendarCard team={team} headingId="mine-agenda" />
-
       <section class="section" aria-labelledby="mine-standings">
         <div class="section-head">
           <h2 id="mine-standings">Poule {pool.pool}</h2>
@@ -143,6 +141,8 @@ const nextSides = next
           compact
         />
       </section>
+
+      <CalendarCard team={team} headingId="mine-agenda" />
     </div>
   </div>
 </div>
