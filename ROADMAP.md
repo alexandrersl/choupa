@@ -44,6 +44,8 @@
   Clubs, une carte navigable (Leaflet 1.9.4, tuiles OpenStreetMap en gris), un point par commune avec ses clubs.
   Précision : le centre de la commune, pas le gymnase. Une première version en image fixe a été remplacée le même
   jour à la demande du propriétaire. Les fonds de carte CARTO, plus sobres, demandent une clé à obtenir par e-mail.
+  Masquée le 03/12/2026 (pas assez aboutie, à reprendre plus tard ; demande du propriétaire) : le code reste,
+  `ClubMap` n'est plus placé dans la page Clubs.
 - Page match (01/12/2026, demande du propriétaire) : avant le match, elle s'ouvre sur la forme des deux équipes
   (5 derniers résultats, classement, points, victoires, différences de sets et de points, meilleure valeur en gras,
   3 derniers matchs de chacune), puis l'itinéraire et l'abonnement au calendrier.

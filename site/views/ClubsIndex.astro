@@ -5,7 +5,6 @@ import TeamBadge from '../components/TeamBadge.astro';
 import PoolFilter from '../components/PoolFilter.astro';
 import SeasonSelect from '../components/SeasonSelect.astro';
 import { href, isCurrentSeason, pageSeason, seasonPath } from '../lib/data.ts';
-import ClubMap from '../components/ClubMap.astro';
 import { slugify } from '../../core/slug.ts';
 import { clubsByTown, clubsCount, clubsOf } from '../lib/views.ts';
 import { computeStandings } from '../../core/standings.ts';
@@ -48,13 +47,6 @@ const searchable = (...parts: (string | null)[]): string =>
       </div>
     </div>
   </div>
-  {
-    current && (
-      <div class="wrap">
-        <ClubMap />
-      </div>
-    )
-  }
 
   <div class="wrap club-list" data-club-list>
     {
