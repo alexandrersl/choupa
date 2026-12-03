@@ -75,3 +75,20 @@ const instantFormat = new Intl.DateTimeFormat('fr-FR', {
 
 /** "26 novembre 2026 à 17:47" */
 export const formatInstant = (isoDate: string): string => instantFormat.format(new Date(isoDate));
+
+/** A match lasts about two hours: past that, a match without a result is waiting for it. */
+const MATCH_LENGTH_MS = 150 * 60 * 1000;
+
+/**
+ * How far a match is from `now`, in words: « Ce soir », « Aujourd’hui », « Demain », « Dans 4 jours », or
+ * « Résultat en attente » once it should be over. `null` beyond a week, or for a past day when `pending` is false.
+ * Computed in the browser: a page built the day before would show a stale label.
+ */
+export function relativeWhen(isoDate: string, now: Date, pending = true): string | null {
+  if (pending && now.getTime() > new Date(isoDate).getTime() + MATCH_LENGTH_MS) return 'Résultat en attente';
+  const days = Math.round((asUtcNoon(dayOf(isoDate)).getTime() - asUtcNoon(parisDay(now)).getTime()) / 86_400_000);
+  if (days < 0 || days > 6) return null;
+  if (days === 0) return Number(isoDate.slice(11, 13)) >= 18 ? 'Ce soir' : 'Aujourd’hui';
+  if (days === 1) return 'Demain';
+  return `Dans ${days} jours`;
+}

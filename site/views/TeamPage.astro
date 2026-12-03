@@ -105,6 +105,7 @@ const statusOf = (m: TeamMatch): string | null => {
       {
         next ? (
           <div class="next-card">
+            <span class="tag when-tag" data-when={next.match.date} hidden />
             <p class="next-when">
               <time datetime={next.match.date}>
                 {longDay(dayOf(next.match.date))} à {timeOf(next.match.date)}

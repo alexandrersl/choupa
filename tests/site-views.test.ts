@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { dayRange, longDay, parisDay, timeOf, weekOf } from '../site/lib/dates.ts';
+import { dayRange, longDay, parisDay, relativeWhen, timeOf, weekOf } from '../site/lib/dates.ts';
 import { clubHue } from '../site/lib/teams.ts';
 import {
   buildSeason,
@@ -43,6 +43,18 @@ const poolE = season.pools.find((p) => p.pool === 'E')!;
 const CAPTURE_DAY = '2026-11-26';
 
 describe('dates shown on the site', () => {
+  it('says how far a match is, from the visitor clock', () => {
+    const at = (iso: string) => new Date(iso);
+    expect(relativeWhen('2026-12-03T20:30:00+01:00', at('2026-12-03T10:00:00+01:00'))).toBe('Ce soir');
+    expect(relativeWhen('2026-12-03T14:00:00+01:00', at('2026-12-03T10:00:00+01:00'))).toBe('Aujourd’hui');
+    expect(relativeWhen('2026-12-04T20:30:00+01:00', at('2026-12-03T23:30:00+01:00'))).toBe('Demain');
+    expect(relativeWhen('2026-12-07T20:45:00+01:00', at('2026-12-03T08:00:00+01:00'))).toBe('Dans 4 jours');
+    expect(relativeWhen('2026-12-17T20:45:00+01:00', at('2026-12-03T08:00:00+01:00'))).toBeNull();
+    expect(relativeWhen('2026-12-03T20:30:00+01:00', at('2026-12-03T23:30:00+01:00'))).toBe('Résultat en attente');
+    expect(relativeWhen('2026-12-03T20:30:00+01:00', at('2026-12-03T23:30:00+01:00'), false)).toBe('Ce soir');
+    expect(relativeWhen('2026-12-02T20:30:00+01:00', at('2026-12-03T23:30:00+01:00'), false)).toBeNull();
+  });
+
   it('writes days and times in French', () => {
     expect(longDay('2026-11-26')).toBe('jeudi 26 novembre');
     expect(timeOf('2026-11-04T20:30:00+01:00')).toBe('20h30');

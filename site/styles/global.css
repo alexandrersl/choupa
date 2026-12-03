@@ -5446,3 +5446,30 @@ a:has(> .badge):hover > span:not(.badge, .scoreboard-side) {
   margin-left: 0.25rem;
   vertical-align: middle;
 }
+
+/* Relative day of a match (« Ce soir », « Dans 4 jours »), filled in the browser */
+.when-tag {
+  margin-left: 0.4rem;
+  vertical-align: 0.1em;
+}
+
+.when-tag.is-soon {
+  background: var(--ink);
+  color: var(--surface);
+}
+
+.next-card > .when-tag {
+  margin: 0 0 0.45rem;
+}
+
+.mine-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.6rem;
+}
+
+.mine-label-row .mine-label {
+  margin-bottom: 0;
+}

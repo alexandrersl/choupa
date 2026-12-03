@@ -78,6 +78,7 @@ async function loadMyTeam(slot: HTMLElement, teamId: string): Promise<void> {
     const html = await response.text();
     if (slot.dataset.loaded !== teamId) return;
     slot.innerHTML = html;
+    document.dispatchEvent(new Event('volley37:content'));
   } catch {
     slot.dataset.loaded = '';
     slot.innerHTML = '<p class="mine-loading">Impossible d’afficher votre équipe pour le moment. <a href="">Réessayer</a></p>';

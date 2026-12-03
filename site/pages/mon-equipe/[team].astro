@@ -46,7 +46,10 @@ const nextSides = next
   <div class="mine-grid">
     <div class="mine-main">
       <section class="next-hero" aria-labelledby="mine-next">
-        <h2 id="mine-next" class="mine-label">Prochain match</h2>
+        <div class="mine-label-row">
+          <h2 id="mine-next" class="mine-label">Prochain match</h2>
+          {next && <span class="tag when-tag" data-when={next.match.date} hidden />}
+        </div>
         {
           next ? (
             <>

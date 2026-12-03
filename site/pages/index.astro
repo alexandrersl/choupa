@@ -28,9 +28,9 @@ const matchDays = matchDaysWindow(BUILD_DAY);
 const dayLink = (day: string): string =>
   href(day >= matchDays.first && day <= matchDays.last ? `matchs/#jour-${day}` : 'matchs/');
 const percent = progress.total === 0 ? 0 : Math.round((progress.played / progress.total) * 100);
-const sections: { id: string; title: string; empty: string; days: DayOfMatches[] }[] = [
-  { id: 'resultats', title: 'Derniers résultats', empty: 'Pas encore de résultat cette saison.', days: results },
-  { id: 'a-venir', title: 'Prochains matchs', empty: 'Pas de match à venir avec une date fixée.', days: coming },
+const sections: { id: string; title: string; empty: string; days: DayOfMatches[]; upcoming: boolean }[] = [
+  { id: 'resultats', title: 'Derniers résultats', empty: 'Pas encore de résultat cette saison.', days: results, upcoming: false },
+  { id: 'a-venir', title: 'Prochains matchs', empty: 'Pas de match à venir avec une date fixée.', days: coming, upcoming: true },
 ];
 ---
 
@@ -70,8 +70,8 @@ const sections: { id: string; title: string; empty: string; days: DayOfMatches[]
       <div class="layout home-layout">
         <div class="layout-main">
           {
-            sections.map(({ id, title, empty, days }) => (
-              <section class="section" aria-labelledby={id}>
+            sections.map(({ id, title, empty, days, upcoming }) => (
+              <section class="section" aria-labelledby={id} data-home-upcoming={upcoming ? '' : undefined} data-home-results={upcoming ? undefined : ''}>
                 <div class="section-head">
                   <h2 id={id}>{title}</h2>
                   <a class="side-link" href={href('matchs/')}>Tous les matchs</a>
@@ -80,9 +80,10 @@ const sections: { id: string; title: string; empty: string; days: DayOfMatches[]
                   <p class="empty">{empty}</p>
                 ) : (
                   days.map(({ day, matches }) => (
-                    <div class="home-day">
+                    <div class="home-day" data-day={day}>
                       <h3 class="home-day-title">
                         <a href={dayLink(day)}>{longDay(day)}</a>
+                        {upcoming && <span class="tag when-tag" data-when={matches[0]!.match.date} data-when-pending="off" hidden />}
                       </h3>
                       <ul class="match-list">
                         {matches.map(({ match, pool }) => (
