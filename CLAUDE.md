@@ -63,6 +63,9 @@ Ces identifiants ont été relevés le 26/11/2026. Vérifie-les sur les copies d
 - Ne jamais se connecter, ne jamais appeler `wp-login.php` ni l'espace personnel.
 - Ne jamais enregistrer de données personnelles (noms, téléphones, e-mails de responsables), même si elles sont visibles.
 - Si la structure d'une page a changé, le scraper échoue avec un message clair et n'écrit rien. Il ne produit jamais de données partielles.
+- Un résultat incohérent (sets gagnés différents du détail des sets, pas de vainqueur en 3 sets) arrête aussi la
+  collecte de toutes les poules, même saisi par une équipe et pas encore validé : choix assumé le 03/12/2026, plutôt
+  que de publier un classement faux. Le site garde les derniers résultats valides et l'issue d'échec le signale.
 
 ## Modèle de données
 
