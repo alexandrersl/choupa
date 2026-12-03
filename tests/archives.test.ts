@@ -2,7 +2,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import type { PoolData } from '../core/model.ts';
 import { computeStandings } from '../core/standings.ts';
-import { parseArchiveMenu } from '../scraper/archives.ts';
+import { parseArchiveMenu, pendingArchives } from '../scraper/archives.ts';
 import { StructureError } from '../scraper/model.ts';
 import { readFixture } from './helpers.ts';
 
@@ -49,5 +49,19 @@ describe('collected archives in data/', () => {
       expect(match.score === null).toBe(!hasResult);
     }
     expect(computeStandings(data)).toHaveLength(data.teams.length);
+  });
+});
+
+describe('archived pools to collect', () => {
+  const pools = parseArchiveMenu(readFixture('home.html'), SOURCE);
+
+  it('skips the seasons already in data/, so that the season just ended keeps its postponements', () => {
+    const pending = pendingArchives(pools, new Set([2024, 2025, 2026]), false);
+    expect(new Set(pending.map((p) => p.season)).has(2025)).toBe(false);
+    expect(pending.at(-1)!.season).toBe(2023);
+  });
+
+  it('collects them all again when forced', () => {
+    expect(pendingArchives(pools, new Set([2024, 2025, 2026]), true)).toEqual(pools);
   });
 });

@@ -25,3 +25,12 @@ export function parseArchiveMenu(homeHtml: string, sourceUrl: string): ArchivePo
   }
   return [...pools.values()].sort((a, b) => a.season - b.season || a.number - b.number);
 }
+
+/**
+ * Archived pools still to collect: those of seasons without a folder in `data/`. A season already in
+ * `data/` is only collected again with `force`: archive pages do not say who took a postponement and
+ * no longer show original dates, so rewriting the season that just ended would lose them.
+ */
+export function pendingArchives(archives: ArchivePool[], seasonsInData: ReadonlySet<number>, force: boolean): ArchivePool[] {
+  return force ? archives : archives.filter((archive) => !seasonsInData.has(archive.season));
+}

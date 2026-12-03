@@ -1,22 +1,29 @@
-import { mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, readdir, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { PoolData } from '../core/model.ts';
 import { computeStandings } from '../core/standings.ts';
-import { parseArchiveMenu } from './archives.ts';
+import { parseArchiveMenu, pendingArchives } from './archives.ts';
 import { compareWithSite } from './compare.ts';
 import { parsePoolPage } from './parse-pool.ts';
 import { SOURCE_URL, formatDataFile, poolFilePath, politeFetcher } from './scrape.ts';
 import { instantToParisIso } from './text.ts';
 
-// Collects the archived seasons once: `npm run scrape:archives` (add `-- --report` to only print the report).
+// Collects the archived seasons missing from data/: `npm run scrape:archives`. Add `-- --report` to only print
+// the report, `-- --force` to collect again the seasons already in data/ (see pendingArchives).
 const dataDir = fileURLToPath(new URL('../data/', import.meta.url));
 const reportOnly = process.argv.includes('--report');
+const force = process.argv.includes('--force') || reportOnly;
 const fetchPage = politeFetcher({ minIntervalMs: 1_500 });
 const fetchedAt = instantToParisIso(new Date());
 
-const archives = parseArchiveMenu(await fetchPage(SOURCE_URL), SOURCE_URL);
-console.log(`${archives.length} poules archivées, saisons ${archives[0]!.season} à ${archives.at(-1)!.season}.`);
+const listed = parseArchiveMenu(await fetchPage(SOURCE_URL), SOURCE_URL);
+console.log(`${listed.length} poules archivées, saisons ${listed[0]!.season} à ${listed.at(-1)!.season}.`);
+const seasonsInData = new Set((await readdir(dataDir)).filter((name) => /^\d{4}$/.test(name)).map(Number));
+const archives = pendingArchives(listed, seasonsInData, force);
+if (archives.length < listed.length) {
+  console.log(`${listed.length - archives.length} poules ignorées : leur saison est déjà dans data/ (--force pour les reprendre).`);
+}
 
 const pools: PoolData[] = [];
 const failures: string[] = [];
