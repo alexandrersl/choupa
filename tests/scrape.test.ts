@@ -164,6 +164,46 @@ describe('politeFetcher', () => {
     expect(starts).toEqual([0, 1_500, 3_000]);
     expect(agents.every((a) => a === USER_AGENT)).toBe(true);
   });
+
+  const flaky = (answers: (number | 'network')[]) => {
+    let clock = 0;
+    const starts: number[] = [];
+    const fetchImpl = (async () => {
+      starts.push(clock);
+      const answer = answers[starts.length - 1] ?? 200;
+      if (answer === 'network') throw new TypeError('fetch failed');
+      return new Response('ok', { status: answer });
+    }) as unknown as typeof fetch;
+    const fetchPage = politeFetcher({
+      minIntervalMs: 1_500,
+      retryDelayMs: 10_000,
+      fetchImpl,
+      now: () => clock,
+      sleep: async (ms) => {
+        clock += ms;
+      },
+    });
+    return { fetchPage, starts };
+  };
+
+  it('tries again after a network error or a server error, still spaced out', async () => {
+    const { fetchPage, starts } = flaky(['network', 503, 200]);
+    await expect(fetchPage('u1')).resolves.toBe('ok');
+    expect(starts).toEqual([0, 10_000, 20_000]);
+  });
+
+  it('gives up after two more tries', async () => {
+    const { fetchPage, starts } = flaky([503, 503, 503, 200]);
+    await expect(fetchPage('u1')).rejects.toThrow('HTTP 503 pour u1');
+    expect(starts).toHaveLength(3);
+  });
+
+  it('does not try again a redirect or a missing page', async () => {
+    const { fetchPage, starts } = flaky([302, 404]);
+    await expect(fetchPage('u1')).rejects.toThrow('HTTP 302');
+    await expect(fetchPage('u2')).rejects.toThrow('HTTP 404');
+    expect(starts).toHaveLength(2);
+  });
 });
 
 describe('vanishedMatches', () => {

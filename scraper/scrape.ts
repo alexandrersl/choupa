@@ -198,9 +198,19 @@ export async function writeSeason(dataDir: string, season: Pick<Season, 'pools' 
   return written;
 }
 
-/** fetch() limited to one request at a time and at least `minIntervalMs` between two requests. */
+/** An answer not worth trying again (redirect, 404…), unlike a network error or a server error. */
+class PermanentError extends Error {}
+
+/**
+ * fetch() limited to one request at a time and at least `minIntervalMs` between two requests.
+ * A network error, a timeout or a server error (5xx) is tried again `retries` times, `retryDelayMs`
+ * later, still one request at a time: one hiccup of the source site should not fail a collection.
+ * Any other answer than 200 (redirect, 404…) fails at once.
+ */
 export function politeFetcher(options: {
   minIntervalMs: number;
+  retries?: number;
+  retryDelayMs?: number;
   fetchImpl?: typeof fetch;
   sleep?: (ms: number) => Promise<void>;
   now?: () => number;
@@ -208,25 +218,41 @@ export function politeFetcher(options: {
   const fetchImpl = options.fetchImpl ?? fetch;
   const sleep = options.sleep ?? ((ms: number) => new Promise<void>((resolve) => setTimeout(resolve, ms)));
   const now = options.now ?? Date.now;
+  const retries = options.retries ?? 2;
+  const retryDelayMs = options.retryDelayMs ?? 10_000;
   let lastStart = -Infinity;
   let queue: Promise<unknown> = Promise.resolve();
 
+  const attempt = async (url: string): Promise<string> => {
+    const wait = lastStart + options.minIntervalMs - now();
+    if (wait > 0) {
+      await sleep(wait);
+    }
+    lastStart = now();
+    const response = await fetchImpl(url, {
+      headers: { 'User-Agent': USER_AGENT },
+      redirect: 'manual',
+      signal: AbortSignal.timeout(30_000),
+    });
+    if (response.status >= 500) {
+      throw new Error(`HTTP ${response.status} pour ${url}`);
+    }
+    if (response.status !== 200) {
+      throw new PermanentError(`HTTP ${response.status} pour ${url}`);
+    }
+    return response.text();
+  };
+
   return (url) => {
     const run = async (): Promise<string> => {
-      const wait = lastStart + options.minIntervalMs - now();
-      if (wait > 0) {
-        await sleep(wait);
+      for (let tries = 0; ; tries++) {
+        try {
+          return await attempt(url);
+        } catch (error) {
+          if (error instanceof PermanentError || tries >= retries) throw error;
+          await sleep(retryDelayMs);
+        }
       }
-      lastStart = now();
-      const response = await fetchImpl(url, {
-        headers: { 'User-Agent': USER_AGENT },
-        redirect: 'manual',
-        signal: AbortSignal.timeout(30_000),
-      });
-      if (response.status !== 200) {
-        throw new Error(`HTTP ${response.status} pour ${url}`);
-      }
-      return response.text();
     };
     const result = queue.then(run, run);
     queue = result.catch(() => undefined);
