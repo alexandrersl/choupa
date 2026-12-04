@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "D",
-  "fetchedAt": "2026-12-04T09:36:12+01:00",
+  "fetchedAt": "2026-12-04T17:01:21+01:00",
   "teams": [
     {
       "id": "as-montlouis-2",
@@ -501,7 +501,7 @@
       "away": "rs-saint-cyr-3",
       "venue": "Gymnase Léo Lagrange",
       "venueId": 19,
-      "status": "played",
+      "status": "validated",
       "sets": [
         [25, 13],
         [25, 23],
