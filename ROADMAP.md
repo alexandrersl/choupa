@@ -130,7 +130,7 @@
   - le JavaScript côté navigateur n'a pas de test automatique (il faudrait un DOM simulé, une dépendance de plus) :
     la règle de l'équipe suivie est sortie dans `site/lib/followed.ts` et testée, le reste vérifié dans Chrome.
 - `npm test` (406 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
-- Dernière mise à jour : 03/12/2026
+- Dernière mise à jour : 04/12/2026
 
 ## Questions ouvertes
 
