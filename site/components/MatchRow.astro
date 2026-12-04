@@ -14,9 +14,11 @@ interface Props {
   showDay?: boolean;
   /** Pool letter, for lists mixing several pools. */
   pool?: string;
+  /** The match id as the row's id, for a link to the row (each match listed once on the page). */
+  anchor?: boolean;
 }
 
-const { match, teams, showDay = false, pool } = Astro.props;
+const { match, teams, showDay = false, pool, anchor = false } = Astro.props;
 const winner = winnerOf(match);
 const [homeSets, awaySets] = setScore(match);
 const withResult = hasResult(match);
@@ -34,6 +36,7 @@ const sides = [
 ---
 
 <li
+  id={anchor ? match.id : undefined}
   class:list={['match', { 'has-result': withResult, 'has-day': showDay }]}
   data-teams={`${match.home} ${match.away}`}
   data-missing-result={isMissingResult(match) ? '' : undefined}

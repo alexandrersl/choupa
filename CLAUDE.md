@@ -239,7 +239,8 @@ nom), un avertissement tant qu'elles occupent les mêmes places.
   pour le premier match de la poule ; avant le match, « Ce qui se joue » : rang des deux équipes juste après lui pour
   chaque résultat de 3-0 à 0-3, les autres matchs restant à jouer, `matchStakes` de `site/lib/simulator.ts`), « Face à
   face » (rencontres de toutes les saisons, datées, équipes reconnues à leur nom comme dans l'historique d'une
-  équipe), et une carte « Lieu »
+  équipe ; chacune mène à son match : sa page pour la saison en cours, sinon sa ligne, mise en évidence, dans les
+  matchs de sa poule ouverts sur sa journée), et une carte « Lieu »
   (carte du gymnase, adresse, boutons Google Maps, Waze et Plans), après la forme des équipes avant le match, en bas
   de page après ; une seule colonne, aussi sur grand écran (choix du propriétaire). Sous le tableau de score, le nom
   du gymnase mène à cette section. En haut à droite, sur la ligne du fil d'Ariane, un bouton itinéraire mis en avant

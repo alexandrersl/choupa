@@ -5086,6 +5086,12 @@ a.cal-day.is-selected {
   color: inherit;
 }
 
+/* A match reached from a link to it, e.g. a meeting of an earlier season in a head-to-head */
+.match:target {
+  background: var(--fill);
+  box-shadow: inset 3px 0 0 var(--ink);
+}
+
 .h2h-list a:hover {
   text-decoration: none;
   background: var(--hover);

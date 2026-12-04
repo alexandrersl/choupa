@@ -1,6 +1,6 @@
 ---
 import type { Team } from '../../core/model.ts';
-import { href, loadSeasons, matchPath } from '../lib/data.ts';
+import { href, loadSeasons, matchPath, seasonPath } from '../lib/data.ts';
 import { dayMonth, dayOf, shortDay } from '../lib/dates.ts';
 import { headToHead, seasonLabel, setScore } from '../lib/views.ts';
 import TeamBadge from './TeamBadge.astro';
@@ -10,7 +10,7 @@ interface Props {
   matchId: string;
   home: Team;
   away: Team;
-  /** Season of the match: its meetings link to their page, earlier ones have none. */
+  /** Season of the match: its meetings link to their page; earlier ones, without a page, to their pool's matches. */
   season: number;
   /** Meetings listed; the tally counts them all. */
   limit?: number;
@@ -19,6 +19,7 @@ interface Props {
 const { matchId, home, away, season, limit = 5 } = Astro.props;
 const { meetings, wins } = headToHead(loadSeasons(), home.id, away.id, matchId);
 const since = meetings.at(-1)?.season;
+const seasonOf = (year: number) => loadSeasons().find((s) => s.season === year)!;
 // Every row reads the same way as the head: the home team of this match on the left.
 const rows = meetings.slice(0, limit).map((m) => {
   const [h, a] = setScore(m.match);
@@ -32,7 +33,7 @@ const rows = meetings.slice(0, limit).map((m) => {
     when: m.season === season ? shortDay(dayOf(m.match.date)) : `${dayMonth(dayOf(m.match.date))} ${m.match.date.slice(0, 4)}`,
     leftAtHome: !flipped,
     forfeit: m.match.forfeit !== null,
-    link: m.season === season ? href(matchPath(m.match.id)) : null,
+    link: m.season === season ? href(matchPath(m.match.id)) : href(seasonPath(seasonOf(m.season), `poules/${m.pool.toLowerCase()}/matchs/#${m.match.id}`)),
   };
 });
 ---
@@ -92,7 +93,7 @@ const rows = meetings.slice(0, limit).map((m) => {
                 </span>
               </>
             );
-            return <li>{row.link ? <a href={row.link}>{content}</a> : <div>{content}</div>}</li>;
+            return <li><a href={row.link}>{content}</a></li>;
           })}
         </ul>
       </div>

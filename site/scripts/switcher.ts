@@ -3,6 +3,7 @@
  * Display switch for chips and panels ([data-switcher] > a[href="#id"] + [data-panel] id="id").
  * Several switchers may share a page, even nested: each one only drives its own links and panels.
  * Without JavaScript every panel stays visible and the chips are plain anchors.
+ * An address pointing inside a panel (a match of a round) opens that panel and scrolls to the element.
  */
 for (const root of document.querySelectorAll<HTMLElement>('[data-switcher]')) {
   const own = <T extends Element>(selector: string): T[] =>
@@ -33,5 +34,13 @@ for (const root of document.querySelectorAll<HTMLElement>('[data-switcher]')) {
       select(link.hash.slice(1), true);
     });
   }
-  if (!select(location.hash.slice(1), false)) select(root.dataset.switcher || panels[0]?.id || '', false);
+  const hash = decodeURIComponent(location.hash.slice(1));
+  const target = hash ? document.getElementById(hash) : null;
+  const holder = target ? panels.find((panel) => panel !== target && panel.contains(target)) : undefined;
+  if (holder) {
+    select(holder.id, false);
+    target!.scrollIntoView({ block: 'center' });
+  } else if (!select(hash, false)) {
+    select(root.dataset.switcher || panels[0]?.id || '', false);
+  }
 }
