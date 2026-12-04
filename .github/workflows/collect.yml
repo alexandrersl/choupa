@@ -1,24 +1,83 @@
 name: Collect results
+run-name: ${{ inputs.tick && 'Clock tick' || 'Collect results' }}
 
+# GitHub delays or drops scheduled runs (7 runs out of about 45 expected, 30/11 to 04/12/2026): an outside
+# clock starts this workflow every 30 minutes through the API (workflow_dispatch with tick: true), and the plan
+# of scraper/schedule.ts, in Paris time, decides what each tick does. Run by hand, it collects.
 on:
-  schedule:
-    # Times are UTC (Paris is UTC+1 in winter, UTC+2 in summer). Matches start between 20:00 and 21:00
-    # from Monday to Friday: every 30 minutes late in the evening, every 2 hours during the day.
-    # GitHub delays or drops scheduled runs when it is busy, most of all on the hour and half hour:
-    # the minutes are picked away from them.
-    - cron: '7,37 21-23 * * 1-5'
-    - cron: '17 6-20/2 * * *'
-    # Monthly keepalive (see the last job).
-    - cron: '23 5 1 * *'
   workflow_dispatch:
+    inputs:
+      tick:
+        description: Tick of the outside clock (scraper/schedule.ts decides what it does)
+        type: boolean
+        default: false
+  # Backup, should the outside clock stop: these runs collect, and raise an alarm without ticks for 3 hours.
+  # Times are UTC (Paris is UTC+1 in winter, UTC+2 in summer).
+  schedule:
+    - cron: '47 21,22 * * 1-5'
+    - cron: '47 10,16 * * *'
 
 concurrency:
   group: collect
   cancel-in-progress: false
 
 jobs:
+  plan:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: read
+      issues: write
+    outputs:
+      collect: ${{ steps.plan.outputs.collect }}
+      rebuild: ${{ steps.plan.outputs.rebuild }}
+      keepalive: ${{ steps.plan.outputs.keepalive }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+      - name: Plan this run
+        id: plan
+        env:
+          EVENT: ${{ github.event_name }}
+          TICK: ${{ inputs.tick }}
+        run: |
+          set -o pipefail
+          node scraper/plan-cli.ts | tee -a "$GITHUB_OUTPUT"
+
+      # The outside clock is the one that matters: its silence is reported by the backup runs, in an issue
+      # with its own label, closed by the next tick.
+      - name: Report a silent clock
+        if: github.event_name == 'schedule'
+        run: |
+          last=$(gh run list --workflow collect.yml --event workflow_dispatch --limit 100 --json displayTitle,createdAt \
+            --jq '[.[] | select(.displayTitle == "Clock tick")][0].createdAt // empty')
+          if [ -n "$last" ] && [ $(( $(date -u +%s) - $(date -u -d "$last" +%s) )) -lt 10800 ]; then
+            echo "Dernier battement de l’horloge : $last"
+            exit 0
+          fi
+          gh label create horloge --color D93F0B --description 'L’horloge extérieure ne lance plus la collecte' 2>/dev/null || true
+          body="$(printf 'Aucun battement de l’horloge extérieure depuis plus de 3 heures (dernier : %s). La collecte ne tourne plus que par les lancements planifiés de GitHub, irréguliers.\n\nÀ vérifier sur le service qui lance la collecte : la tâche est-elle active, le jeton GitHub a-t-il expiré ? (ROADMAP.md, « Collecte automatique »).\n\nCette issue se ferme seule au prochain battement.' "${last:-jamais}")"
+          open=$(gh issue list --label horloge --state open --json number --jq '.[0].number')
+          if [ -n "$open" ]; then
+            gh issue edit "$open" --body "$body"
+          else
+            gh issue create --title 'L’horloge de la collecte ne bat plus' --label horloge --body "$body"
+          fi
+
+      - name: Close the silent clock report
+        if: inputs.tick
+        run: |
+          for number in $(gh issue list --label horloge --state open --json number --jq '.[].number'); do
+            gh issue close "$number" --comment "L’horloge bat de nouveau ($(date -u '+%d/%m/%Y à %H:%M') UTC)."
+          done
+
   collect:
-    if: github.event.schedule != '23 5 1 * *'
+    needs: plan
+    if: needs.plan.outputs.collect == 'true'
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -95,9 +154,10 @@ jobs:
             gh issue close "$number" --comment "Collecte rétablie le $(date -u '+%d/%m/%Y à %H:%M') (UTC)."
           done
 
+  # After new data, or every morning to update "today" even when the source site cannot be read.
   deploy:
-    needs: collect
-    if: needs.collect.outputs.changed == 'true'
+    needs: [plan, collect]
+    if: always() && needs.plan.result == 'success' && (needs.collect.outputs.changed == 'true' || needs.plan.outputs.rebuild == 'true')
     permissions:
       contents: read
       pages: write
@@ -106,11 +166,12 @@ jobs:
     with:
       ref: main
 
-  # GitHub disables scheduled workflows of a public repository after 60 days without activity,
-  # e.g. between two seasons. Re-enabling the workflows once a month resets that delay without
-  # adding commits.
+  # GitHub disables the workflows of a public repository after 60 days without activity, e.g. between two
+  # seasons, and a disabled workflow cannot be started by the clock. Enabling them again every week (plan)
+  # resets that delay without adding commits.
   keepalive:
-    if: github.event.schedule == '23 5 1 * *' || github.event_name == 'workflow_dispatch'
+    needs: plan
+    if: needs.plan.outputs.keepalive == 'true'
     runs-on: ubuntu-latest
     permissions:
       actions: write
