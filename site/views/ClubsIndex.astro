@@ -8,6 +8,7 @@ import { href, isCurrentSeason, pageSeason, seasonPath } from '../lib/data.ts';
 import { slugify } from '../../core/slug.ts';
 import { clubsByTown, clubsCount, clubsOf } from '../lib/views.ts';
 import { computeStandings } from '../../core/standings.ts';
+import { ordinal } from '../lib/words.ts';
 
 const season = pageSeason(Astro.locals);
 const current = isCurrentSeason(season);
@@ -15,7 +16,6 @@ const link = (path: string): string => href(seasonPath(season, path));
 const towns = clubsByTown(season);
 const clubCount = clubsOf(season).length;
 const rankOf = new Map(season.pools.flatMap((pool) => computeStandings(pool).map((row) => [row.team, row.rank] as const)));
-const ordinal = (n: number): string => (n === 1 ? '1er' : `${n}e`);
 const searchable = (...parts: (string | null)[]): string =>
   parts
     .filter(Boolean)

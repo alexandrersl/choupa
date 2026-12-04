@@ -1,5 +1,6 @@
 import type { PoolData } from '../../core/model.ts';
 import { simulate, type Picks } from '../lib/simulator.ts';
+import { ordinal } from '../lib/words.ts';
 
 /**
  * Standings simulator of a pool page: the visitor picks results of the matches still to play and the table is
@@ -25,7 +26,6 @@ if (root && data) {
     }
   })();
   const mineRank = root.querySelector<HTMLElement>('[data-sim-mine-rank]')!;
-  const ordinal = (n: number): string => (n === 1 ? '1er' : `${n}e`);
 
   const read = (): Picks => {
     const picks: Picks = {};

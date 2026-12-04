@@ -1,7 +1,8 @@
 import type { Match, Team, Venue } from '../../core/model.ts';
 import { dayOf, longDay, timeOf } from './dates.ts';
 import { badgeLabel, clubHue } from './teams.ts';
-import { hasResult, outcomeFor, setScore } from './views.ts';
+import { awaitingDate, hasResult } from './match-status.ts';
+import { outcomeFor, setScore } from './views.ts';
 
 export interface CardSide {
   name: string;
@@ -41,7 +42,7 @@ export function matchCard(match: Match, pool: string, home: Team, away: Team, ve
     forfeit: match.forfeit === which || match.forfeit === 'both',
   });
   const day = capitalize(longDay(dayOf(match.date)));
-  const waitingForDate = match.status === 'postponed' && !match.postponed?.rescheduled;
+  const waitingForDate = awaitingDate(match);
   const place = venue ? `${venue.name}, ${venue.town}` : match.venue;
 
   let status: string;

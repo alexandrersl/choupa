@@ -2,7 +2,9 @@ import type { Club, ClubsData, Leg, Match, PoolData, Team, Venue, VenuesData } f
 import { computeStandings, type StandingRow } from '../../core/standings.ts';
 import { addDays, dayOf, dayRange, longDay, timeOf, weekOf, type DayKey } from './dates.ts';
 import { slugify } from '../../core/slug.ts';
+import { awaitingDate, hasResult } from './match-status.ts';
 import { displayName, registerBadges } from './teams.ts';
+import { plural } from './words.ts';
 
 export interface SeasonView {
   season: number;
@@ -47,7 +49,7 @@ export function buildSeason(pools: PoolData[], clubs?: ClubsData, venues?: Venue
 
 export const seasonLabel = (season: number): string => `${season}-${season + 1}`;
 
-export const hasResult = (m: Match): boolean => m.status === 'validated' || m.status === 'played';
+export { hasResult } from './match-status.ts';
 
 /** Sets won by each side as published, e.g. [3, 1]. */
 export function setScore(m: Match): [number, number] {
@@ -97,10 +99,6 @@ export function groupByDay(matches: DatedMatch[]): { day: DayKey; matches: Dated
 export function matchDaysWindow(today: DayKey): { first: DayKey; last: DayKey } {
   const first = addDays(weekOf(today).start, -7);
   return { first, last: addDays(first, 20) };
-}
-
-export function currentWeek(today: DayKey): { start: DayKey; end: DayKey } {
-  return weekOf(today);
 }
 
 export interface RoundView {
@@ -236,7 +234,7 @@ export function formOf(pool: PoolData, teamId: string, count = 5): ('V' | 'D')[]
 export function nextMatchDay(season: SeasonView, day: DayKey): DayKey | null {
   const days = season.pools
     .flatMap((p) => p.matches)
-    .filter((m) => !(m.status === 'postponed' && !m.postponed?.rescheduled))
+    .filter((m) => !awaitingDate(m))
     .map((m) => dayOf(m.date))
     .filter((d) => d > day)
     .sort();
@@ -324,7 +322,7 @@ export function clubView(season: SeasonView, clubId: string, today: DayKey, limi
       return { team, pool, standing: view.standing, form: formOf(pool, team.id), next: view.next };
     }),
     upcoming: all
-      .filter(({ match }) => !hasResult(match) && !(match.status === 'postponed' && !match.postponed?.rescheduled))
+      .filter(({ match }) => !hasResult(match) && !awaitingDate(match))
       .filter(({ match }) => dayOf(match.date) >= today)
       .sort((a, b) => a.match.date.localeCompare(b.match.date))
       .slice(0, limit),
@@ -376,7 +374,6 @@ export function clubsByTown(season: SeasonView): { town: string | null; clubs: C
 
 /** Head line of the clubs page, for all pools or a single one. */
 export function clubsCount(clubs: number, teams: number, pool = '', order: 'town' | 'name' = 'town'): string {
-  const plural = (n: number, word: string): string => `${n} ${word}${n > 1 ? 's' : ''}`;
   const sorted = order === 'town' ? 'rangés par commune' : 'par ordre alphabétique';
   return `${plural(clubs, 'club')} et ${plural(teams, 'équipe')}${pool ? ` de la poule ${pool}` : ''}, ${sorted}.`;
 }
@@ -666,7 +663,7 @@ export function matchSummary(match: Match, pool: string, home: Team, away: Team,
     const sets = match.sets.length > 0 ? ` (${match.sets.map(([x, y]) => `${x}-${y}`).join(', ')})` : '';
     return `${home.name} ${h}-${a} ${away.name}${sets}. ${where}`;
   }
-  if (match.status === 'postponed' && !match.postponed?.rescheduled) return `Match reporté, nouvelle date à fixer. ${where}`;
+  if (awaitingDate(match)) return `Match reporté, nouvelle date à fixer. ${where}`;
   const day = longDay(dayOf(match.date));
   const place = venue ? `${venue.name}, ${venue.town}` : match.venue;
   return `${day.charAt(0).toUpperCase()}${day.slice(1)} à ${timeOf(match.date)}, ${place}. ${where}`;

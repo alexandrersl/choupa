@@ -5,6 +5,7 @@ import { dayMonth, dayOf, shortDay, timeOf } from '../lib/dates.ts';
 import { href, isCurrentSeason, matchPath, pageSeason, seasonPath } from '../lib/data.ts';
 import { isMissingResult } from '../lib/match-days.ts';
 import { setScore, venueOf, winnerOf } from '../lib/views.ts';
+import { awaitingDate, hasResult } from '../lib/match-status.ts';
 
 interface Props {
   match: Match;
@@ -18,8 +19,8 @@ interface Props {
 const { match, teams, showDay = false, pool } = Astro.props;
 const winner = winnerOf(match);
 const [homeSets, awaySets] = setScore(match);
-const hasResult = match.status === 'validated' || match.status === 'played';
-const waitingForDate = match.status === 'postponed' && !match.postponed?.rescheduled;
+const withResult = hasResult(match);
+const waitingForDate = awaitingDate(match);
 const season = pageSeason(Astro.locals);
 const link = (path: string): string => href(seasonPath(season, path));
 const town = venueOf(season, match)?.town;
@@ -33,7 +34,7 @@ const sides = [
 ---
 
 <li
-  class:list={['match', { 'has-result': hasResult, 'has-day': showDay }]}
+  class:list={['match', { 'has-result': withResult, 'has-day': showDay }]}
   data-teams={`${match.home} ${match.away}`}
   data-missing-result={isMissingResult(match) ? '' : undefined}
 >
@@ -54,7 +55,7 @@ const sides = [
       ) : (
         <>
           {showDay && <span class="m-day">{shortDay(dayOf(match.date))}</span>}
-          {hasResult ? (
+          {withResult ? (
             <span class="m-status">{match.status === 'played' ? 'À valider' : 'Terminé'}</span>
           ) : (
             <time class="m-time" datetime={match.date}>{timeOf(match.date)}</time>
@@ -82,13 +83,13 @@ const sides = [
             <span class="m-name">{team.name}</span>
           </a>
           {(match.forfeit === side || match.forfeit === 'both') && <span class="m-forfeit">forfait</span>}
-          {hasResult && <span class="m-sets">{sets}</span>}
+          {withResult && <span class="m-sets">{sets}</span>}
         </div>
       ))
     }
   </div>
   {
-    hasResult && match.sets.length > 0 ? (
+    withResult && match.sets.length > 0 ? (
       <p class="m-foot m-set-scores">
         <span class="visually-hidden">Sets : </span>
         {match.sets.map(([h, a]) => (
@@ -96,7 +97,7 @@ const sides = [
         ))}
       </p>
     ) : (
-      !hasResult && (
+      !withResult && (
         <div class="m-foot">
           {match.venue}
           {town && <span class="m-town"> · {town}</span>}

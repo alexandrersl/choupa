@@ -1,6 +1,8 @@
 import type { Match } from '../../core/model.ts';
 import { addDays, dayOf, longDay, weekOf, type DayKey } from './dates.ts';
+import { awaitingDate, hasResult } from './match-status.ts';
 import { matchesBetween, matchDaysWindow, type DatedMatch, type SeasonView } from './views.ts';
+import { plural } from './words.ts';
 
 export interface MatchDay {
   day: DayKey;
@@ -123,8 +125,6 @@ export function dayFigure(day: DayKey, today: DayKey, matches: number, missing: 
   return day < today && missing > 0 ? `${matches - missing}/${matches}` : String(matches);
 }
 
-const plural = (count: number, word: string): string => `${count} ${word}${count > 1 ? 's' : ''}`;
-
 /** Spoken name of a day chip: "mercredi 2 décembre, aujourd’hui, 12 matchs". */
 export function dayLabel(day: DayKey, today: DayKey, matches: number, missing: number): string {
   const figure =
@@ -137,5 +137,4 @@ export function dayLabel(day: DayKey, today: DayKey, matches: number, missing: n
 }
 
 /** A match of a past day whose result should be known: neither entered nor postponed without a new date. */
-export const isMissingResult = (match: Match): boolean =>
-  match.status !== 'validated' && match.status !== 'played' && !(match.status === 'postponed' && !match.postponed?.rescheduled);
+export const isMissingResult = (match: Match): boolean => !hasResult(match) && !awaitingDate(match);

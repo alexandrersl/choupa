@@ -1,4 +1,5 @@
 import type { Match, Team, Venue } from '../../core/model.ts';
+import { awaitingDate, hasResult } from './match-status.ts';
 import { setScore } from './views.ts';
 
 /** Matches last two hours in the calendars (roadmap, step 3). */
@@ -37,8 +38,6 @@ export interface MatchEvent {
   title: string;
   location: string;
   details: string;
-  start: Date;
-  end: Date;
   /** Paris wall times, "20261130T204500". */
   startWall: string;
   endWall: string;
@@ -53,16 +52,15 @@ export function matchEvent(match: Match, context: MatchContext): MatchEvent {
   const home = teams.get(match.home)!;
   const away = teams.get(match.away)!;
   const venue = match.venueId === null ? undefined : venues.get(match.venueId);
-  const waitingForDate = match.status === 'postponed' && !match.postponed?.rescheduled;
-  const hasResult = match.status === 'validated' || match.status === 'played';
+  const waitingForDate = awaitingDate(match);
+  const withResult = hasResult(match);
   const [homeSets, awaySets] = setScore(match);
-  const title = `${home.name} - ${away.name}${hasResult ? ` (${homeSets}-${awaySets})` : ''}`;
+  const title = `${home.name} - ${away.name}${withResult ? ` (${homeSets}-${awaySets})` : ''}`;
   const url = matchUrl(match.id);
-  const start = new Date(match.date);
 
   const details = [
     `Poule ${pool}, journée ${match.round} ${match.leg === 'A' ? 'aller' : 'retour'}.`,
-    hasResult ? `Résultat : ${homeSets}-${awaySets}${match.sets.length ? ` (${match.sets.map(([h, a]) => `${h}-${a}`).join(', ')})` : ''}.` : '',
+    withResult ? `Résultat : ${homeSets}-${awaySets}${match.sets.length ? ` (${match.sets.map(([h, a]) => `${h}-${a}`).join(', ')})` : ''}.` : '',
     match.status === 'played' ? 'Résultat pas encore validé.' : '',
     match.forfeit ? (match.forfeit === 'both' ? 'Forfait des deux équipes.' : `Forfait de ${match.forfeit === 'home' ? home.name : away.name}.`) : '',
     waitingForDate ? 'Match reporté, nouvelle date pas encore fixée.' : '',
@@ -76,8 +74,6 @@ export function matchEvent(match: Match, context: MatchContext): MatchEvent {
     title: waitingForDate ? `Reporté : ${title}` : title,
     location: venue ? `${venue.name}, ${venue.town}` : match.venue,
     details: details.join('\n'),
-    start,
-    end: new Date(start.getTime() + DURATION_MINUTES * 60_000),
     startWall: wallTime(match.date, 0),
     endWall: wallTime(match.date, DURATION_MINUTES),
     cancelled: waitingForDate,

@@ -3,6 +3,7 @@ import type { Match, Team } from '../../core/model.ts';
 import TeamBadge from './TeamBadge.astro';
 import { dayOf, shortDay, timeOf } from '../lib/dates.ts';
 import { href, isCurrentSeason, matchPath, pageSeason } from '../lib/data.ts';
+import { hasResult } from '../lib/match-status.ts';
 
 interface Props {
   match: Match;
@@ -13,7 +14,7 @@ interface Props {
 
 /** Reminder of a moved match on the day it was first planned, greyed, leading to its new day. */
 const { match, teams, newDay } = Astro.props;
-const played = match.status === 'validated' || match.status === 'played';
+const played = hasResult(match);
 const home = teams.get(match.home)!;
 const away = teams.get(match.away)!;
 const when = shortDay(dayOf(match.date));

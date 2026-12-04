@@ -10,6 +10,8 @@ import { BUILD_DAY, href, isCurrentSeason, loadSeasons, loadTeamHistory, matchPa
 import Directions from '../components/Directions.astro';
 import { dayOf, longDay, shortDay, timeOf } from '../lib/dates.ts';
 import { clubsOf, formOf, seasonLabel, teamView, venueOf, type TeamMatch } from '../lib/views.ts';
+import { awaitingDate } from '../lib/match-status.ts';
+import { ordinal } from '../lib/words.ts';
 
 interface Props {
   team: string;
@@ -23,7 +25,6 @@ const { team, pool, standing, next } = view;
 const form = formOf(pool, team.id);
 const nextVenue = next ? venueOf(season, next.match) : null;
 const zones = seasonZones(season, pool);
-const ordinal = (n: number): string => (n === 1 ? '1er' : `${n}e`);
 const signed = (n: number): string => (n > 0 ? `+${n}` : n < 0 ? `−${-n}` : '0');
 const zone =
   standing.played === 0
@@ -191,7 +192,7 @@ const statusOf = (m: TeamMatch): string | null => {
                   )}
                   <span class="tm-round">J{m.match.round}</span>
                   <span class="tm-when">
-                    {m.match.status === 'postponed' && !m.match.postponed?.rescheduled ? (
+                    {awaitingDate(m.match) ? (
                       'Date à fixer'
                     ) : (
                       <time datetime={m.match.date}>{shortDay(dayOf(m.match.date))}</time>

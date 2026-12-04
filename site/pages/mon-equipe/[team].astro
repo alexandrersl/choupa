@@ -10,6 +10,7 @@ import { slugify } from '../../../core/slug.ts';
 import { BUILD_DAY, href, loadCurrentSeason, matchPath, seasonZones } from '../../lib/data.ts';
 import { dayOf, longDay, timeOf, updatedAt } from '../../lib/dates.ts';
 import { formOf, teamHighlights, teamView, venueOf } from '../../lib/views.ts';
+import { ordinal } from '../../lib/words.ts';
 
 export const partial = true;
 
@@ -24,7 +25,6 @@ const { following, recent } = teamHighlights(view);
 const teams = new Map(pool.teams.map((t) => [t.id, t]));
 const nextVenue = next ? venueOf(season, next.match) : null;
 const form = formOf(pool, team.id);
-const ordinal = (n: number): string => (n === 1 ? '1er' : `${n}e`);
 const nextSides = next
   ? [teams.get(next.match.home)!, teams.get(next.match.away)!]
   : [];

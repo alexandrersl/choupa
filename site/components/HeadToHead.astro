@@ -4,6 +4,7 @@ import { href, loadSeasons, matchPath } from '../lib/data.ts';
 import { dayOf, shortDay } from '../lib/dates.ts';
 import { headToHead, seasonLabel, setScore } from '../lib/views.ts';
 import TeamBadge from './TeamBadge.astro';
+import { plural } from '../lib/words.ts';
 
 interface Props {
   matchId: string;
@@ -18,7 +19,6 @@ interface Props {
 const { matchId, home, away, season, limit = 5 } = Astro.props;
 const { meetings, wins } = headToHead(loadSeasons(), home.id, away.id, matchId);
 const since = meetings.at(-1)?.season;
-const plural = (n: number, word: string): string => `${n} ${word}${n > 1 ? 's' : ''}`;
 // Every row reads the same way as the head: the home team of this match on the left.
 const rows = meetings.slice(0, limit).map((m) => {
   const [h, a] = setScore(m.match);

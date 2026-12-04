@@ -13,6 +13,8 @@ import { dayOf, longDay, shortDay, timeOf } from '../../lib/dates.ts';
 import { cardVersion, matchCard } from '../../lib/share-card.ts';
 import { IMAGE_HEIGHT, IMAGE_WIDTH } from '../../lib/share-image.ts';
 import { isUpcoming, matchById, matchPreview, matchSummary, otherLegOf, setScore, venueOf, winnerOf } from '../../lib/views.ts';
+import { awaitingDate, hasResult } from '../../lib/match-status.ts';
+import { ordinal } from '../../lib/words.ts';
 
 export function getStaticPaths() {
   return loadCurrentSeason().pools.flatMap((pool) => pool.matches.map((match) => ({ params: { match: match.id } })));
@@ -25,8 +27,8 @@ const home = teams.get(match.home)!;
 const away = teams.get(match.away)!;
 const venue = venueOf(season, match);
 const upcoming = isUpcoming(match);
-const hasResult = match.status === 'validated' || match.status === 'played';
-const waitingForDate = match.status === 'postponed' && !match.postponed?.rescheduled;
+const withResult = hasResult(match);
+const waitingForDate = awaitingDate(match);
 // Until a new date is set, the date shown is the original one.
 const plannedOn = waitingForDate ? match.date : match.postponed?.originalDate;
 const winner = winnerOf(match);
@@ -36,10 +38,9 @@ const other = otherLegOf(pool, match);
 const otherPlayed = other !== null && (other.status === 'validated' || other.status === 'played');
 const standings = computeStandings(pool);
 const rankOf = (teamId: string) => standings.find((row) => row.team === teamId)!;
-const ordinal = (n: number): string => (n === 1 ? '1er' : `${n}e`);
 const legLabel = match.leg === 'A' ? 'aller' : 'retour';
 const roundAnchor = `j${match.round}-${legLabel}`;
-const status = hasResult
+const status = withResult
   ? match.status === 'played'
     ? 'Résultat à valider'
     : 'Terminé'
@@ -51,7 +52,7 @@ const status = hasResult
         ? 'Aujourd’hui'
         : 'À venir';
 // Before the match, the page leads with the form of the two teams.
-const preview = !hasResult && match.status !== 'missing' ? matchPreview(season, match, BUILD_DAY) : null;
+const preview = !withResult && match.status !== 'missing' ? matchPreview(season, match, BUILD_DAY) : null;
 const hasForm = preview !== null && (preview.home.standing.played > 0 || preview.away.standing.played > 0);
 const formLabel = (form: { outcome: 'V' | 'D' | null }[]): string =>
   `Derniers résultats, du plus ancien au plus récent : ${form.map((m) => (m.outcome === 'V' ? 'victoire' : 'défaite')).join(', ')}`;
@@ -81,7 +82,7 @@ const sides = [
       </span>
       <span class="match-bar-centre">
         {
-          hasResult ? (
+          withResult ? (
             <strong>
               {homeSets}-{awaySets}
             </strong>
@@ -136,7 +137,7 @@ const sides = [
               <>
                 {index === 1 && (
                   <div class="scoreboard-centre">
-                    {hasResult ? (
+                    {withResult ? (
                       <p class="scoreboard-score" aria-label={`${homeSets} sets à ${awaySets}`}>
                         <span class:list={{ 'is-winner': winner === 'home' }}>{homeSets}</span>
                         <span class="scoreboard-dash" aria-hidden="true" />
@@ -264,7 +265,7 @@ const sides = [
       {upcoming && <MatchVenue match={match} venue={venue} upcoming />}
 
       {
-        hasResult && match.sets.length > 0 && (
+        withResult && match.sets.length > 0 && (
           <section class="section" aria-labelledby="sets">
             <h2 id="sets">Détail des sets</h2>
             <div class="table-wrap">
@@ -295,7 +296,7 @@ const sides = [
         )
       }
 
-      {match.status !== 'missing' && <MatchStandings pool={pool} match={match} home={home} away={away} played={hasResult} />}
+      {match.status !== 'missing' && <MatchStandings pool={pool} match={match} home={home} away={away} played={withResult} />}
 
       <HeadToHead matchId={match.id} home={home} away={away} season={season.season} />
 

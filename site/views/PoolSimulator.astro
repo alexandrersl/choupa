@@ -9,6 +9,7 @@ import { shortDay, dayOf, timeOf } from '../lib/dates.ts';
 import { SIMULATED_SCORES, openMatches, simulatorData } from '../lib/simulator.ts';
 import { scriptJson } from '../lib/json.ts';
 import { roundsOf, zonesOf } from '../lib/views.ts';
+import { awaitingDate } from '../lib/match-status.ts';
 
 interface Props {
   pool: PoolData;
@@ -124,7 +125,7 @@ const when = (date: string, waiting: boolean): string =>
                           <TeamBadge team={away} />
                           {away.name}
                         </span>
-                        <small>{when(m.date, m.status === 'postponed' && !m.postponed?.rescheduled)}</small>
+                        <small>{when(m.date, awaitingDate(m))}</small>
                       </legend>
                       <div class="sim-picks">
                         <label>

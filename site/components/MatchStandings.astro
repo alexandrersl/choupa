@@ -4,6 +4,7 @@ import { href } from '../lib/data.ts';
 import { standingsImpact } from '../lib/views.ts';
 import StandingsMini from './StandingsMini.astro';
 import TeamBadge from './TeamBadge.astro';
+import { ordinal } from '../lib/words.ts';
 
 interface Props {
   pool: PoolData;
@@ -16,7 +17,6 @@ interface Props {
 
 const { pool, match, home, away, played } = Astro.props;
 const impact = played ? standingsImpact(pool, match) : null;
-const ordinal = (n: number): string => (n === 1 ? '1er' : `${n}e`);
 const sides = impact
   ? [
       { team: home, change: impact.home },

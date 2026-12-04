@@ -2,6 +2,7 @@
 import type { Team } from '../../core/model.ts';
 import TeamBadge from './TeamBadge.astro';
 import type { RankHistory } from '../lib/pool-insights.ts';
+import { ordinal } from '../lib/words.ts';
 
 interface Props {
   history: RankHistory;
@@ -21,7 +22,6 @@ const points = (ranks: number[]): string =>
   (ranks.length === 1 ? [ranks[0]!, ranks[0]!] : ranks).map((rank, i) => `${ranks.length === 1 ? i * 100 : x(i)},${rank - 0.5}`).join(' ');
 // A whole season has more rounds than a phone can label: one label every few rounds, and the last one.
 const step = labels.length > 8 ? Math.ceil(labels.length / 6) : 1;
-const ordinal = (rank: number): string => (rank === 1 ? '1er' : `${rank}e`);
 // Team ids are slugs: safe inside attribute selectors.
 const focus = series
   .map(({ team }) => `.rank-chart.rank-chart:has([data-rank-label="${team}"]:is(:hover, :focus)) [data-rank-line="${team}"]`)

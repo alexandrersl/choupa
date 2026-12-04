@@ -1,6 +1,7 @@
 ---
 import type { Match, Venue } from '../../core/model.ts';
 import VenueCard from './VenueCard.astro';
+import { awaitingDate } from '../lib/match-status.ts';
 
 interface Props {
   match: Match;
@@ -9,7 +10,7 @@ interface Props {
 }
 
 const { match, venue, upcoming } = Astro.props;
-const waitingForDate = match.status === 'postponed' && !match.postponed?.rescheduled;
+const waitingForDate = awaitingDate(match);
 ---
 
 <section class="section" aria-labelledby="lieu">

@@ -4,10 +4,10 @@ import MatchRow from '../components/MatchRow.astro';
 import TeamBadge from '../components/TeamBadge.astro';
 import { BUILD_DAY, href, loadCurrentSeason } from '../lib/data.ts';
 import { longDay, updatedAt } from '../lib/dates.ts';
+import { dayPath } from '../lib/match-days.ts';
 import {
   clubsOf,
   latestResults,
-  matchDaysWindow,
   nextMatches,
   poolLeaders,
   seasonLabel,
@@ -23,10 +23,7 @@ const coming = nextMatches(season, BUILD_DAY, 8);
 const progress = seasonProgress(season);
 const leaders = poolLeaders(season);
 const streaks = winningStreaks(season, 3, 5);
-const matchDays = matchDaysWindow(BUILD_DAY);
-// The matches page only has the days of its three weeks.
-const dayLink = (day: string): string =>
-  href(day >= matchDays.first && day <= matchDays.last ? `matchs/#jour-${day}` : 'matchs/');
+const dayLink = (day: string): string => href(dayPath(day, BUILD_DAY));
 const percent = progress.total === 0 ? 0 : Math.round((progress.played / progress.total) * 100);
 const sections: { id: string; title: string; empty: string; days: DayOfMatches[]; upcoming: boolean }[] = [
   { id: 'resultats', title: 'Derniers résultats', empty: 'Pas encore de résultat cette saison.', days: results, upcoming: false },

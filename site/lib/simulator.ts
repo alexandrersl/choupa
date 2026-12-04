@@ -1,5 +1,6 @@
 import type { Match, PoolData } from '../../core/model.ts';
 import { computeStandings, type StandingRow } from '../../core/standings.ts';
+import { hasResult } from './match-status.ts';
 
 /** Results a visitor can pick for a match, in sets, home team first. */
 export const SIMULATED_SCORES: readonly [number, number][] = [
@@ -13,8 +14,6 @@ export const SIMULATED_SCORES: readonly [number, number][] = [
 
 /** Picked results, by match id: sets won by the home team, then by the away team. */
 export type Picks = Record<string, [number, number]>;
-
-const hasResult = (m: Match): boolean => m.status === 'validated' || m.status === 'played';
 
 /** Matches still without a result: the ones a visitor can simulate. */
 export const openMatches = (pool: PoolData): Match[] => pool.matches.filter((m) => !hasResult(m));

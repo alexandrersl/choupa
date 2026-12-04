@@ -9,6 +9,7 @@ import { dayOf, shortDay, timeOf } from '../lib/dates.ts';
 import Directions from '../components/Directions.astro';
 import HomeAway from '../components/HomeAway.astro';
 import { clubFigures, clubView, clubsOf, seasonLabel } from '../lib/views.ts';
+import { ordinal } from '../lib/words.ts';
 
 interface Props {
   club: string;
@@ -20,7 +21,6 @@ const current = isCurrentSeason(season);
 const link = (path: string): string => href(seasonPath(season, path));
 const club = clubView(season, Astro.props.club, BUILD_DAY);
 const teams = new Map([...season.teamById].map(([id, { team }]) => [id, team]));
-const ordinal = (n: number): string => (n === 1 ? '1er' : `${n}e`);
 const pools = [...new Set(club.teams.map(({ pool }) => pool.pool))].sort();
 const figures = clubFigures(club, (pool) => seasonZones(season, pool));
 const teamsWord = (n: number): string => (n === 1 ? '1 équipe' : `${n} équipes`);
