@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "D",
-  "fetchedAt": "2026-12-03T07:20:41+01:00",
+  "fetchedAt": "2026-12-04T09:36:12+01:00",
   "teams": [
     {
       "id": "as-montlouis-2",
@@ -482,9 +482,13 @@
       "away": "macs-ripault-2",
       "venue": "Gymnase Montaigne",
       "venueId": 29,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [22, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
       "postponed": null,
       "forfeit": null
     },
@@ -497,9 +501,13 @@
       "away": "rs-saint-cyr-3",
       "venue": "Gymnase Léo Lagrange",
       "venueId": 19,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "played",
+      "sets": [
+        [25, 13],
+        [25, 23],
+        [25, 21]
+      ],
+      "score": [3, 0],
       "postponed": null,
       "forfeit": null
     },
@@ -512,9 +520,15 @@
       "away": "esvres-vb-3",
       "venue": "Gymnase Léon Brûlon",
       "venueId": 37,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "validated",
+      "sets": [
+        [24, 26],
+        [15, 25],
+        [25, 14],
+        [25, 11],
+        [11, 15]
+      ],
+      "score": [2, 3],
       "postponed": null,
       "forfeit": null
     },

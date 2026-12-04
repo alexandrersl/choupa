@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "A",
-  "fetchedAt": "2026-12-03T07:20:41+01:00",
+  "fetchedAt": "2026-12-04T09:36:12+01:00",
   "teams": [
     {
       "id": "amboise-vb-1",
@@ -437,9 +437,15 @@
       "away": "joue-vb-1",
       "venue": "Gymnase de la Bafauderie",
       "venueId": 53,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "played",
+      "sets": [
+        [22, 25],
+        [18, 25],
+        [25, 22],
+        [25, 23],
+        [13, 15]
+      ],
+      "score": [2, 3],
       "postponed": null,
       "forfeit": null
     },
@@ -452,7 +458,7 @@
       "away": "useab-1",
       "venue": "Gymnase Vaucanson",
       "venueId": 27,
-      "status": "played",
+      "status": "validated",
       "sets": [
         [25, 17],
         [25, 16],
@@ -492,9 +498,15 @@
       "away": "as-montlouis-1",
       "venue": "Gymnase municipal",
       "venueId": 2,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 13],
+        [25, 17],
+        [24, 26],
+        [15, 10]
+      ],
+      "score": [3, 2],
       "postponed": null,
       "forfeit": null
     },
@@ -507,9 +519,14 @@
       "away": "aspo-1",
       "venue": "Gymnase d'Esvres",
       "venueId": 3,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "validated",
+      "sets": [
+        [19, 25],
+        [25, 16],
+        [25, 20],
+        [25, 19]
+      ],
+      "score": [3, 1],
       "postponed": null,
       "forfeit": null
     },

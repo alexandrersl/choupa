@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "F",
-  "fetchedAt": "2026-12-02T17:35:37+01:00",
+  "fetchedAt": "2026-12-04T09:36:12+01:00",
   "teams": [
     {
       "id": "amboise-vb-3",
@@ -368,9 +368,14 @@
       "away": "astut-3",
       "venue": "Gymnase Danguillaume (Chambray)",
       "venueId": 11,
-      "status": "missing",
-      "sets": [],
-      "score": null,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 20],
+        [21, 25],
+        [25, 23]
+      ],
+      "score": [3, 1],
       "postponed": null,
       "forfeit": null
     },
@@ -383,9 +388,15 @@
       "away": "volley-azay-club-2-2058",
       "venue": "Gymnases M. Kobzik et S.Barc",
       "venueId": 1,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "played",
+      "sets": [
+        [25, 20],
+        [21, 25],
+        [23, 25],
+        [25, 21],
+        [15, 12]
+      ],
+      "score": [3, 2],
       "postponed": null,
       "forfeit": null
     },
