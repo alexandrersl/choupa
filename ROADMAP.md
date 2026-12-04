@@ -42,8 +42,9 @@
   37 et 43) : échec, aucun lancement planifié en 24 heures. Depuis le 04/12/2026, une horloge extérieure lance la
   collecte toutes les 30 minutes par l'API de GitHub, et le calendrier (heure de Paris) est dans le dépôt
   (`docs/collecte-horloge.md`). Les lancements planifiés de GitHub restent en secours et ouvrent une issue
-  « horloge » sans battement depuis 3 heures. Reste : l'horloge à créer par le propriétaire (cron-job.org et un
-  jeton GitHub limité à ce dépôt), puis un soir de match à observer.
+  « horloge » sans battement depuis 3 heures. Horloge créée par le propriétaire le 04/12/2026 (cron-job.org) :
+  battements réguliers toutes les 30 minutes depuis 12 h 39, collecte de 15 h passée à l'heure, données commitées
+  et site redéployé. Reste un soir de match à observer.
 - Étape 5 terminée le 01/12/2026 : pages Le championnat et Règlement, historique de chaque équipe
   saison par saison. Reste la relecture des deux pages de texte par le propriétaire.
 - Carte des clubs (01/12/2026, demande du propriétaire hors étapes, à la place de la page Gymnases) : sur la page
