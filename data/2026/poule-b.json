@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "B",
-  "fetchedAt": "2026-12-04T15:01:39+01:00",
+  "fetchedAt": "2026-12-04T22:01:20+01:00",
   "teams": [
     {
       "id": "as-luynes-2",
@@ -521,7 +521,7 @@
       "away": "sas-vb-1",
       "venue": "Gymnase des Aigremonts",
       "venueId": 9,
-      "status": "played",
+      "status": "validated",
       "sets": [
         [26, 24],
         [25, 17],
