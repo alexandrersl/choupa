@@ -17,7 +17,8 @@ Site statique, sans serveur ni base de données.
 4. `site/` : Astro génère les pages HTML et les fichiers `.ics` à partir de `data/`.
    La logique d'affichage (dates, journées, bilan d'équipe) est dans `site/lib/`, testée ;
    les fichiers `.astro` ne font que la mise en page.
-5. `.github/workflows/` : `collect.yml` (collecte planifiée, commit uniquement si `data/` a changé, puis
+5. `.github/workflows/` : `collect.yml` (collecte lancée toutes les 30 minutes par une horloge extérieure,
+   calendrier en heure de Paris dans `scraper/schedule.ts`, voir `docs/collecte-horloge.md` ; commit uniquement si `data/` a changé, puis
    appel de `deploy.yml`, issue en cas d'échec, issue « identifiants » quand des matchs changent d'identifiant)
    et `deploy.yml` (tests, construction, GitHub Pages). Une page du site source est retentée deux fois après une
    erreur réseau ou serveur.
