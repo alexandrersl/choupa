@@ -4,8 +4,8 @@
 
 - Étapes 0, 1 et 2 terminées le 27/11/2026, étape 2 bis (design) le 30/11/2026.
   Le site est en ligne : https://alexandrersl.github.io/choupa/
-- Étape 3 (mon équipe et calendrier) : tout est en ligne ; l'abonnement au calendrier fonctionne sur iPhone
-  (essai du propriétaire, 30/11/2026). Reste l'essai dans Google Agenda.
+- Étape 3 (mon équipe et calendrier) terminée le 04/12/2026 : l'abonnement au calendrier fonctionne sur iPhone
+  (essai du propriétaire, 30/11/2026) et dans Google Agenda (validé par le propriétaire, 04/12/2026).
 - Page match redessinée le 01/12/2026 (en ligne, validée par le propriétaire) : tableau de score, bandeau compact
   au défilement, boutons itinéraire et partage, carte du gymnase (Leaflet) avec adresse et itinéraires,
   « Au classement », « Face à face » sur toutes les saisons, équipe suivie marquée, aperçu des liens partagés.
@@ -46,7 +46,7 @@
   battements réguliers toutes les 30 minutes depuis 12 h 39, collecte de 15 h passée à l'heure, données commitées
   et site redéployé. Reste un soir de match à observer.
 - Étape 5 terminée le 01/12/2026 : pages Le championnat et Règlement, historique de chaque équipe
-  saison par saison. Reste la relecture des deux pages de texte par le propriétaire.
+  saison par saison. Les deux pages de texte sont acceptées telles quelles (propriétaire, 04/12/2026).
 - Carte des clubs (01/12/2026, demande du propriétaire hors étapes, à la place de la page Gymnases) : sur la page
   Clubs, une carte navigable (Leaflet 1.9.4, tuiles OpenStreetMap en gris), un point par commune avec ses clubs.
   Précision : le centre de la commune, pas le gymnase. Une première version en image fixe a été remplacée le même
@@ -264,7 +264,7 @@ Critère : le propriétaire valide le rendu sur le site en ligne.
       Depuis le 01/12/2026 (demande du propriétaire), il n'est plus dans les lignes des listes de matchs :
       seulement sur la page du match, la carte du prochain match et les gymnases d'un club.
 - [x] Essai réel d'abonnement sur iPhone : fonctionne (propriétaire, 30/11/2026).
-- [ ] Essai réel d'abonnement dans Google Agenda.
+- [x] Essai réel d'abonnement dans Google Agenda (validé par le propriétaire, 04/12/2026).
 
 Critère : l'abonnement fonctionne dans Google Agenda et sur iPhone, et un report modifié dans `data/` se répercute.
 
@@ -294,7 +294,7 @@ Critère : un résultat saisi sur le site source apparaît sans intervention.
       article par article, avec un lien vers la page Règlement du site source, qui fait foi). Une page `/gymnases/`
       (gymnases par commune, équipes qui y reçoivent, itinéraire) a été retirée le même jour à la demande du
       propriétaire : les gymnases restent sur les pages club et match. La page Clubs existait déjà (étape 2 bis).
-      Non reprises : commission (données personnelles), tournois. À relire par le propriétaire : les textes sont de nous.
+      Non reprises : commission (données personnelles), tournois. Textes acceptés tels quels par le propriétaire (04/12/2026).
 - [x] Archives depuis 2009 (30/11/2026) : classements, matchs des poules, clubs et équipes de chaque saison,
       sous `/saisons/<année>/`, avec un sélecteur de saison sur ces pages. Sans pages match (poids du site).
       Les communes et gymnases des archives sont ceux de la saison en cours (le site source ne les archive pas).
