@@ -3,6 +3,7 @@ import { dayRange, longDay, parisDay, relativeWhen, timeOf, weekOf } from '../si
 import { clubHue } from '../site/lib/teams.ts';
 import {
   buildSeason,
+  championshipDay,
   clubFigures,
   clubView,
   clubsByTown,
@@ -371,6 +372,18 @@ describe('general home page', () => {
     const e = leaders.find((l) => l.pool.pool === 'E')!;
     expect(e.rows.map((r) => r.rank)).toEqual([1, 2, 3]);
     expect(e.rows[0]!.team).toBe(teamView(season, e.rows[0]!.team, CAPTURE_DAY).team.id);
+  });
+
+  it('gives the next day of the championship, today included, and its number of matches', () => {
+    const all = season.pools.flatMap((p) => p.matches).filter((m) => !(m.status === 'postponed' && !m.postponed?.rescheduled));
+    const next = championshipDay(season, CAPTURE_DAY)!;
+    expect(next.day >= CAPTURE_DAY).toBe(true);
+    expect(all.some((m) => m.date.slice(0, 10) >= CAPTURE_DAY && m.date.slice(0, 10) < next.day)).toBe(false);
+    expect(next.count).toBe(all.filter((m) => m.date.startsWith(next.day)).length);
+    expect(next.count).toBeGreaterThan(0);
+    expect(next.first.startsWith(next.day)).toBe(true);
+    expect(championshipDay(season, next.day)!.day).toBe(next.day);
+    expect(championshipDay(season, '2027-12-31')).toBeNull();
   });
 
   it('finds the teams on a run of wins, longest first', () => {

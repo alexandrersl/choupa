@@ -160,9 +160,11 @@ const sides = [
                   <span class="scoreboard-side">{label}</span>
                   <TeamBadge team={team} size="large" />
                   <span class="scoreboard-name">{team.name}</span>
-                  <small>
-                    {ordinal(rankOf(team.id).rank)} · {rankOf(team.id).points} pts
-                  </small>
+                  {!withResult && (
+                    <small>
+                      {ordinal(rankOf(team.id).rank)} · {rankOf(team.id).points} pts
+                    </small>
+                  )}
                   {(match.forfeit === side || match.forfeit === 'both') && <span class="tag tag-warn">Forfait</span>}
                 </a>
               </>

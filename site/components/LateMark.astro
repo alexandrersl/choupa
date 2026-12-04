@@ -1,0 +1,21 @@
+---
+import { plural } from '../lib/words.ts';
+
+interface Props {
+  /** Matches the team is behind with; nothing is shown at 0. */
+  count: number;
+  /** In the legend under a table: the mark alone, without its words for screen readers. */
+  legend?: boolean;
+}
+
+const { count, legend = false } = Astro.props;
+---
+
+{
+  count > 0 && (
+    <span class="late-mark" aria-hidden={legend ? 'true' : undefined}>
+      +{count}
+      {!legend && <span class="visually-hidden"> ({plural(count, 'match')} en retard)</span>}
+    </span>
+  )
+}

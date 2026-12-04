@@ -1,7 +1,7 @@
 ---
 import type { Team } from '../../core/model.ts';
 import { href, loadSeasons, matchPath } from '../lib/data.ts';
-import { dayOf, shortDay } from '../lib/dates.ts';
+import { dayMonth, dayOf, shortDay } from '../lib/dates.ts';
 import { headToHead, seasonLabel, setScore } from '../lib/views.ts';
 import TeamBadge from './TeamBadge.astro';
 import { plural } from '../lib/words.ts';
@@ -29,7 +29,7 @@ const rows = meetings.slice(0, limit).map((m) => {
     right: flipped ? h : a,
     leftWon: m.winner !== null && m[m.winner].id === home.id,
     rightWon: m.winner !== null && m[m.winner].id === away.id,
-    when: m.season === season ? shortDay(dayOf(m.match.date)) : seasonLabel(m.season),
+    when: m.season === season ? shortDay(dayOf(m.match.date)) : `${dayMonth(dayOf(m.match.date))} ${m.match.date.slice(0, 4)}`,
     leftAtHome: !flipped,
     forfeit: m.match.forfeit !== null,
     link: m.season === season ? href(matchPath(m.match.id)) : null,

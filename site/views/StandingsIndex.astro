@@ -3,13 +3,17 @@ import Base from '../layouts/Base.astro';
 import TeamBadge from '../components/TeamBadge.astro';
 import { computeStandings } from '../../core/standings.ts';
 import SeasonSelect from '../components/SeasonSelect.astro';
-import { href, isCurrentSeason, pageSeason, seasonPath, seasonZones } from '../lib/data.ts';
+import LateMark from '../components/LateMark.astro';
+import { BUILD_DAY, href, isCurrentSeason, pageSeason, seasonPath, seasonZones } from '../lib/data.ts';
+import { lateMatches } from '../lib/pool-insights.ts';
 
 const season = pageSeason(Astro.locals);
 const current = isCurrentSeason(season);
 const link = (path: string): string => href(seasonPath(season, path));
 const COUNTS = ['', 'Une', 'Deux', 'Trois', 'Quatre', 'Cinq', 'Six', 'Sept', 'Huit'];
 const letters = season.pools.map((p) => p.pool);
+const late = new Map(season.pools.map((p) => [p.pool, current ? lateMatches(p, BUILD_DAY) : new Map<string, number>()]));
+const anyLate = [...late.values()].some((m) => m.size > 0);
 ---
 
 <Base title="Classements" section="classements">
@@ -21,6 +25,7 @@ const letters = season.pools.map((p) => p.pool);
     <p class="page-sub">
       {COUNTS[letters.length] ?? letters.length} poules, de la {letters[0]} (la plus forte) à la {letters.at(-1)}{current ? '.' : ', classements finaux.'}
     </p>
+    {anyLate && <p class="late-legend"><LateMark count={1} legend /> match en retard : reporté, ou résultat pas encore saisi.</p>}
     <nav aria-label="Aller à une poule" class="pool-jump">
       <ul class="pool-switch">
         {
@@ -68,6 +73,7 @@ const letters = season.pools.map((p) => p.pool);
                   <span class="podium-played" title="Matchs joués">
                     {row.played}
                     <span class="visually-hidden"> {row.played > 1 ? 'matchs joués' : 'match joué'},</span>
+                    <LateMark count={late.get(pool.pool)!.get(row.team) ?? 0} />
                   </span>
                   <span class="podium-pts">{row.points}<span class="visually-hidden"> points</span></span>
                 </li>

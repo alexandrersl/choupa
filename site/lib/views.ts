@@ -241,6 +241,20 @@ export function nextMatchDay(season: SeasonView, day: DayKey): DayKey | null {
   return days[0] ?? null;
 }
 
+/**
+ * Next day of the championship from `today` (included), with its number of matches in all pools and the date of
+ * the first one; null after the season.
+ */
+export function championshipDay(season: SeasonView, today: DayKey): { day: DayKey; count: number; first: string } | null {
+  const day = hasMatchOn(season, today) ? today : nextMatchDay(season, today);
+  if (!day) return null;
+  const matches = matchesBetween(season, day, day).filter(({ match }) => !awaitingDate(match));
+  return { day, count: matches.length, first: matches[0]!.match.date };
+}
+
+const hasMatchOn = (season: SeasonView, day: DayKey): boolean =>
+  season.pools.some((p) => p.matches.some((m) => !awaitingDate(m) && dayOf(m.date) === day));
+
 export interface ClubSummary {
   id: string;
   name: string;

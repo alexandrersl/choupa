@@ -119,6 +119,7 @@ const sections: { id: string; title: string; empty: string; days: DayOfMatches[]
                             <span class="leader-rank">{row.rank}</span>
                             <TeamBadge team={teams.get(row.team)!} />
                             <span class="leader-name">{row.name}</span>
+                            <span class="leader-played">{row.played} {row.played > 1 ? 'matchs' : 'match'}</span>
                             <span class="leader-pts">{row.points} pts</span>
                           </li>
                         ))}

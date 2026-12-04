@@ -108,6 +108,14 @@ if (root && data) {
     });
   }
 
+  const mineRow = mine ? rows.get(mine) : undefined;
+  if (mineRow) {
+    // The bottom margin leaves out the part of the screen under the navigation bar and the label itself.
+    new IntersectionObserver(([entry]) => mineRank.classList.toggle('is-off', entry!.isIntersecting), {
+      rootMargin: '0px 0px -140px 0px',
+    }).observe(mineRow);
+  }
+
   document.querySelector<HTMLElement>('[data-sim-nojs]')!.hidden = true;
   root.hidden = false;
   render();

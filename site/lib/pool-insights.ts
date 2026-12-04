@@ -13,6 +13,13 @@ const points = (n: number): string => `${n} pt${n > 1 ? 's' : ''}`;
  */
 export function zoneGap(rows: StandingRow[], zones: { up: number; down: number }, teamId: string): string | null {
   const row = rows.find((r) => r.team === teamId);
+  const gaps = zoneGapParts(rows, zones, teamId);
+  return row && gaps ? `${row.name}, ${row.rank === 1 ? '1er' : `${row.rank}e`} : ${gaps}.` : null;
+}
+
+/** The gaps alone, e.g. "7 pts de retard sur la 2e place (montée), 6 pts d'avance sur la 11e place (descente)". */
+export function zoneGapParts(rows: StandingRow[], zones: { up: number; down: number }, teamId: string): string | null {
+  const row = rows.find((r) => r.team === teamId);
   if (!row || (zones.up === 0 && zones.down === 0)) return null;
   const lastSafe = rows.length - zones.down;
   const gap = (rank: number): string => {
@@ -27,7 +34,23 @@ export function zoneGap(rows: StandingRow[], zones: { up: number; down: number }
     if (zones.up > 0) parts.push(`${gap(zones.up)} (montée)`);
     if (zones.down > 0) parts.push(`${gap(lastSafe + 1)} (descente)`);
   }
-  return `${row.name}, ${row.rank === 1 ? '1er' : `${row.rank}e`} : ${parts.join(', ')}.`;
+  return parts.join(', ');
+}
+
+/**
+ * Matches each team is behind with, by team id: no result although their round is over (postponed, or result not
+ * entered yet). Teams without such a match are left out.
+ */
+export function lateMatches(pool: PoolData, today: DayKey): Map<string, number> {
+  const late = new Map<string, number>();
+  for (const round of roundsOf(pool, today)) {
+    if (round.lastDay >= today) continue;
+    for (const match of round.matches) {
+      if (hasResult(match)) continue;
+      for (const team of [match.home, match.away]) late.set(team, (late.get(team) ?? 0) + 1);
+    }
+  }
+  return late;
 }
 
 export interface RankHistory {

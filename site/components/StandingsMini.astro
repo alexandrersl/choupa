@@ -2,7 +2,9 @@
 import type { PoolData } from '../../core/model.ts';
 import { computeStandings } from '../../core/standings.ts';
 import TeamBadge from './TeamBadge.astro';
-import { href, pageSeason, seasonPath, seasonZones } from '../lib/data.ts';
+import { BUILD_DAY, href, isCurrentSeason, pageSeason, seasonPath, seasonZones } from '../lib/data.ts';
+import { lateMatches } from '../lib/pool-insights.ts';
+import LateMark from './LateMark.astro';
 import { standingsExcerpt } from '../lib/views.ts';
 
 interface Props {
@@ -20,6 +22,8 @@ const shown = excerpt ? standingsExcerpt(rows, highlighted) : rows;
 const season = pageSeason(Astro.locals);
 const zones = seasonZones(season, pool);
 const teams = new Map(pool.teams.map((t) => [t.id, t]));
+const late = isCurrentSeason(season) ? lateMatches(pool, BUILD_DAY) : new Map<string, number>();
+const anyLate = shown.some((row) => row !== null && (late.get(row.team) ?? 0) > 0);
 ---
 
 <table class="mini-table">
@@ -55,7 +59,7 @@ const teams = new Map(pool.teams.map((t) => [t.id, t]));
               <span>{row.name}</span>
             </a>
           </th>
-          <td>{row.played}</td>
+          <td>{row.played}<LateMark count={late.get(row.team) ?? 0} /></td>
           <td class="c-pts">{row.points}</td>
         </tr>
         ),
@@ -63,3 +67,4 @@ const teams = new Map(pool.teams.map((t) => [t.id, t]));
     }
   </tbody>
 </table>
+{anyLate && <p class="late-legend"><LateMark count={1} legend /> match en retard : reporté, ou résultat pas encore saisi.</p>}

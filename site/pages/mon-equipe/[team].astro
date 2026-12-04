@@ -9,7 +9,10 @@ import { computeStandings } from '../../../core/standings.ts';
 import { slugify } from '../../../core/slug.ts';
 import { BUILD_DAY, href, loadCurrentSeason, matchPath, seasonZones } from '../../lib/data.ts';
 import { dayOf, longDay, timeOf, updatedAt } from '../../lib/dates.ts';
-import { formOf, teamHighlights, teamView, venueOf } from '../../lib/views.ts';
+import { championshipDay, formOf, teamHighlights, teamView, venueOf } from '../../lib/views.ts';
+import { dayPath } from '../../lib/match-days.ts';
+import { lateMatches, zoneGapParts } from '../../lib/pool-insights.ts';
+import { plural } from '../../lib/words.ts';
 import { ordinal } from '../../lib/words.ts';
 
 export const partial = true;
@@ -25,6 +28,9 @@ const { following, recent } = teamHighlights(view);
 const teams = new Map(pool.teams.map((t) => [t.id, t]));
 const nextVenue = next ? venueOf(season, next.match) : null;
 const form = formOf(pool, team.id);
+const standings = computeStandings(pool);
+const gaps = zoneGapParts(standings, seasonZones(season, pool), team.id);
+const championship = championshipDay(season, BUILD_DAY);
 const nextSides = next
   ? [teams.get(next.match.home)!, teams.get(next.match.away)!]
   : [];
@@ -39,6 +45,7 @@ const nextSides = next
         <a href={href(`clubs/${slugify(team.club)}/`)}>{team.club}</a>, <a href={href(`poules/${pool.pool.toLowerCase()}/`)}>poule {pool.pool}</a>,
         {' '}{ordinal(standing.rank)} sur {view.teamsInPool} avec {standing.points} points
       </p>
+      {gaps && <p class="mine-gap">{gaps.charAt(0).toUpperCase()}{gaps.slice(1)}.</p>}
     </div>
     <button type="button" class="mine-change" data-open-picker>Changer d’équipe</button>
   </header>
@@ -83,6 +90,18 @@ const nextSides = next
           )
         }
       </section>
+
+      {
+        championship && (
+          <a class="mine-day" href={href(dayPath(championship.day, BUILD_DAY))}>
+            <span class="tag when-tag" data-when={championship.first} data-when-pending="off" hidden />
+            <span class="mine-day-text">
+              <span class="mine-day-date">{longDay(championship.day)}</span> : {plural(championship.count, 'match')} dans le championnat
+            </span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
+          </a>
+        )
+      }
 
       {
         following.length > 0 && (
@@ -133,12 +152,13 @@ const nextSides = next
           <a class="side-link" href={href(`poules/${pool.pool.toLowerCase()}/`)}>Classement détaillé</a>
         </div>
         <StandingsTable
-          rows={computeStandings(pool)}
+          rows={standings}
           mode="points"
           caption={`Classement de la poule ${pool.pool}`}
           teams={teams}
           zones={seasonZones(season, pool)}
           highlight={team.id}
+          late={lateMatches(pool, BUILD_DAY)}
           compact
         />
       </section>

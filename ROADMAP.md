@@ -134,7 +134,17 @@
     visiteur, chargement annoncé aux lecteurs d'écran, focus sur le jour choisi ;
   - le JavaScript côté navigateur n'a pas de test automatique (il faudrait un DOM simulé, une dépendance de plus) :
     la règle de l'équipe suivie est sortie dans `site/lib/followed.ts` et testée, le reste vérifié dans Chrome.
-- `npm test` (406 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
+- Second tour de l'application et propositions acceptées (04/12/2026, sauf « Mis à jour le … » sous les derniers
+  résultats, à rediscuter) : « Ce qui se joue » sur la page d'un match à venir (rang des deux équipes pour chaque
+  résultat, les autres matchs restant à jouer) ; écart aux places de montée et de descente sous le nom de l'équipe
+  suivie, à l'accueil ; lien vers la prochaine soirée du championnat dans le bloc « mon équipe » ; « +1 » à côté des
+  matchs joués pour un match en retard (reporté, ou résultat pas encore saisi alors que sa journée est passée) dans
+  les classements de la saison en cours, et matchs joués des têtes de poule à l'accueil ; heure d'un match reporté à
+  une nouvelle date sur la page équipe ; rang actuel retiré du tableau de score d'un match joué (« Au classement »
+  donne son rang avant et après) ; rencontres du face-à-face datées ; accueil plus compact sur téléphone (chiffres
+  sur une ligne) ; noms sur deux lignes dans le bandeau compact d'un match sur téléphone ; « 10e sur 12 » sur une
+  ligne ; rang de l'équipe suivie dans le simulateur masqué quand sa ligne du classement est à l'écran.
+- `npm test` (421 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
 - Dernière mise à jour : 04/12/2026
 
 ## Questions ouvertes

@@ -1577,8 +1577,11 @@ h2 {
 }
 
 .podium-played {
+  width: auto;
+  min-width: 1.75rem;
   color: var(--muted);
   font-size: 0.9rem;
+  white-space: nowrap;
 }
 
 .podium li .podium-pts {
@@ -2068,6 +2071,7 @@ h2 {
 
 .hero-stats dd {
   margin: 0.1rem 0 0;
+  white-space: nowrap;
   font-size: 1.6rem;
   font-weight: 750;
   letter-spacing: -0.03em;
@@ -2569,6 +2573,49 @@ h2 {
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: var(--radius);
+}
+
+/* Matches a team is behind with, next to its number of matches played */
+.late-mark {
+  margin-left: 0.2rem;
+  padding: 0 0.25rem;
+  border-radius: 4px;
+  background: var(--warn-bg);
+  color: var(--warn);
+  font-size: 0.68rem;
+  font-weight: 650;
+  vertical-align: 0.1em;
+}
+
+/* In a table, written as an exponent beside the number: tables are sized to fit a phone and must not grow. */
+td:has(> .late-mark) {
+  position: relative;
+}
+
+td > .late-mark {
+  position: absolute;
+  top: 0.1rem;
+  left: calc(50% + 0.55ch);
+  margin: 0;
+  padding: 0 0.15rem;
+  font-size: 0.6rem;
+  line-height: 1.4;
+}
+
+.late-legend {
+  margin: 0.5rem 0 0;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.late-legend .late-mark {
+  margin: 0 0.15rem 0 0;
+}
+
+.table-card .late-legend {
+  margin: 0;
+  padding: 0.5rem 0.75rem;
+  border-top: 1px solid var(--line);
 }
 
 .mini-table {
@@ -3714,6 +3761,57 @@ a.cal-day.is-selected {
   text-underline-offset: 0.2em;
 }
 
+.mine-title p.mine-gap {
+  margin-top: 0.4rem;
+  color: var(--ink);
+  font-size: 0.85rem;
+}
+
+/* Link to the next evening of the whole championship, under the team's next match */
+.mine-day {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 0.75rem;
+  padding: 0.75rem 0.9rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  color: var(--ink);
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.mine-day:hover {
+  background: var(--hover);
+  text-decoration: none;
+}
+
+.mine-day-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.mine-day-date {
+  display: inline-block;
+  font-weight: 650;
+}
+
+.mine-day-date::first-letter {
+  text-transform: uppercase;
+}
+
+.mine-day svg {
+  flex: none;
+  width: 1rem;
+  height: 1rem;
+  fill: none;
+  stroke: var(--muted);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
 .mine-change {
   flex: none;
   padding: 0.4rem 0.8rem;
@@ -3974,6 +4072,53 @@ a.cal-day.is-selected {
   border-radius: inherit;
 }
 
+/* Phones: the figures on one row, so the first matches show sooner */
+@media (max-width: 39.99rem) {
+  .home-hero {
+    padding-top: 1.1rem;
+  }
+
+  .home-hero h1 {
+    font-size: 1.6rem;
+  }
+
+  .home-figures {
+    grid-template-columns: repeat(3, 1fr) 1.4fr;
+    gap: 0.4rem;
+    margin-top: 0.9rem;
+  }
+
+  .home-figures > div {
+    padding: 0.5rem 0.6rem;
+  }
+
+  .home-figures dt {
+    font-size: 0.72rem;
+  }
+
+  .home-figures dd {
+    font-size: 1.2rem;
+  }
+
+  .home-figures dd small {
+    font-size: 0.72rem;
+  }
+
+  .home-progress {
+    grid-column: auto;
+  }
+
+  .home-figures .home-progress-bar {
+    height: 0.3rem;
+    margin-top: 0.3rem;
+  }
+
+  .home .follow-card {
+    margin-top: 0.9rem;
+    padding: 0.85rem;
+  }
+}
+
 .follow-card {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
@@ -4108,6 +4253,12 @@ a.cal-day.is-selected {
 
 .leader-pts {
   color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.leader-played {
+  color: var(--muted);
+  font-size: 0.78rem;
   font-variant-numeric: tabular-nums;
 }
 
@@ -4759,6 +4910,92 @@ a.cal-day.is-selected {
   color: var(--loss);
 }
 
+/* What a match to play can change: rank of both teams for each result */
+
+.stakes h3 {
+  margin: 1.25rem 0 0.5rem;
+  font-size: 1rem;
+}
+
+.stakes-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.stakes-table th,
+.stakes-table td {
+  padding: 0.45rem 0.6rem;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.stakes-table thead th {
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 550;
+}
+
+.stakes-table thead th:first-child {
+  width: 5.5rem;
+}
+
+.stakes-table tbody tr > * {
+  border-top: 1px solid var(--line);
+}
+
+.stakes-team {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-width: 0;
+  color: var(--ink);
+}
+
+.stakes-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.stakes-score {
+  font-weight: 650;
+}
+
+.stakes-table td {
+  overflow: hidden;
+}
+
+.stakes-table td strong {
+  display: inline-block;
+  min-width: 2.2rem;
+  font-weight: 650;
+}
+
+.stakes-table .impact-move {
+  display: inline-block;
+  min-width: 2.2rem;
+}
+
+.stakes-points {
+  margin-left: 0.4rem;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+@container (max-width: 26rem) {
+  .stakes-points {
+    display: none;
+  }
+}
+
+.stakes {
+  container-type: inline-size;
+}
+
 .h2h-card {
   overflow: hidden;
   background: var(--surface);
@@ -5156,6 +5393,26 @@ a.cal-day.is-selected {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+
+/* Phones: a long name takes two lines rather than being cut. */
+@media (max-width: 39.99rem) {
+  .match-bar-team {
+    font-size: 0.8rem;
+    line-height: 1.15;
+  }
+
+  .match-bar-team > span:not(.badge) {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    white-space: normal;
+  }
+
+  .match-bar-team.is-away > span:not(.badge) {
+    text-align: right;
+  }
 }
 
 .match-bar-team.is-loser {
@@ -5716,6 +5973,11 @@ a:has(> .badge):hover > span:not(.badge, .scoreboard-side) {
   font-size: 0.85rem;
   font-weight: 600;
   box-shadow: 0 4px 16px rgb(0 0 0 / 0.18);
+}
+
+/* Hidden while the followed team's row of the simulated standings is on screen. */
+.sim-mine-rank.is-off {
+  visibility: hidden;
 }
 
 .sim-picks label:has(input:focus-visible) {

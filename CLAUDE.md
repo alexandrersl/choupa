@@ -186,9 +186,11 @@ nom), un avertissement tant qu'elles occupent les mêmes places.
   Pas d'imagerie liée au volley : l'identité « terrain et ballon » a été essayée puis refusée le 27/11/2026.
   Tout est dans `site/styles/global.css`.
 - Navigation : barre en bas de l'écran sur téléphone (Accueil, Matchs, Classements, Clubs), en haut sur
-  grand écran. Pages : `/` accueil (le bloc de l'équipe suivie s'il y en a une ; sinon un accueil général :
-  chiffres de la saison, carte « Suivez votre équipe », derniers résultats, prochains matchs, têtes des poules,
-  séries de victoires), `/matchs/` jour par jour
+  grand écran. Pages : `/` accueil (le bloc de l'équipe suivie s'il y en a une, avec son écart en points aux places de montée et
+  de descente sous son nom et, sous son prochain match, un lien vers la prochaine soirée du championnat et son nombre
+  de matchs ; sinon un accueil général : chiffres de la saison (sur une ligne sur téléphone), carte « Suivez votre
+  équipe », derniers résultats, prochains matchs, têtes des poules avec leurs matchs joués, séries de victoires),
+  `/matchs/` jour par jour
   (une barre des jours qui défile sur toute la saison, un calendrier des mois de la saison ; la page contient la
   semaine passée, en cours et suivante, les autres semaines sont chargées au choix d'un de leurs jours depuis
   `/matchs/jours/<lundi>/`, fragment sans page autour ; samedi et dimanche seulement s'ils ont un match ; sous chaque jour passé,
@@ -199,7 +201,9 @@ nom), un avertissement tant qu'elles occupent les mêmes places.
   `/matchs/semaine/<lundi>/` (la même page ouverte sur une semaine : lien d'un jour sans JavaScript), `/poules/`
   (une carte par poule : rang, matchs joués et points, places de montée et de descente marquées ; sur téléphone le
   podium et l'équipe suivie, et des pastilles A à F pour sauter à une poule ; au pied de chaque carte, les boutons
-  « Voir le classement » et « Voir les matchs »), `/poules/<lettre>/` (classement ; pour
+  « Voir le classement » et « Voir les matchs »). Dans les classements de la saison en cours, un « +1 » orange en
+  exposant du nombre de matchs joués marque un match en retard : sans résultat alors que sa journée est passée
+  (reporté, ou résultat pas encore saisi ; `lateMatches`, `site/lib/pool-insights.ts`). `/poules/<lettre>/` (classement ; pour
   l'équipe suivie, son écart en points aux places de montée et de descente ; barème replié ; « Parcours » : le rang
   de chaque équipe à la fin de chaque journée, en SVG dessiné à la construction, lignes grises, celle de l'équipe
   suivie en couleur (sans équipe suivie, celle du premier en noir), celle d'une équipe touchée en noir, `site/lib/pool-insights.ts`), `.../matchs/`
@@ -228,11 +232,14 @@ nom), un avertissement tant qu'elles occupent les mêmes places.
   centres des communes dans `site/lib/indre-et-loire.json` (IGN Admin Express et geo.api.gouv.fr, Licence ouverte,
   relevés une fois le 01/12/2026). Les tuiles suivent la politique d'usage d'OpenStreetMap
   (https://operations.osmfoundation.org/policies/tiles/) : mention visible, pas de préchargement.
-  La page d'un match : un tableau de score (équipes, heure ou score, équipe suivie marquée ; pas l'équipe qui a
+  La page d'un match : un tableau de score (équipes, heure ou score, rang actuel tant que le match n'a pas de résultat,
+  équipe suivie marquée ; pas l'équipe qui a
   demandé un report, retirée à la demande du propriétaire), le détail des sets en tableau, « Au classement » (avant le match : extrait du classement autour des deux
   équipes ; après : rang de chaque équipe avant et après, d'après les résultats datés d'avant lui, sans rang « avant »
-  pour le premier match de la poule), « Face à face » (rencontres de toutes les saisons, équipes reconnues à leur nom
-  comme dans l'historique d'une équipe), et une carte « Lieu »
+  pour le premier match de la poule ; avant le match, « Ce qui se joue » : rang des deux équipes juste après lui pour
+  chaque résultat de 3-0 à 0-3, les autres matchs restant à jouer, `matchStakes` de `site/lib/simulator.ts`), « Face à
+  face » (rencontres de toutes les saisons, datées, équipes reconnues à leur nom comme dans l'historique d'une
+  équipe), et une carte « Lieu »
   (carte du gymnase, adresse, boutons Google Maps, Waze et Plans), après la forme des équipes avant le match, en bas
   de page après ; une seule colonne, aussi sur grand écran (choix du propriétaire). Sous le tableau de score, le nom
   du gymnase mène à cette section. En haut à droite, sur la ligne du fil d'Ariane, un bouton itinéraire mis en avant

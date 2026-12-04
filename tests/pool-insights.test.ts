@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { computeStandings } from '../core/standings.ts';
-import { rankHistory, zoneGap } from '../site/lib/pool-insights.ts';
-import { buildSeason } from '../site/lib/views.ts';
+import { lateMatches, rankHistory, zoneGap, zoneGapParts } from '../site/lib/pool-insights.ts';
+import { buildSeason, roundsOf } from '../site/lib/views.ts';
 import { CURRENT_POOL_FIXTURES, parseFixture } from './helpers.ts';
 
 const pools = CURRENT_POOL_FIXTURES.map((name) => parseFixture(name).data);
@@ -28,6 +28,37 @@ describe('gap to the promotion and relegation places', () => {
     expect(zoneGap(rows, { up: 0, down: 0 }, rows[5]!.team)).toBeNull();
     const tied = rows.map((r) => ({ ...r, points: 10 }));
     expect(zoneGap(tied, zones, tied[5]!.team)).toContain('à égalité de points avec la 2e place (montée)');
+  });
+});
+
+describe('gap alone, for the my team block', () => {
+  it('is the same sentence without the team and its rank', () => {
+    const middle = rows[5]!;
+    expect(zoneGap(rows, zones, middle.team)).toBe(`${middle.name}, 6e : ${zoneGapParts(rows, zones, middle.team)}.`);
+    expect(zoneGapParts(rows, { up: 0, down: 0 }, middle.team)).toBeNull();
+  });
+});
+
+describe('matches a team is behind with', () => {
+  it('counts the matches without a result in the rounds over, for both teams', () => {
+    const day = '2026-11-26';
+    const late = lateMatches(poolE, day);
+    const expected = new Map<string, number>();
+    for (const round of roundsOf(poolE, day).filter((r) => r.lastDay < day)) {
+      for (const m of round.matches.filter((x) => x.status !== 'validated' && x.status !== 'played')) {
+        for (const t of [m.home, m.away]) expected.set(t, (expected.get(t) ?? 0) + 1);
+      }
+    }
+    expect(late).toEqual(expected);
+  });
+
+  it('counts a postponed match once its round is over, not before', () => {
+    const match = poolE.matches.find((m) => m.status === 'scheduled')!;
+    const moved = { ...poolE, matches: poolE.matches.map((m) => (m.id === match.id ? { ...m, status: 'postponed' as const, postponed: { rescheduled: false, requestedBy: null } } : m)) };
+    const round = roundsOf(moved, '2026-11-26').find((r) => r.matches.some((m) => m.id === match.id))!;
+    const before = lateMatches(moved, round.lastDay).get(match.home) ?? 0;
+    expect(lateMatches(moved, '2027-12-31').get(match.home)).toBeGreaterThan(before);
+    expect(lateMatches(moved, round.lastDay).get(match.home) ?? 0).toBe(before);
   });
 });
 

@@ -40,3 +40,26 @@ export function simulatorData(pool: PoolData): PoolData {
     matches: pool.matches.map((m) => ({ ...m, venue: '', venueId: null, postponed: null })),
   };
 }
+
+export interface Stake {
+  /** Sets won by the home team, then by the away team. */
+  score: [number, number];
+  home: { rank: number; points: number };
+  away: { rank: number; points: number };
+}
+
+/**
+ * Rank and points of the two teams after a match still to play, for each result it can have, the other matches
+ * left as they are. `null` once the match has a result, and before the pool's first result, when every rank is a tie.
+ */
+export function matchStakes(pool: PoolData, match: Match): Stake[] | null {
+  if (hasResult(match) || !pool.matches.some(hasResult)) return null;
+  return SIMULATED_SCORES.map((score) => {
+    const rows = simulate(pool, { [match.id]: score });
+    const side = (team: string) => {
+      const row = rows.find((r) => r.team === team)!;
+      return { rank: row.rank, points: row.points };
+    };
+    return { score, home: side(match.home), away: side(match.away) };
+  });
+}

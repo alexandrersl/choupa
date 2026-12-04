@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { computeStandings } from '../core/standings.ts';
-import { openMatches, simulate, simulatorData } from '../site/lib/simulator.ts';
+import { SIMULATED_SCORES, matchStakes, openMatches, simulate, simulatorData } from '../site/lib/simulator.ts';
 import { CURRENT_POOL_FIXTURES, parseFixture } from './helpers.ts';
 
 const pool = CURRENT_POOL_FIXTURES.map((name) => parseFixture(name).data).find((p) => p.pool === 'E')!;
@@ -31,5 +31,24 @@ describe('standings simulator', () => {
     const data = simulatorData(pool);
     expect(computeStandings(data)).toEqual(computeStandings(pool));
     expect(data.matches.every((m) => m.venue === '' && m.postponed === null)).toBe(true);
+  });
+
+  it('gives the rank and points of both teams for every result of a match to play', () => {
+    const match = openMatches(pool).find((m) => m.status === 'scheduled')!;
+    const stakes = matchStakes(pool, match)!;
+    expect(stakes.map((s) => s.score)).toEqual(SIMULATED_SCORES);
+    for (const stake of stakes) {
+      const rows = simulate(pool, { [match.id]: stake.score });
+      expect(stake.home).toEqual({ rank: row(rows, match.home).rank, points: row(rows, match.home).points });
+      expect(stake.away).toEqual({ rank: row(rows, match.away).rank, points: row(rows, match.away).points });
+    }
+    expect(stakes[0]!.home.points).toBe(row(computeStandings(pool), match.home).points + 6);
+    expect(stakes[0]!.away.points).toBe(row(computeStandings(pool), match.away).points + 1);
+  });
+
+  it('has no stakes for a played match, nor before the first result of the pool', () => {
+    expect(matchStakes(pool, pool.matches.find((m) => m.status === 'validated')!)).toBeNull();
+    const fresh = { ...pool, matches: pool.matches.map((m) => ({ ...m, status: 'scheduled' as const, sets: [], score: null })) };
+    expect(matchStakes(fresh, fresh.matches[0]!)).toBeNull();
   });
 });

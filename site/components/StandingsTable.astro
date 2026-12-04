@@ -2,6 +2,7 @@
 import type { Team } from '../../core/model.ts';
 import type { StandingRow } from '../../core/standings.ts';
 import TeamBadge from './TeamBadge.astro';
+import LateMark from './LateMark.astro';
 import { href, pageSeason, seasonPath } from '../lib/data.ts';
 
 interface Props {
@@ -12,11 +13,14 @@ interface Props {
   zones: { up: number; down: number };
   forms?: Map<string, ('V' | 'D')[]>;
   highlight?: string;
+  /** Matches each team is behind with (current season only). */
+  late?: Map<string, number>;
   /** Narrow places (side columns): never show the detailed columns. */
   compact?: boolean;
 }
 
-const { rows, mode, caption, teams, zones, forms, highlight, compact = false } = Astro.props;
+const { rows, mode, caption, teams, zones, forms, highlight, late = new Map(), compact = false } = Astro.props;
+const anyLate = mode !== 'form' && rows.some((row) => (late.get(row.team) ?? 0) > 0);
 const sorted = mode === 'ratio' ? [...rows].sort((a, b) => a.ratioRank - b.ratioRank) : rows;
 const signed = (n: number): string => (n > 0 ? `+${n}` : n < 0 ? `−${-n}` : '0');
 const perMatch = (value: number, played: number): string =>
@@ -79,7 +83,7 @@ const zoneOf = (row: StandingRow): string | undefined => {
               </th>
               {mode === 'points' && (
                 <>
-                  <td>{row.played}</td>
+                  <td>{row.played}<LateMark count={late.get(row.team) ?? 0} /></td>
                   <td>{row.won}</td>
                   <td>{row.lost}</td>
                   <td class="c-wide">{row.setsWon}</td>
@@ -98,7 +102,7 @@ const zoneOf = (row: StandingRow): string | undefined => {
               )}
               {mode === 'ratio' && (
                 <>
-                  <td>{row.played}</td>
+                  <td>{row.played}<LateMark count={late.get(row.team) ?? 0} /></td>
                   <td>{perMatch(row.setsWon - row.setsLost, row.played)}</td>
                   <td class="c-pts">{perMatch(row.points, row.played)}</td>
                 </>
@@ -123,3 +127,4 @@ const zoneOf = (row: StandingRow): string | undefined => {
     </tbody>
   </table>
 </div>
+{anyLate && <p class="late-legend"><LateMark count={1} legend /> match en retard : reporté, ou résultat pas encore saisi.</p>}
