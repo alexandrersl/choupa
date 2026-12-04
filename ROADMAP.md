@@ -115,10 +115,22 @@
   Simulateur de classement en ligne (voir étape 6).
 - Rappel des matchs déplacés (02/12/2026, demande du propriétaire) : au jour d'origine, une ligne grisée avec l'heure d'origine et « Reporté »
   avec un lien « Déplacé au … » vers la nouvelle date, puis « Joué le … » une fois le match rejoué (rappel gardé).
-- Image d'aperçu de chaque match (01/12/2026) : 770 images de 15 à 30 Ko (19 Mo en tout), dessinées à chaque
-  construction. La construction est réglée sur 4 pages à la fois : 21 s au lieu de 55 s. À essayer dans WhatsApp.
-- `npm test` (370 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
-- Dernière mise à jour : 02/12/2026
+- Image d'aperçu de chaque match (01/12/2026) : 770 images de 15 à 30 Ko (19 Mo en tout). Depuis le 03/12/2026,
+  gardées entre deux constructions (`.cache/apercus`, cache d'Actions) et redessinées seulement quand le match ou
+  le dessin change : construction de 29 s à 11 s. À essayer dans WhatsApp.
+- Revue technique du 03/12/2026, corrigée le même jour :
+  - collecte : les fichiers nouveaux de `data/` (nouvelle saison) sont commités ; nouvel essai après une erreur
+    réseau ou serveur ; matchs qui changent d'identifiant (équipe renommée) signalés par une issue « identifiants » ;
+    ordre différent d'équipes à égalité parfaite (début de saison) en avertissement ;
+    `npm run scrape:archives` ne reprend plus une saison déjà dans `data/` sans `--force` ;
+  - site : une équipe suivie qui n'existe plus est oubliée (l'accueil restait bloqué) ; pas de zones de montée et de
+    descente avant le premier résultat d'une poule ; noms d'équipes protégés dans le JSON des pages ; simulateur
+    utilisable quand le navigateur bloque le stockage ; page Matchs : « aujourd'hui » pris sur l'horloge du
+    visiteur, chargement annoncé aux lecteurs d'écran, focus sur le jour choisi ;
+  - le JavaScript côté navigateur n'a pas de test automatique (il faudrait un DOM simulé, une dépendance de plus) :
+    la règle de l'équipe suivie est sortie dans `site/lib/followed.ts` et testée, le reste vérifié dans Chrome.
+- `npm test` (406 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
+- Dernière mise à jour : 03/12/2026
 
 ## Questions ouvertes
 
@@ -146,6 +158,13 @@ Modèle de données :
 
 - Reports : l'article 12 ne compte pas comme report l'inversion des matchs aller et retour. Cette inversion
   échange domicile et extérieur, donc l'`id` du match changerait. Aucun exemple rencontré.
+- Ordre d'un classement où toutes les équipes sont à égalité (avant le premier résultat) : inconnu, aucune copie
+  de référence. Nous les rangeons par nom ; un autre ordre sur le site source n'est qu'un avertissement, tant que
+  les rangs vont de 1 à n. Si le site leur donnait à toutes le rang 1, la collecte échouerait : à vérifier à la
+  rentrée 2027.
+- Équipe renommée sur le site source : ses matchs changent d'identifiant. C'est seulement signalé (issue
+  « identifiants ») : les abonnés au calendrier voient ses matchs supprimés puis recréés, et les dates d'origine
+  de ses reports, perdues, restent dans l'historique git de `data/`.
 - Champ `club` : la règle « nom sans son numéro final » se tromperait pour un club dont le nom finit par
   un nombre (l'accueil cite une ancienne équipe « CSA BA 705 »). À vérifier avant de collecter les archives (étape 5).
 - Poules à 11 équipes : l'équipe exempte de chaque journée n'est pas enregistrée ; elle se déduit des
