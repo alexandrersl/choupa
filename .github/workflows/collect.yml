@@ -157,7 +157,7 @@ jobs:
   # After new data, or every morning to update "today" even when the source site cannot be read.
   deploy:
     needs: [plan, collect]
-    if: always() && needs.plan.result == 'success' && (needs.collect.outputs.changed == 'true' || needs.plan.outputs.rebuild == 'true')
+    if: ${{ !cancelled() && needs.plan.result == 'success' && (needs.collect.outputs.changed == 'true' || needs.plan.outputs.rebuild == 'true') }}
     permissions:
       contents: read
       pages: write

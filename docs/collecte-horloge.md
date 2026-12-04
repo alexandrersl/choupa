@@ -29,12 +29,14 @@ GitHub, Settings → Developer settings → Personal access tokens → Fine-grai
 - Repository access : Only select repositories → `choupa` ;
 - Permissions → Repository permissions → **Actions : Read and write**. Rien d'autre.
 
-Ce jeton permet seulement de lancer, relancer ou annuler les workflows de ce dépôt. Il ne donne accès ni au code,
-ni aux secrets. Le copier directement dans le service de l'horloge, sans le noter ailleurs.
+Ce jeton permet seulement d'agir sur les workflows de ce dépôt : les lancer, les relancer, les annuler, les
+désactiver, supprimer leurs journaux. Il ne donne accès ni au code, ni aux secrets, ni aux autres dépôts.
+Le copier directement dans le service de l'horloge, sans le noter ailleurs.
 
 ### 2. La tâche sur cron-job.org
 
-Service gratuit, en ligne depuis 2008 : https://cron-job.org. Créer un compte, puis une tâche (« Create cronjob ») :
+Service gratuit : https://cron-job.org (les noms des boutons ci-dessous sont approximatifs). Créer un compte,
+puis une tâche :
 
 - URL : `https://api.github.com/repos/alexandrersl/choupa/actions/workflows/collect.yml/dispatches`
 - Horaire : toutes les 30 minutes, tous les jours, toutes les heures (par exemple aux minutes 7 et 37) ;
@@ -44,18 +46,21 @@ Service gratuit, en ligne depuis 2008 : https://cron-job.org. Créer un compte, 
   - `Accept: application/vnd.github+json`
   - `X-GitHub-Api-Version: 2022-11-28`
   - `Content-Type: application/json`
+  - `User-Agent: volley37-horloge` (l'API de GitHub refuse les requêtes sans User-Agent)
 - Corps : `{"ref":"main","inputs":{"tick":"true"}}`
 - Notifications : un e-mail en cas d'échec.
 
 Vérifier dans les réglages de la tâche si le service la désactive après plusieurs échecs, et le noter.
-Bouton « Test run » : la réponse attendue est `204 No Content`, et une exécution « Clock tick » apparaît dans
-l'onglet Actions du dépôt.
+Lancer un essai de la tâche : la réponse attendue est `204 No Content`, et une exécution « Clock tick » apparaît
+dans l'onglet Actions du dépôt.
 
 ### Quand l'horloge échoue
 
 - Réponse 401 : le jeton a expiré ou a été révoqué. En créer un nouveau (étape 1) et le remplacer dans la tâche.
-- Réponse 404 : l'adresse ou le nom du workflow a changé.
-- Réponse 422 : le workflow a été désactivé (onglet Actions du dépôt, « Enable workflow »).
+- Réponse 403 : en-tête manquant (`User-Agent`, `Authorization`) ou jeton sans la permission Actions.
+- Réponse 404 : l'adresse ou le nom du workflow a changé, ou le jeton ne couvre pas ce dépôt.
+- Réponse 422 « Cannot trigger a 'workflow_dispatch' on a disabled workflow » (vérifié le 04/12/2026) : le
+  workflow a été désactivé ; le réactiver dans l'onglet Actions du dépôt.
 
 ### Autre service possible
 

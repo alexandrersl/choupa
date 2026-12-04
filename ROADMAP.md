@@ -273,7 +273,8 @@ Critère : l'abonnement fonctionne dans Google Agenda et sur iPhone, et un repor
       Le déploiement est appelé par la collecte : un push fait par un workflow ne déclenche pas les autres.
 - [x] Fréquence : plus souvent les soirs de match, rarement le reste du temps. Les matchs se jouent du lundi
       au vendredi (20 h à 21 h) : toutes les 30 min de 22 h à 0 h 59 (heure de Paris) du lundi au vendredi,
-      toutes les 2 h de 7 h à 21 h tous les jours (`scraper/schedule.ts`). Au plus 14 collectes de 8 pages par jour.
+      toutes les 2 h de 7 h à 21 h tous les jours, et chaque matin à 5 h 30 (`scraper/schedule.ts`). Au plus
+      15 collectes de 8 pages par jour, plus 4 lancements de secours de GitHub quand ils passent.
 - [x] Alerte en cas d'échec de la collecte : une seule issue ouverte à la fois, mise à jour, fermée au retour
       à la normale. Les avertissements (égalité à la moyenne…) n'ouvrent pas d'issue.
 - [x] Parade à la désactivation des workflows planifiés après 60 jours sans activité : chaque lundi matin (horloge),
