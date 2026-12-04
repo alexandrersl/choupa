@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "F",
-  "fetchedAt": "2026-12-04T09:36:12+01:00",
+  "fetchedAt": "2026-12-04T19:01:33+01:00",
   "teams": [
     {
       "id": "amboise-vb-3",
@@ -388,7 +388,7 @@
       "away": "volley-azay-club-2-2058",
       "venue": "Gymnases M. Kobzik et S.Barc",
       "venueId": 1,
-      "status": "played",
+      "status": "validated",
       "sets": [
         [25, 20],
         [21, 25],
