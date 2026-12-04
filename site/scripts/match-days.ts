@@ -5,13 +5,15 @@
  * when the page does not have it. The pool menu (pool-filter.ts) applies to the lists, the day bar and the calendar.
  * Without JavaScript every day in the page is shown and the other days link to the page of their week.
  */
+import { parisDay } from '../lib/dates.ts';
 import { dayFigure, dayLabel } from '../lib/match-days.ts';
 import { poolFilter } from './pool-filter.ts';
 
 const root = document.querySelector<HTMLElement>('[data-match-days]');
 
 if (root) {
-  const today = root.dataset.today ?? '';
+  const builtOn = root.dataset.today ?? '';
+  const today = 'liveToday' in root.dataset ? parisDay(new Date()) : builtOn;
   const panelsBox = root.querySelector<HTMLElement>('[data-day-panels]')!;
   const status = root.querySelector<HTMLElement>('[data-day-status]')!;
   const bar = root.querySelector<HTMLElement>('.chips-bar')!;
@@ -25,10 +27,18 @@ if (root) {
   let current = '';
   let pool = '';
 
-  /** Brings the top of a day just under the sticky bar when it is out of sight above it. */
+  /**
+   * Brings the top of a day just under the sticky bar when it is out of sight above it, and moves the focus
+   * to its title, so that a keyboard or screen reader goes on from the day chosen away from the bar.
+   */
   const reveal = (panel: HTMLElement | null): void => {
     const gap = panel ? panel.getBoundingClientRect().top - bar.getBoundingClientRect().bottom : 0;
     if (gap < 0) window.scrollBy({ top: gap });
+    const title = panel?.querySelector<HTMLElement>('.day-title');
+    if (title) {
+      title.tabIndex = -1;
+      title.focus({ preventScroll: true });
+    }
   };
 
   /** Shows the chosen pool in the lists of the days in the page, also those loaded later. */
@@ -114,6 +124,10 @@ if (root) {
       }
       if (current !== day) return;
       panel = panelOf(day);
+      if (!panel) {
+        status.textContent = 'Pas de match ce jour-là.';
+        return;
+      }
     }
     status.hidden = true;
     for (const other of panels()) other.hidden = other !== panel;
@@ -187,10 +201,26 @@ if (root) {
     void select(day).then(() => reveal(panelOf(day)));
   });
 
+  // A page built the day before: today's mark moves to the visitor's day, and the page opens on it or on the next day shown.
+  let opening = root.dataset.opening ?? '';
+  if (today !== builtOn) {
+    const weekday = new Intl.DateTimeFormat('fr-FR', { timeZone: 'UTC', weekday: 'short' });
+    for (const chip of chips) {
+      const day = chip.dataset.gotoDay ?? '';
+      chip.classList.toggle('is-today', day === today);
+      const label = chip.querySelector('.chip-weekday');
+      if (label) label.textContent = day === today ? 'Auj.' : weekday.format(new Date(`${day}T12:00:00Z`));
+    }
+    for (const cell of calendar.querySelectorAll<HTMLElement>('.cal-day')) {
+      cell.classList.toggle('is-today', (cell.dataset.gotoDay ?? cell.dataset.day) === today);
+    }
+    opening = (chips.find((chip) => (chip.dataset.gotoDay ?? '') >= today) ?? chips.at(-1))?.dataset.gotoDay ?? opening;
+  }
+
   for (const el of root.querySelectorAll<HTMLElement>('[data-open-calendar], [data-strip-scroll]')) el.hidden = false;
   poolFilter(applyFilter);
   const asked = /^#jour-(\d{4}-\d{2}-\d{2})$/.exec(location.hash)?.[1];
-  void select(asked && chips.some((c) => c.dataset.gotoDay === asked) ? asked : (root.dataset.opening ?? ''), {
+  void select(asked && chips.some((c) => c.dataset.gotoDay === asked) ? asked : opening, {
     scroll: 'instant',
     updateUrl: false,
   });

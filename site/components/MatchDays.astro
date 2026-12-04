@@ -9,9 +9,11 @@ interface Props {
   season: SeasonView;
   /** Days whose matches are in the page; the others are loaded a week at a time when chosen. */
   days: MatchDay[];
+  /** Main page of the current season: the script takes today from the visitor's clock, the page may date from the day before. */
+  live?: boolean;
 }
 
-const { season, days } = Astro.props;
+const { season, days, live = false } = Astro.props;
 const current = isCurrentSeason(season);
 const anchor = matchesAnchor(season);
 // Weeks without matches are left out of the bar, except those in the page (the Christmas break when it is now).
@@ -35,7 +37,7 @@ const icon = {
 };
 ---
 
-<div class="match-days" data-match-days data-today={BUILD_DAY} data-opening={opening ?? ''} data-fragments={href(seasonPath(season, 'matchs/jours/'))}>
+<div class="match-days" data-match-days data-today={BUILD_DAY} data-live-today={live ? '' : undefined} data-opening={opening ?? ''} data-fragments={href(seasonPath(season, 'matchs/jours/'))}>
   <div class="chips-bar">
     <div class="wrap day-strip">
       <button type="button" class="strip-button strip-arrow" data-strip-scroll="-1" aria-label="Jours précédents" hidden>
@@ -90,7 +92,7 @@ const icon = {
   </div>
 
   <div class="wrap" data-day-panels>
-    <p class="empty day-status" data-day-status hidden></p>
+    <p class="empty day-status" data-day-status role="status" hidden></p>
     <DayPanels season={season} days={days} />
   </div>
 
@@ -136,7 +138,7 @@ const icon = {
                       {number}
                     </a>
                   ) : (
-                    <span class:list={['cal-day', 'is-empty', { 'is-today': day === BUILD_DAY }]}>{number}</span>
+                    <span class:list={['cal-day', 'is-empty', { 'is-today': day === BUILD_DAY }]} data-day={day}>{number}</span>
                   );
                 })}
               </div>

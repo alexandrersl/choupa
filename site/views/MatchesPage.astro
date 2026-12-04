@@ -43,5 +43,5 @@ const description = week
     }
   </div>
 
-  <MatchDays season={season} days={matchDays(season, first, last)} />
+  <MatchDays season={season} days={matchDays(season, first, last)} live={current && !week} />
 </Base>
