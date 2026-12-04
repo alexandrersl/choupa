@@ -18,7 +18,9 @@ Site statique, sans serveur ni base de données.
    La logique d'affichage (dates, journées, bilan d'équipe) est dans `site/lib/`, testée ;
    les fichiers `.astro` ne font que la mise en page.
 5. `.github/workflows/` : `collect.yml` (collecte planifiée, commit uniquement si `data/` a changé, puis
-   appel de `deploy.yml`, issue en cas d'échec) et `deploy.yml` (tests, construction, GitHub Pages).
+   appel de `deploy.yml`, issue en cas d'échec, issue « identifiants » quand des matchs changent d'identifiant)
+   et `deploy.yml` (tests, construction, GitHub Pages). Une page du site source est retentée deux fois après une
+   erreur réseau ou serveur.
 
 Le site ne lit jamais le site source au moment de l'affichage. Seul le scraper le fait.
 Cette frontière doit rester nette : le jour où la commission donne un accès direct aux données,
@@ -96,7 +98,9 @@ Un fichier par poule et par saison : `data/<saison>/poule-<lettre>.json`, plus `
 - `season` est l'année de début (2026 pour 2026-2027).
 - `status` : `scheduled`, `played` (joué, en attente de validation), `validated`, `postponed`,
   `missing` (date passée sans résultat saisi, « Non connu » sur le site source ; ajouté le 30/11/2026).
-- `id` d'un match stable d'une collecte à l'autre : il sert d'UID dans les calendriers.
+- `id` d'un match stable d'une collecte à l'autre : il sert d'UID dans les calendriers. Il dérive des noms
+  d'équipes : une équipe renommée sur le site source change les identifiants de ses matchs, ce qui est signalé
+  (`vanishedMatches`), pas corrigé.
 - Les identifiants d'équipe sont des slugs stables dérivés du nom.
 - `club` : le nom de l'équipe sans son numéro final (« RS Saint-Cyr 4 » donne « RS Saint-Cyr »).
   Une parenthèse finale est ignorée (« Volley Azay Club 1 (2058) » donne « Volley Azay Club »).
@@ -161,7 +165,9 @@ nom), un avertissement tant qu'elles occupent les mêmes places.
 - Partage d'un lien : balises Open Graph sur chaque page (titre, description, icône de l'application en image).
   Pour un match, la description résume score et sets, ou date, heure et gymnase, et l'image est un aperçu du match
   (1200 × 630, `/apercus/<match>.png`, équipes, score et sets ou date et gymnase) dessiné à la construction avec
-  satori et sharp (`site/lib/share-card.ts` pour le contenu, testé ; `site/lib/share-image.ts` pour le dessin).
+  satori et sharp (`site/lib/share-card.ts` pour le contenu, testé ; `site/lib/share-image.ts` pour le dessin),
+  gardé entre deux constructions dans `.cache/apercus` (cache d'Actions en ligne) et redessiné quand le match,
+  le dessin, le logo ou les dépendances changent (`site/lib/image-cache.ts`).
   Son adresse porte un `?v=` qui change avec le contenu : les messageries gardent une image par adresse.
 - Nom affiché : « Volley UFOLEP-FSGT 37 » (le championnat est commun à l'UFOLEP et à la FSGT) ; la barre du
   haut écrit « Volley 37 UFOLEP-FSGT » (choix du propriétaire, 01/12/2026).
