@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "B",
-  "fetchedAt": "2026-12-04T22:01:20+01:00",
+  "fetchedAt": "2026-12-06T15:01:19+01:00",
   "teams": [
     {
       "id": "as-luynes-2",
@@ -506,9 +506,15 @@
       "away": "joue-vb-3",
       "venue": "Salle Omnisports",
       "venueId": 5,
-      "status": "missing",
-      "sets": [],
-      "score": null,
+      "status": "played",
+      "sets": [
+        [25, 16],
+        [14, 25],
+        [23, 25],
+        [25, 17],
+        [12, 15]
+      ],
+      "score": [2, 3],
       "postponed": null,
       "forfeit": null
     },
