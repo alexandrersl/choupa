@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "F",
-  "fetchedAt": "2026-12-06T21:01:08+01:00",
+  "fetchedAt": "2026-12-07T05:31:01+01:00",
   "teams": [
     {
       "id": "amboise-vb-3",
@@ -427,7 +427,7 @@
       "away": "astut-2",
       "venue": "Gymnase Claude Ménard",
       "venueId": 17,
-      "status": "played",
+      "status": "validated",
       "sets": [
         [25, 23],
         [25, 8],
