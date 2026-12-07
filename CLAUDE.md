@@ -162,6 +162,8 @@ nom), un avertissement tant qu'elles occupent les mêmes places.
 - Dates stockées en ISO 8601 avec fuseau, affichées en `Europe/Paris`.
 - Accessibilité : HTML sémantique, contrastes suffisants, navigation au clavier, thèmes clair et sombre.
 - Mobile d'abord : la majorité des visites se fera sur téléphone.
+- Survol d'un lien fait d'une pastille et d'un nom : seul le nom qui suit la pastille est souligné, jamais le rang, la
+  poule ou le nombre à côté (règle commune `a:has(> .badge)`, `site/styles/global.css` ; demande du propriétaire, 07/12/2026).
 - Mention « Site non officiel » et lien vers le site source dans le pied de chaque page.
 - Partage d'un lien : balises Open Graph sur chaque page (titre, description, icône de l'application en image).
   Pour un match, la description résume score et sets, ou date, heure et gymnase, et l'image est un aperçu du match
@@ -237,7 +239,9 @@ nom), un avertissement tant qu'elles occupent les mêmes places.
   demandé un report, retirée à la demande du propriétaire), le détail des sets en tableau, « Au classement » (avant le match : extrait du classement autour des deux
   équipes ; après : rang de chaque équipe avant et après, d'après les résultats datés d'avant lui, sans rang « avant »
   pour le premier match de la poule ; avant le match, « Ce qui se joue » : rang des deux équipes juste après lui pour
-  chaque résultat de 3-0 à 0-3, les autres matchs restant à jouer, `matchStakes` de `site/lib/simulator.ts`), « Face à
+  chaque résultat de 3-0 à 0-3, les autres matchs restant à jouer, comparé à leur rang du jour ; disposé comme le
+  tableau de score (domicile à gauche, score au milieu), groupé par vainqueur, les scores qui donnent les mêmes rangs
+  réunis (« 3-1 ou 3-2 »), `matchStakes` et `groupStakes` de `site/lib/simulator.ts`), « Face à
   face » (rencontres de toutes les saisons, datées, équipes reconnues à leur nom comme dans l'historique d'une
   équipe ; chacune mène à son match : sa page pour la saison en cours, sinon sa ligne, mise en évidence, dans les
   matchs de sa poule ouverts sur sa journée), et une carte « Lieu »

@@ -4883,7 +4883,8 @@ a.cal-day.is-selected {
   color: var(--loss);
 }
 
-/* What a match to play can change: rank of both teams for each result */
+/* What a match to play can change: rank of both teams for each result, laid out like the scoreboard (home team on
+   the left, away team on the right, score in the middle), grouped by winner. */
 
 .stakes h3 {
   margin: 1.25rem 0 0.5rem;
@@ -4900,73 +4901,103 @@ a.cal-day.is-selected {
 
 .stakes-table th,
 .stakes-table td {
-  padding: 0.45rem 0.6rem;
+  padding: 0.5rem 0.75rem;
   text-align: left;
-  white-space: nowrap;
+  font-weight: inherit;
 }
 
-.stakes-table thead th {
-  color: var(--muted);
-  font-size: 0.72rem;
-  font-weight: 550;
+.stakes-table .is-away {
+  text-align: right;
 }
 
-.stakes-table thead th:first-child {
-  width: 5.5rem;
+.stakes-teams td {
+  padding-bottom: 0.2rem;
 }
 
-.stakes-table tbody tr > * {
-  border-top: 1px solid var(--line);
-}
-
+.stakes-teams div,
 .stakes-team {
   display: flex;
   align-items: center;
-  gap: 0.4rem;
+  gap: 0.5rem;
+}
+
+.stakes-teams div {
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.stakes-team {
   min-width: 0;
   color: var(--ink);
 }
 
+.stakes-team + .stakes-team {
+  flex-direction: row-reverse;
+  text-align: right;
+}
+
 .stakes-name {
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.stakes-now th {
+  padding-top: 0;
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.stakes-score-col {
+  width: 6.25rem;
+}
+
+.stakes-table thead .stakes-score {
+  text-align: center;
+}
+
+.stakes-group th {
+  padding-top: 0.45rem;
+  padding-bottom: 0.45rem;
+  border-top: 1px solid var(--line);
+  background: var(--fill);
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 600;
   overflow: hidden;
   text-overflow: ellipsis;
-  font-size: 0.8rem;
-  font-weight: 600;
+  white-space: nowrap;
 }
 
-.stakes-score {
+.stakes-table tbody tr:not(.stakes-group) > * {
+  border-top: 1px solid var(--line);
+  white-space: nowrap;
+}
+
+.stakes-table .stakes-score {
+  padding-inline: 0.4rem;
+}
+
+.stakes-table tbody .stakes-score {
+  color: var(--ink);
   font-weight: 650;
-}
-
-.stakes-table td {
-  overflow: hidden;
+  text-align: center;
 }
 
 .stakes-table td strong {
   display: inline-block;
   min-width: 2.2rem;
+  margin-right: 0.3rem;
   font-weight: 650;
+}
+
+.stakes-table td.is-away strong {
+  text-align: right;
 }
 
 .stakes-table .impact-move {
   display: inline-block;
   min-width: 2.2rem;
-}
-
-.stakes-points {
-  margin-left: 0.4rem;
-  color: var(--muted);
-  font-size: 0.78rem;
-}
-
-@container (max-width: 26rem) {
-  .stakes-points {
-    display: none;
-  }
-}
-
-.stakes {
-  container-type: inline-size;
 }
 
 .h2h-card {

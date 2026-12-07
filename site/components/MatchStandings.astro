@@ -2,7 +2,7 @@
 import type { Match, PoolData, Team } from '../../core/model.ts';
 import { href } from '../lib/data.ts';
 import { standingsImpact } from '../lib/views.ts';
-import { matchStakes } from '../lib/simulator.ts';
+import { groupStakes, matchStakes, scoresLabel } from '../lib/simulator.ts';
 import { computeStandings } from '../../core/standings.ts';
 import StandingsMini from './StandingsMini.astro';
 import TeamBadge from './TeamBadge.astro';
@@ -22,6 +22,14 @@ const impact = played ? standingsImpact(pool, match) : null;
 const stakes = played ? null : matchStakes(pool, match);
 const standings = computeStandings(pool);
 const rankNow = (team: string): number => standings.find((r) => r.team === team)!.rank;
+/** Places won or lost from today's rank, as shown in the stakes. */
+const move = (team: string, rank: number) => {
+  const moved = rankNow(team) - rank;
+  return {
+    className: moved > 0 ? 'is-up' : moved < 0 ? 'is-down' : 'is-same',
+    label: moved > 0 ? `▲ ${moved}` : moved < 0 ? `▼ ${-moved}` : '=',
+  };
+};
 const sides = impact
   ? [
       { team: home, change: impact.home },
@@ -85,45 +93,66 @@ const sides = impact
             <h3 id="enjeu">Ce qui se joue</h3>
             <div class="table-card">
               <table class="stakes-table">
-                <caption class="visually-hidden">Rang de chaque équipe après le match, selon son résultat</caption>
+                <caption class="visually-hidden">Rang de chaque équipe juste après le match, selon le score</caption>
+                <colgroup>
+                  <col />
+                  <col class="stakes-score-col" />
+                  <col />
+                </colgroup>
                 <thead>
-                  <tr>
-                    <th scope="col">Résultat</th>
-                    {[home, away].map((team) => (
-                      <th scope="col">
-                        <span class="stakes-team">
-                          <TeamBadge team={team} />
-                          <span class="stakes-name">{team.name}</span>
-                        </span>
-                      </th>
-                    ))}
+                  <tr class="stakes-teams" aria-hidden="true">
+                    <td colspan="3">
+                      <div>
+                        {[home, away].map((team) => (
+                          <span class="stakes-team" data-team={team.id}>
+                            <TeamBadge team={team} />
+                            <span class="stakes-name">{team.name}</span>
+                          </span>
+                        ))}
+                      </div>
+                    </td>
+                  </tr>
+                  <tr class="stakes-now">
+                    <th scope="col">
+                      <span class="visually-hidden">{home.name}, </span>
+                      {ordinal(rankNow(home.id))} aujourd’hui
+                    </th>
+                    <th scope="col" class="stakes-score">Score</th>
+                    <th scope="col" class="is-away">
+                      <span class="visually-hidden">{away.name}, </span>
+                      {ordinal(rankNow(away.id))} aujourd’hui
+                    </th>
                   </tr>
                 </thead>
-                <tbody>
-                  {stakes.map(({ score, home: h, away: a }) => (
-                    <tr>
-                      <th scope="row" class="stakes-score">{score[0]}-{score[1]}</th>
-                      {[
-                        { team: home.id, side: h },
-                        { team: away.id, side: a },
-                      ].map(({ team, side }) => {
-                        const moved = rankNow(team) - side.rank;
-                        return (
-                          <td data-team={team}>
-                            <strong>{ordinal(side.rank)}</strong>
-                            <span class:list={['impact-move', moved > 0 ? 'is-up' : moved < 0 ? 'is-down' : 'is-same']}>
-                              {moved > 0 ? `▲ ${moved}` : moved < 0 ? `▼ ${-moved}` : '='}
-                            </span>
-                            <span class="stakes-points">{side.points} pts</span>
-                          </td>
-                        );
-                      })}
+                {groupStakes(stakes).map(({ winner, outcomes }) => (
+                  <tbody>
+                    <tr class="stakes-group">
+                      <th scope="rowgroup" colspan="3" class:list={{ 'is-away': winner === 'away' }}>Si {(winner === 'home' ? home : away).name} gagne</th>
                     </tr>
-                  ))}
-                </tbody>
+                    {outcomes.map((outcome) => {
+                      const [h, a] = [move(home.id, outcome.home), move(away.id, outcome.away)];
+                      return (
+                        <tr>
+                          <td>
+                            <strong>{ordinal(outcome.home)}</strong>
+                            <span class:list={['impact-move', h.className]}>{h.label}</span>
+                          </td>
+                          <th scope="row" class="stakes-score">{scoresLabel(outcome.scores)}</th>
+                          <td class="is-away">
+                            <strong>{ordinal(outcome.away)}</strong>
+                            <span class:list={['impact-move', a.className]}>{a.label}</span>
+                          </td>
+                        </tr>
+                      );
+                    })}
+                  </tbody>
+                ))}
               </table>
             </div>
-            <p class="note">Rang de chaque équipe juste après ce match, selon son résultat, les autres matchs restant à jouer.</p>
+            <p class="note">
+              Rang de chaque équipe juste après ce match selon le score, comparé à son rang d’aujourd’hui ; les autres
+              matchs restent à jouer.
+            </p>
           </div>
         )}
       </>

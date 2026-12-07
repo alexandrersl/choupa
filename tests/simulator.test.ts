@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { computeStandings } from '../core/standings.ts';
-import { SIMULATED_SCORES, matchStakes, openMatches, simulate, simulatorData } from '../site/lib/simulator.ts';
+import { SIMULATED_SCORES, groupStakes, matchStakes, openMatches, scoresLabel, simulate, simulatorData } from '../site/lib/simulator.ts';
 import { CURRENT_POOL_FIXTURES, parseFixture } from './helpers.ts';
 
 const pool = CURRENT_POOL_FIXTURES.map((name) => parseFixture(name).data).find((p) => p.pool === 'E')!;
@@ -50,5 +50,53 @@ describe('standings simulator', () => {
     expect(matchStakes(pool, pool.matches.find((m) => m.status === 'validated')!)).toBeNull();
     const fresh = { ...pool, matches: pool.matches.map((m) => ({ ...m, status: 'scheduled' as const, sets: [], score: null })) };
     expect(matchStakes(fresh, fresh.matches[0]!)).toBeNull();
+  });
+});
+
+describe('stakes by winner', () => {
+  const stake = (score: [number, number], home: number, away: number) => ({
+    score,
+    home: { rank: home, points: 0 },
+    away: { rank: away, points: 0 },
+  });
+
+  it('merges the scores in a row that give both teams the same ranks, from the biggest win', () => {
+    const groups = groupStakes([
+      stake([3, 0], 1, 5),
+      stake([3, 1], 1, 5),
+      stake([3, 2], 2, 5),
+      stake([2, 3], 3, 4),
+      stake([1, 3], 3, 3),
+      stake([0, 3], 3, 3),
+    ]);
+    expect(groups).toEqual([
+      {
+        winner: 'home',
+        outcomes: [
+          { scores: [[3, 0], [3, 1]], home: 1, away: 5 },
+          { scores: [[3, 2]], home: 2, away: 5 },
+        ],
+      },
+      {
+        winner: 'away',
+        outcomes: [
+          { scores: [[0, 3], [1, 3]], home: 3, away: 3 },
+          { scores: [[2, 3]], home: 3, away: 4 },
+        ],
+      },
+    ]);
+  });
+
+  it('keeps every score of a real match', () => {
+    const match = openMatches(pool).find((m) => m.status === 'scheduled')!;
+    const scores = groupStakes(matchStakes(pool, match)!).flatMap((g) => g.outcomes.flatMap((o) => o.scores));
+    expect(scores).toHaveLength(SIMULATED_SCORES.length);
+    expect(new Set(scores.map(String))).toEqual(new Set(SIMULATED_SCORES.map(String)));
+  });
+
+  it('names merged scores', () => {
+    expect(scoresLabel([[3, 1]])).toBe('3-1');
+    expect(scoresLabel([[3, 0], [3, 1]])).toBe('3-0 ou 3-1');
+    expect(scoresLabel([[0, 3], [1, 3], [2, 3]])).toBe('0-3 à 2-3');
   });
 });
