@@ -61,7 +61,7 @@ const searchable = (...parts: (string | null)[]): string =>
                 <a href={link(`clubs/${club.id}/`)}>
                   <ClubBadge club={club.name} />
                   <span class="club-card-name">
-                    {club.name}
+                    <span>{club.name}</span>
                     {club.fullName && <span class="club-card-full">{club.fullName}</span>}
                   </span>
                   <span class="my-tag">Mon club</span>

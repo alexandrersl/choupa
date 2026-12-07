@@ -963,15 +963,6 @@ h2 {
   color: inherit;
 }
 
-.m-team-link:hover {
-  text-decoration: none;
-}
-
-.m-team-link:hover .m-name {
-  text-decoration: underline;
-  text-underline-offset: 0.2em;
-}
-
 .m-sets {
   margin-left: auto;
 }
@@ -1808,15 +1799,6 @@ h2 {
   align-items: center;
   gap: 0.6rem;
   color: var(--ink);
-}
-
-.club-card-head a:hover {
-  text-decoration: none;
-}
-
-.club-card-head a:hover .club-card-name {
-  text-decoration: underline;
-  text-underline-offset: 0.2em;
 }
 
 .club-card-name {
@@ -4286,7 +4268,6 @@ a.cal-day.is-selected {
 }
 
 .streaks a:hover {
-  text-decoration: none;
   background: var(--hover);
 }
 
@@ -4642,10 +4623,6 @@ a.cal-day.is-selected {
   text-decoration: none;
 }
 
-.preview-team:hover span:last-child {
-  text-decoration: underline;
-}
-
 .preview-side .form {
   display: flex;
   flex-wrap: wrap;
@@ -4728,10 +4705,6 @@ a.cal-day.is-selected {
   color: inherit;
   font-size: 0.9rem;
   text-decoration: none;
-}
-
-.preview-recent a:hover .preview-opponent {
-  text-decoration: underline;
 }
 
 .preview-score {
@@ -5608,12 +5581,14 @@ a.cal-day.is-selected {
   border-color: var(--accent);
 }
 
-/* Links made of a badge and a name: hovering underlines the name only, never the badge. */
+/* Links made of a badge and a name: hovering underlines the name right after the badge, never the badge or the
+   details around it (pool, rank, count). A name with a detail line below it underlines its first line only. */
 a:has(> .badge):hover {
   text-decoration: none;
 }
 
-a:has(> .badge):hover > span:not(.badge, .scoreboard-side) {
+a:has(> .badge):hover > .badge + span:not(:has(> *)),
+a:has(> .badge):hover > .badge + span > :first-child {
   text-decoration: underline;
   text-underline-offset: 0.2em;
 }
