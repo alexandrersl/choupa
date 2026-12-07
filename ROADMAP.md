@@ -14,8 +14,9 @@
   Positions des gymnases dans `site/lib/gymnases.json` ; position exacte inconnue pour BA 705 (Tours) et le gymnase
   du collège de Neuillé-Pont-Pierre (centre de la commune, ni l’un ni l’autre utilisé cette saison) ainsi que pour les
   trois terrains de beach-volley ; position approchée à la rue pour 14 gymnases, dont 10 utilisés cette saison.
-- Étape en cours : 4 (automatisation), mise en place le 30/11/2026. Reste à constater le critère : un résultat
-  saisi un soir de match doit apparaître sur le site sans intervention.
+- Étape 4 (automatisation) terminée le 04/12/2026 : le résultat de Joué VB 5 – Gazélec 2 (poule F, vendredi
+  20 h 30) est apparu sur le site sans intervention, collecté et déployé à 0 h 01. L'horloge extérieure a battu
+  toutes les 30 minutes du 6 au 7/12 sans manquer un passage.
 - Collecte automatique (`.github/workflows/collect.yml`) : toutes les 30 minutes les soirs de semaine
   (22 h à 0 h 59, heure de Paris), toutes les 2 heures en journée (7 h à 21 h), lancée par l'horloge extérieure. Commit et redéploiement seulement si `data/` change.
   En cas d'échec, une issue « La collecte automatique échoue » est ouverte (e-mail de GitHub au propriétaire)
@@ -291,7 +292,8 @@ Critère : l'abonnement fonctionne dans Google Agenda et sur iPhone, et un repor
 - [x] Parade à la désactivation des workflows planifiés après 60 jours sans activité : chaque lundi matin (horloge),
       les deux workflows sont réactivés par l'API de GitHub, sans commit. À surveiller à l'intersaison
       (juin à octobre) : si un workflow est quand même désactivé, le réactiver dans l'onglet Actions.
-- [ ] Constater qu'un résultat saisi un soir de match apparaît sans intervention.
+- [x] Constater qu'un résultat saisi un soir de match apparaît sans intervention : Joué VB 5 – Gazélec 2, joué le
+      vendredi 4/12/2026 à 20 h 30, publié par la collecte de 0 h 01 et le site redéployé dans la foulée.
 
 Critère : un résultat saisi sur le site source apparaît sans intervention.
 
