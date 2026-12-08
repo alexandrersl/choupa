@@ -52,10 +52,18 @@ const nextSides = next
 
   <div class="mine-grid">
     <div class="mine-main">
-      <section class="next-hero" aria-labelledby="mine-next">
+      <section class:list={['next-hero', { 'has-link': next }]} aria-labelledby="mine-next">
+        {
+          next && (
+            <a class="next-hero-link" href={href(matchPath(next.match.id))}>
+              <span class="visually-hidden">Voir le match {nextSides[0]!.name} contre {nextSides[1]!.name}</span>
+            </a>
+          )
+        }
         <div class="mine-label-row">
           <h2 id="mine-next" class="mine-label">Prochain match</h2>
           {next && <span class="tag when-tag" data-when={next.match.date} hidden />}
+          {next && <svg class="next-hero-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>}
         </div>
         {
           next ? (
@@ -66,11 +74,11 @@ const nextSides = next
               </p>
               <div class="next-hero-teams">
                 {nextSides.map((side, i) => (
-                  <a class:list={['next-hero-team', { 'is-me': side.id === team.id }]} href={href(`equipes/${side.id}/`)}>
+                  <div class:list={['next-hero-team', { 'is-me': side.id === team.id }]}>
                     <TeamBadge team={side} size="large" />
                     <span>{side.name}</span>
                     <small>{i === 0 ? 'Domicile' : 'Extérieur'}</small>
-                  </a>
+                  </div>
                 ))}
               </div>
               <div class="next-hero-place">
@@ -81,9 +89,6 @@ const nextSides = next
                 {nextVenue && <Directions venue={nextVenue} variant="button" />}
               </div>
               {next.match.postponed?.rescheduled && <p class="note">Match reporté, nouvelle date.</p>}
-              <p class="next-hero-more">
-                <a href={href(matchPath(next.match.id))}>Détails du match</a>
-              </p>
             </>
           ) : (
             <p class="empty">Aucun match à venir avec une date fixée.</p>

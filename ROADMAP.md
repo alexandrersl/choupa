@@ -27,7 +27,7 @@
 - Le site est aussi reconstruit chaque matin à 5 h 30 (heure de Paris, par l'horloge) : « aujourd'hui » et « cette semaine »
   sont calculés au moment de la construction.
 - Retours du propriétaire (07/12/2026) : au survol, seul le nom d'une équipe ou d'un club est souligné (plus la
-  poule, le rang ni le nombre de victoires des séries) ; « Ce qui se joue » redessiné, à valider par le propriétaire :
+  poule, le rang ni le nombre de victoires des séries) ; « Ce qui se joue » redessiné, validé par le propriétaire le 08/12/2026 :
   rang du jour de chaque équipe en tête, un bloc par vainqueur, score au milieu, scores aux mêmes rangs réunis
   (2 à 4 lignes au lieu de 6 pour la plupart des matchs), points retirés.
 - Le projet tourne sur Node 26 (LTS en cours, `.nvmrc`). Astro 7 exige Node 22.23 ou plus.
