@@ -1,55 +1,44 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { clubTowns, type GeoData } from '../site/lib/map.ts';
-import { precisionNote, type PlacesFile } from '../site/lib/places.ts';
-import { buildSeason, clubsOf } from '../site/lib/views.ts';
-import { buildClubs, parseClubsPage, parsePlansPage } from '../scraper/parse-clubs.ts';
+import { clubPins } from '../site/lib/map.ts';
+import { precisionNote, type PlacesFile, type VenuePlace } from '../site/lib/places.ts';
+import { buildSeason } from '../site/lib/views.ts';
+import { buildClubs, buildVenues, parseClubsPage, parsePlansPage, parseVenues } from '../scraper/parse-clubs.ts';
 import { CAPTURED_AT, CURRENT_POOL_FIXTURES, parseFixture, readFixture } from './helpers.ts';
 
-const geo: GeoData = JSON.parse(readFileSync(new URL('../site/lib/indre-et-loire.json', import.meta.url), 'utf8'));
+const file: PlacesFile = JSON.parse(readFileSync(new URL('../site/lib/gymnases.json', import.meta.url), 'utf8'));
+const places = new Map(file.places.map((p) => [p.id, p]));
+const placeOf = (id: number): VenuePlace | null => places.get(id) ?? null;
 const pools = CURRENT_POOL_FIXTURES.map((name) => parseFixture(name).data);
 const clubsData = buildClubs(pools, parseClubsPage(readFixture('clubs.html')), parsePlansPage(readFixture('plans.html')), CAPTURED_AT).data;
-const clubs = clubsOf(buildSeason(pools, clubsData));
-const { markers, missing } = clubTowns(clubs, geo);
-const marker = (town: string) => markers.find((m) => m.town === town)!;
+const venuesData = buildVenues(pools, parseVenues(readFixture('plans.html')), CAPTURED_AT).data;
+const season = buildSeason(pools, clubsData, venuesData);
+const { pins, missing } = clubPins(season, placeOf);
+const pin = (club: string) => pins.find((p) => p.club === club)!;
 
 describe('map of the clubs', () => {
-  it('finds every town of the clubs among the communes of Indre-et-Loire, one marker per town', () => {
+  it('places every club of the season, once', () => {
     expect(missing).toEqual([]);
-    expect(markers.map((m) => m.town).sort()).toEqual([...new Set(clubs.map((c) => c.town))].sort());
-    expect(markers.flatMap((m) => m.clubs)).toHaveLength(clubs.length);
+    expect(pins.map((p) => p.club)).toEqual([...new Set(pins.map((p) => p.club))]);
+    expect(pins).toHaveLength(new Set([...season.teamById.values()].map(({ team }) => team.club)).size);
   });
 
-  it('places a town at the centre of its commune, even when the source site spells it differently', () => {
-    expect(marker('Tours')).toMatchObject({ lat: 47.3943, lon: 0.6949 });
-    const oe = markers.find((m) => m.anchor === 'notre-dame-d-oe')!;
-    expect(geo.towns.find((t) => t.name === 'Notre-Dame-d\'Oé')).toMatchObject({ lat: oe.lat, lon: oe.lon });
+  it('places a club at the hall of most of its home matches', () => {
+    expect(pin('rs-saint-cyr')).toMatchObject({ hall: 'Gymnase Louis Stanichit', lat: placeOf(22)!.lat, lon: placeOf(22)!.lon });
   });
 
-  it('keeps every marker inside the outline of the département', () => {
-    const lats = geo.outline.map(([, lat]) => lat);
-    const lons = geo.outline.map(([lon]) => lon);
-    for (const m of markers) {
-      expect(m.lat).toBeGreaterThan(Math.min(...lats));
-      expect(m.lat).toBeLessThan(Math.max(...lats));
-      expect(m.lon).toBeGreaterThan(Math.min(...lons));
-      expect(m.lon).toBeLessThan(Math.max(...lons));
-    }
+  it('breaks a tie between two halls for the one in the club\'s town', () => {
+    expect(season.clubById.get('useab')?.town).toBe('Avoine');
+    expect(pin('useab').venueId).toBe(28);
   });
 
-  it('lists the clubs of a town with their ids, for the links of the popup', () => {
-    expect(marker('Saint-Cyr-sur-Loire').clubs.map((c) => c.id).sort()).toEqual(['gazelec', 'rs-saint-cyr']);
-  });
-
-  it('leaves out a club whose town is not a commune of the département', () => {
-    const result = clubTowns([...clubs, { id: 'x', name: 'X', fullName: null, town: 'Orléans', teams: [] }], geo);
-    expect(result.missing).toEqual(['Orléans']);
+  it('leaves out a club whose hall has no position yet', () => {
+    const result = clubPins(season, (id) => (id === 22 ? null : placeOf(id)));
+    expect(result.missing).toEqual(['rs-saint-cyr']);
   });
 });
 
 describe('position of the halls', () => {
-  const file: PlacesFile = JSON.parse(readFileSync(new URL('../site/lib/gymnases.json', import.meta.url), 'utf8'));
-
   it('places every hall inside or near Indre-et-Loire', () => {
     for (const place of file.places) {
       expect(place.lat).toBeGreaterThan(46.6);

@@ -5,6 +5,7 @@ import TeamBadge from '../components/TeamBadge.astro';
 import PoolFilter from '../components/PoolFilter.astro';
 import SeasonSelect from '../components/SeasonSelect.astro';
 import { href, isCurrentSeason, pageSeason, seasonPath } from '../lib/data.ts';
+import ClubMap from '../components/ClubMap.astro';
 import { slugify } from '../../core/slug.ts';
 import { clubsByTown, clubsCount, clubsOf } from '../lib/views.ts';
 import { computeStandings } from '../../core/standings.ts';
@@ -35,60 +36,85 @@ const searchable = (...parts: (string | null)[]): string =>
       </div>
     </div>
     <p class="page-sub" data-clubs-count>{clubsCount(clubCount, season.teamById.size)}</p>
+  </div>
+  <div class:list={['wrap', current && 'clubs-layout']} data-clubs-layout>
     <div class="club-tools" data-club-tools hidden>
       <label class="search-field">
         <span class="visually-hidden">Rechercher un club, une équipe ou une commune</span>
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.5 4.5" /></svg>
-        <input type="search" placeholder="Club, équipe ou commune" autocomplete="off" data-club-search />
+        <input type="search" placeholder="Rechercher" autocomplete="off" data-club-search />
       </label>
-      <div class="segmented segmented-small" role="group" aria-label="Ranger les clubs">
-        <button type="button" data-club-sort="town" aria-pressed="true">Par commune</button>
-        <button type="button" data-club-sort="name" aria-pressed="false">Par nom</button>
-      </div>
+      {
+        current && (
+          <div class="segmented view-switch" role="group" aria-label="Affichage des clubs" data-club-view-switch hidden>
+            <button type="button" data-club-view="map" aria-pressed="true">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6 9 4Zm0 0v14m6-12v14" /></svg>
+              <span class="view-switch-label">Carte</span>
+            </button>
+            <button type="button" data-club-view="list" aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01" /></svg>
+              <span class="view-switch-label">Liste</span>
+            </button>
+          </div>
+        )
+      }
+      <details class="directions season-select club-sort" data-club-sort-menu>
+        <summary>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16m0 0-3-3m3 3 3-3M17 20V4m0 0-3 3m3-3 3 3" /></svg>
+          <span class="visually-hidden">Clubs rangés </span>
+          <span class="club-sort-label" data-club-sort-label>Par commune</span>
+        </summary>
+        <ul class="directions-menu season-menu">
+          <li class="directions-title" aria-hidden="true">Ranger les clubs</li>
+          <li><button type="button" data-club-sort="town" aria-pressed="true">Par commune</button></li>
+          <li><button type="button" data-club-sort="name" aria-pressed="false">Par nom</button></li>
+        </ul>
+      </details>
     </div>
-  </div>
+    {current && <ClubMap />}
 
-  <div class="wrap club-list" data-club-list>
-    {
-      towns.map(({ town, clubs }) => (
-        <section class="town" id={slugify(town ?? 'autres')} aria-labelledby={`commune-${slugify(town ?? 'autres')}`} data-town-group>
-          <h2 class="town-name" id={`commune-${slugify(town ?? 'autres')}`}>
-            {town ?? (current ? 'Commune non renseignée' : 'Clubs absents de la saison en cours, commune inconnue')}
-          </h2>
-          {clubs.map((club) => (
-            <div class="club-card" data-club-group={club.id} data-name={club.name} data-search={searchable(club.name, club.fullName, club.town, ...club.teams.map(({ team }) => team.name))}>
-              <h3 class="club-card-head">
-                <a href={link(`clubs/${club.id}/`)}>
-                  <ClubBadge club={club.name} />
-                  <span class="club-card-name">
-                    <span>{club.name}</span>
-                    {club.fullName && <span class="club-card-full">{club.fullName}</span>}
-                  </span>
-                  <span class="my-tag">Mon club</span>
-                  <span class="club-card-count">{club.teams.length === 1 ? '1 équipe' : `${club.teams.length} équipes`}</span>
-                  <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
-                </a>
-              </h3>
-              <ul class="team-list">
-                {club.teams.map(({ team, pool }) => (
-                  <li class="team-list-item" data-team={team.id} data-pool={pool.pool}>
-                    <a href={link(`equipes/${team.id}/`)}>
-                      <TeamBadge team={team} />
-                      <span class="team-list-name">{team.name}</span>
-                      <span class="team-list-pool">
-                        {ordinal(rankOf.get(team.id)!)}{' '}
-                        <span aria-hidden="true">·</span> Poule {pool.pool}
-                      </span>
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </section>
-      ))
-    }
-    <p class="empty" data-clubs-empty hidden>Aucun club ne correspond.</p>
+    <div class="club-list" data-club-list>
+      {
+        towns.map(({ town, clubs }) => (
+          <section class="town" id={slugify(town ?? 'autres')} aria-labelledby={`commune-${slugify(town ?? 'autres')}`} data-town-group>
+            <h2 class="town-name" id={`commune-${slugify(town ?? 'autres')}`}>
+              {town ?? (current ? 'Commune non renseignée' : 'Clubs absents de la saison en cours, commune inconnue')}
+            </h2>
+            {clubs.map((club) => (
+              <div class="club-card" data-club-group={club.id} data-name={club.name} data-search={searchable(club.name, club.fullName, club.town, ...club.teams.map(({ team }) => team.name))}>
+                <h3 class="club-card-head">
+                  <a href={link(`clubs/${club.id}/`)}>
+                    <ClubBadge club={club.name} />
+                    <span class="club-card-name">
+                      <span>{club.name}</span>
+                      {club.fullName && <span class="club-card-full">{club.fullName}</span>}
+                    </span>
+                    <span class="my-tag">Mon club</span>
+                    <span class="club-card-count">{club.teams.length === 1 ? '1 équipe' : `${club.teams.length} équipes`}</span>
+                    <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
+                  </a>
+                </h3>
+                <ul class="team-list">
+                  {club.teams.map(({ team, pool }) => (
+                    <li class="team-list-item" data-team={team.id} data-pool={pool.pool}>
+                      <a href={link(`equipes/${team.id}/`)}>
+                        <TeamBadge team={team} />
+                        <span class="team-list-name">{team.name}</span>
+                        <span class="team-list-pool">
+                          {ordinal(rankOf.get(team.id)!)}{' '}
+                          <span aria-hidden="true">·</span> Poule {pool.pool}
+                        </span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </section>
+        ))
+      }
+      <p class="empty" data-clubs-empty hidden>Aucun club ne correspond.</p>
+    </div>
   </div>
 </Base>
 

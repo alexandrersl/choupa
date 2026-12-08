@@ -40,7 +40,7 @@ on remplace `scraper/` et rien d'autre. `site/` et `core/` n'importent jamais ri
   (en bas de la page équipe et du bloc « mon équipe », repliée sur son titre une fois l'un de ses boutons utilisé,
   localStorage), page Matchs (choix d'un jour dans la barre ou le calendrier, chargement de sa semaine, glissement
   d'un jour à l'autre ; sur la page principale de la saison en cours, « aujourd'hui » pris sur l'horloge du visiteur), filtre par poule des pages Matchs et Clubs (menu « Poules », choix commun aux deux pages gardé
-  pour la visite en sessionStorage, toutes les poules par défaut), recherche et tri de la page Clubs, simulateur, carte du gymnase
+  pour la visite en sessionStorage, toutes les poules par défaut), recherche et tri de la page Clubs, carte des clubs (bascule carte / liste sur téléphone), simulateur, carte du gymnase
   sur la page d'un match (Leaflet, chargé quand la carte apparaît à l'écran), bandeau compact d'un match (équipes et
   heure ou score, qui glisse sous la barre du haut quand le tableau de score sort de l'écran), bouton de partage d'un
   match (panneau de partage du système ; sans lui, menu de liens WhatsApp, Facebook, X, Telegram, e-mail, qui marche
@@ -223,16 +223,22 @@ nom), un avertissement tant qu'elles occupent les mêmes places.
   du règlement, avec un lien vers le texte officiel). Pas de page des gymnases (retirée à la demande du propriétaire
   le 01/12/2026) : ils restent sur les pages club et match.
   La page Clubs, comme la page Matchs, a un menu « Poules » à côté du sélecteur de saison : une seule poule ne laisse
-  que ses équipes, leurs clubs et leurs communes. Avec JavaScript, une recherche (club,
-  équipe, commune) et un choix « Par commune / Par nom » (`site/scripts/clubs-list.ts`). Chaque équipe montre son
-  rang et sa poule ; sur téléphone, les équipes d'un club sont des pastilles (initiale, rang, poule), leur nom
-  reste sur les pages club et équipe.
-  Carte des clubs masquée depuis le 03/12/2026 (pas assez aboutie, à reprendre ; demande du propriétaire) : le composant
-  `site/components/ClubMap.astro` et `site/scripts/club-map.ts` restent, mais la page Clubs ne l'affiche plus. Elle proposait, en haut de la liste, une carte navigable (dépliable, Leaflet et tuiles OpenStreetMap
-  passées en gris, chargés à l'ouverture ; absente sans JavaScript, la liste reste) : un point par commune de
-  club, au centre de la commune faute d'adresse, zoom limité au niveau de la commune. Contour du département et
-  centres des communes dans `site/lib/indre-et-loire.json` (IGN Admin Express et geo.api.gouv.fr, Licence ouverte,
-  relevés une fois le 01/12/2026). Les tuiles suivent la politique d'usage d'OpenStreetMap
+  que ses équipes, leurs clubs et leurs communes. Avec JavaScript, une recherche (club, équipe, commune) et un menu
+  « Par commune / Par nom » (`site/scripts/clubs-list.ts`). Dans la liste, la commune est une étiquette discrète,
+  chaque club une carte qui contient ses équipes (rang et poule) ; sur téléphone, les équipes sont des pastilles,
+  leur nom reste sur les pages club et équipe.
+  Saison en cours, avec JavaScript : une carte des clubs (Leaflet, tuiles OpenStreetMap passées en gris), refaite le
+  08/12/2026 à la demande du propriétaire. Un point par club, au gymnase où ses équipes reçoivent le plus souvent
+  (à égalité, celui de la commune du club), position tirée de `site/lib/gymnases.json` (`clubPins`, `site/lib/map.ts`,
+  testé) ; de loin un point de la couleur du club, de près sa pastille et son nom. Sur téléphone, la carte ou la
+  liste (bascule à icônes à côté de la recherche, choix gardé pour la visite en sessionStorage, carte par défaut) :
+  la carte remplit l'écran jusqu'à la barre du bas, avec en bas une rangée de fiches de clubs (d'ouest en est) qui
+  suit le point choisi. Sur grand écran, recherche et liste à gauche (la liste défile seule), carte à droite, toutes
+  deux à la hauteur de l'écran ; survoler un club le montre sur la carte, cliquer un point amène la liste à lui.
+  La carte s'ouvre sur tout le département et se recadre sur les clubs restants pendant une recherche ou avec une
+  seule poule (`site/scripts/club-map.ts`, `site/components/ClubMap.astro`). Sans JavaScript et dans les archives,
+  la liste seule. Contour du département dans `site/lib/indre-et-loire.json` (IGN Admin Express et geo.api.gouv.fr,
+  Licence ouverte, relevé une fois le 01/12/2026). Les tuiles suivent la politique d'usage d'OpenStreetMap
   (https://operations.osmfoundation.org/policies/tiles/) : mention visible, pas de préchargement.
   La page d'un match : un tableau de score (équipes, heure ou score, rang actuel tant que le match n'a pas de résultat,
   équipe suivie marquée ; pas l'équipe qui a

@@ -1,31 +1,70 @@
 ---
-import { href, loadCurrentSeason, loadGeo } from '../lib/data.ts';
+import ClubBadge from './ClubBadge.astro';
+import TeamBadge from './TeamBadge.astro';
+import { href, loadCurrentSeason, loadGeo, venuePlace } from '../lib/data.ts';
 import { scriptJson } from '../lib/json.ts';
-import { clubTowns, type ClubMapData } from '../lib/map.ts';
+import { clubPins, type ClubMapData } from '../lib/map.ts';
 import { clubsOf } from '../lib/views.ts';
+import { computeStandings } from '../../core/standings.ts';
+import { ordinal } from '../lib/words.ts';
 
-const geo = loadGeo();
-const { markers } = clubTowns(clubsOf(loadCurrentSeason()), geo);
-const data: ClubMapData = {
-  outline: geo.outline.map(([lon, lat]) => [lat, lon]),
-  markers,
-  clubsUrl: href('clubs/'),
-};
-const json = scriptJson(data);
+/** Map of the clubs page, current season: one pin per club at its main hall, and a card per club under it. */
+const season = loadCurrentSeason();
+const { pins } = clubPins(season, venuePlace);
+const pinOf = new Map(pins.map((pin) => [pin.club, pin]));
+// West to east, so that swiping the cards crosses the map.
+const clubs = clubsOf(season)
+  .filter((club) => pinOf.has(club.id))
+  .sort((a, b) => pinOf.get(a.id)!.lon - pinOf.get(b.id)!.lon);
+const rankOf = new Map(season.pools.flatMap((pool) => computeStandings(pool).map((row) => [row.team, row.rank] as const)));
+const data: ClubMapData = { outline: loadGeo().outline.map(([lon, lat]) => [lat, lon]), pins };
 ---
 
-<details class="club-map" data-club-map hidden>
-  <summary>
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6 9 4Zm0 0v14m6-12v14" /></svg>
-    Voir les clubs sur une carte
-    <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
-  </summary>
-  <div class="club-map-canvas" role="region" aria-label="Carte des clubs"></div>
-  <p class="note">
-    Chaque point est placé au centre de la commune du club, pas à son gymnase. Touchez un point pour voir ses clubs.
-  </p>
-  <script type="application/json" set:html={json} />
-</details>
+<section class="club-map" data-club-map hidden aria-label="Carte des clubs">
+  <div class="club-map-canvas"></div>
+  <ol class="map-cards" data-map-cards aria-label="Clubs de la carte">
+    {
+      clubs.map((club) => (
+        <li class="map-card" data-map-card={club.id} data-club-group={club.id} data-keep-place>
+          <a href={href(`clubs/${club.id}/`)} class="map-card-head">
+            <ClubBadge club={club.name} />
+            <span class="map-card-name">
+              <span>{club.name}</span>
+              <span class="map-card-place">{pinOf.get(club.id)!.hall}{club.town && ` · ${club.town}`}</span>
+            </span>
+            <span class="my-tag">Mon club</span>
+            <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
+          </a>
+          <ul class="map-card-teams">
+            {club.teams.map(({ team, pool }) => (
+              <li data-team={team.id} data-map-team={team.id}>
+                <TeamBadge team={team} />
+                <span class="visually-hidden">{team.name}, </span>
+                {ordinal(rankOf.get(team.id)!)} · {pool.pool}
+              </li>
+            ))}
+          </ul>
+        </li>
+      ))
+    }
+  </ol>
+  <script type="application/json" set:html={scriptJson(data)} />
+</section>
+<script is:inline>
+  // Before the first paint: the map, or the list on a phone if the visitor chose it during the visit.
+  (() => {
+    const map = document.querySelector('[data-club-map]');
+    let view = 'map';
+    try {
+      view = sessionStorage.getItem('volley37-clubs-view') === 'list' ? 'list' : 'map';
+    } catch {}
+    map.closest('[data-clubs-layout]').dataset.view = view;
+    map.hidden = false;
+    document.querySelector('[data-club-tools]').hidden = false;
+    document.querySelector('[data-club-view-switch]').hidden = false;
+    map.style.setProperty('--map-top', `${map.getBoundingClientRect().top + scrollY}px`);
+  })();
+</script>
 
 <script>
   import '../scripts/club-map.ts';

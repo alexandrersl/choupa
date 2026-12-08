@@ -498,9 +498,16 @@ h2 {
 
 .page-head h1,
 .hero-title {
-  font-size: 2.25rem;
+  font-size: 1.75rem;
   font-weight: 750;
   letter-spacing: -0.035em;
+}
+
+@media (min-width: 40rem) {
+  .page-head h1,
+  .hero-title {
+    font-size: 2.25rem;
+  }
 }
 
 .page-sub,
@@ -719,7 +726,8 @@ h2 {
   margin: calc((1.15 * var(--head-size, 2.25rem) - 1.95rem) / 2) 0 0;
 }
 
-.head-selects .season-select {
+.head-selects .season-select,
+.club-tools .club-sort {
   margin: 0;
 }
 
@@ -727,7 +735,7 @@ h2 {
   font-variant-numeric: normal;
 }
 
-.pool-select button {
+:is(.pool-select, .club-sort) button {
   display: flex;
   align-items: center;
   gap: 1rem;
@@ -743,11 +751,11 @@ h2 {
   cursor: pointer;
 }
 
-.pool-select button:hover {
+:is(.pool-select, .club-sort) button:hover {
   background: var(--hover);
 }
 
-.pool-select button[aria-pressed='true'] {
+:is(.pool-select, .club-sort) button[aria-pressed='true'] {
   background: var(--hover);
   font-weight: 650;
 }
@@ -757,12 +765,12 @@ h2 {
 }
 
 @media (max-width: 47.99rem) {
-  .pool-select button {
+  :is(.pool-select, .club-sort) button {
     padding: 0.85rem 0.8rem;
     font-size: 1.05rem;
   }
 
-  .pool-select li + li:not(.directions-title) {
+  :is(.pool-select, .club-sort) li + li:not(.directions-title) {
     border-top: 1px solid var(--line);
   }
 }
@@ -1616,7 +1624,7 @@ h2 {
   flex-wrap: wrap;
   align-items: center;
   gap: 0.6rem 0.75rem;
-  margin: 0.9rem 0 0;
+  margin: 0 0 1rem;
 }
 
 .search-field {
@@ -1694,10 +1702,6 @@ h2 {
   margin-top: 0;
 }
 
-.club-map:not([hidden]) {
-  margin-bottom: 1.5rem;
-}
-
 /* Phones: one block per club, its teams as chips (badge, rank and pool), the names on the club and team pages. */
 @media (max-width: 39.99rem) {
   .team-list {
@@ -1768,6 +1772,126 @@ h2 {
   border-bottom: 1px solid var(--line);
   font-size: 1.15rem;
   font-weight: 700;
+}
+
+/* Clubs list: the town is a quiet label over its clubs, each club a card holding its teams. */
+.club-list .town-name {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0 0 0.6rem;
+  padding: 0.35rem 0;
+  border: 0;
+  background: var(--bg);
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 650;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.club-list .town-name::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+}
+
+.club-list .club-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.club-list .club-card + .club-card,
+.club-list .club-card:not([hidden]) ~ .club-card {
+  margin-top: 0.6rem;
+}
+
+.club-list .club-card-head {
+  margin: 0;
+}
+
+.club-list .club-card-head a {
+  padding: 0.75rem 0.9rem;
+}
+
+.club-list .club-card .team-list {
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-radius: 0 0 var(--radius) var(--radius);
+  background: none;
+}
+
+.club-list .club-card.is-my-club {
+  border-color: var(--accent);
+}
+
+/* Wider screens: the teams are rows set under the club's name, smaller, with round badges, so that the club
+   stands out as the head of its card. */
+@media (min-width: 40rem) {
+  .club-list .club-card-head .badge {
+    min-width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 10px;
+    font-size: 0.8rem;
+  }
+
+  .club-list .club-card-name {
+    font-size: 1.05rem;
+  }
+
+  .club-list .club-card .team-list {
+    padding: 0 0.5rem 0.5rem 1.6rem;
+    border-top: 0;
+  }
+
+  .club-list .club-card .team-list > li {
+    border-top: 0;
+    border-radius: 8px;
+  }
+
+  .club-list .club-card .team-list a {
+    min-height: 2.3rem;
+    gap: 0.55rem;
+    padding: 0.3rem 0.5rem;
+    border-radius: 8px;
+    font-size: 0.9rem;
+  }
+
+  .club-list .club-card .team-list-name {
+    font-weight: 450;
+  }
+
+  .club-list .club-card .team-list-pool {
+    font-size: 0.8rem;
+  }
+
+  .club-list .club-card .team-list .badge {
+    min-width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 999px;
+    font-size: 0.6rem;
+  }
+}
+
+@media (max-width: 39.99rem) {
+  .club-list .club-card .team-list {
+    padding: 0 0.75rem 0.75rem;
+    border-top: 0;
+  }
+
+  .club-list .club-card .team-list > li {
+    border-radius: 999px;
+  }
+
+  .club-list .club-card .team-list .badge {
+    border-radius: 999px;
+  }
+
+  .club-list .club-card-head a {
+    padding: 0.7rem 0.75rem 0.6rem;
+  }
 }
 
 .club-card-full {
@@ -1860,19 +1984,6 @@ h2 {
 .team-list-pool {
   color: var(--muted);
   font-size: 0.85rem;
-}
-
-/* A single pool shown: the first and last teams left take the rounded corners. */
-[data-club-list][data-filter] .team-list > li:not([hidden]):not(li:not([hidden]) ~ li),
-[data-club-list][data-filter] .team-list > li:not([hidden]):not(li:not([hidden]) ~ li) a {
-  border-top-left-radius: calc(var(--radius) - 1px);
-  border-top-right-radius: calc(var(--radius) - 1px);
-}
-
-[data-club-list][data-filter] .team-list > li:not([hidden]):not(:has(~ li:not([hidden]))),
-[data-club-list][data-filter] .team-list > li:not([hidden]):not(:has(~ li:not([hidden]))) a {
-  border-bottom-left-radius: calc(var(--radius) - 1px);
-  border-bottom-right-radius: calc(var(--radius) - 1px);
 }
 
 /* Club page */
@@ -2022,7 +2133,13 @@ h2 {
 }
 
 .team-hero .hero-title {
-  font-size: 1.9rem;
+  font-size: 1.5rem;
+}
+
+@media (min-width: 40rem) {
+  .team-hero .hero-title {
+    font-size: 1.9rem;
+  }
 }
 
 .hero-sub a {
@@ -2322,57 +2439,6 @@ h2 {
 
 /* Map of the clubs */
 
-.club-map {
-  margin: 0.5rem 0 0;
-}
-
-.club-map summary {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  padding: 0.75rem 0.9rem;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  font-weight: 600;
-  cursor: pointer;
-  list-style: none;
-}
-
-.club-map summary::-webkit-details-marker {
-  display: none;
-}
-
-.club-map summary svg {
-  width: 1.2rem;
-  height: 1.2rem;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.7;
-  stroke-linejoin: round;
-}
-
-.club-map summary .chevron {
-  margin-left: auto;
-  color: var(--muted);
-  transition: transform 0.15s;
-}
-
-.club-map[open] summary .chevron {
-  transform: rotate(180deg);
-}
-
-.club-map-canvas {
-  isolation: isolate;
-  height: min(65vh, 34rem);
-  margin-top: 1rem;
-  background: var(--fill);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  font: inherit;
-}
-
-/* OpenStreetMap tiles in grey, to fit the monochrome interface; inverted in the dark theme. */
 :is(.club-map-canvas, .venue-map-canvas) .leaflet-tile-pane {
   filter: grayscale(1) contrast(0.95);
 }
@@ -2418,31 +2484,51 @@ h2 {
   stroke-dasharray: 6 4;
 }
 
-.map-pin {
-  display: grid;
-  place-items: center;
-  background: var(--ink);
+.club-pin .badge {
+  min-width: 2rem;
+  height: 2rem;
+  margin: -1px;
   border: 2px solid var(--surface);
-  border-radius: 50%;
-  box-shadow: 0 1px 4px rgb(0 0 0 / 0.35);
-  color: var(--surface);
-  font-size: 0.7rem;
-  font-weight: 700;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.3);
+  transition: transform 0.15s;
 }
 
-.map-pin:focus-visible {
+.club-pin:focus-visible {
+  outline: none;
+}
+
+.club-pin:focus-visible .badge {
   outline: 3px solid var(--accent);
-  outline-offset: 2px;
+  outline-offset: 1px;
+}
+
+/* Seen from afar, the pins are dots of the club's colour; the selected one keeps its badge. */
+.club-map-canvas.is-far .club-pin:not(.is-selected, .is-hover) .badge {
+  min-width: 0;
+  width: 0.85rem;
+  height: 0.85rem;
+  margin: 0.55rem;
+  padding: 0;
+  border-radius: 50%;
+  background: hsl(var(--hue) 55% 48%);
+  font-size: 0;
+}
+
+.club-pin.is-selected .badge,
+.club-pin.is-hover .badge {
+  border-color: var(--ink);
+  transform: scale(1.2);
 }
 
 .club-map-canvas .map-label {
   display: none;
-  padding: 0.1rem 0.35rem;
+  padding: 0.1rem 0.4rem;
   background: var(--surface);
   border: 0;
   border-radius: 6px;
   box-shadow: 0 1px 3px rgb(0 0 0 / 0.2);
   color: var(--ink);
+  font: inherit;
   font-size: 0.75rem;
   font-weight: 600;
 }
@@ -2451,36 +2537,315 @@ h2 {
   display: none;
 }
 
-.club-map-canvas.show-labels .map-label {
+.club-map-canvas.show-labels .map-label,
+.club-map-canvas .map-label.is-on {
   display: block;
 }
 
-.club-map-canvas .leaflet-popup-content-wrapper,
-.club-map-canvas .leaflet-popup-tip {
+/* Leaflet panes and the cards stay inside the map: the menus of the page open over them. */
+.club-map {
+  position: relative;
+  isolation: isolate;
+}
+
+.club-map-canvas {
+  isolation: isolate;
+  height: 100%;
+  background: var(--fill);
+  font: inherit;
+}
+
+.map-cards {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 500;
+  display: flex;
+  gap: 0.6rem;
+  margin: 0;
+  padding: 0 1rem 0.9rem;
+  overflow-x: auto;
+  list-style: none;
+  scroll-snap-type: x mandatory;
+  scroll-padding: 0 1rem;
+  scrollbar-width: none;
+}
+
+.map-cards::-webkit-scrollbar {
+  display: none;
+}
+
+.map-card {
+  flex: none;
+  width: min(20rem, calc(100% - 2.5rem));
+  padding: 0.8rem 0.9rem;
   background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: 0 4px 16px rgb(0 0 0 / 0.14);
+  scroll-snap-align: center;
+}
+
+.map-card.is-selected {
+  border-color: var(--ink);
+}
+
+.map-card-head {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
   color: var(--ink);
 }
 
-.club-map-canvas .leaflet-popup-content {
-  margin: 0.7rem 0.9rem;
-  font-size: 0.9rem;
+.map-card-head:hover {
+  text-decoration: none;
 }
 
-.map-popup-town {
-  margin: 0 0 0.3rem;
+.map-card-name {
+  flex: 1;
+  min-width: 0;
+  font-weight: 650;
+}
+
+.map-card-place {
+  display: block;
+  overflow: hidden;
   color: var(--muted);
   font-size: 0.8rem;
+  font-weight: 450;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
-.club-map-canvas .leaflet-popup-content ul {
-  margin: 0;
+.map-card .my-tag {
+  display: none;
+}
+
+.map-card.is-my-club .my-tag {
+  display: inline;
+}
+
+.map-card-teams {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0.65rem 0 0;
   padding: 0;
   list-style: none;
 }
 
-.club-map-canvas .leaflet-popup-content a {
+.map-card-teams li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.15rem 0.55rem 0.15rem 0.15rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 550;
+  white-space: nowrap;
+}
+
+.map-card-teams .badge {
+  min-width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 999px;
+  font-size: 0.6rem;
+}
+
+.map-card-teams li.is-mine {
+  border-color: var(--accent);
   color: var(--ink);
-  font-weight: 650;
+}
+
+.view-switch {
+  display: inline-flex;
+  flex: none;
+  gap: 0.15rem;
+  height: 2.5rem;
+  padding: 0.2rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+}
+
+.view-switch[hidden] {
+  display: none;
+}
+
+.view-switch button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  height: 100%;
+  padding: 0 0.75rem;
+}
+
+.view-switch button[aria-pressed='true'] {
+  background: var(--fill);
+  box-shadow: none;
+}
+
+/* Search, map or list, sort: one row of pills of the same height, like the selects of the page head. */
+.club-tools {
+  flex-wrap: nowrap;
+}
+
+.club-tools > * {
+  margin: 0;
+}
+
+.club-tools .search-field {
+  flex: 1 1 auto;
+  min-width: 0;
+  max-width: none;
+  height: 2.5rem;
+  border-radius: 999px;
+}
+
+.club-tools .search-field input {
+  padding: 0;
+}
+
+.club-tools .club-sort summary {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  height: 2.5rem;
+  padding: 0 0.9rem;
+}
+
+.club-sort summary svg {
+  display: none;
+  width: 1rem;
+  height: 1rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.view-switch svg {
+  width: 1rem;
+  height: 1rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Phones and tablets: the map or the list. The map fills the screen down to the navigation bar. */
+@media (max-width: 39.99rem) {
+  [data-clubs-count] {
+    display: none;
+  }
+
+  .view-switch button {
+    padding: 0 0.7rem;
+  }
+
+  .club-tools .club-sort summary {
+    padding: 0 0.75rem;
+  }
+
+  .club-sort summary svg {
+    display: block;
+  }
+
+  .club-tools .club-sort summary::after {
+    display: none;
+  }
+
+  .view-switch-label,
+  .club-sort-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .view-switch svg {
+    width: 1.15rem;
+    height: 1.15rem;
+  }
+}
+
+@media (max-width: 63.99rem) {
+  .clubs-layout[data-view='map'] .club-list,
+  .clubs-layout[data-view='map'] .club-sort,
+  .clubs-layout[data-view='list'] .club-map {
+    display: none;
+  }
+
+  .clubs-layout .club-map {
+    height: max(24rem, calc(100dvh - var(--map-top, 12rem) - var(--nav-height) - env(safe-area-inset-bottom, 0px)));
+    margin: 0 -1rem;
+  }
+}
+
+/* Wide screens: search and list on the left, scrolling on their own, the map beside them; both take the height
+   of the screen, so that the whole map is in view. */
+@media (min-width: 64rem) {
+  .view-switch {
+    display: none;
+  }
+
+  .clubs-layout:has(> .club-map:not([hidden])) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+    grid-template-rows: auto minmax(0, 1fr);
+    column-gap: 2rem;
+    height: max(32rem, calc(100dvh - var(--map-top, 12rem) - 1.5rem));
+  }
+
+  .clubs-layout:has(> .club-map:not([hidden])) .club-tools {
+    grid-area: 1 / 1;
+  }
+
+  .clubs-layout .club-map {
+    grid-area: 1 / 2 / 3;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+  }
+
+  .clubs-layout:has(> .club-map:not([hidden])) .club-list {
+    grid-area: 2 / 1;
+    columns: auto;
+    margin-right: -0.75rem;
+    padding-right: 0.75rem;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+  }
+
+  .clubs-layout:has(> .club-map:not([hidden])) .club-list .town-name {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+  }
+
+  .clubs-layout .map-cards {
+    display: none;
+  }
+
+  .club-card.is-flash {
+    animation: club-flash 1.6s ease-out;
+  }
+}
+
+@keyframes club-flash {
+  from {
+    border-color: var(--ink);
+    box-shadow: 0 0 0 3px var(--fill);
+  }
 }
 
 .town {
@@ -3067,8 +3432,23 @@ td > .late-mark {
   min-width: 0;
 }
 
+/* Size of the title beside the selects, which are centred on its first line. */
+.head-row {
+  --head-size: 1.75rem;
+}
+
 .team-hero .head-row {
-  --head-size: 1.9rem;
+  --head-size: 1.5rem;
+}
+
+@media (min-width: 40rem) {
+  .head-row {
+    --head-size: 2.25rem;
+  }
+
+  .team-hero .head-row {
+    --head-size: 1.9rem;
+  }
 }
 
 /* Club page: badge and season on the first line of a phone, the name below with the whole width. */
@@ -3726,9 +4106,15 @@ a.cal-day.is-selected {
 }
 
 .mine-title h1 {
-  font-size: 1.9rem;
+  font-size: 1.5rem;
   font-weight: 750;
   letter-spacing: -0.03em;
+}
+
+@media (min-width: 40rem) {
+  .mine-title h1 {
+    font-size: 1.9rem;
+  }
 }
 
 .mine-title p {

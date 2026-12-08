@@ -15,6 +15,8 @@ if (list) {
   const tools = document.querySelector<HTMLElement>('[data-club-tools]')!;
   const search = tools.querySelector<HTMLInputElement>('[data-club-search]')!;
   const sortButtons = [...tools.querySelectorAll<HTMLButtonElement>('[data-club-sort]')];
+  const sortMenu = tools.querySelector<HTMLDetailsElement>('[data-club-sort-menu]')!;
+  const sortLabel = sortMenu.querySelector<HTMLElement>('[data-club-sort-label]')!;
   const towns = [...list.querySelectorAll<HTMLElement>('[data-town-group]')];
   const clubs = [...list.querySelectorAll<HTMLElement>('[data-club-group]')];
   const flat = document.createElement('section');
@@ -38,6 +40,7 @@ if (list) {
     const shown = clubs.filter((club) => !club.hidden);
     empty.hidden = shown.length > 0;
     count.textContent = clubsCount(shown.length, list.querySelectorAll('[data-pool]:not([hidden])').length, pool, order);
+    document.dispatchEvent(new Event('volley37:clubs-shown'));
   };
 
   // By name, the clubs leave their towns for a single list; by town, they go back in their first order.
@@ -45,6 +48,8 @@ if (list) {
   const sortBy = (chosen: string): void => {
     order = chosen === 'name' ? 'name' : 'town';
     for (const button of sortButtons) button.setAttribute('aria-pressed', String(button.dataset.clubSort === order));
+    sortLabel.textContent = order === 'name' ? 'Par nom' : 'Par commune';
+    sortMenu.open = false;
     const byName = order === 'name';
     list.classList.toggle('is-by-name', byName);
     flat.hidden = !byName;
