@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "F",
-  "fetchedAt": "2026-12-07T05:31:01+01:00",
+  "fetchedAt": "2026-12-08T19:01:20+01:00",
   "teams": [
     {
       "id": "amboise-vb-3",
@@ -526,10 +526,13 @@
       "away": "eso-5",
       "venue": "Gymnase Claude Ménard",
       "venueId": 17,
-      "status": "scheduled",
+      "status": "postponed",
       "sets": [],
       "score": null,
-      "postponed": null,
+      "postponed": {
+        "rescheduled": false,
+        "requestedBy": "eso-5"
+      },
       "forfeit": null
     },
     {
