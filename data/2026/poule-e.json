@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "E",
-  "fetchedAt": "2026-12-08T09:01:18+01:00",
+  "fetchedAt": "2026-12-08T23:31:04+01:00",
   "teams": [
     {
       "id": "as-luynes-3",
@@ -573,9 +573,14 @@
       "away": "nppvb-3",
       "venue": "Gymnase Danguillaume (Chambray)",
       "venueId": 11,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "played",
+      "sets": [
+        [25, 23],
+        [25, 17],
+        [22, 25],
+        [25, 18]
+      ],
+      "score": [3, 1],
       "postponed": null,
       "forfeit": null
     },
