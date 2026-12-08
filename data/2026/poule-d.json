@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "D",
-  "fetchedAt": "2026-12-04T22:01:20+01:00",
+  "fetchedAt": "2026-12-08T11:01:16+01:00",
   "teams": [
     {
       "id": "as-montlouis-2",
@@ -305,7 +305,7 @@
       "id": "2026-D-A3-nppvb-2-macs-ripault-2",
       "leg": "A",
       "round": 3,
-      "date": "2026-11-23T20:15:00+01:00",
+      "date": "2027-02-08T20:15:00+01:00",
       "home": "nppvb-2",
       "away": "macs-ripault-2",
       "venue": "Gymnase Marine Cotereau",
@@ -314,8 +314,9 @@
       "sets": [],
       "score": null,
       "postponed": {
-        "rescheduled": false,
-        "requestedBy": "macs-ripault-2"
+        "rescheduled": true,
+        "requestedBy": "macs-ripault-2",
+        "originalDate": "2026-11-23T20:15:00+01:00"
       },
       "forfeit": null
     },
@@ -541,9 +542,15 @@
       "away": "esvres-vb-3",
       "venue": "Gymnase Marine Cotereau",
       "venueId": 50,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "played",
+      "sets": [
+        [26, 24],
+        [11, 25],
+        [26, 24],
+        [18, 25],
+        [11, 15]
+      ],
+      "score": [2, 3],
       "postponed": null,
       "forfeit": null
     },
