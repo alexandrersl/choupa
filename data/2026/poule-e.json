@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "E",
-  "fetchedAt": "2026-12-08T01:04:37+01:00",
+  "fetchedAt": "2026-12-08T09:01:18+01:00",
   "teams": [
     {
       "id": "as-luynes-3",
@@ -552,7 +552,7 @@
       "away": "loches-vb-2",
       "venue": "Gymnase Louis Stanichit",
       "venueId": 22,
-      "status": "played",
+      "status": "validated",
       "sets": [
         [25, 21],
         [18, 25],
