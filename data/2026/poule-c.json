@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "C",
-  "fetchedAt": "2026-12-09T09:01:26+01:00",
+  "fetchedAt": "2026-12-09T19:01:21+01:00",
   "teams": [
     {
       "id": "amboise-vb-2",
@@ -575,7 +575,7 @@
       "away": "as-monts-2",
       "venue": "Gymnase Montaigne",
       "venueId": 29,
-      "status": "played",
+      "status": "validated",
       "sets": [
         [22, 25],
         [15, 25],
