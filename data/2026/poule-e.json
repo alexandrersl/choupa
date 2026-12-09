@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "E",
-  "fetchedAt": "2026-12-08T23:31:04+01:00",
+  "fetchedAt": "2026-12-09T23:01:33+01:00",
   "teams": [
     {
       "id": "as-luynes-3",
@@ -593,9 +593,14 @@
       "away": "joue-vb-4",
       "venue": "Gymnase municipal",
       "venueId": 2,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "played",
+      "sets": [
+        [22, 25],
+        [25, 15],
+        [15, 25],
+        [13, 25]
+      ],
+      "score": [1, 3],
       "postponed": null,
       "forfeit": null
     },
