@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "A",
-  "fetchedAt": "2026-12-07T23:01:18+01:00",
+  "fetchedAt": "2026-12-09T11:01:23+01:00",
   "teams": [
     {
       "id": "amboise-vb-1",
@@ -437,7 +437,7 @@
       "away": "joue-vb-1",
       "venue": "Gymnase de la Bafauderie",
       "venueId": 53,
-      "status": "played",
+      "status": "validated",
       "sets": [
         [22, 25],
         [18, 25],
@@ -561,9 +561,10 @@
       "sets": [
         [25, 15],
         [25, 19],
+        [21, 25],
         [26, 24]
       ],
-      "score": [3, 0],
+      "score": [3, 1],
       "postponed": null,
       "forfeit": null
     },
