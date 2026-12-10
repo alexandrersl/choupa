@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "A",
-  "fetchedAt": "2026-12-09T11:01:23+01:00",
+  "fetchedAt": "2026-12-10T22:31:13+01:00",
   "teams": [
     {
       "id": "amboise-vb-1",
@@ -577,9 +577,13 @@
       "away": "rs-saint-cyr-1",
       "venue": "Gymnase Léo Lagrange",
       "venueId": 19,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "validated",
+      "sets": [
+        [9, 25],
+        [21, 25],
+        [21, 25]
+      ],
+      "score": [0, 3],
       "postponed": null,
       "forfeit": null
     },
