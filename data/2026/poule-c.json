@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "C",
-  "fetchedAt": "2026-12-10T05:31:12+01:00",
+  "fetchedAt": "2026-12-11T00:01:19+01:00",
   "teams": [
     {
       "id": "amboise-vb-2",
@@ -476,7 +476,7 @@
       "away": "eso-2",
       "venue": "Gymnase Alain Foucher",
       "venueId": 6,
-      "status": "played",
+      "status": "validated",
       "sets": [
         [12, 25],
         [25, 22],

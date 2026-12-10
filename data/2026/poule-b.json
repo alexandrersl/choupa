@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "B",
-  "fetchedAt": "2026-12-10T23:01:16+01:00",
+  "fetchedAt": "2026-12-11T00:01:19+01:00",
   "teams": [
     {
       "id": "as-luynes-2",
@@ -616,9 +616,13 @@
       "away": "loches-vb-1",
       "venue": "Gymnase Léon Brûlon",
       "venueId": 37,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "played",
+      "sets": [
+        [25, 17],
+        [25, 22],
+        [25, 22]
+      ],
+      "score": [3, 0],
       "postponed": null,
       "forfeit": null
     },

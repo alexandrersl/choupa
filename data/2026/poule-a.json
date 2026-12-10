@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "A",
-  "fetchedAt": "2026-12-10T22:31:13+01:00",
+  "fetchedAt": "2026-12-11T00:01:19+01:00",
   "teams": [
     {
       "id": "amboise-vb-1",
@@ -626,9 +626,13 @@
       "away": "asv-poceen",
       "venue": "Gymnase d'Esvres",
       "venueId": 3,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "played",
+      "sets": [
+        [25, 14],
+        [25, 20],
+        [25, 14]
+      ],
+      "score": [3, 0],
       "postponed": null,
       "forfeit": null
     },
