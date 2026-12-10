@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "C",
-  "fetchedAt": "2026-12-10T02:09:05+01:00",
+  "fetchedAt": "2026-12-10T05:31:12+01:00",
   "teams": [
     {
       "id": "amboise-vb-2",
@@ -619,7 +619,7 @@
       "away": "astut-1",
       "venue": "Gymnases M. Kobzik et S.Barc",
       "venueId": 1,
-      "status": "played",
+      "status": "validated",
       "sets": [
         [23, 25],
         [23, 25],
