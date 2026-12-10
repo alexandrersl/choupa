@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "E",
-  "fetchedAt": "2026-12-10T00:31:10+01:00",
+  "fetchedAt": "2026-12-10T09:01:22+01:00",
   "teams": [
     {
       "id": "as-luynes-3",
@@ -613,7 +613,7 @@
       "away": "blere-vb-3",
       "venue": "Salle Omnisports USEAB",
       "venueId": 28,
-      "status": "played",
+      "status": "validated",
       "sets": [
         [17, 25],
         [20, 25],
