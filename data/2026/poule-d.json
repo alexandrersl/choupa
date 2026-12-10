@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "D",
-  "fetchedAt": "2026-12-08T21:01:27+01:00",
+  "fetchedAt": "2026-12-10T10:58:44+01:00",
   "teams": [
     {
       "id": "as-montlouis-2",
@@ -593,9 +593,14 @@
       "away": "as-montlouis-2",
       "venue": "Gymnases M. Kobzik et S.Barc",
       "venueId": 1,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "validated",
+      "sets": [
+        [25, 21],
+        [25, 20],
+        [20, 25],
+        [25, 13]
+      ],
+      "score": [3, 1],
       "postponed": null,
       "forfeit": null
     },
