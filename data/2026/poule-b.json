@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "B",
-  "fetchedAt": "2026-12-10T07:01:21+01:00",
+  "fetchedAt": "2026-12-10T23:01:16+01:00",
   "teams": [
     {
       "id": "as-luynes-2",
@@ -597,9 +597,13 @@
       "away": "useab-2",
       "venue": "Gymnase Danguillaume (Ballan)",
       "venueId": 51,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "played",
+      "sets": [
+        [25, 19],
+        [25, 23],
+        [25, 16]
+      ],
+      "score": [3, 0],
       "postponed": null,
       "forfeit": null
     },

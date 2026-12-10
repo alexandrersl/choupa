@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "D",
-  "fetchedAt": "2026-12-10T22:31:13+01:00",
+  "fetchedAt": "2026-12-10T23:01:16+01:00",
   "teams": [
     {
       "id": "as-montlouis-2",
@@ -613,7 +613,7 @@
       "away": "usr-2",
       "venue": "Gymnase Louis Stanichit",
       "venueId": 22,
-      "status": "played",
+      "status": "validated",
       "sets": [
         [13, 25],
         [18, 25],
