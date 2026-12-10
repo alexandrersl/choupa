@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "E",
-  "fetchedAt": "2026-12-10T09:01:22+01:00",
+  "fetchedAt": "2026-12-11T00:31:13+01:00",
   "teams": [
     {
       "id": "as-luynes-3",
@@ -633,9 +633,14 @@
       "away": "eso-4",
       "venue": "Gymnase des Aigremonts",
       "venueId": 9,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "played",
+      "sets": [
+        [25, 23],
+        [13, 25],
+        [17, 25],
+        [24, 26]
+      ],
+      "score": [1, 3],
       "postponed": null,
       "forfeit": null
     },

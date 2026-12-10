@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "C",
-  "fetchedAt": "2026-12-11T00:01:19+01:00",
+  "fetchedAt": "2026-12-11T00:31:13+01:00",
   "teams": [
     {
       "id": "amboise-vb-2",
@@ -640,9 +640,14 @@
       "away": "eso-2",
       "venue": "Gymnase des Aigremonts",
       "venueId": 9,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [25, 18],
+        [15, 25],
+        [17, 25]
+      ],
+      "score": [1, 3],
       "postponed": null,
       "forfeit": null
     },
