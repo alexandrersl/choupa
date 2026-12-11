@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "D",
-  "fetchedAt": "2026-12-10T23:01:16+01:00",
+  "fetchedAt": "2026-12-11T09:01:15+01:00",
   "teams": [
     {
       "id": "as-montlouis-2",
@@ -563,9 +563,15 @@
       "away": "sas-vb-2",
       "venue": "Gymnase de la Bafauderie",
       "venueId": 53,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "played",
+      "sets": [
+        [25, 13],
+        [24, 26],
+        [25, 12],
+        [23, 25],
+        [13, 15]
+      ],
+      "score": [2, 3],
       "postponed": null,
       "forfeit": null
     },

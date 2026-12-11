@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "B",
-  "fetchedAt": "2026-12-11T04:55:47+01:00",
+  "fetchedAt": "2026-12-11T09:01:15+01:00",
   "teams": [
     {
       "id": "as-luynes-2",
@@ -679,15 +679,19 @@
       "id": "2026-B-A6-rs-saint-cyr-2-joue-vb-2",
       "leg": "A",
       "round": 6,
-      "date": "2026-12-16T20:45:00+01:00",
+      "date": "2027-02-17T20:45:00+01:00",
       "home": "rs-saint-cyr-2",
       "away": "joue-vb-2",
       "venue": "Gymnase Louis Stanichit",
       "venueId": 22,
-      "status": "scheduled",
+      "status": "postponed",
       "sets": [],
       "score": null,
-      "postponed": null,
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": "joue-vb-2",
+        "originalDate": "2026-12-16T20:45:00+01:00"
+      },
       "forfeit": null
     },
     {
