@@ -864,6 +864,22 @@ h2 {
   display: none;
 }
 
+/* Team page: the legs under the « Matchs » heading, as quiet subtitles. */
+.leg-title {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin: 1.1rem 0 0.45rem;
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+
+.leg-days {
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 450;
+}
+
 /* Grouped lists */
 
 .match-list,
@@ -892,8 +908,7 @@ h2 {
   font-weight: 700;
 }
 
-.day-title::first-letter,
-.next-when::first-letter {
+.day-title::first-letter {
   text-transform: uppercase;
 }
 
@@ -2185,6 +2200,27 @@ h2 {
   letter-spacing: 0;
 }
 
+.hero-stats > .hero-form {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 0.55rem;
+}
+
+.hero-stats .hero-form dd {
+  display: flex;
+  margin: 0;
+}
+
+.opp-rank {
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 550;
+  font-variant-numeric: tabular-nums;
+}
+
 .next {
   margin-top: 0.5rem;
 }
@@ -2194,13 +2230,6 @@ h2 {
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: var(--radius);
-}
-
-.next-when {
-  margin: 0;
-  font-size: 1.2rem;
-  font-weight: 700;
-  letter-spacing: -0.02em;
 }
 
 .next-opponent {
@@ -2218,15 +2247,130 @@ h2 {
   font-size: 0.9rem;
 }
 
-.zone-note {
-  margin: 0.6rem 0 0;
-  font-size: 0.9rem;
-  font-weight: 550;
+/* Team page, next match: laid out like the home page card, with the opponent only. */
+.next-card-top {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 1.4rem;
+  margin-bottom: 0.4rem;
+}
+
+.next-card .next-hero-when time,
+.next-card .next-hero-time {
+  font-size: 1.2rem;
+}
+
+.next-card-match {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+.next-card-match .next-opponent {
+  min-width: 0;
+  margin: 0;
+}
+
+.next-card-match .home-away {
+  flex: none;
+}
+
+.next-card .next-venue {
+  margin-top: 0.5rem;
 }
 
 .figures {
   margin-top: 1rem;
 }
+
+/* Team page, « Statistiques »: sets and points as won and lost shares. */
+.stats {
+  display: grid;
+  gap: 1.1rem;
+  padding: 0.9rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.stat-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.45rem;
+}
+
+.stat-label {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.stat-figures {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+}
+
+.stat-share {
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.stat-diff {
+  font-size: 0.95rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.stat-diff.is-up {
+  color: var(--win);
+}
+
+.stat-diff.is-down {
+  color: var(--loss);
+}
+
+.split-bar {
+  display: flex;
+  gap: 3px;
+  height: 0.5rem;
+}
+
+.split-bar span {
+  flex-basis: 0;
+  min-width: 3px;
+  border-radius: 999px;
+}
+
+.split-won {
+  background: var(--win);
+}
+
+.split-lost {
+  background: var(--loss);
+}
+
+.split-legend {
+  display: flex;
+  justify-content: space-between;
+  margin: 0.4rem 0 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.split-legend strong {
+  color: var(--ink);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
 
 .figures > div {
   display: flex;
@@ -2253,28 +2397,45 @@ h2 {
 
 .tm {
   display: grid;
-  grid-template-columns: 2.25rem 1.25rem 1fr auto;
+  grid-template-columns: 3.4rem 1fr auto;
   grid-template-areas:
-    'round side opponent result'
-    'round side when result';
+    'day opponent result'
+    'day meta result';
   align-items: center;
-  column-gap: 0.5rem;
-  padding: 0.6rem 0.9rem;
-}
-
-.tm > .home-away {
-  grid-area: side;
+  column-gap: 0.75rem;
+  row-gap: 0.3rem;
+  padding: 0.65rem 0.9rem;
 }
 
 .tm + .tm {
   border-top: 1px solid var(--line);
 }
 
-.tm-round {
-  grid-area: round;
+/* The date comes first, at the same place on every row. */
+.tm-day {
+  grid-area: day;
+  line-height: 1.15;
+}
+
+.tm-day time {
+  display: flex;
+  flex-direction: column;
+}
+
+.tm-weekday {
   color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.tm-daymonth {
   font-size: 0.85rem;
-  font-weight: 600;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.tm-day-tbd {
+  color: var(--muted);
+  font-size: 0.75rem;
 }
 
 .tm-opponent {
@@ -2287,16 +2448,28 @@ h2 {
   font-weight: 550;
 }
 
-.tm-where {
-  color: var(--muted);
-  font-weight: 400;
-}
-
-.tm-when {
-  grid-area: when;
+.tm-meta {
+  grid-area: meta;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.2rem 0.6rem;
   padding-left: 2.45rem;
   color: var(--muted);
   font-size: 0.8rem;
+}
+
+.tm-round {
+  font-weight: 600;
+}
+
+/* Home or away in plain grey words here: the date and the result lead the row. */
+.tm-meta .home-away.home-away-label {
+  padding: 0;
+  background: none;
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 500;
 }
 
 .tm-result {
@@ -2304,24 +2477,85 @@ h2 {
   display: flex;
   flex-direction: column;
   align-items: flex-end;
-  gap: 0.2rem;
+  gap: 0.15rem;
 }
 
-.tm-result:has(.form-dot) {
-  flex-direction: row;
-  align-items: center;
+.tm-outcome {
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+/* The result is shown once: a light tint of the row and the score in its colour. */
+.tm.is-won {
+  background: color-mix(in srgb, var(--win-bg) 75%, var(--surface));
+}
+
+.tm.is-lost {
+  background: color-mix(in srgb, var(--loss-bg) 75%, var(--surface));
 }
 
 .tm-score {
-  font-size: 1.05rem;
-  font-weight: 700;
+  font-size: 1.15rem;
+  font-weight: 750;
+  line-height: 1.1;
   font-variant-numeric: tabular-nums;
+}
+
+/* Mixed with the ink so that the score stays readable on the tinted row, in both themes. */
+.is-won .tm-score {
+  color: color-mix(in srgb, var(--win) 85%, var(--ink));
+}
+
+.is-lost .tm-score {
+  color: color-mix(in srgb, var(--loss) 85%, var(--ink));
 }
 
 .tm-time {
   font-size: 0.95rem;
-  font-weight: 600;
+  font-weight: 650;
   font-variant-numeric: tabular-nums;
+}
+
+.tm-sets {
+  grid-area: sets;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.1rem 0.4rem;
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.tm-set.is-set-won {
+  color: var(--ink);
+  font-weight: 650;
+}
+
+/* Phones leave out the sets, which take too much room. */
+@media (max-width: 47.99rem) {
+  .tm-sets {
+    display: none;
+  }
+}
+
+/* Wider screens: the result on one line, the sets under it. Rows without sets keep their time centred. */
+@media (min-width: 48rem) {
+  .tm:has(.tm-sets) {
+    grid-template-areas:
+      'day opponent result'
+      'day meta sets';
+  }
+
+  .tm-result {
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 0.5rem;
+  }
 }
 
 /* Footer */
@@ -3222,6 +3456,19 @@ td > .late-mark {
     margin-top: 0.5rem;
   }
 
+  /* Room for both legs at once: the switch goes, each leg keeps its title. */
+  .area-matches [data-panel][hidden] {
+    display: block !important;
+  }
+
+  .area-matches .section-head nav {
+    display: none;
+  }
+
+  .area-matches.is-enhanced .panel-title {
+    display: flex;
+  }
+
   .area-table {
     grid-area: table;
   }
@@ -4118,6 +4365,20 @@ a.cal-day.is-selected {
   }
 }
 
+.mine-name {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem 0.6rem;
+}
+
+/* The followed team is marked in blue, as everywhere on the site. */
+.tag-mine {
+  background: color-mix(in srgb, var(--accent) 12%, var(--surface));
+  color: var(--accent);
+  font-weight: 650;
+}
+
 .mine-title p {
   margin: 0.2rem 0 0;
   color: var(--muted);
@@ -4128,12 +4389,6 @@ a.cal-day.is-selected {
   color: inherit;
   text-decoration: underline;
   text-underline-offset: 0.2em;
-}
-
-.mine-title p.mine-gap {
-  margin-top: 0.4rem;
-  color: var(--ink);
-  font-size: 0.85rem;
 }
 
 /* Link to the next evening of the whole championship, under the team's next match */
@@ -4262,7 +4517,7 @@ a.cal-day.is-selected {
 }
 
 .next-hero-team.is-me {
-  box-shadow: inset 0 0 0 2px var(--ink);
+  box-shadow: inset 0 0 0 2px var(--accent);
 }
 
 .next-hero-place {
@@ -4276,30 +4531,33 @@ a.cal-day.is-selected {
 }
 
 .next-hero-place .directions {
-  position: relative;
-  z-index: 1;
   margin: 0;
 }
 
-/* The whole card leads to the match page; the directions menu stays above the link. */
-.next-hero.has-link {
+/* Next match cards (home page, team page): the whole card leads to the match page; the directions menu stays above the link. */
+.has-link {
   position: relative;
   transition: border-color 0.15s;
 }
 
-.next-hero-link {
+.has-link .directions {
+  position: relative;
+  z-index: 1;
+}
+
+.card-link {
   position: absolute;
   inset: 0;
   z-index: 0;
   border-radius: inherit;
 }
 
-.next-hero-link:focus-visible {
+.card-link:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
 
-.next-hero-chevron {
+.card-chevron {
   flex: none;
   width: 1.1rem;
   height: 1.1rem;
@@ -4311,16 +4569,17 @@ a.cal-day.is-selected {
   stroke-linejoin: round;
 }
 
-.mine-label-row:has(.next-hero-chevron) {
+.mine-label-row:has(.card-chevron) {
   justify-content: flex-start;
 }
 
+
 @media (hover: hover) {
-  .next-hero.has-link:hover {
+  .has-link:hover {
     border-color: color-mix(in srgb, var(--ink) 25%, var(--line));
   }
 
-  .next-hero.has-link:hover .next-hero-chevron {
+  .has-link:hover .card-chevron {
     stroke: var(--ink);
   }
 }
@@ -4843,6 +5102,15 @@ a.cal-day.is-selected {
   .match.is-mine:hover {
     background: color-mix(in srgb, var(--accent) 12%, var(--surface));
   }
+
+  /* Played rows darken to their full tint, like the other rows: the grey text keeps enough contrast. */
+  .tm.is-won:hover {
+    background: var(--win-bg);
+  }
+
+  .tm.is-lost:hover {
+    background: var(--loss-bg);
+  }
 }
 
 /* Rows take the rounded corners of their list, so that a background never overflows them. */
@@ -5218,6 +5486,19 @@ a.cal-day.is-selected {
   padding: 0.1rem;
   color: var(--muted);
   line-height: 1;
+}
+
+@media (max-width: 63.99rem) {
+  .mini-table tr.is-far,
+  .late-legend.is-far {
+    display: none;
+  }
+}
+
+@media (min-width: 64rem) {
+  .mini-table tr.is-phone-gap {
+    display: none;
+  }
 }
 
 .impact-list,
@@ -6175,21 +6456,6 @@ a:has(> .badge):hover > .badge + span > :first-child {
   height: 0.95rem;
 }
 
-.home-away-legend {
-  display: flex;
-  gap: 0.5rem;
-  margin: -0.25rem 0 0.75rem;
-}
-
-.next-card .home-away-label {
-  margin: 0.6rem 0.5rem 0 0;
-  vertical-align: middle;
-}
-
-.next-card .next-opponent {
-  vertical-align: middle;
-}
-
 .club-team-next .home-away-label {
   margin-left: 0.25rem;
   vertical-align: middle;
@@ -6204,10 +6470,6 @@ a:has(> .badge):hover > .badge + span > :first-child {
 .when-tag.is-soon {
   background: var(--ink);
   color: var(--surface);
-}
-
-.next-card > .when-tag {
-  margin: 0 0 0.45rem;
 }
 
 .mine-label-row {
@@ -6226,12 +6488,6 @@ a:has(> .badge):hover > .badge + span > :first-child {
   margin: 0.6rem 0 0;
   color: var(--muted);
   font-size: 0.88rem;
-}
-
-.section-meta {
-  margin: -0.4rem 0 0.75rem;
-  color: var(--muted);
-  font-size: 0.8rem;
 }
 
 /* Standings simulator */

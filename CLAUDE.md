@@ -188,8 +188,8 @@ nom), un avertissement tant qu'elles occupent les mêmes places.
   Pas d'imagerie liée au volley : l'identité « terrain et ballon » a été essayée puis refusée le 27/11/2026.
   Tout est dans `site/styles/global.css`.
 - Navigation : barre en bas de l'écran sur téléphone (Accueil, Matchs, Classements, Clubs), en haut sur
-  grand écran. Pages : `/` accueil (le bloc de l'équipe suivie s'il y en a une, avec son écart en points aux places de montée et
-  de descente sous son nom et, sous son prochain match, un lien vers la prochaine soirée du championnat et son nombre
+  grand écran. Pages : `/` accueil (le bloc de l'équipe suivie s'il y en a une, avec,
+  sous son prochain match, un lien vers la prochaine soirée du championnat et son nombre
   de matchs ; sinon un accueil général : chiffres de la saison (sur une ligne sur téléphone), carte « Suivez votre
   équipe », derniers résultats, prochains matchs, têtes des poules avec leurs matchs joués, séries de victoires),
   `/matchs/` jour par jour

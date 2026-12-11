@@ -6,10 +6,10 @@ import StandingsMini from '../components/StandingsMini.astro';
 import TeamBadge from '../components/TeamBadge.astro';
 import { slugify } from '../../core/slug.ts';
 import SeasonSelect from '../components/SeasonSelect.astro';
-import { BUILD_DAY, href, isCurrentSeason, loadSeasons, loadTeamHistory, matchPath, pageSeason, seasonPath, seasonZones } from '../lib/data.ts';
-import Directions from '../components/Directions.astro';
-import { dayOf, longDay, shortDay, timeOf } from '../lib/dates.ts';
-import { clubsOf, formOf, isUpcoming, seasonLabel, teamView, venueOf, type TeamMatch } from '../lib/views.ts';
+import { BUILD_DAY, href, isCurrentSeason, loadSeasons, loadTeamHistory, matchPath, pageSeason, seasonPath } from '../lib/data.ts';
+import { dayMonth, dayOf, dayRange, longDay, shortWeekday, timeOf } from '../lib/dates.ts';
+import { clubsOf, formOf, hasResult, isUpcoming, seasonLabel, teamView, venueOf, type TeamMatch } from '../lib/views.ts';
+import { computeStandings } from '../../core/standings.ts';
 import { awaitingDate } from '../lib/match-status.ts';
 import { ordinal } from '../lib/words.ts';
 
@@ -24,21 +24,30 @@ const view = teamView(season, Astro.props.team, BUILD_DAY);
 const { team, pool, standing, next } = view;
 const form = formOf(pool, team.id);
 const nextVenue = next ? venueOf(season, next.match) : null;
-const zones = seasonZones(season, pool);
 const signed = (n: number): string => (n > 0 ? `+${n}` : n < 0 ? `−${-n}` : '0');
-const zone =
-  standing.played === 0
-    ? null
-    : standing.rank <= zones.up
-      ? `En zone de montée vers la poule ${zones.upTo}`
-      : standing.rank > view.teamsInPool - zones.down
-        ? `En zone de descente vers la poule ${zones.downTo}`
-        : null;
+const percent = new Intl.NumberFormat('fr-FR', { style: 'percent' });
+const splits = [
+  { label: 'Sets', won: standing.setsWon, lost: standing.setsLost, words: ['gagnés', 'perdus'] },
+  { label: 'Points', won: standing.pointsWon, lost: standing.pointsLost, words: ['pour', 'contre'] },
+];
+const standings = computeStandings(pool);
+const rankOf = new Map(standings.map((row) => [row.team, row.rank]));
+// Before the first result every team is level and ranked by name: the rank says nothing yet.
+const poolStarted = pool.matches.some(hasResult);
+const opponentRank = (m: TeamMatch): string | null => (current && poolStarted ? ordinal(rankOf.get(m.opponent.id)!) : null);
+const dated = (m: TeamMatch): boolean => m.outcome === null && isUpcoming(m.match);
+/** Set scores with the team's points first, like its score. */
+const setsOf = (m: TeamMatch): [number, number][] => m.match.sets.map(([h, a]) => (m.atHome ? [h, a] : [a, h]));
+const formWords = form.map((r) => (r === 'V' ? 'victoire' : 'défaite')).join(', ');
 
 const legs: { id: string; label: string; matches: TeamMatch[] }[] = [
   { id: 'aller', label: 'Aller', matches: view.firstLeg },
   { id: 'retour', label: 'Retour', matches: view.secondLeg },
 ];
+const legDays = (matches: TeamMatch[]): string | null => {
+  const days = matches.filter((m) => !awaitingDate(m.match)).map((m) => dayOf(m.match.date)).sort();
+  return days.length > 0 ? dayRange(days[0]!, days.at(-1)!) : null;
+};
 const otherSeason = (s: typeof season): string =>
   s.teamById.has(team.id) ? `equipes/${team.id}/` : clubsOf(s).some((c) => c.id === slugify(team.club)) ? `clubs/${slugify(team.club)}/` : 'clubs/';
 const defaultLeg = next?.match.leg === 'R' || view.firstLeg.every((m) => m.outcome !== null) ? 'retour' : 'aller';
@@ -83,6 +92,7 @@ const statusOf = (m: TeamMatch): string | null => {
         )}
       </div>
     </div>
+    <div class="hero-side">
     <dl class="hero-stats">
       <div>
         <dt>{current ? 'Classement' : 'Classement final'}</dt>
@@ -96,7 +106,21 @@ const statusOf = (m: TeamMatch): string | null => {
         <dt>Victoires</dt>
         <dd>{standing.won}<small> sur {standing.played}</small></dd>
       </div>
+      {form.length > 0 && (
+        <div class="hero-form">
+          <dt>{current ? 'Forme' : 'Derniers matchs'}</dt>
+          <dd>
+            <span class="visually-hidden">Du plus ancien au plus récent : {formWords}</span>
+            <span class="form" aria-hidden="true">
+              {form.map((r) => (
+                <span class:list={['form-dot', r === 'V' ? 'is-won' : 'is-lost']}>{r}</span>
+              ))}
+            </span>
+          </dd>
+        </div>
+      )}
     </dl>
+    </div>
   </div>
   </header>
 
@@ -105,27 +129,30 @@ const statusOf = (m: TeamMatch): string | null => {
       <h2 id="prochain">Prochain match</h2>
       {
         next ? (
-          <div class="next-card">
-            <span class="tag when-tag" data-when={next.match.date} hidden />
-            <p class="next-when">
-              <time datetime={next.match.date}>
-                {longDay(dayOf(next.match.date))} à {timeOf(next.match.date)}
-              </time>
-            </p>
-            <HomeAway atHome={next.atHome} variant="label" />
-            <a class="next-opponent" href={href(`equipes/${next.opponent.id}/`)}>
-              <TeamBadge team={next.opponent} />
-              <span>{next.opponent.name}</span>
+          <div class="next-card has-link">
+            <a class="card-link" href={href(matchPath(next.match.id))}>
+              <span class="visually-hidden">Voir le match contre {next.opponent.name}</span>
             </a>
+            <div class="next-card-top">
+              <span class="tag when-tag" data-when={next.match.date} hidden />
+              <svg class="card-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
+            </div>
+            <p class="next-hero-when">
+              <time datetime={next.match.date}>{longDay(dayOf(next.match.date))}</time>
+              <span class="next-hero-time">{timeOf(next.match.date)}</span>
+            </p>
+            <div class="next-card-match">
+              <span class="next-opponent">
+                <TeamBadge team={next.opponent} />
+                <span>{next.opponent.name}</span>
+                {opponentRank(next) && <span class="opp-rank"><span class="visually-hidden">, rang actuel : </span>{opponentRank(next)}</span>}
+              </span>
+              <HomeAway atHome={next.atHome} variant="label" />
+            </div>
             <p class="next-venue">
               {next.match.venue}
               {nextVenue && <span class="muted">, {nextVenue.town}</span>}
             </p>
-            {
-              nextVenue && (
-                <Directions venue={nextVenue} variant="button" />
-              )
-            }
           </div>
         ) : (
           <p class="empty">Aucun match à venir avec une date fixée.</p>
@@ -144,27 +171,6 @@ const statusOf = (m: TeamMatch): string | null => {
       }
     </section>}
 
-    <section aria-labelledby="forme" class="section area-form">
-      <h2 id="forme">{current ? 'Forme' : 'Fin de saison'}</h2>
-      {
-        form.length === 0 ? (
-          <p class="empty">Pas encore de match joué.</p>
-        ) : (
-          <p class="form form-large" aria-label={`Derniers résultats, du plus ancien au plus récent : ${form.map((r) => (r === 'V' ? 'victoire' : 'défaite')).join(', ')}`}>
-            {form.map((r) => (
-              <span class:list={['form-dot', r === 'V' ? 'is-won' : 'is-lost']} aria-hidden="true">{r}</span>
-            ))}
-          </p>
-        )
-      }
-      {zone && <p class="zone-note">{zone}.</p>}
-      <dl class="figures">
-        <div><dt>Sets</dt><dd>{standing.setsWon} gagnés, {standing.setsLost} perdus ({signed(standing.setsWon - standing.setsLost)})</dd></div>
-        <div><dt>Points marqués</dt><dd>{standing.pointsWon} pour, {standing.pointsLost} contre ({signed(standing.pointsWon - standing.pointsLost)})</dd></div>
-        <div><dt>Classement à la moyenne</dt><dd>{ordinal(standing.ratioRank)}</dd></div>
-      </dl>
-    </section>
-
     <section aria-labelledby="calendrier" class="section area-matches" data-switcher={defaultLeg} data-url="off">
       <div class="section-head">
         <h2 id="calendrier">Matchs</h2>
@@ -174,14 +180,13 @@ const statusOf = (m: TeamMatch): string | null => {
           </ul>
         </nav>
       </div>
-      <p class="home-away-legend" aria-hidden="true">
-        <HomeAway atHome={true} variant="label" />
-        <HomeAway atHome={false} variant="label" />
-      </p>
       {
         legs.map((l) => (
           <div id={l.id} data-panel>
-            <h3 class="panel-title">Matchs {l.label.toLowerCase()}</h3>
+            <h3 class="panel-title leg-title">
+              {l.label}{' '}
+              {legDays(l.matches) && <span class="leg-days">{legDays(l.matches)}</span>}
+            </h3>
             <ol class="team-matches">
               {l.matches.map((m) => (
                 <li class:list={['tm', { 'is-won': m.outcome === 'V', 'is-lost': m.outcome === 'D' }]}>
@@ -190,34 +195,45 @@ const statusOf = (m: TeamMatch): string | null => {
                       <span class="visually-hidden">Voir le match contre {m.opponent.name}, journée {m.match.round}</span>
                     </a>
                   )}
-                  <span class="tm-round">J{m.match.round}</span>
-                  <span class="tm-when">
+                  <span class="tm-day">
                     {awaitingDate(m.match) ? (
-                      'Date à fixer'
+                      <span class="tm-day-tbd">À fixer</span>
                     ) : (
-                      <time datetime={m.match.date}>{shortDay(dayOf(m.match.date))}</time>
+                      <time datetime={m.match.date}>
+                        <span class="tm-weekday">{shortWeekday(dayOf(m.match.date))}</span>
+                        <span class="tm-daymonth">{dayMonth(dayOf(m.match.date))}</span>
+                      </time>
                     )}
                   </span>
-                  <HomeAway atHome={m.atHome} />
                   <a class="tm-opponent" href={link(`equipes/${m.opponent.id}/`)}>
                     <TeamBadge team={m.opponent} />
-                    <span>
-                      {m.opponent.name}
-                    </span>
+                    <span class="tm-name">{m.opponent.name}</span>
+                    {opponentRank(m) && <span class="opp-rank"><span class="visually-hidden">, rang actuel : </span>{opponentRank(m)}</span>}
                   </a>
-                  <span class="tm-result">
-                    {m.outcome ? (
-                      <>
-                        <span class:list={['form-dot', m.outcome === 'V' ? 'is-won' : 'is-lost']} aria-hidden="true">{m.outcome}</span>
-                        <span class="visually-hidden">{m.outcome === 'V' ? 'Victoire' : 'Défaite'}</span>
-                        <span class="tm-score">{m.score}</span>
-                      </>
-                    ) : (
-                      isUpcoming(m.match) && <span class="tm-time">{timeOf(m.match.date)}</span>
-                    )}
+                  <span class="tm-meta">
+                    <span class="tm-round">J{m.match.round}</span>
+                    <HomeAway atHome={m.atHome} variant="label" />
                     {m.match.forfeit && <span class="tag tag-warn">Forfait</span>}
                     {statusOf(m) && <span class="tag">{statusOf(m)}</span>}
                   </span>
+                  <span class="tm-result">
+                    {m.outcome ? (
+                      <>
+                        <span class="tm-outcome">{m.outcome === 'V' ? 'Victoire' : 'Défaite'}</span>
+                        <span class="tm-score">{m.score}</span>
+                      </>
+                    ) : (
+                      dated(m) && <span class="tm-time">{timeOf(m.match.date)}</span>
+                    )}
+                  </span>
+                  {m.outcome && m.match.sets.length > 0 && (
+                    <p class="tm-sets">
+                      <span class="visually-hidden">Sets : </span>
+                      {setsOf(m).map(([mine, theirs]) => (
+                        <span class:list={['tm-set', { 'is-set-won': mine > theirs }]}>{mine}-{theirs}</span>
+                      ))}
+                    </p>
+                  )}
                 </li>
               ))}
             </ol>
@@ -226,10 +242,46 @@ const statusOf = (m: TeamMatch): string | null => {
       }
     </section>
 
+    <section aria-labelledby="statistiques" class="section area-form">
+      <h2 id="statistiques">Statistiques</h2>
+      {
+        standing.played === 0 ? (
+          <p class="empty">Pas encore de match joué.</p>
+        ) : (
+          <div class="stats">
+            {splits.map((split) => (
+              <div class="stat-split">
+                <div class="stat-head">
+                  <h3 class="stat-label">{split.label}</h3>
+                  <span class="stat-figures">
+                    <span class="stat-share">{percent.format(split.won / (split.won + split.lost))}<span class="visually-hidden"> {split.words[0]}</span></span>
+                    <span class:list={['stat-diff', { 'is-up': split.won > split.lost, 'is-down': split.won < split.lost }]}>
+                      <span class="visually-hidden">Différence : </span>{signed(split.won - split.lost)}
+                    </span>
+                  </span>
+                </div>
+                <div class="split-bar" aria-hidden="true">
+                  <span class="split-won" style={`flex-grow: ${split.won}`}></span>
+                  <span class="split-lost" style={`flex-grow: ${split.lost}`}></span>
+                </div>
+                <p class="split-legend">
+                  <span><strong>{split.won}</strong> {split.words[0]}</span>
+                  <span><strong>{split.lost}</strong> {split.words[1]}</span>
+                </p>
+              </div>
+            ))}
+          </div>
+        )
+      }
+    </section>
+
     <section aria-labelledby="classement-poule" class="section area-table">
-      <h2 id="classement-poule">Classement de la poule {pool.pool}</h2>
+      <div class="section-head">
+        <h2 id="classement-poule">Poule {pool.pool}</h2>
+        <a class="side-link" href={link(`poules/${pool.pool.toLowerCase()}/`)}>Classement détaillé</a>
+      </div>
       <div class="table-card">
-        <StandingsMini pool={pool} highlight={team.id} />
+        <StandingsMini pool={pool} highlight={team.id} phoneExcerpt />
       </div>
     </section>
 
@@ -256,10 +308,9 @@ const statusOf = (m: TeamMatch): string | null => {
             </li>
           ))}
         </ol>
-        <p class="note">
-          Poule A : la plus relevée. Une équipe est suivie d’une saison à l’autre par son nom.
-          {unarchived.length > 0 && ` Pas d’archives pour ${unarchived.map(seasonLabel).join(' et ')} sur le site du championnat.`}
-        </p>
+        {unarchived.length > 0 && (
+          <p class="note">Pas d’archives pour {unarchived.map(seasonLabel).join(' et ')} sur le site du championnat.</p>
+        )}
       </section>
     )}
   </div>

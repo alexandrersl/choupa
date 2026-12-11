@@ -1,6 +1,6 @@
 ---
 import type { PoolData } from '../../core/model.ts';
-import { computeStandings } from '../../core/standings.ts';
+import { computeStandings, type StandingRow } from '../../core/standings.ts';
 import TeamBadge from './TeamBadge.astro';
 import { BUILD_DAY, href, isCurrentSeason, pageSeason, seasonPath, seasonZones } from '../lib/data.ts';
 import { lateMatches } from '../lib/pool-insights.ts';
@@ -13,17 +13,25 @@ interface Props {
   highlight?: string | string[];
   /** Shows only the rows of the highlighted teams and their neighbours. */
   excerpt?: boolean;
+  /** On phones, shows only the rows two places around the highlighted teams; large screens keep every row. */
+  phoneExcerpt?: boolean;
 }
 
-const { pool, highlight = [], excerpt = false } = Astro.props;
+const { pool, highlight = [], excerpt = false, phoneExcerpt = false } = Astro.props;
 const highlighted = [highlight].flat();
 const rows = computeStandings(pool);
-const shown = excerpt ? standingsExcerpt(rows, highlighted) : rows;
+const near = new Set(standingsExcerpt(rows, highlighted, 2).flatMap((row) => (row ? [row.team] : [])));
+const far = (row: StandingRow): boolean => phoneExcerpt && !near.has(row.team);
+const shown = excerpt
+  ? standingsExcerpt(rows, highlighted)
+  : rows.flatMap((row, i) => (far(row) && (i === 0 || !far(rows[i - 1]!)) ? [null, row] : [row]));
 const season = pageSeason(Astro.locals);
 const zones = seasonZones(season, pool);
 const teams = new Map(pool.teams.map((t) => [t.id, t]));
 const late = isCurrentSeason(season) ? lateMatches(pool, BUILD_DAY) : new Map<string, number>();
-const anyLate = shown.some((row) => row !== null && (late.get(row.team) ?? 0) > 0);
+const isLate = (row: StandingRow | null): boolean => row !== null && (late.get(row.team) ?? 0) > 0;
+const anyLate = shown.some(isLate);
+const anyLateNear = shown.some((row) => isLate(row) && !far(row!));
 ---
 
 <table class="mini-table">
@@ -40,7 +48,7 @@ const anyLate = shown.some((row) => row !== null && (late.get(row.team) ?? 0) > 
     {
       shown.map((row) =>
         row === null ? (
-          <tr class="mini-gap" aria-hidden="true">
+          <tr class:list={['mini-gap', { 'is-phone-gap': phoneExcerpt }]} aria-hidden="true">
             <td colspan="4">…</td>
           </tr>
         ) : (
@@ -50,6 +58,7 @@ const anyLate = shown.some((row) => row !== null && (late.get(row.team) ?? 0) > 
             'zone-up': row.rank <= zones.up,
             'zone-down': row.rank > rows.length - zones.down,
             'is-highlight': highlighted.includes(row.team),
+            'is-far': far(row),
           }}
         >
           <td class="c-rank">{row.rank}</td>
@@ -67,4 +76,4 @@ const anyLate = shown.some((row) => row !== null && (late.get(row.team) ?? 0) > 
     }
   </tbody>
 </table>
-{anyLate && <p class="late-legend"><LateMark count={1} legend /> match en retard : reporté, ou résultat pas encore saisi.</p>}
+{anyLate && <p class:list={['late-legend', { 'is-far': !anyLateNear }]}><LateMark count={1} legend /> match en retard : reporté, ou résultat pas encore saisi.</p>}

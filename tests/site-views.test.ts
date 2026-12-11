@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { dayRange, longDay, parisDay, relativeWhen, timeOf, weekOf } from '../site/lib/dates.ts';
+import { dayMonth, dayRange, longDay, parisDay, relativeWhen, shortWeekday, timeOf, weekOf } from '../site/lib/dates.ts';
 import { clubHue } from '../site/lib/teams.ts';
 import {
   buildSeason,
@@ -58,6 +58,8 @@ describe('dates shown on the site', () => {
 
   it('writes days and times in French', () => {
     expect(longDay('2026-11-26')).toBe('jeudi 26 novembre');
+    expect(shortWeekday('2026-11-26')).toBe('jeu.');
+    expect(dayMonth('2027-02-15')).toBe('15 févr.');
     expect(timeOf('2026-11-04T20:30:00+01:00')).toBe('20h30');
     expect(dayRange('2026-11-02', '2026-11-06')).toBe('2 – 6 nov.');
     expect(dayRange('2026-11-30', '2026-12-03')).toBe('30 nov. – 3 déc.');

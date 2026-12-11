@@ -42,6 +42,7 @@ const formatters = {
   long: new Intl.DateTimeFormat('fr-FR', { timeZone: 'UTC', weekday: 'long', day: 'numeric', month: 'long' }),
   short: new Intl.DateTimeFormat('fr-FR', { timeZone: 'UTC', weekday: 'short', day: 'numeric', month: 'short' }),
   dayMonth: new Intl.DateTimeFormat('fr-FR', { timeZone: 'UTC', day: 'numeric', month: 'short' }),
+  weekday: new Intl.DateTimeFormat('fr-FR', { timeZone: 'UTC', weekday: 'short' }),
   day: new Intl.DateTimeFormat('fr-FR', { timeZone: 'UTC', day: 'numeric' }),
 };
 
@@ -53,6 +54,9 @@ export const shortDay = (day: DayKey): string => formatters.short.format(asUtcNo
 
 /** "26 nov." */
 export const dayMonth = (day: DayKey): string => formatters.dayMonth.format(asUtcNoon(day));
+
+/** "jeu." */
+export const shortWeekday = (day: DayKey): string => formatters.weekday.format(asUtcNoon(day));
 
 /** "2 – 6 nov." or "30 nov. – 4 déc." */
 export function dayRange(first: DayKey, last: DayKey): string {
@@ -75,14 +79,6 @@ const instantFormat = new Intl.DateTimeFormat('fr-FR', {
 
 /** "26 novembre 2026 à 17:47" */
 export const formatInstant = (isoDate: string): string => instantFormat.format(new Date(isoDate));
-
-const parisTime = new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', hour: '2-digit', minute: '2-digit' });
-
-/** "3 déc. à 07h20", for the last change of the data. */
-export function updatedAt(isoDate: string): string {
-  const instant = new Date(isoDate);
-  return `${dayMonth(parisDay(instant))} à ${parisTime.format(instant).replace(':', 'h')}`;
-}
 
 /** A match lasts about two hours: past that, a match without a result is waiting for it. */
 const MATCH_LENGTH_MS = 150 * 60 * 1000;

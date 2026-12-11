@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import MatchRow from '../components/MatchRow.astro';
 import TeamBadge from '../components/TeamBadge.astro';
 import { BUILD_DAY, href, loadCurrentSeason } from '../lib/data.ts';
-import { longDay, updatedAt } from '../lib/dates.ts';
+import { longDay } from '../lib/dates.ts';
 import { dayPath } from '../lib/match-days.ts';
 import {
   clubsOf,
@@ -73,7 +73,6 @@ const sections: { id: string; title: string; empty: string; days: DayOfMatches[]
                   <h2 id={id}>{title}</h2>
                   <a class="side-link" href={href('matchs/')}>Tous les matchs</a>
                 </div>
-                {!upcoming && <p class="section-meta">Mis à jour le {updatedAt(season.fetchedAt)}</p>}
                 {days.length === 0 ? (
                   <p class="empty">{empty}</p>
                 ) : (

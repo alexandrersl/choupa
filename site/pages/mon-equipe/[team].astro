@@ -8,10 +8,10 @@ import TeamBadge from '../../components/TeamBadge.astro';
 import { computeStandings } from '../../../core/standings.ts';
 import { slugify } from '../../../core/slug.ts';
 import { BUILD_DAY, href, loadCurrentSeason, matchPath, seasonZones } from '../../lib/data.ts';
-import { dayOf, longDay, timeOf, updatedAt } from '../../lib/dates.ts';
+import { dayOf, longDay, timeOf } from '../../lib/dates.ts';
 import { championshipDay, formOf, teamHighlights, teamView, venueOf } from '../../lib/views.ts';
 import { dayPath } from '../../lib/match-days.ts';
-import { lateMatches, zoneGapParts } from '../../lib/pool-insights.ts';
+import { lateMatches } from '../../lib/pool-insights.ts';
 import { plural } from '../../lib/words.ts';
 import { ordinal } from '../../lib/words.ts';
 
@@ -29,7 +29,6 @@ const teams = new Map(pool.teams.map((t) => [t.id, t]));
 const nextVenue = next ? venueOf(season, next.match) : null;
 const form = formOf(pool, team.id);
 const standings = computeStandings(pool);
-const gaps = zoneGapParts(standings, seasonZones(season, pool), team.id);
 const championship = championshipDay(season, BUILD_DAY);
 const nextSides = next
   ? [teams.get(next.match.home)!, teams.get(next.match.away)!]
@@ -40,12 +39,14 @@ const nextSides = next
   <header class="mine-head">
     <TeamBadge team={team} size="large" />
     <div class="mine-title">
-      <h1>{team.name}</h1>
+      <div class="mine-name">
+        <h1>{team.name}</h1>
+        <span class="tag tag-mine">Mon équipe</span>
+      </div>
       <p>
         <a href={href(`clubs/${slugify(team.club)}/`)}>{team.club}</a>, <a href={href(`poules/${pool.pool.toLowerCase()}/`)}>poule {pool.pool}</a>,
         {' '}{ordinal(standing.rank)} sur {view.teamsInPool} avec {standing.points} points
       </p>
-      {gaps && <p class="mine-gap">{gaps.charAt(0).toUpperCase()}{gaps.slice(1)}.</p>}
     </div>
     <button type="button" class="mine-change" data-open-picker>Changer d’équipe</button>
   </header>
@@ -55,7 +56,7 @@ const nextSides = next
       <section class:list={['next-hero', { 'has-link': next }]} aria-labelledby="mine-next">
         {
           next && (
-            <a class="next-hero-link" href={href(matchPath(next.match.id))}>
+            <a class="card-link" href={href(matchPath(next.match.id))}>
               <span class="visually-hidden">Voir le match {nextSides[0]!.name} contre {nextSides[1]!.name}</span>
             </a>
           )
@@ -63,7 +64,7 @@ const nextSides = next
         <div class="mine-label-row">
           <h2 id="mine-next" class="mine-label">Prochain match</h2>
           {next && <span class="tag when-tag" data-when={next.match.date} hidden />}
-          {next && <svg class="next-hero-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>}
+          {next && <svg class="card-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>}
         </div>
         {
           next ? (
@@ -134,7 +135,6 @@ const nextSides = next
             )
           }
         </div>
-        <p class="section-meta">Mis à jour le {updatedAt(season.fetchedAt)}</p>
         {
           recent.length === 0 ? (
             <p class="empty">Pas encore de match joué.</p>

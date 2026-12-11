@@ -122,9 +122,9 @@
   au calendrier descendue en bas et repliée une fois utilisée ; forme lue de gauche à droite sans
   autre indication (le soulignement du dernier résultat, essayé, a été retiré à la demande du propriétaire) ; page club : « Meilleur rang » à la
   place de « Montée / descente 0 / 0 », les places de montée et de descente en une phrase s'il y en a ; « Parcours » : la
-  ligne du premier en noir sans équipe suivie ; page équipe rattachée à l'onglet Classements. À l'essai (« je demande
-  à voir ») : « Mis à jour le 3 déc. à 07h20 » sous les derniers résultats de l'accueil et du bloc « mon équipe »
-  (commit séparé, facile à retirer). Date du dernier changement des données, pas de la dernière collecte.
+  ligne du premier en noir sans équipe suivie ; page équipe rattachée à l'onglet Classements. Essayé puis retiré
+  le 11/12/2026 à la demande du propriétaire : « Mis à jour le 3 déc. à 07h20 » sous les derniers résultats de
+  l'accueil et du bloc « mon équipe ».
   Simulateur de classement en ligne (voir étape 6).
 - Rappel des matchs déplacés (02/12/2026, demande du propriétaire) : au jour d'origine, une ligne grisée avec l'heure d'origine et « Reporté »
   avec un lien « Déplacé au … » vers la nouvelle date, puis « Joué le … » une fois le match rejoué (rappel gardé).
@@ -204,6 +204,14 @@ Modèle de données :
   À vérifier sur quelques gymnases : si la recherche tombe mal, demander les adresses à la commission.
 - Heure dans les calendriers `.ics` : choix du 30/11/2026, l'heure affichée par le site (heure de rendez-vous),
   avec la mention de l'article 10 dans la description. À revoir si les joueurs préfèrent l'heure de début.
+
+Affichage :
+
+- « Ce qui se joue » (page d'un match à venir, `matchStakes` et `groupStakes` de `site/lib/simulator.ts`) : la
+  projection du rang après le match a peu de sens, relevé par le propriétaire le 11/12/2026. Une équipe ne perd
+  jamais de points (une défaite en rapporte au moins 1), et son rang après le match dépend surtout des autres matchs
+  de la journée, que la projection suppose non joués. À repenser : montrer plutôt les points en jeu, un écart à une
+  place, ou retirer le bloc.
 
 Divers :
 
@@ -337,6 +345,9 @@ Critère : un résultat saisi sur le site source apparaît sans intervention.
       sets, ou date et gymnase), qui remplace l'icône sous un lien partagé. Reste l'essai réel dans WhatsApp, avec un
       match jamais partagé (les messageries gardent l'ancien aperçu d'un lien déjà partagé).
 - [ ] Démo à la commission.
+- [ ] Écrans de statistiques (demandé par le propriétaire le 11/12/2026), en commençant par les statistiques des
+      équipes. La page équipe a pour l'instant un encart « Statistiques » : sets et points gagnés et perdus. Une
+      grille des scores (combien de 3-0, 3-1… 0-3) y a été essayée puis retirée, jugée peu pertinente.
 
 ## Hors périmètre pour l'instant
 
