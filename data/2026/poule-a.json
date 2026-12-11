@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "A",
-  "fetchedAt": "2026-12-11T04:55:47+01:00",
+  "fetchedAt": "2026-12-11T22:31:02+01:00",
   "teams": [
     {
       "id": "amboise-vb-1",
@@ -650,9 +650,13 @@
       "away": "macs-ripault-1",
       "venue": "Gymnase Claude Ménard",
       "venueId": 17,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "validated",
+      "sets": [
+        [25, 19],
+        [25, 22],
+        [25, 15]
+      ],
+      "score": [3, 0],
       "postponed": null,
       "forfeit": null
     },
