@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "A",
-  "fetchedAt": "2026-12-11T00:01:19+01:00",
+  "fetchedAt": "2026-12-11T04:55:47+01:00",
   "teams": [
     {
       "id": "amboise-vb-1",
@@ -596,9 +596,14 @@
       "away": "as-monts-1",
       "venue": "Gymnase municipal",
       "venueId": 2,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [23, 25],
+        [25, 14],
+        [20, 25]
+      ],
+      "score": [1, 3],
       "postponed": null,
       "forfeit": null
     },
@@ -735,10 +740,13 @@
       "away": "pl-paul-bert-1",
       "venue": "Gymnase de Bois-Foucher",
       "venueId": 20,
-      "status": "scheduled",
+      "status": "postponed",
       "sets": [],
       "score": null,
-      "postponed": null,
+      "postponed": {
+        "rescheduled": false,
+        "requestedBy": "pl-paul-bert-1"
+      },
       "forfeit": null
     },
     {
