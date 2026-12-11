@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "B",
-  "fetchedAt": "2026-12-11T09:01:15+01:00",
+  "fetchedAt": "2026-12-11T11:01:20+01:00",
   "teams": [
     {
       "id": "as-luynes-2",
@@ -586,9 +586,13 @@
       "away": "blere-vb-1",
       "venue": "Salle Gazélec",
       "venueId": 13,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "validated",
+      "sets": [
+        [22, 25],
+        [21, 25],
+        [23, 25]
+      ],
+      "score": [0, 3],
       "postponed": null,
       "forfeit": null
     },
