@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "C",
-  "fetchedAt": "2026-12-12T04:47:38+01:00",
+  "fetchedAt": "2026-12-12T11:01:24+01:00",
   "teams": [
     {
       "id": "amboise-vb-2",
@@ -681,10 +681,13 @@
       "away": "useab-3",
       "venue": "Gymnase Moulin Maillet",
       "venueId": 31,
-      "status": "scheduled",
+      "status": "postponed",
       "sets": [],
       "score": null,
-      "postponed": null,
+      "postponed": {
+        "rescheduled": false,
+        "requestedBy": "useab-3"
+      },
       "forfeit": null
     },
     {
