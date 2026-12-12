@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "B",
-  "fetchedAt": "2026-12-12T00:01:15+01:00",
+  "fetchedAt": "2026-12-12T04:47:38+01:00",
   "teams": [
     {
       "id": "as-luynes-2",
@@ -643,9 +643,15 @@
       "away": "pl-paul-bert-2",
       "venue": "Gymnase municipal",
       "venueId": 10,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "validated",
+      "sets": [
+        [28, 26],
+        [24, 26],
+        [25, 23],
+        [21, 25],
+        [10, 15]
+      ],
+      "score": [2, 3],
       "postponed": null,
       "forfeit": null
     },
