@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "E",
-  "fetchedAt": "2026-12-12T17:01:10+01:00",
+  "fetchedAt": "2026-12-12T19:01:13+01:00",
   "teams": [
     {
       "id": "as-luynes-3",
@@ -653,7 +653,7 @@
       "away": "ste-maure-vb-1",
       "venue": "Gymnase d'Esvres",
       "venueId": 3,
-      "status": "played",
+      "status": "validated",
       "sets": [
         [27, 25],
         [25, 12],
