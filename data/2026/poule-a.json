@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "A",
-  "fetchedAt": "2026-12-11T22:31:02+01:00",
+  "fetchedAt": "2026-12-12T17:01:10+01:00",
   "teams": [
     {
       "id": "amboise-vb-1",
@@ -631,7 +631,7 @@
       "away": "asv-poceen",
       "venue": "Gymnase d'Esvres",
       "venueId": 3,
-      "status": "played",
+      "status": "validated",
       "sets": [
         [25, 14],
         [25, 20],
@@ -699,10 +699,13 @@
       "away": "macs-ripault-1",
       "venue": "Gymnase municipal",
       "venueId": 21,
-      "status": "scheduled",
+      "status": "postponed",
       "sets": [],
       "score": null,
-      "postponed": null,
+      "postponed": {
+        "rescheduled": false,
+        "requestedBy": "macs-ripault-1"
+      },
       "forfeit": null
     },
     {
