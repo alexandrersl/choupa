@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "D",
-  "fetchedAt": "2026-12-11T09:01:15+01:00",
+  "fetchedAt": "2026-12-13T03:24:05+01:00",
   "teams": [
     {
       "id": "as-montlouis-2",
@@ -639,7 +639,7 @@
       "away": "ballan-mire-vb-2",
       "venue": "Gymnase Montaigne",
       "venueId": 29,
-      "status": "played",
+      "status": "validated",
       "sets": [
         [25, 5],
         [25, 11],
