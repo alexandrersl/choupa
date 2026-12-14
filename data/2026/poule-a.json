@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "A",
-  "fetchedAt": "2026-12-14T09:01:11+01:00",
+  "fetchedAt": "2026-12-14T15:01:23+01:00",
   "teams": [
     {
       "id": "amboise-vb-1",
@@ -616,7 +616,7 @@
       "away": "aspo-1",
       "venue": "Salle Omnisports",
       "venueId": 5,
-      "status": "played",
+      "status": "validated",
       "sets": [
         [18, 25],
         [25, 18],
