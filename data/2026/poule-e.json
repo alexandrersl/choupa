@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "E",
-  "fetchedAt": "2026-12-13T13:01:11+01:00",
+  "fetchedAt": "2026-12-15T11:01:04+01:00",
   "teams": [
     {
       "id": "as-luynes-3",
@@ -512,7 +512,7 @@
       "away": "us-chambray-1",
       "venue": "Salle Omnisports USEAB",
       "venueId": 28,
-      "status": "played",
+      "status": "validated",
       "sets": [
         [13, 25],
         [15, 25],
@@ -531,7 +531,7 @@
       "away": "esvres-vb-4",
       "venue": "Gymnase des Aigremonts",
       "venueId": 9,
-      "status": "played",
+      "status": "validated",
       "sets": [
         [22, 25],
         [14, 25],
@@ -674,7 +674,7 @@
       "away": "ste-maure-vb-1",
       "venue": "Gymnase Marine Cotereau",
       "venueId": 50,
-      "status": "scheduled",
+      "status": "missing",
       "sets": [],
       "score": null,
       "postponed": null,

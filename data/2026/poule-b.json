@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "B",
-  "fetchedAt": "2026-12-15T09:29:15+01:00",
+  "fetchedAt": "2026-12-15T11:01:04+01:00",
   "teams": [
     {
       "id": "as-luynes-2",
@@ -410,7 +410,7 @@
       "away": "gazelec-1",
       "venue": "Gymnase municipal",
       "venueId": 10,
-      "status": "played",
+      "status": "validated",
       "sets": [
         [28, 26],
         [25, 11],
