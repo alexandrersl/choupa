@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "D",
-  "fetchedAt": "2026-12-14T07:01:19+01:00",
+  "fetchedAt": "2026-12-15T09:29:15+01:00",
   "teams": [
     {
       "id": "as-montlouis-2",
@@ -673,13 +673,10 @@
       "away": "eso-3",
       "venue": "Gymnase Louis Stanichit",
       "venueId": 22,
-      "status": "postponed",
+      "status": "scheduled",
       "sets": [],
       "score": null,
-      "postponed": {
-        "rescheduled": false,
-        "requestedBy": "rs-saint-cyr-3"
-      },
+      "postponed": null,
       "forfeit": null
     },
     {

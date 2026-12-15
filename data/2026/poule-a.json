@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "A",
-  "fetchedAt": "2026-12-14T15:01:23+01:00",
+  "fetchedAt": "2026-12-15T09:29:15+01:00",
   "teams": [
     {
       "id": "amboise-vb-1",
@@ -557,7 +557,7 @@
       "away": "pl-paul-bert-1",
       "venue": "Gymnase Beaulieu",
       "venueId": 15,
-      "status": "played",
+      "status": "validated",
       "sets": [
         [25, 15],
         [25, 19],
@@ -675,9 +675,15 @@
       "away": "rs-saint-cyr-1",
       "venue": "Gymnase Beaulieu",
       "venueId": 15,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "validated",
+      "sets": [
+        [25, 20],
+        [13, 25],
+        [18, 25],
+        [31, 29],
+        [9, 15]
+      ],
+      "score": [2, 3],
       "postponed": null,
       "forfeit": null
     },
