@@ -182,8 +182,9 @@ Modèle de données :
 
 - Report pris sans match reporté : du 14/12/2026 (16 h UTC) au 15/12/2026, toutes les collectes ont échoué parce que
   l'onglet Informations de la poule D donnait un report à RS Saint-Cyr 3 sur la journée 6 aller, alors que le match
-  (RS Saint-Cyr 3 – ESO 3, 16/12/2026) y restait « A venir ». Report annulé, ou pas encore reporté sur le match ? On
-  ne sait pas. Choix prudent : le match est publié tel qu'affiché et la collecte continue avec un avertissement.
+  (RS Saint-Cyr 3 – ESO 3, 16/12/2026), « Reporté » le matin du 14/12, y était redevenu « A venir » à la même date.
+  Report sans doute annulé, à confirmer auprès du club. Choix prudent : le match est publié tel qu'affiché et la
+  collecte continue avec un avertissement.
 - Reports : l'article 12 ne compte pas comme report l'inversion des matchs aller et retour. Cette inversion
   échange domicile et extérieur, donc l'`id` du match changerait. Aucun exemple rencontré.
 - Ordre d'un classement où toutes les équipes sont à égalité (avant le premier résultat) : inconnu, aucune copie

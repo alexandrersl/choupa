@@ -215,8 +215,9 @@ désignent à chaque fois un seul match, soit « Reporté », soit marqué d'un 
 remplir le champ `postponed` décrit dans `CLAUDE.md`.
 
 Exception vue du 14 au 15/12/2026 (poule D, J6A, RS Saint-Cyr 3 – ESO 3) : report pris par RS Saint-Cyr 3 dans
-`#tab_poule`, mais match « A venir » à sa date d'origine, sans astérisque et absent de `#tabs-rep`. La
-signification est **inconnue** : le collecteur garde le match tel qu'affiché et le signale par un avertissement.
+`#tab_poule`, mais match « A venir » à sa date d'origine, sans astérisque et absent de `#tabs-rep`. Le match était
+« Reporté » le matin du 14/12 (historique git de `data/`) : le report a sans doute été annulé sans être rendu à
+l'équipe (**supposition**). Le collecteur garde le match tel qu'affiché et le signale par un avertissement.
 
 ## 7. Forfaits et points attribués
 
