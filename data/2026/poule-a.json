@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "A",
-  "fetchedAt": "2026-12-15T09:29:15+01:00",
+  "fetchedAt": "2026-12-15T16:44:28+01:00",
   "teams": [
     {
       "id": "amboise-vb-1",
@@ -744,10 +744,13 @@
       "away": "as-luynes-1",
       "venue": "Gymnase Claude Ménard",
       "venueId": 17,
-      "status": "scheduled",
+      "status": "postponed",
       "sets": [],
       "score": null,
-      "postponed": null,
+      "postponed": {
+        "rescheduled": false,
+        "requestedBy": "amboise-vb-1"
+      },
       "forfeit": null
     },
     {
