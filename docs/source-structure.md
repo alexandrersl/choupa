@@ -210,9 +210,13 @@ Conséquences pour le collecteur :
 - `#tabs-man` (« Matchs manquants ») liste des matchs « Reporté » ou « Joué ». Dans la poule E, le report
   déjà replanifié en février n'y figure pas ; la règle exacte est **inconnue**.
 
-Pour les 5 reports pris dans les poules 2026, l'équipe et la journée indiquées dans `#tab_poule` désignent
-à chaque fois un seul match, soit « Reporté », soit marqué d'un astérisque. C'est ce qui permet de remplir
-le champ `postponed` décrit dans `CLAUDE.md`.
+Pour les 5 reports pris dans les poules 2026 au 26/11/2026, l'équipe et la journée indiquées dans `#tab_poule`
+désignent à chaque fois un seul match, soit « Reporté », soit marqué d'un astérisque. C'est ce qui permet de
+remplir le champ `postponed` décrit dans `CLAUDE.md`.
+
+Exception vue du 14 au 15/12/2026 (poule D, J6A, RS Saint-Cyr 3 – ESO 3) : report pris par RS Saint-Cyr 3 dans
+`#tab_poule`, mais match « A venir » à sa date d'origine, sans astérisque et absent de `#tabs-rep`. La
+signification est **inconnue** : le collecteur garde le match tel qu'affiché et le signale par un avertissement.
 
 ## 7. Forfaits et points attribués
 

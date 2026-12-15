@@ -31,10 +31,10 @@ const report: string[] = [];
 for (const archive of archives) {
   const where = `${archive.season} poule ${archive.number}`;
   try {
-    const { data, siteStandings } = parsePoolPage(await fetchPage(archive.url), fetchedAt);
+    const { data, siteStandings, warnings: pageWarnings } = parsePoolPage(await fetchPage(archive.url), fetchedAt);
     if (data.season !== archive.season) throw new Error(`la page affiche la saison ${data.season}`);
     const { differences, warnings } = compareWithSite(computeStandings(data), siteStandings);
-    report.push(...differences.map((d) => `${where} (${data.pool}) : ${d}`), ...warnings.map((w) => `${where} (${data.pool}), ${w}`));
+    report.push(...differences.map((d) => `${where} (${data.pool}) : ${d}`), ...[...pageWarnings, ...warnings].map((w) => `${where} (${data.pool}), ${w}`));
     pools.push(data);
     console.log(`${where} : poule ${data.pool}, ${data.teams.length} équipes, ${data.matches.length} matchs, ${differences.length} écart(s)`);
   } catch (error) {

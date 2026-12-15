@@ -8,6 +8,8 @@ import { cleanText, clubOf, parseFrenchDate, parseHour, parisIso } from './text.
 export interface ParsedPoolPage {
   data: PoolData;
   siteStandings: SiteStandingRow[];
+  /** Contradictions of the page that do not block the collection. */
+  warnings: string[];
 }
 
 const STATUS_BY_CLASS: Record<string, MatchStatus> = {
@@ -109,16 +111,21 @@ export function parsePoolPage(html: string, fetchedAt: string): ParsedPoolPage {
     };
   });
 
+  const warnings: string[] = [];
   for (const claim of claims) {
     const team = teamId(claim.teamName, 'les reports');
+    const where = `Report de ${claim.teamName} sur la journée ${claim.round}${claim.leg}`;
     const candidates = matches.filter(
-      (m) => m.leg === claim.leg && m.round === claim.round && m.postponed && (m.home === team || m.away === team),
+      (m) => m.leg === claim.leg && m.round === claim.round && (m.home === team || m.away === team),
     );
     const target = candidates[0];
-    if (candidates.length !== 1 || !target?.postponed) {
-      throw new StructureError(
-        `Report de ${claim.teamName} sur la journée ${claim.round}${claim.leg} : ${candidates.length} match(s) reporté(s) correspondant(s), 1 attendu`,
-      );
+    if (candidates.length !== 1 || !target) {
+      throw new StructureError(`${where} : ${candidates.length} match(s) de l'équipe dans cette journée, 1 attendu`);
+    }
+    // Seen on 14/12/2026: the claim alone does not say that the match is postponed, its own status is kept.
+    if (!target.postponed) {
+      warnings.push(`${where} : le match n'est pas marqué comme reporté (${target.id}), gardé tel qu'affiché`);
+      continue;
     }
     target.postponed.requestedBy = team;
   }
@@ -128,6 +135,7 @@ export function parsePoolPage(html: string, fetchedAt: string): ParsedPoolPage {
   return {
     data: { season, pool, fetchedAt, teams, matches },
     siteStandings: readSiteStandings($),
+    warnings,
   };
 }
 

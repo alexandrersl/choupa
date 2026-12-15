@@ -11,6 +11,15 @@ const match = (id: string): Match => {
   return found;
 };
 
+/** Pool E page where a team has taken its postponement of the first leg on a given round. */
+function claimPostponement(team: string, round: number): string {
+  const html = readFixture('poule-e.html');
+  const tab = html.indexOf('id="tab_poule"');
+  const icon = 'Report non pris sur la phase aller';
+  const at = html.indexOf(icon, html.indexOf(team, tab));
+  return `${html.slice(0, at)}Report pris sur la journée ${round} aller${html.slice(at + icon.length)}`;
+}
+
 describe('pool E, season 2026-2027', () => {
   it('reads the pool, the season and the 12 teams', () => {
     expect(poolE.season).toBe(2026);
@@ -80,6 +89,17 @@ describe('pool E, season 2026-2027', () => {
       date: '2027-02-15T20:45:00+01:00',
       postponed: { rescheduled: true, requestedBy: 'rs-saint-cyr-4' },
     });
+  });
+
+  it('keeps a match as displayed, with a warning, when only the Informations tab says it is postponed', () => {
+    const { data, warnings } = parsePoolPage(claimPostponement('Ste Maure VB 1', 4), CAPTURED_AT);
+    expect(data).toEqual(poolE);
+    expect(warnings).toEqual([expect.stringMatching(/^Report de Ste Maure VB 1 sur la journée 4A .*2026-E-A4-rs-saint-cyr-4-ste-maure-vb-1/)]);
+    expect(parseFixture('poule-e.html').warnings).toEqual([]);
+  });
+
+  it('fails on a postponement in a round that does not exist', () => {
+    expect(() => parsePoolPage(claimPostponement('Ste Maure VB 1', 99), CAPTURED_AT)).toThrow(/journée 99A : 0 match/);
   });
 
   it('uses the summer offset after the change of time', () => {

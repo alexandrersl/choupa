@@ -21,6 +21,7 @@
   (22 h à 0 h 59, heure de Paris), toutes les 2 heures en journée (7 h à 21 h), lancée par l'horloge extérieure. Commit et redéploiement seulement si `data/` change.
   En cas d'échec, une issue « La collecte automatique échoue » est ouverte (e-mail de GitHub au propriétaire)
   et se ferme seule à la collecte réussie suivante.
+  Panne du 14 au 15/12/2026 corrigée : un report pris sans match reporté n'arrête plus la collecte (voir Questions ouvertes).
 - Déploiement : les fichiers CSS et JavaScript des 7 derniers jours sont gardés à côté des nouveaux (cache
   d'Actions). Sans eux, une page gardée en cache par le navigateur (10 min sur GitHub Pages) juste avant un
   déploiement s'affichait sans mise en forme : son ancienne feuille de style n'existait plus (constaté le 01/12/2026).
@@ -179,6 +180,10 @@ Modèle de données :
 - Statut « Non connu » (`missing`) apparu le 30/11/2026 : date passée sans résultat saisi. Il ne compte pas au
   classement, comme sur le site source.
 
+- Report pris sans match reporté : du 14/12/2026 (16 h UTC) au 15/12/2026, toutes les collectes ont échoué parce que
+  l'onglet Informations de la poule D donnait un report à RS Saint-Cyr 3 sur la journée 6 aller, alors que le match
+  (RS Saint-Cyr 3 – ESO 3, 16/12/2026) y restait « A venir ». Report annulé, ou pas encore reporté sur le match ? On
+  ne sait pas. Choix prudent : le match est publié tel qu'affiché et la collecte continue avec un avertissement.
 - Reports : l'article 12 ne compte pas comme report l'inversion des matchs aller et retour. Cette inversion
   échange domicile et extérieur, donc l'`id` du match changerait. Aucun exemple rencontré.
 - Ordre d'un classement où toutes les équipes sont à égalité (avant le premier résultat) : inconnu, aucune copie

@@ -69,6 +69,8 @@ Ces identifiants ont été relevés le 26/11/2026. Vérifie-les sur les copies d
 - Un résultat incohérent (sets gagnés différents du détail des sets, pas de vainqueur en 3 sets) arrête aussi la
   collecte de toutes les poules, même saisi par une équipe et pas encore validé : choix assumé le 03/12/2026, plutôt
   que de publier un classement faux. Le site garde les derniers résultats valides et l'issue d'échec le signale.
+- Un report pris par une équipe (onglet Informations) sur un match qui n'est pas marqué comme reporté n'arrête pas la
+  collecte : le match est gardé tel qu'affiché, avec un avertissement dans le journal.
 
 ## Modèle de données
 

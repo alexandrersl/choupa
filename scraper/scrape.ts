@@ -50,14 +50,14 @@ export async function scrapeCurrentSeason(fetchPage: FetchPage, fetchedAt: strin
 
   for (const { pool, url } of CURRENT_POOLS) {
     try {
-      const { data, siteStandings } = parsePoolPage(await fetchPage(url), fetchedAt);
+      const { data, siteStandings, warnings: pageWarnings } = parsePoolPage(await fetchPage(url), fetchedAt);
       if (data.pool !== pool) {
         problems.push(`${url} : la page affiche la poule ${data.pool}, poule ${pool} attendue`);
         continue;
       }
       const comparison = compareWithSite(computeStandings(data), siteStandings);
       problems.push(...comparison.differences.map((d) => `Poule ${pool}, classement différent du site : ${d}`));
-      warnings.push(...comparison.warnings.map((w) => `Poule ${pool}, ${w}`));
+      warnings.push(...[...pageWarnings, ...comparison.warnings].map((w) => `Poule ${pool}, ${w}`));
       pools.push(data);
     } catch (error) {
       problems.push(failure(`Poule ${pool} (${url})`, error));
