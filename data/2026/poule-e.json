@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "E",
-  "fetchedAt": "2026-12-15T11:01:04+01:00",
+  "fetchedAt": "2026-12-15T23:31:12+01:00",
   "teams": [
     {
       "id": "as-luynes-3",
@@ -689,9 +689,13 @@
       "away": "blere-vb-4",
       "venue": "Gymnase Danguillaume (Chambray)",
       "venueId": 11,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "validated",
+      "sets": [
+        [25, 16],
+        [25, 16],
+        [25, 15]
+      ],
+      "score": [3, 0],
       "postponed": null,
       "forfeit": null
     },
