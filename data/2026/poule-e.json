@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "E",
-  "fetchedAt": "2026-12-15T23:31:12+01:00",
+  "fetchedAt": "2026-12-16T15:01:09+01:00",
   "teams": [
     {
       "id": "as-luynes-3",
@@ -674,9 +674,14 @@
       "away": "ste-maure-vb-1",
       "venue": "Gymnase Marine Cotereau",
       "venueId": 50,
-      "status": "missing",
-      "sets": [],
-      "score": null,
+      "status": "played",
+      "sets": [
+        [25, 20],
+        [8, 25],
+        [19, 25],
+        [10, 25]
+      ],
+      "score": [1, 3],
       "postponed": null,
       "forfeit": null
     },
@@ -738,10 +743,13 @@
       "away": "rs-saint-cyr-4",
       "venue": "Gymnase des Aigremonts",
       "venueId": 9,
-      "status": "scheduled",
+      "status": "postponed",
       "sets": [],
       "score": null,
-      "postponed": null,
+      "postponed": {
+        "rescheduled": false,
+        "requestedBy": "blere-vb-3"
+      },
       "forfeit": null
     },
     {
