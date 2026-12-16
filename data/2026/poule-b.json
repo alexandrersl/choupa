@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "B",
-  "fetchedAt": "2026-12-15T11:01:04+01:00",
+  "fetchedAt": "2026-12-16T13:01:00+01:00",
   "teams": [
     {
       "id": "as-luynes-2",
@@ -748,15 +748,19 @@
       "id": "2026-B-A6-blere-vb-1-ballan-mire-vb-1",
       "leg": "A",
       "round": 6,
-      "date": "2026-12-17T20:30:00+01:00",
+      "date": "2027-02-18T20:30:00+01:00",
       "home": "blere-vb-1",
       "away": "ballan-mire-vb-1",
       "venue": "Gymnase des Aigremonts",
       "venueId": 9,
-      "status": "scheduled",
+      "status": "postponed",
       "sets": [],
       "score": null,
-      "postponed": null,
+      "postponed": {
+        "rescheduled": true,
+        "requestedBy": "blere-vb-1",
+        "originalDate": "2026-12-17T20:30:00+01:00"
+      },
       "forfeit": null
     },
     {
