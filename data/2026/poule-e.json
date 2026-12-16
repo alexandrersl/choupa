@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "E",
-  "fetchedAt": "2026-12-16T17:01:05+01:00",
+  "fetchedAt": "2026-12-17T00:30:48+01:00",
   "teams": [
     {
       "id": "as-luynes-3",
@@ -728,9 +728,15 @@
       "away": "as-luynes-3",
       "venue": "Salle Omnisports USEAB",
       "venueId": 28,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "played",
+      "sets": [
+        [26, 24],
+        [21, 25],
+        [25, 19],
+        [20, 25],
+        [15, 9]
+      ],
+      "score": [3, 2],
       "postponed": null,
       "forfeit": null
     },

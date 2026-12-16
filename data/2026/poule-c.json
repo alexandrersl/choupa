@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "C",
-  "fetchedAt": "2026-12-16T22:30:47+01:00",
+  "fetchedAt": "2026-12-17T00:30:48+01:00",
   "teams": [
     {
       "id": "amboise-vb-2",
@@ -699,7 +699,7 @@
       "away": "volley-azay-club-1-2058",
       "venue": "Gymnase Corneille",
       "venueId": 12,
-      "status": "played",
+      "status": "validated",
       "sets": [
         [25, 21],
         [25, 20],
