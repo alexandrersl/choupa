@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "B",
-  "fetchedAt": "2026-12-16T13:01:00+01:00",
+  "fetchedAt": "2026-12-16T23:01:04+01:00",
   "teams": [
     {
       "id": "as-luynes-2",
@@ -679,9 +679,13 @@
       "away": "sas-vb-1",
       "venue": "Gymnase Vaucanson",
       "venueId": 27,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "played",
+      "sets": [
+        [15, 25],
+        [19, 25],
+        [20, 25]
+      ],
+      "score": [0, 3],
       "postponed": null,
       "forfeit": null
     },
