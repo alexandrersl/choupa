@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "F",
-  "fetchedAt": "2026-12-16T23:01:04+01:00",
+  "fetchedAt": "2026-12-17T00:00:53+01:00",
   "teams": [
     {
       "id": "amboise-vb-3",
@@ -593,7 +593,7 @@
       "away": "amboise-vb-3",
       "venue": "Salle Gazélec",
       "venueId": 13,
-      "status": "played",
+      "status": "validated",
       "sets": [
         [14, 25],
         [22, 25],
