@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "D",
-  "fetchedAt": "2026-12-16T21:01:07+01:00",
+  "fetchedAt": "2026-12-16T22:01:06+01:00",
   "teams": [
     {
       "id": "as-montlouis-2",
@@ -584,7 +584,7 @@
       "away": "sas-vb-3",
       "venue": "Gymnase Vaucanson",
       "venueId": 27,
-      "status": "played",
+      "status": "validated",
       "sets": [
         [16, 25],
         [25, 27],
