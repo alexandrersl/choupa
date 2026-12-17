@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "F",
-  "fetchedAt": "2026-12-17T17:00:53+01:00",
+  "fetchedAt": "2026-12-17T17:58:05+01:00",
   "teams": [
     {
       "id": "amboise-vb-3",
@@ -578,9 +578,15 @@
       "away": "us-chambray-2",
       "venue": "Gymnase Vaucanson",
       "venueId": 27,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "played",
+      "sets": [
+        [25, 27],
+        [25, 19],
+        [25, 23],
+        [25, 27],
+        [15, 5]
+      ],
+      "score": [3, 2],
       "postponed": null,
       "forfeit": null
     },
