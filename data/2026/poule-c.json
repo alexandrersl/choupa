@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "C",
-  "fetchedAt": "2026-12-17T02:56:20+01:00",
+  "fetchedAt": "2026-12-17T21:00:48+01:00",
   "teams": [
     {
       "id": "amboise-vb-2",
@@ -676,7 +676,7 @@
       "id": "2026-C-A6-mc-mettray-useab-3",
       "leg": "A",
       "round": 6,
-      "date": "2026-12-15T20:30:00+01:00",
+      "date": "2027-02-16T20:30:00+01:00",
       "home": "mc-mettray",
       "away": "useab-3",
       "venue": "Gymnase Moulin Maillet",
@@ -685,8 +685,9 @@
       "sets": [],
       "score": null,
       "postponed": {
-        "rescheduled": false,
-        "requestedBy": "useab-3"
+        "rescheduled": true,
+        "requestedBy": "useab-3",
+        "originalDate": "2026-12-15T20:30:00+01:00"
       },
       "forfeit": null
     },
