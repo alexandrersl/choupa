@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "D",
-  "fetchedAt": "2026-12-16T22:30:47+01:00",
+  "fetchedAt": "2026-12-17T23:00:58+01:00",
   "teams": [
     {
       "id": "as-montlouis-2",
@@ -699,9 +699,13 @@
       "away": "nppvb-2",
       "venue": "Gymnase Léo Lagrange",
       "venueId": 19,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "played",
+      "sets": [
+        [26, 24],
+        [25, 14],
+        [25, 15]
+      ],
+      "score": [3, 0],
       "postponed": null,
       "forfeit": null
     },
