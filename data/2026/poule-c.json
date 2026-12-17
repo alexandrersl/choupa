@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "C",
-  "fetchedAt": "2026-12-17T00:30:48+01:00",
+  "fetchedAt": "2026-12-17T02:56:20+01:00",
   "teams": [
     {
       "id": "amboise-vb-2",
@@ -738,9 +738,15 @@
       "away": "aspo-2",
       "venue": "Gymnases M. Kobzik et S.Barc",
       "venueId": 1,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [25, 12],
+        [25, 16],
+        [24, 26],
+        [16, 18]
+      ],
+      "score": [2, 3],
       "postponed": null,
       "forfeit": null
     },
