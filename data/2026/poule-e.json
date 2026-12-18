@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "E",
-  "fetchedAt": "2026-12-18T21:01:42+01:00",
+  "fetchedAt": "2026-12-18T23:01:28+01:00",
   "teams": [
     {
       "id": "as-luynes-3",
@@ -713,7 +713,7 @@
       "away": "joue-vb-4",
       "venue": "Gymnase Rousier 1",
       "venueId": 47,
-      "status": "played",
+      "status": "validated",
       "sets": [
         [17, 25],
         [13, 25],
