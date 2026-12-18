@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "C",
-  "fetchedAt": "2026-12-18T02:00:32+01:00",
+  "fetchedAt": "2026-12-18T09:01:02+01:00",
   "teams": [
     {
       "id": "amboise-vb-2",
@@ -760,7 +760,7 @@
       "away": "nppvb-1",
       "venue": "Gymnase d'Esvres",
       "venueId": 3,
-      "status": "played",
+      "status": "validated",
       "sets": [
         [25, 21],
         [25, 18],

@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "F",
-  "fetchedAt": "2026-12-17T22:01:30+01:00",
+  "fetchedAt": "2026-12-18T09:01:02+01:00",
   "teams": [
     {
       "id": "amboise-vb-3",
@@ -563,7 +563,7 @@
       "away": "loches-vb-3",
       "venue": "Gymnase Alain Foucher",
       "venueId": 6,
-      "status": "played",
+      "status": "validated",
       "sets": [
         [25, 6],
         [23, 25],
