@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "D",
-  "fetchedAt": "2026-12-18T11:01:27+01:00",
+  "fetchedAt": "2026-12-18T13:01:06+01:00",
   "teams": [
     {
       "id": "as-montlouis-2",
@@ -718,9 +718,15 @@
       "away": "pl-paul-bert-3",
       "venue": "Gymnase Danguillaume (Ballan)",
       "venueId": 51,
-      "status": "scheduled",
-      "sets": [],
-      "score": null,
+      "status": "validated",
+      "sets": [
+        [21, 25],
+        [23, 25],
+        [25, 18],
+        [25, 19],
+        [12, 15]
+      ],
+      "score": [2, 3],
       "postponed": null,
       "forfeit": null
     },

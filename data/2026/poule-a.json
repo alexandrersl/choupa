@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "A",
-  "fetchedAt": "2026-12-18T11:01:27+01:00",
+  "fetchedAt": "2026-12-18T13:01:06+01:00",
   "teams": [
     {
       "id": "amboise-vb-1",
@@ -733,7 +733,7 @@
       "away": "esvres-vb-1",
       "venue": "Salle Omnisports",
       "venueId": 5,
-      "status": "played",
+      "status": "validated",
       "sets": [
         [14, 25],
         [20, 25],
