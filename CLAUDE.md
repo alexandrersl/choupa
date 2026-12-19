@@ -187,6 +187,10 @@ nom), un avertissement tant qu'elles occupent les mêmes places.
   garde l'initiale, ESO reste « E »), les mêmes dans toutes ses poules (`clubCodes`, `site/lib/teams.ts`, testé sur
   toutes les saisons de `data/`). Le numéro fédéral entre parenthèses d'un nom (« Volley Azay Club 1 (2058) ») n'est
   pas affiché ; identifiants et données le gardent.
+  Logo d'un club : un fichier `site/assets/logos/<club>.svg|png|webp` (identifiant du club) remplace sa pastille,
+  le numéro de l'équipe en petit rond noir dans le coin (`site/lib/logos.ts`). Le site source n'a aucun logo de club
+  (vérifié le 19/12/2026) : ils sont ajoutés à la main. Sans fichier, la pastille à initiales reste. Les images
+  d'aperçu des matchs gardent les initiales.
   Pas d'imagerie liée au volley : l'identité « terrain et ballon » a été essayée puis refusée le 27/11/2026.
   Tout est dans `site/styles/global.css`.
 - Navigation : barre en bas de l'écran sur téléphone (Accueil, Matchs, Classements, Clubs), en haut sur

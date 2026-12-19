@@ -1,5 +1,6 @@
 ---
 import type { Team } from '../../core/model.ts';
+import { clubLogo, teamNumber } from '../lib/logos.ts';
 import { badgeLabel, clubHue } from '../lib/teams.ts';
 
 interface Props {
@@ -8,6 +9,19 @@ interface Props {
 }
 
 const { team, size = 'small' } = Astro.props;
+const logo = clubLogo(team.club);
+const number = teamNumber(team.name);
 ---
 
-<span class:list={['badge', `badge-${size}`]} style={`--hue: ${clubHue(team.club)}`} aria-hidden="true">{badgeLabel(team)}</span>
+{
+  logo ? (
+    <span class:list={['badge', `badge-${size}`, 'badge-logo']} aria-hidden="true">
+      <img src={logo} alt="" loading="lazy" decoding="async" />
+      {number && <span class="badge-number">{number}</span>}
+    </span>
+  ) : (
+    <span class:list={['badge', `badge-${size}`]} style={`--hue: ${clubHue(team.club)}`} aria-hidden="true">
+      {badgeLabel(team)}
+    </span>
+  )
+}
