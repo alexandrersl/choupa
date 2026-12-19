@@ -4720,35 +4720,30 @@ a.cal-day.is-selected {
   font-variant-numeric: tabular-nums;
 }
 
-.next-hero-teams {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
+.next-hero-opponent {
+  display: flex;
+  align-items: center;
   gap: 0.75rem;
   margin: 1rem 0;
-}
-
-.next-hero-team {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.4rem;
-  padding: 0.9rem 0.5rem;
+  padding: 0.75rem 0.9rem;
   border-radius: 14px;
   background: var(--bg);
   color: var(--ink);
-  text-align: center;
-  font-weight: 600;
-  line-height: 1.25;
 }
 
-.next-hero-team small {
+.next-hero-opponent-name {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  min-width: 0;
+  font-size: 1.05rem;
+  font-weight: 650;
+}
+
+.next-hero-opponent-name small {
   color: var(--muted);
   font-size: 0.75rem;
   font-weight: 500;
-}
-
-.next-hero-team.is-me {
-  box-shadow: inset 0 0 0 2px var(--accent);
 }
 
 .next-hero-place {

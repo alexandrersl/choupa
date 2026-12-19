@@ -33,6 +33,9 @@ const championship = championshipDay(season, BUILD_DAY);
 const nextSides = next
   ? [teams.get(next.match.home)!, teams.get(next.match.away)!]
   : [];
+// The followed team is named just above: the next match shows only its opponent.
+const atHome = next?.match.home === team.id;
+const opponent = next ? nextSides[atHome ? 1 : 0] : null;
 ---
 
 <div class="mine" data-mine={team.id}>
@@ -73,14 +76,12 @@ const nextSides = next
                 <time datetime={next.match.date}>{longDay(dayOf(next.match.date))}</time>
                 <span class="next-hero-time">{timeOf(next.match.date)}</span>
               </p>
-              <div class="next-hero-teams">
-                {nextSides.map((side, i) => (
-                  <div class:list={['next-hero-team', { 'is-me': side.id === team.id }]}>
-                    <TeamBadge team={side} size="large" />
-                    <span>{side.name}</span>
-                    <small>{i === 0 ? 'Domicile' : 'Extérieur'}</small>
-                  </div>
-                ))}
+              <div class="next-hero-opponent">
+                <TeamBadge team={opponent!} size="large" />
+                <span class="next-hero-opponent-name">
+                  <small>{atHome ? 'À domicile contre' : 'À l’extérieur contre'}</small>
+                  <span>{opponent!.name}</span>
+                </span>
               </div>
               <div class="next-hero-place">
                 <span>
