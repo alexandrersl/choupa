@@ -216,9 +216,10 @@ nom), un avertissement tant qu'elles occupent les mêmes places.
   sets ; choix gardés pour la visite en sessionStorage ; « Mon équipe seulement » et rang de l'équipe suivie en bas
   de l'écran sur téléphone ; `site/lib/simulator.ts`, `site/scripts/simulator.ts`),
   `/clubs/` et `/clubs/<club>/` (sélecteur de saison en haut à droite, sur la ligne de la pastille du club sur
-  téléphone ; bilan : équipes, victoires, meilleur rang, et une phrase sur les équipes en place de montée ou de
-  descente (saison en cours, s'il y en a) ; prochains matchs et derniers résultats côte à côte sur grand écran, l'un ou l'autre sur téléphone avec
-  « À venir / Résultats »), `/equipes/<équipe>/`, `/matchs/<match>/`, `/calendriers/<équipe>.ics`
+  téléphone ; bilan : victoires, sets gagnés, meilleur rang ; équipes en lignes compactes : rang sur la taille de
+  la poule, zone de montée ou de descente marquée (saison en cours), poule, points, forme ; prochains matchs et
+  derniers résultats côte à côte sur grand écran, l'un ou l'autre sur téléphone avec « À venir / Résultats » ;
+  gymnase principal en carte avec itinéraires, à droite des équipes sur grand écran, en bas sur téléphone), `/equipes/<équipe>/`, `/matchs/<match>/`, `/calendriers/<équipe>.ics`
   (abonnement au calendrier complet d'une équipe ; pas d'ajout d'un match seul, choix du 30/11/2026).
   Pages d'information, sans lien dans le site (accessibles par leur adresse seulement, choix du propriétaire
   le 01/12/2026) : `/championnat/` (présentation) et `/reglement/` (l'essentiel

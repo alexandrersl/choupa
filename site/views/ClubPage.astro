@@ -4,17 +4,15 @@ import ClubBadge from '../components/ClubBadge.astro';
 import MatchRow from '../components/MatchRow.astro';
 import TeamBadge from '../components/TeamBadge.astro';
 import SeasonSelect from '../components/SeasonSelect.astro';
+import VenueCard from '../components/VenueCard.astro';
 import { BUILD_DAY, href, isCurrentSeason, pageSeason, seasonPath, seasonZones } from '../lib/data.ts';
-import { dayOf, shortDay, timeOf } from '../lib/dates.ts';
 import Directions from '../components/Directions.astro';
-import HomeAway from '../components/HomeAway.astro';
-import { clubFigures, clubView, clubsOf, seasonLabel } from '../lib/views.ts';
-import { ordinal } from '../lib/words.ts';
+import { clubFigures, clubView, clubsOf, hasResult, seasonLabel, zoneOf } from '../lib/views.ts';
+import { ordinal, plural } from '../lib/words.ts';
 
 interface Props {
   club: string;
 }
-
 
 const season = pageSeason(Astro.locals);
 const current = isCurrentSeason(season);
@@ -23,13 +21,17 @@ const club = clubView(season, Astro.props.club, BUILD_DAY);
 const teams = new Map([...season.teamById].map(([id, { team }]) => [id, team]));
 const pools = [...new Set(club.teams.map(({ pool }) => pool.pool))].sort();
 const figures = clubFigures(club, (pool) => seasonZones(season, pool));
-const teamsWord = (n: number): string => (n === 1 ? '1 équipe' : `${n} équipes`);
-const zoneLine = [
-  figures.up > 0 && `${teamsWord(figures.up)} en place de montée`,
-  figures.down > 0 && `${teamsWord(figures.down)} en place de descente`,
-]
-  .filter(Boolean)
-  .join(', ');
+const poolsLine = `${plural(club.teams.length, 'équipe')} en ${
+  pools.length === 1 ? `poule ${pools[0]}` : `poules ${pools.slice(0, -1).join(', ')} et ${pools.at(-1)}`
+}`;
+const rows = club.clubTeams.map((entry) => ({
+  ...entry,
+  // Before the first result every team of a pool is level and ranked by name: the rank says nothing yet.
+  ranked: entry.pool.matches.some(hasResult),
+  zone: zoneOf(entry.standing.rank, entry.pool.teams.length, seasonZones(season, entry.pool)),
+}));
+const anyResult = figures.played > 0;
+const [mainVenue, ...otherVenues] = club.venues;
 ---
 
 <Base
@@ -50,87 +52,87 @@ const zoneLine = [
             </p>
           )
         }
-        <p class="hero-sub">
-          {club.teams.length === 1 ? '1 équipe' : `${club.teams.length} équipes`} en
-          {pools.length === 1 ? ` poule ${pools[0]}` : ` poules ${pools.slice(0, -1).join(', ')} et ${pools.at(-1)}`},
-          saison {seasonLabel(season.season)}
-        </p>
       </div>
     </div>
-    <div class="wrap">
-      <dl class="hero-stats">
-        <div>
-          <dt>Équipes</dt>
-          <dd>{club.teams.length}</dd>
+    {
+      anyResult && (
+        <div class="wrap">
+          <dl class="hero-stats club-stats">
+            <div>
+              <dt>Victoires</dt>
+              <dd>{figures.won}<small> sur {figures.played}</small></dd>
+            </div>
+            <div>
+              <dt>Sets gagnés</dt>
+              <dd>{figures.setsWon}<small> sur {figures.setsWon + figures.setsLost}</small></dd>
+            </div>
+            <div>
+              <dt>Meilleur rang</dt>
+              <dd>{ordinal(figures.best.rank)}<small> poule {figures.best.pool}</small></dd>
+            </div>
+          </dl>
         </div>
-        <div>
-          <dt>Victoires</dt>
-          <dd>{figures.won}<small> sur {figures.played}</small></dd>
-        </div>
-        <div>
-          <dt>Meilleur rang</dt>
-          <dd>{ordinal(figures.best.rank)}<small> poule {figures.best.pool}</small></dd>
-        </div>
-      </dl>
-      {
-        current && zoneLine && <p class="hero-note">{zoneLine}</p>
-      }
-    </div>
+      )
+    }
   </header>
 
-  <div class="wrap">
-    <section aria-labelledby="equipes" class="section-first">
-      <h2 id="equipes" class="section-title">Équipes</h2>
-      <ul class="club-teams">
+  <div class:list={['wrap', 'club-layout', { 'has-venue': current && mainVenue }]}>
+    <section aria-labelledby="equipes" class="section-first club-area-teams">
+      <div class="club-teams-head">
+        <h2 id="equipes">Équipes</h2>
+        <p class="muted">{poolsLine}</p>
+      </div>
+      <ul class="club-ranks">
         {
-          club.clubTeams.map(({ team, pool, standing, form, next }) => (
-            <li class="club-team">
-              <div class="club-team-head">
-                <TeamBadge team={team} />
-                <a class="club-team-name" href={link(`equipes/${team.id}/`)}>{team.name}</a>
-                <a class="club-team-pool" href={link(`poules/${pool.pool.toLowerCase()}/`)}>Poule {pool.pool}</a>
-              </div>
-              <dl class="club-team-stats">
-                <div>
-                  <dt>Classement</dt>
-                  <dd>{ordinal(standing.rank)}<small> sur {pool.teams.length}</small></dd>
-                </div>
-                <div>
-                  <dt>Points</dt>
-                  <dd>{standing.points}</dd>
-                </div>
-                <div>
-                  <dt>Forme</dt>
-                  <dd>
-                    {form.length === 0 ? (
-                      <small>Aucun match</small>
-                    ) : (
-                      <span class="form" aria-label={`du plus ancien au plus récent : ${form.map((r) => (r === 'V' ? 'victoire' : 'défaite')).join(', ')}`}>
-                        {form.map((r) => (
-                          <span class:list={['form-dot', 'form-dot-small', r === 'V' ? 'is-won' : 'is-lost']} aria-hidden="true">{r}</span>
-                        ))}
-                      </span>
-                    )}
-                  </dd>
-                </div>
-              </dl>
-              {current && <p class="club-team-next">
-                {next ? (
+          rows.map(({ team, pool, standing, form, ranked, zone }) => (
+            <li class:list={['club-rank-row', zone && `zone-${zone}`]}>
+              <p class="club-rank">
+                {ranked ? (
                   <>
-                    <span class="muted">Prochain match :</span> {shortDay(dayOf(next.match.date))} à {timeOf(next.match.date)},{' '}
-                    {next.opponent.name} <HomeAway atHome={next.atHome} variant="label" />
+                    <span class="visually-hidden">Rang : </span>
+                    {ordinal(standing.rank)}
+                    <small>sur {pool.teams.length}</small>
                   </>
                 ) : (
-                  <span class="muted">Pas de match à venir avec une date fixée.</span>
+                  <span title="Pas encore de résultat dans la poule">–</span>
                 )}
-              </p>}
+              </p>
+              <div class="club-rank-team">
+                <a class="club-rank-name" href={link(`equipes/${team.id}/`)}>
+                  <TeamBadge team={team} />
+                  <span>{team.name}</span>
+                </a>
+                <p class="club-rank-meta">
+                  <a href={link(`poules/${pool.pool.toLowerCase()}/`)}>Poule {pool.pool}</a>
+                  <span class="sep" aria-hidden="true">·</span>
+                  <span><strong>{standing.points}</strong> {standing.points === 1 ? 'pt' : 'pts'}</span>
+                  <span class="club-rank-record">
+                    <span class="sep" aria-hidden="true">·</span>
+                    {plural(standing.won, 'victoire')}, {plural(standing.lost, 'défaite')}
+                  </span>
+                  {zone === 'up' && <span class="zone-tag is-up">Montée</span>}
+                  {zone === 'down' && <span class="zone-tag is-down">Descente</span>}
+                </p>
+              </div>
+              {
+                form.length > 0 && (
+                  <p class="club-rank-form">
+                    <span class="visually-hidden">Derniers matchs, du plus ancien au plus récent : {form.map((r) => (r === 'V' ? 'victoire' : 'défaite')).join(', ')}</span>
+                    <span class="form" aria-hidden="true">
+                      {form.map((r) => (
+                        <span class:list={['form-dot', 'form-dot-small', r === 'V' ? 'is-won' : 'is-lost']}>{r}</span>
+                      ))}
+                    </span>
+                  </p>
+                )
+              }
             </li>
           ))
         }
       </ul>
     </section>
 
-    <div class:list={['club-columns', { 'is-single': !current }]} data-switcher={current ? 'a-venir' : undefined} data-url="off">
+    <div class:list={['club-columns', 'club-area-matches', { 'is-single': !current }]} data-switcher={current ? 'a-venir' : undefined} data-url="off">
       {
         current && (
           <nav aria-label="Matchs du club" class="club-switch">
@@ -173,24 +175,30 @@ const zoneLine = [
     </div>
 
     {
-      current && club.venues.length > 0 && (
-        <section aria-labelledby="gymnases" class="section">
+      current && mainVenue && (
+        <section aria-labelledby="gymnases" class="section club-area-venue">
           <h2 id="gymnases">{club.venues.length === 1 ? 'Gymnase' : 'Gymnases'}</h2>
-          <ul class="figures venues">
-            {club.venues.map(({ name, venue }) => (
-              <li>
-                <span>
-                  {name}
-                  {venue && <span class="muted">, {venue.town}</span>}
-                </span>
-                {venue && (
-                  <Directions venue={venue} />
-                )}
-              </li>
-            ))}
-          </ul>
+          <VenueCard name={mainVenue.name} venue={mainVenue.venue} directions />
+          {otherVenues.length > 0 && (
+            <ul class="figures venues club-other-venues">
+              {otherVenues.map(({ name, venue }) => (
+                <li>
+                  <span>
+                    {name}
+                    {venue && <span class="muted">, {venue.town}</span>}
+                  </span>
+                  {venue && <Directions venue={venue} />}
+                </li>
+              ))}
+            </ul>
+          )}
         </section>
       )
     }
+
   </div>
 </Base>
+
+<script>
+  import '../scripts/venue-map.ts';
+</script>

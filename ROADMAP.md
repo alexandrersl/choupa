@@ -116,6 +116,12 @@
   par nom, carte remontée en haut de la liste, rang de chaque équipe, équipes en pastilles sur téléphone.
 - Page d'un club retouchée (02/12/2026, propositions acceptées par le propriétaire) : sélecteur de saison en haut
   à droite, bilan du club (équipes, victoires, places de montée et de descente), « À venir / Résultats » sur téléphone.
+- Page d'un club refaite le 19/12/2026 (demande du propriétaire, en local, pas encore validée ni poussée) :
+  bilan en trois cases (victoires, sets gagnés, meilleur rang) ; les équipes en lignes compactes (rang sur la taille
+  de la poule, bord vert ou rouge et étiquette « Montée » / « Descente », poule, points, bilan, forme), à la place
+  des grandes cartes et de la phrase sur les zones ; plus de « prochain match » par équipe (la liste « À venir » le
+  donne) ; gymnase principal en carte (plan, adresse, itinéraires), à droite des équipes sur grand écran, après les
+  matchs sur téléphone. Rang « – » tant que la poule n'a aucun résultat.
 - Tour de l'application et propositions acceptées (03/12/2026) : pastilles sans doublon dans une poule (deux lettres
   pour les clubs de même initiale, « Lu », « Ml », « Ms », « Am »… ; « L1 » proposé au départ aurait heurté Loches),
   numéro « (2058) » masqué dans les noms ; libellés « Ce soir », « Demain », « Dans 4 jours », « Résultat en attente »

@@ -9,6 +9,7 @@ import {
   clubsByTown,
   clubsCount,
   clubsOf,
+  zoneOf,
   formOf,
   groupByDay,
   isUpcoming,
@@ -204,6 +205,14 @@ describe('clubs', () => {
     expect(figures.best.rank).toBe(Math.min(...club.clubTeams.map((t) => t.standing.rank)));
     expect(clubFigures(club, () => ({ up: 0, down: 0 }))).toMatchObject({ up: 0, down: 0 });
     expect(clubFigures(club, () => ({ up: 12, down: 0 }))).toMatchObject({ up: 4, down: 0 });
+    expect(figures.setsWon).toBe(club.clubTeams.reduce((n, t) => n + t.standing.setsWon, 0));
+    expect(figures.setsLost).toBe(club.clubTeams.reduce((n, t) => n + t.standing.setsLost, 0));
+  });
+
+  it('tells the promotion and relegation places', () => {
+    const zones = { up: 2, down: 2 };
+    expect([1, 2, 3, 10, 11, 12].map((rank) => zoneOf(rank, 12, zones))).toEqual(['up', 'up', null, null, 'down', 'down']);
+    expect(zoneOf(1, 12, { up: 0, down: 0 })).toBeNull();
   });
 
   it('counts a match between two teams of the same club once', () => {
