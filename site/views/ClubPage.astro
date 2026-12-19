@@ -7,7 +7,8 @@ import SeasonSelect from '../components/SeasonSelect.astro';
 import VenueCard from '../components/VenueCard.astro';
 import { BUILD_DAY, href, isCurrentSeason, pageSeason, seasonPath, seasonZones } from '../lib/data.ts';
 import Directions from '../components/Directions.astro';
-import { clubFigures, clubView, clubsOf, hasResult, seasonLabel, zoneOf } from '../lib/views.ts';
+import { clubFigures, clubMatchDays, clubView, clubsOf, hasResult, seasonLabel, zoneOf } from '../lib/views.ts';
+import { dayMonth, dayOf, longDay, shortWeekday, timeOf } from '../lib/dates.ts';
 import { ordinal, plural } from '../lib/words.ts';
 
 interface Props {
@@ -32,6 +33,10 @@ const rows = club.clubTeams.map((entry) => ({
 }));
 const anyResult = figures.played > 0;
 const [mainVenue, ...otherVenues] = club.venues;
+const next = current ? club.upcoming[0] : undefined;
+const winShare = figures.played > 0 ? Math.round((100 * figures.won) / figures.played) : 0;
+const upcomingDays = clubMatchDays(club, club.upcoming);
+const recentDays = clubMatchDays(club, club.recent);
 ---
 
 <Base
@@ -52,24 +57,45 @@ const [mainVenue, ...otherVenues] = club.venues;
             </p>
           )
         }
+        {
+          current && mainVenue && (
+            <p class="club-hero-venue">
+              <a href="#gymnases">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2a7.5 7.5 0 0 0-7.5 7.5c0 5.3 6.4 11.8 6.9 12.3a.85.85 0 0 0 1.2 0c.5-.5 6.9-7 6.9-12.3A7.5 7.5 0 0 0 12 2Zm0 10.25a2.75 2.75 0 1 1 0-5.5 2.75 2.75 0 0 1 0 5.5Z" /></svg>
+                <span>Reçoit au {mainVenue.name}</span>
+              </a>
+            </p>
+          )
+        }
       </div>
     </div>
     {
       anyResult && (
         <div class="wrap">
           <dl class="hero-stats club-stats">
-            <div>
+            <div class="club-stat-wins">
               <dt>Victoires</dt>
               <dd>{figures.won}<small> sur {figures.played}</small></dd>
-            </div>
-            <div>
-              <dt>Sets gagnés</dt>
-              <dd>{figures.setsWon}<small> sur {figures.setsWon + figures.setsLost}</small></dd>
+              <dd class="win-bar" aria-hidden="true"><span style={`width: ${winShare}%`} /></dd>
             </div>
             <div>
               <dt>Meilleur rang</dt>
               <dd>{ordinal(figures.best.rank)}<small> poule {figures.best.pool}</small></dd>
             </div>
+            {next ? (
+              <div>
+                <dt>Prochain<span class="club-stat-long"> match</span></dt>
+                <dd>
+                  <time datetime={next.match.date}>{dayMonth(dayOf(next.match.date))}</time>
+                  <small> {shortWeekday(dayOf(next.match.date))} {timeOf(next.match.date)}</small>
+                </dd>
+              </div>
+            ) : (
+              <div>
+                <dt>Sets gagnés</dt>
+                <dd>{figures.setsWon}<small> sur {figures.setsWon + figures.setsLost}</small></dd>
+              </div>
+            )}
           </dl>
         </div>
       )
@@ -98,10 +124,14 @@ const [mainVenue, ...otherVenues] = club.venues;
                 )}
               </p>
               <div class="club-rank-team">
-                <a class="club-rank-name" href={link(`equipes/${team.id}/`)}>
-                  <TeamBadge team={team} />
-                  <span>{team.name}</span>
-                </a>
+                <p class="club-rank-title">
+                  <a class="club-rank-name" href={link(`equipes/${team.id}/`)}>
+                    <TeamBadge team={team} />
+                    <span>{team.name}</span>
+                  </a>
+                  {zone === 'up' && <span class="zone-tag is-up">Montée</span>}
+                  {zone === 'down' && <span class="zone-tag is-down">Descente</span>}
+                </p>
                 <p class="club-rank-meta">
                   <a href={link(`poules/${pool.pool.toLowerCase()}/`)}>Poule {pool.pool}</a>
                   <span class="sep" aria-hidden="true">·</span>
@@ -110,8 +140,6 @@ const [mainVenue, ...otherVenues] = club.venues;
                     <span class="sep" aria-hidden="true">·</span>
                     {plural(standing.won, 'victoire')}, {plural(standing.lost, 'défaite')}
                   </span>
-                  {zone === 'up' && <span class="zone-tag is-up">Montée</span>}
-                  {zone === 'down' && <span class="zone-tag is-down">Descente</span>}
                 </p>
               </div>
               {
@@ -149,11 +177,19 @@ const [mainVenue, ...otherVenues] = club.venues;
           club.upcoming.length === 0 ? (
             <p class="empty">Pas de match à venir avec une date fixée.</p>
           ) : (
-            <ul class="match-list">
-              {club.upcoming.map(({ match, pool }) => (
-                <MatchRow match={match} teams={teams} showDay pool={pool} />
-              ))}
-            </ul>
+            upcomingDays.map(({ day, matches, atHome }) => (
+              <div class="club-day">
+                <h3 class="club-day-title">
+                  <span>{longDay(day)}</span>
+                  {atHome > 0 && <span class="club-day-home">{atHome === matches.length && atHome > 1 ? 'Soirée à domicile' : atHome === 1 ? '1 match à domicile' : `${atHome} matchs à domicile`}</span>}
+                </h3>
+                <ul class="match-list">
+                  {matches.map(({ match, pool }) => (
+                    <MatchRow match={match} teams={teams} pool={pool} />
+                  ))}
+                </ul>
+              </div>
+            ))
           )
         }
       </section>}
@@ -164,11 +200,16 @@ const [mainVenue, ...otherVenues] = club.venues;
           club.recent.length === 0 ? (
             <p class="empty">Pas encore de match joué.</p>
           ) : (
-            <ul class="match-list">
-              {club.recent.map(({ match, pool }) => (
-                <MatchRow match={match} teams={teams} showDay pool={pool} />
-              ))}
-            </ul>
+            recentDays.map(({ day, matches }) => (
+              <div class="club-day">
+                <h3 class="club-day-title"><span>{longDay(day)}</span></h3>
+                <ul class="match-list">
+                  {matches.map(({ match, pool }) => (
+                    <MatchRow match={match} teams={teams} pool={pool} />
+                  ))}
+                </ul>
+              </div>
+            ))
           )
         }
       </section>

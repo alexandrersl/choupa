@@ -122,6 +122,9 @@
   des grandes cartes et de la phrase sur les zones ; plus de « prochain match » par équipe (la liste « À venir » le
   donne) ; gymnase principal en carte (plan, adresse, itinéraires), à droite des équipes sur grand écran, après les
   matchs sur téléphone. Rang « – » tant que la poule n'a aucun résultat.
+  Ajustée le même jour : bilan victoires (barre), meilleur rang, prochain match (archives : sets gagnés) ; lien
+  « Reçoit au … » vers le gymnase sous le nom ; étiquette de zone à côté du nom de l'équipe ; matchs groupés par
+  jour avec « Soirée à domicile » ; plan du gymnase plus bas sur grand écran.
 - Tour de l'application et propositions acceptées (03/12/2026) : pastilles sans doublon dans une poule (deux lettres
   pour les clubs de même initiale, « Lu », « Ml », « Ms », « Am »… ; « L1 » proposé au départ aurait heurté Loches),
   numéro « (2058) » masqué dans les noms ; libellés « Ce soir », « Demain », « Dans 4 jours », « Résultat en attente »

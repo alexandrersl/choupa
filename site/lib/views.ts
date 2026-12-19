@@ -348,6 +348,12 @@ export function clubView(season: SeasonView, clubId: string, today: DayKey, limi
   };
 }
 
+/** Matches of a club grouped by day, in the list's order, with how many of each day the club hosts. */
+export function clubMatchDays(club: ClubSummary, matches: DatedMatch[]): { day: DayKey; matches: DatedMatch[]; atHome: number }[] {
+  const ids = new Set(club.teams.map(({ team }) => team.id));
+  return groupByDay(matches).map((group) => ({ ...group, atHome: group.matches.filter(({ match }) => ids.has(match.home)).length }));
+}
+
 export interface ClubFigures {
   won: number;
   played: number;

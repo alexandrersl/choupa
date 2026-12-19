@@ -2088,9 +2088,20 @@ h2 {
   display: contents;
 }
 
-.club-rank-name {
+.club-rank-title {
   grid-area: name;
-  justify-self: start;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+  margin: 0;
+}
+
+.club-rank-title .zone-tag {
+  flex: none;
+}
+
+.club-rank-name {
   max-width: 100%;
   display: flex;
   align-items: center;
@@ -2146,7 +2157,6 @@ h2 {
 }
 
 .zone-tag {
-  margin-left: 0.5rem;
   padding: 0.05rem 0.45rem;
   border-radius: 999px;
   font-size: 0.7rem;
@@ -2173,6 +2183,74 @@ h2 {
   gap: 0.2rem;
 }
 
+.club-hero-venue {
+  margin: 0.35rem 0 0;
+  font-size: 0.875rem;
+}
+
+.club-hero-venue a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.club-hero-venue a:hover span {
+  color: var(--ink);
+  text-decoration: underline;
+}
+
+.club-hero-venue svg {
+  width: 1rem;
+  height: 1rem;
+  fill: currentColor;
+}
+
+/* The share of wins, under their number. */
+.club-stats .win-bar {
+  height: 4px;
+  margin-top: 0.45rem;
+  border-radius: 999px;
+  background: var(--loss-bg);
+  overflow: hidden;
+}
+
+.club-stats .win-bar span {
+  display: block;
+  height: 100%;
+  background: var(--win);
+}
+
+.club-day + .club-day {
+  margin-top: 1rem;
+}
+
+.club-day-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 0.75rem;
+  margin: 0 0 0.45rem;
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+
+.club-day-title > span:first-child::first-letter {
+  text-transform: uppercase;
+}
+
+.club-day-home {
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 550;
+}
+
+.club-area-venue .venue-map-canvas {
+  height: 10rem;
+}
+
 .club-area-venue .venue-card + .club-other-venues {
   margin-top: 0.75rem;
 }
@@ -2181,6 +2259,10 @@ h2 {
 @media (max-width: 29.99rem) {
   .club-stats small {
     display: block;
+  }
+
+  .club-stat-long {
+    display: none;
   }
 }
 

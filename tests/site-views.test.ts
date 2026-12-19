@@ -10,6 +10,7 @@ import {
   clubsCount,
   clubsOf,
   zoneOf,
+  clubMatchDays,
   formOf,
   groupByDay,
   isUpcoming,
@@ -207,6 +208,17 @@ describe('clubs', () => {
     expect(clubFigures(club, () => ({ up: 12, down: 0 }))).toMatchObject({ up: 4, down: 0 });
     expect(figures.setsWon).toBe(club.clubTeams.reduce((n, t) => n + t.standing.setsWon, 0));
     expect(figures.setsLost).toBe(club.clubTeams.reduce((n, t) => n + t.standing.setsLost, 0));
+  });
+
+  it('groups the matches of a club by day and counts those it hosts', () => {
+    const club = clubView(season, 'rs-saint-cyr', CAPTURE_DAY, 200);
+    const days = clubMatchDays(club, club.upcoming);
+    expect(days.flatMap((d) => d.matches)).toEqual(club.upcoming);
+    expect(new Set(days.map((d) => d.day)).size).toBe(days.length);
+    const ids = new Set(club.teams.map(({ team }) => team.id));
+    for (const d of days) {
+      expect(d.atHome).toBe(d.matches.filter(({ match }) => ids.has(match.home)).length);
+    }
   });
 
   it('tells the promotion and relegation places', () => {
