@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "D",
-  "fetchedAt": "2026-12-18T17:30:56+01:00",
+  "fetchedAt": "2026-12-19T19:01:03+01:00",
   "teams": [
     {
       "id": "as-montlouis-2",
@@ -662,7 +662,7 @@
       "away": "esvres-vb-3",
       "venue": "Gymnase de la Bafauderie",
       "venueId": 53,
-      "status": "played",
+      "status": "validated",
       "sets": [
         [28, 26],
         [25, 16],
