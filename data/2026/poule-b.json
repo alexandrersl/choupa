@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "pool": "B",
-  "fetchedAt": "2026-12-19T01:54:49+01:00",
+  "fetchedAt": "2026-12-19T09:01:22+01:00",
   "teams": [
     {
       "id": "as-luynes-2",
@@ -664,7 +664,7 @@
       "away": "usr-1",
       "venue": "Gymnase Beaulieu",
       "venueId": 15,
-      "status": "played",
+      "status": "validated",
       "sets": [
         [25, 16],
         [15, 25],
