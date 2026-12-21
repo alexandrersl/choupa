@@ -148,3 +148,51 @@ export function journeyTable(journey: JourneySeason[]): JourneyTable {
     best,
   };
 }
+
+export interface JourneyPoint {
+  season: number;
+  /** Height in pools from the top of pool A: the pool's index plus the place within it, kept off the edges (1.15 for 1st in B, 1.85 for last). */
+  level: number;
+  first: boolean;
+  label: string;
+}
+
+export interface JourneyChart {
+  firstSeason: number;
+  lastSeason: number;
+  /** Pool letters from A to the weakest pool the club played in. */
+  pools: string[];
+  /** One line per team number, cut where a season is missing (no team, or no archives). */
+  series: { number: string; segments: JourneyPoint[][]; last: JourneyPoint }[];
+}
+
+/** The journey table drawn as lines: seasons from left to right, pool A at the top. */
+export function journeyChart(table: JourneyTable): JourneyChart {
+  const rows = [...table.rows].sort((a, b) => a.season - b.season);
+  const letters = rows.flatMap((r) => r.cells.flatMap((c) => (c ? [c.place.pool] : [])));
+  const weakest = letters.sort().at(-1) ?? 'A';
+  const pools = Array.from({ length: weakest.charCodeAt(0) - 64 }, (_, i) => String.fromCharCode(65 + i));
+  const series = table.columns.map((number, column) => {
+    const segments: JourneyPoint[][] = [];
+    let previous: number | null = null;
+    for (const row of rows) {
+      const cell = row.cells[column];
+      if (!cell) {
+        previous = null;
+        continue;
+      }
+      const { place } = cell;
+      const point = {
+        season: row.season,
+        level: place.pool.charCodeAt(0) - 65 + 0.15 + (0.7 * (place.rank - 1)) / Math.max(1, place.teamsInPool - 1),
+        first: cell.first,
+        label: `${place.team.name}, ${row.season}-${row.season + 1} : poule ${place.pool}, ${place.played > 0 ? `${place.rank}${place.rank === 1 ? 'er' : 'e'}` : 'pas encore classée'}`,
+      };
+      if (previous === row.season - 1) segments.at(-1)!.push(point);
+      else segments.push([point]);
+      previous = row.season;
+    }
+    return { number, segments, last: segments.at(-1)!.at(-1)! };
+  });
+  return { firstSeason: rows[0]!.season, lastSeason: rows.at(-1)!.season, pools, series };
+}

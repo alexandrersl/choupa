@@ -6,7 +6,8 @@ import TeamBadge from '../components/TeamBadge.astro';
 import SeasonSelect from '../components/SeasonSelect.astro';
 import VenueCard from '../components/VenueCard.astro';
 import { BUILD_DAY, href, isCurrentSeason, loadSeasons, pageSeason, seasonPath, seasonZones } from '../lib/data.ts';
-import { clubJourney, journeyTable } from '../lib/honours.ts';
+import { clubJourney, journeyChart, journeyTable } from '../lib/honours.ts';
+import JourneyChart from '../components/JourneyChart.astro';
 import Directions from '../components/Directions.astro';
 import { clubFigures, clubMatchDays, clubView, clubsOf, hasResult, seasonLabel, zoneOf } from '../lib/views.ts';
 import { dayMonth, dayOf, longDay, shortWeekday, timeOf } from '../lib/dates.ts';
@@ -40,6 +41,7 @@ const upcomingDays = clubMatchDays(club, club.upcoming);
 const recentDays = clubMatchDays(club, club.recent);
 const journey = clubJourney(loadSeasons(), club.id);
 const table = journeyTable(journey);
+const chart = journey.length > 1 ? journeyChart(table) : null;
 const shortSeason = (year: number): string => `${year}-${String((year + 1) % 100).padStart(2, '0')}`;
 const seasonOf = (year: number) => loadSeasons().find((s) => s.season === year)!;
 ---
@@ -273,6 +275,7 @@ const seasonOf = (year: number) => loadSeasons().find((s) => s.season === year)!
               <dd>{table.seasonsInA}<small> {table.seasonsInA > 1 ? 'saisons' : 'saison'}</small></dd>
             </div>
           </dl>
+          {chart && <JourneyChart chart={chart} />}
           <div class="table-wrap journey-wrap">
             <table class="journey-table">
               <caption class="visually-hidden">Poule et place de chaque équipe du club, saison par saison</caption>

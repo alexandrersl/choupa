@@ -234,7 +234,8 @@ nom), un avertissement tant qu'elles occupent les mêmes places.
   toutes poules confondues, sets les plus longs), `site/lib/stats.ts`, testé. Les forfaits comptent dans les bilans
   et séries comme au classement, jamais dans les sets ni les points. `/palmares/` : le premier de chaque poule de
   chaque saison et les clubs les plus titrés (saisons terminées seulement) ; « Saison par saison » en bas de la page
-  d'un club (`site/lib/honours.ts`). Liens depuis la page Classements.
+  d'un club : quatre chiffres, une courbe des poules de chaque équipe (SVG dessiné à la construction) et un tableau
+  saison × numéro d'équipe avec montées et descentes (`site/lib/honours.ts`). Liens depuis la page Classements.
   Pages d'information, sans lien dans le site (accessibles par leur adresse seulement, choix du propriétaire
   le 01/12/2026) : `/championnat/` (présentation) et `/reglement/` (l'essentiel
   du règlement, avec un lien vers le texte officiel). Pas de page des gymnases (retirée à la demande du propriétaire

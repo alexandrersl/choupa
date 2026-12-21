@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { Match, PoolData } from '../core/model.ts';
 import { computeStandings } from '../core/standings.ts';
-import { clubJourney, clubTitles, honours, journeyTable } from '../site/lib/honours.ts';
+import { clubJourney, clubTitles, honours, journeyChart, journeyTable } from '../site/lib/honours.ts';
 import { leaderBoards, seasonFacts, teamStats } from '../site/lib/stats.ts';
 import { buildSeason } from '../site/lib/views.ts';
 import { CURRENT_POOL_FIXTURES, parseFixture } from './helpers.ts';
@@ -171,5 +171,18 @@ describe('club journey table', () => {
       [['B', null], ['A', null]],
     ]);
     expect(table.seasonsInA).toBe(2);
+  });
+});
+
+describe('club journey chart', () => {
+  it('places each team by pool and rank, and cuts its line on a missing season', () => {
+    const place = (season: number, pool: string, rank: number) => ({
+      season, pool, rank, teamsInPool: 10, points: 0, won: 0, played: 1, team: { id: 'club-1', name: 'Club 1', club: 'Club' },
+    });
+    const journey = [2025, 2024, 2021].map((season, i) => ({ season, finished: true, teams: [place(season, ['A', 'B', 'C'][i]!, 1)] }));
+    const chart = journeyChart(journeyTable(journey));
+    expect(chart.pools).toEqual(['A', 'B', 'C']);
+    expect(chart.series[0]!.segments.map((s) => s.map((p) => [p.season, p.level]))).toEqual([[[2021, 2.15]], [[2024, 1.15], [2025, 0.15]]]);
+    expect(chart.series[0]!.last.season).toBe(2025);
   });
 });
