@@ -38,7 +38,8 @@ on remplace `scraper/` et rien d'autre. `site/` et `core/` n'importent jamais ri
   sur l'horloge du visiteur, la page pouvant dater de la veille ; `relativeWhen`, `site/scripts/when.ts`) et, à l'accueil
   un jour de match, les prochains matchs remontés avant les derniers résultats, carte d'abonnement au calendrier d'une équipe
   (en bas de la page équipe et du bloc « mon équipe », repliée sur son titre une fois l'un de ses boutons utilisé,
-  localStorage), page Matchs (choix d'un jour dans la barre ou le calendrier, chargement de sa semaine, glissement
+  localStorage ; sur iPhone et Android, un seul bouton « Ajouter à mon agenda » vers l'agenda du téléphone et les
+  autres derrière « Un autre agenda », simplification du 21/12/2026 ; sur ordinateur et sans JavaScript, les quatre boutons), page Matchs (choix d'un jour dans la barre ou le calendrier, chargement de sa semaine, glissement
   d'un jour à l'autre ; sur la page principale de la saison en cours, « aujourd'hui » pris sur l'horloge du visiteur), filtre par poule des pages Matchs et Clubs (menu « Poules », choix commun aux deux pages gardé
   pour la visite en sessionStorage, toutes les poules par défaut), recherche et tri de la page Clubs, carte des clubs (bascule carte / liste sur téléphone), simulateur, carte du gymnase
   sur la page d'un match (Leaflet, chargé quand la carte apparaît à l'écran), bandeau compact d'un match (équipes et
@@ -167,6 +168,9 @@ nom), un avertissement tant qu'elles occupent les mêmes places.
 - Survol d'un lien fait d'une pastille et d'un nom : seul le nom qui suit la pastille est souligné, jamais le rang, la
   poule ou le nombre à côté (règle commune `a:has(> .badge)`, `site/styles/global.css` ; demande du propriétaire, 07/12/2026).
 - Mention « Site non officiel » et lien vers le site source dans le pied de chaque page.
+- Référencement : adresse canonique sur chaque page, données structurées schema.org `SportsEvent` sur la page d'un
+  match (`site/lib/seo.ts`), `sitemap.xml` écrit à la fin de la construction (`astro.config.mjs`, sans les fragments
+  ni les pages `semaine/`). Pas de `robots.txt` : sous `/choupa/`, seul le propriétaire du domaine peut en publier un.
 - Partage d'un lien : balises Open Graph sur chaque page (titre, description, icône de l'application en image).
   Pour un match, la description résume score et sets, ou date, heure et gymnase, et l'image est un aperçu du match
   (1200 × 630, `/apercus/<match>.png`, équipes, score et sets ou date et gymnase) dessiné à la construction avec
@@ -227,7 +231,8 @@ nom), un avertissement tant qu'elles occupent les mêmes places.
   prochains matchs et derniers résultats groupés par jour (« Soirée à domicile » ou nombre de matchs à domicile,
   `clubMatchDays`), côte à côte sur grand écran, l'un ou l'autre sur téléphone avec « À venir / Résultats » ;
   gymnase principal en carte avec itinéraires, à droite des équipes sur grand écran, en bas sur téléphone), `/equipes/<équipe>/`, `/matchs/<match>/`, `/calendriers/<équipe>.ics`
-  (abonnement au calendrier complet d'une équipe ; pas d'ajout d'un match seul, choix du 30/11/2026).
+  (abonnement au calendrier complet d'une équipe ; pas d'ajout d'un match seul, choix du 30/11/2026). Pas de rappel avant les matchs dans les calendriers : essayé puis retiré le 21/12/2026 à la demande
+  du propriétaire.
   « Saison par saison » en bas de la page d'un club (21/12/2026) : quatre chiffres (saisons, premières places de
   poule des saisons terminées, meilleur classement, saisons en poule A), une courbe des poules de chaque équipe (SVG
   dessiné à la construction) et un tableau saison × numéro d'équipe avec montées et descentes (`site/lib/honours.ts`,
@@ -258,10 +263,12 @@ nom), un avertissement tant qu'elles occupent les mêmes places.
   équipe suivie marquée ; pas l'équipe qui a
   demandé un report, retirée à la demande du propriétaire), le détail des sets en tableau, « Au classement » (avant le match : extrait du classement autour des deux
   équipes ; après : rang de chaque équipe avant et après, d'après les résultats datés d'avant lui, sans rang « avant »
-  pour le premier match de la poule ; avant le match, « Ce qui se joue » : rang des deux équipes juste après lui pour
-  chaque résultat de 3-0 à 0-3, les autres matchs restant à jouer, comparé à leur rang du jour ; disposé comme le
-  tableau de score (domicile à gauche, score au milieu), groupé par vainqueur, les scores qui donnent les mêmes rangs
-  réunis (« 3-1 ou 3-2 »), `matchStakes` et `groupStakes` de `site/lib/simulator.ts`), « Face à
+  pour le premier match de la poule ; avant le match, « Ce qui se joue » : rang (avec la place gagnée ou perdue) et points des
+  deux équipes juste après lui pour chaque résultat de 3-0 à 0-3, les autres matchs restant à jouer, comparés à ceux
+  du jour, avec l'écart du jour entre elles (« 22 pts d'avance ») ; disposé comme le tableau de score (domicile à
+  gauche, score au milieu), groupé par vainqueur ; points ajoutés le 21/12/2026, le propriétaire tient au rang qui
+  leur donne un sens,
+  `matchStakes`, `groupStakes` et `leadLabel` de `site/lib/simulator.ts`), « Face à
   face » (rencontres de toutes les saisons, datées, équipes reconnues à leur nom comme dans l'historique d'une
   équipe ; chacune mène à son match : sa page pour la saison en cours, sinon sa ligne, mise en évidence, dans les
   matchs de sa poule ouverts sur sa journée), et une carte « Lieu »
@@ -280,7 +287,8 @@ nom), un avertissement tant qu'elles occupent les mêmes places.
   le site est statique et ne peut pas savoir à l'avance quelle équipe le visiteur suit. L'identifiant d'un club est le slug de son nom (`rs-saint-cyr`).
   `/choisir-equipe/` est aussi un fragment : la liste du sélecteur d'équipe, chargée à son ouverture.
 - Saisons : la saison en cours est à la racine ; les archives reprennent les pages classements, poules, clubs,
-  équipes et matchs (jour par jour, mêmes routes `matchs/`, `matchs/semaine/` et `matchs/jours/`) sous `/saisons/<année>/` (mêmes vues dans `site/views/`, saison passée par `Astro.locals.season`).
+  équipes et matchs (jour par jour, routes `matchs/` et `matchs/jours/` ; pas de `matchs/semaine/`, retirées le
+  21/12/2026 pour alléger le site d'un quart : sans JavaScript, le lien d'un jour mène au fragment de sa semaine) sous `/saisons/<année>/` (mêmes vues dans `site/views/`, saison passée par `Astro.locals.season`).
   Un sélecteur de saison, réglé sur la saison en cours, mène à la page équivalente d'une autre saison.
   La page Matchs d'une saison passée s'ouvre au même moment de la saison (même date, un an ou plus avant),
   sur le premier jour de match qui suit. La barre des jours saute les semaines sans match (certaines saisons

@@ -162,8 +162,13 @@
   donne son rang avant et après) ; rencontres du face-à-face datées ; accueil plus compact sur téléphone (chiffres
   sur une ligne) ; noms sur deux lignes dans le bandeau compact d'un match sur téléphone ; « 10e sur 12 » sur une
   ligne ; rang de l'équipe suivie dans le simulateur masqué quand sa ligne du classement est à l'écran.
-- `npm test` (421 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
-- Dernière mise à jour : 04/12/2026
+- Propositions du 21/12/2026 acceptées par le propriétaire (un rappel la veille de chaque match dans les
+  calendriers, d'abord accepté, a été abandonné le même jour ; statistiques, palmarès et accueil selon l'actualité
+  suivis dans d'autres fils) : pages `semaine/` des archives retirées (site de
+  225 à 167 Mo) ; adresse canonique, `sitemap.xml` et données structurées des matchs ; « Ce qui se joue » complété (points et écart à côté du rang). Le plan du site n'est utile
+  que déclaré dans la Search Console de Google (propriétaire du site) ou avec un nom de domaine propre.
+- `npm test` (441 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
+- Dernière mise à jour : 21/12/2026
 
 ## Questions ouvertes
 
@@ -222,11 +227,8 @@ Modèle de données :
 
 Affichage :
 
-- « Ce qui se joue » (page d'un match à venir, `matchStakes` et `groupStakes` de `site/lib/simulator.ts`) : la
-  projection du rang après le match a peu de sens, relevé par le propriétaire le 11/12/2026. Une équipe ne perd
-  jamais de points (une défaite en rapporte au moins 1), et son rang après le match dépend surtout des autres matchs
-  de la journée, que la projection suppose non joués. À repenser : montrer plutôt les points en jeu, un écart à une
-  place, ou retirer le bloc.
+- « Ce qui se joue » : résolu le 21/12/2026. Le propriétaire garde le rang projeté (les autres matchs restant à
+  jouer) et y ajoute les points de chaque équipe après chaque score et l'écart du jour entre elles.
 
 Divers :
 

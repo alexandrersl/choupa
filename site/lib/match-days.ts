@@ -97,10 +97,15 @@ export function anchorDay(season: SeasonView, today: DayKey, currentSeason: numb
   return days.find((d) => d >= sameDate) ?? days.at(-1) ?? sameDate;
 }
 
-/** Path of a day in the matches pages of a season (without the season prefix): the main page or the page of its week. */
-export function dayPath(day: DayKey, anchor: DayKey): string {
+/**
+ * Path of a day in the matches pages of a season (without the season prefix): the main page or the page of its week.
+ * Past seasons have no week pages (a quarter of the site's weight, only useful without JavaScript): their link
+ * leads to the bare fragment of the week, readable without styles.
+ */
+export function dayPath(day: DayKey, anchor: DayKey, weekPages = true): string {
   const { first, last } = matchDaysWindow(anchor);
-  return day >= first && day <= last ? `matchs/#jour-${day}` : `matchs/semaine/${weekOf(day).start}/#jour-${day}`;
+  if (day >= first && day <= last) return `matchs/#jour-${day}`;
+  return `matchs/${weekPages ? 'semaine' : 'jours'}/${weekOf(day).start}/#jour-${day}`;
 }
 
 /**

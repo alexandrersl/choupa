@@ -8,7 +8,9 @@ import MatchStandings from '../../components/MatchStandings.astro';
 import MatchVenue from '../../components/MatchVenue.astro';
 import TeamBadge from '../../components/TeamBadge.astro';
 import { computeStandings } from '../../../core/standings.ts';
-import { BUILD_DAY, absoluteUrl, href, loadCurrentSeason, matchImagePath, matchPath } from '../../lib/data.ts';
+import { BUILD_DAY, absoluteUrl, href, loadCurrentSeason, matchImagePath, matchPath, venuePlace } from '../../lib/data.ts';
+import { scriptJson } from '../../lib/json.ts';
+import { matchEventData } from '../../lib/seo.ts';
 import { dayOf, longDay, shortDay, timeOf } from '../../lib/dates.ts';
 import { cardVersion, matchCard } from '../../lib/share-card.ts';
 import { IMAGE_HEIGHT, IMAGE_WIDTH } from '../../lib/share-image.ts';
@@ -62,6 +64,16 @@ const image = {
   width: IMAGE_WIDTH,
   height: IMAGE_HEIGHT,
 };
+const eventData = matchEventData({
+  match,
+  pool: pool.pool,
+  home,
+  away,
+  venue,
+  place: venue ? venuePlace(venue.id) : null,
+  url: absoluteUrl(matchPath(match.id)),
+  image: absoluteUrl(image.path),
+});
 const sides = [
   { team: home, sets: homeSets, side: 'home', label: 'Domicile' },
   { team: away, sets: awaySets, side: 'away', label: 'Extérieur' },
@@ -74,6 +86,7 @@ const sides = [
   description={summary}
   image={image}
 >
+  <script slot="head" type="application/ld+json" is:inline set:html={scriptJson(eventData)} />
   <div class="match-bar" hidden aria-hidden="true">
     <div class="wrap match-bar-inner">
       <span class:list={['match-bar-team', { 'is-loser': winner === 'away' }]}>

@@ -2,7 +2,7 @@
 import type { Match, PoolData, Team } from '../../core/model.ts';
 import { href } from '../lib/data.ts';
 import { standingsImpact } from '../lib/views.ts';
-import { groupStakes, matchStakes, scoresLabel } from '../lib/simulator.ts';
+import { groupStakes, leadLabel, matchStakes } from '../lib/simulator.ts';
 import { computeStandings } from '../../core/standings.ts';
 import StandingsMini from './StandingsMini.astro';
 import TeamBadge from './TeamBadge.astro';
@@ -21,8 +21,9 @@ const { pool, match, home, away, played } = Astro.props;
 const impact = played ? standingsImpact(pool, match) : null;
 const stakes = played ? null : matchStakes(pool, match);
 const standings = computeStandings(pool);
+const pointsNow = (team: string): number => standings.find((r) => r.team === team)!.points;
 const rankNow = (team: string): number => standings.find((r) => r.team === team)!.rank;
-/** Places won or lost from today's rank, as shown in the stakes. */
+/** Places won or lost from today's rank. */
 const move = (team: string, rank: number) => {
   const moved = rankNow(team) - rank;
   return {
@@ -30,6 +31,7 @@ const move = (team: string, rank: number) => {
     label: moved > 0 ? `▲ ${moved}` : moved < 0 ? `▼ ${-moved}` : '=',
   };
 };
+const pts = (n: number): string => `${n} pt${n > 1 ? 's' : ''}`;
 const sides = impact
   ? [
       { team: home, change: impact.home },
@@ -93,7 +95,7 @@ const sides = impact
             <h3 id="enjeu">Ce qui se joue</h3>
             <div class="table-card">
               <table class="stakes-table">
-                <caption class="visually-hidden">Rang de chaque équipe juste après le match, selon le score</caption>
+                <caption class="visually-hidden">Rang et points de chaque équipe après le match, selon le score</caption>
                 <colgroup>
                   <col />
                   <col class="stakes-score-col" />
@@ -113,45 +115,50 @@ const sides = impact
                     </td>
                   </tr>
                   <tr class="stakes-now">
-                    <th scope="col">
-                      <span class="visually-hidden">{home.name}, </span>
-                      {ordinal(rankNow(home.id))} aujourd’hui
-                    </th>
-                    <th scope="col" class="stakes-score">Score</th>
-                    <th scope="col" class="is-away">
-                      <span class="visually-hidden">{away.name}, </span>
-                      {ordinal(rankNow(away.id))} aujourd’hui
-                    </th>
+                    {[home, away].map((team, i) => {
+                      const other = [home, away][1 - i]!;
+                      const lead = leadLabel(pointsNow(team.id), pointsNow(other.id));
+                      return (
+                        <th scope="col" class:list={{ 'is-away': i === 1 }}>
+                          <span class="visually-hidden">{team.name}, </span>
+                          <strong>{ordinal(rankNow(team.id))}</strong>
+                          <span class="stakes-points">{pts(pointsNow(team.id))}</span>
+                          {lead && <span class="stakes-lead">{lead}</span>}
+                        </th>
+                      );
+                    }).flatMap((cell, i) => (i === 0 ? [cell, <th scope="col" class="stakes-score">Aujourd’hui</th>] : [cell]))}
                   </tr>
                 </thead>
-                {groupStakes(stakes).map(({ winner, outcomes }) => (
+                {groupStakes(stakes).map(({ winner, stakes: rows }) => (
                   <tbody>
                     <tr class="stakes-group">
                       <th scope="rowgroup" colspan="3" class:list={{ 'is-away': winner === 'away' }}>Si {(winner === 'home' ? home : away).name} gagne</th>
                     </tr>
-                    {outcomes.map((outcome) => {
-                      const [h, a] = [move(home.id, outcome.home), move(away.id, outcome.away)];
-                      return (
-                        <tr>
-                          <td>
-                            <strong>{ordinal(outcome.home)}</strong>
-                            <span class:list={['impact-move', h.className]}>{h.label}</span>
-                          </td>
-                          <th scope="row" class="stakes-score">{scoresLabel(outcome.scores)}</th>
-                          <td class="is-away">
-                            <strong>{ordinal(outcome.away)}</strong>
-                            <span class:list={['impact-move', a.className]}>{a.label}</span>
-                          </td>
-                        </tr>
-                      );
-                    })}
+                    {rows.map(({ score, home: h, away: a }) => (
+                      <tr>
+                        {[h, a].map((side, i) => {
+                          const team = i === 0 ? home : away;
+                          const moved = move(team.id, side.rank);
+                          const cell = (
+                            <td class:list={{ 'is-away': i === 1 }}>
+                              <strong>{ordinal(side.rank)}</strong>
+                              <span class:list={['impact-move', moved.className]}>{moved.label}</span>
+                              <span class="stakes-points">
+                                {pts(side.points)} (+{side.gained})
+                              </span>
+                            </td>
+                          );
+                          return i === 0 ? [cell, <th scope="row" class="stakes-score">{score[0]}-{score[1]}</th>] : [cell];
+                        })}
+                      </tr>
+                    ))}
                   </tbody>
                 ))}
               </table>
             </div>
             <p class="note">
-              Rang de chaque équipe juste après ce match selon le score, comparé à son rang d’aujourd’hui ; les autres
-              matchs restent à jouer.
+              Rang et points de chaque équipe juste après ce match selon le score, comparés à aujourd’hui ; les autres
+              matchs restent à jouer. Victoire : 6 points ; défaite : 1 point, plus 1 par set gagné.
             </p>
           </div>
         )}

@@ -23,7 +23,7 @@ const month = new Intl.DateTimeFormat('fr-FR', { timeZone: 'UTC', month: 'short'
 const noon = (day: string): Date => new Date(`${day}T12:00:00Z`);
 const opening = openingDay(days, anchor);
 const inPage = (day: string): boolean => days.some((d) => d.day === day);
-const dayHref = (day: string): string => (inPage(day) ? `#jour-${day}` : href(seasonPath(season, dayPath(day, anchor))));
+const dayHref = (day: string): string => (inPage(day) ? `#jour-${day}` : href(seasonPath(season, dayPath(day, anchor, current))));
 const missing = (list: DatedMatch[]): number => list.filter(({ match }) => isMissingResult(match)).length;
 // What the script needs to recount a day for a single pool: the pool of each match, and of each one missing its result.
 const poolsOf = (list: DatedMatch[]): string => list.map((m) => m.pool).join(' ');

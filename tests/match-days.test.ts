@@ -104,6 +104,7 @@ describe('days of the matches page', () => {
     // The main page shows the previous, current and next weeks: 16 November to 6 December.
     expect(dayPath('2026-12-03', TODAY)).toBe('matchs/#jour-2026-12-03');
     expect(dayPath('2026-12-10', TODAY)).toBe('matchs/semaine/2026-12-07/#jour-2026-12-10');
+    expect(dayPath('2026-12-10', TODAY, false)).toBe('matchs/jours/2026-12-07/#jour-2026-12-10');
   });
 
   it('opens on today, the next day shown on a weekend, or the first day with matches of another week', () => {

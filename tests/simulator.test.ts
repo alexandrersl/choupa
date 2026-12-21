@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { computeStandings } from '../core/standings.ts';
-import { SIMULATED_SCORES, groupStakes, matchStakes, openMatches, scoresLabel, simulate, simulatorData } from '../site/lib/simulator.ts';
+import { SIMULATED_SCORES, groupStakes, leadLabel, matchStakes, openMatches, simulate, simulatorData } from '../site/lib/simulator.ts';
 import { CURRENT_POOL_FIXTURES, parseFixture } from './helpers.ts';
 
 const pool = CURRENT_POOL_FIXTURES.map((name) => parseFixture(name).data).find((p) => p.pool === 'E')!;
@@ -33,17 +33,28 @@ describe('standings simulator', () => {
     expect(data.matches.every((m) => m.venue === '' && m.postponed === null)).toBe(true);
   });
 
-  it('gives the rank and points of both teams for every result of a match to play', () => {
+  it('gives the points of both teams, and what they won, for every result of a match to play', () => {
     const match = openMatches(pool).find((m) => m.status === 'scheduled')!;
     const stakes = matchStakes(pool, match)!;
+    const now = computeStandings(pool);
     expect(stakes.map((s) => s.score)).toEqual(SIMULATED_SCORES);
     for (const stake of stakes) {
       const rows = simulate(pool, { [match.id]: stake.score });
-      expect(stake.home).toEqual({ rank: row(rows, match.home).rank, points: row(rows, match.home).points });
-      expect(stake.away).toEqual({ rank: row(rows, match.away).rank, points: row(rows, match.away).points });
+      expect(stake.home.points).toBe(row(rows, match.home).points);
+      expect(stake.away.points).toBe(row(rows, match.away).points);
     }
-    expect(stakes[0]!.home.points).toBe(row(computeStandings(pool), match.home).points + 6);
-    expect(stakes[0]!.away.points).toBe(row(computeStandings(pool), match.away).points + 1);
+    // Scale of article 13: 6 points for a win, 1 plus 1 per set won for a loss.
+    expect(stakes.map((s) => [s.home.gained, s.away.gained])).toEqual([[6, 1], [6, 2], [6, 3], [3, 6], [2, 6], [1, 6]]);
+    expect(stakes[0]!.home.points).toBe(row(now, match.home).points + 6);
+  });
+
+  it('gives the rank of both teams just after the match, as the simulator would', () => {
+    const match = openMatches(pool).find((m) => m.status === 'scheduled')!;
+    for (const stake of matchStakes(pool, match)!) {
+      const rows = simulate(pool, { [match.id]: stake.score });
+      expect(stake.home.rank).toBe(row(rows, match.home).rank);
+      expect(stake.away.rank).toBe(row(rows, match.away).rank);
+    }
   });
 
   it('has no stakes for a played match, nor before the first result of the pool', () => {
@@ -54,49 +65,19 @@ describe('standings simulator', () => {
 });
 
 describe('stakes by winner', () => {
-  const stake = (score: [number, number], home: number, away: number) => ({
-    score,
-    home: { rank: home, points: 0 },
-    away: { rank: away, points: 0 },
-  });
-
-  it('merges the scores in a row that give both teams the same ranks, from the biggest win', () => {
-    const groups = groupStakes([
-      stake([3, 0], 1, 5),
-      stake([3, 1], 1, 5),
-      stake([3, 2], 2, 5),
-      stake([2, 3], 3, 4),
-      stake([1, 3], 3, 3),
-      stake([0, 3], 3, 3),
-    ]);
-    expect(groups).toEqual([
-      {
-        winner: 'home',
-        outcomes: [
-          { scores: [[3, 0], [3, 1]], home: 1, away: 5 },
-          { scores: [[3, 2]], home: 2, away: 5 },
-        ],
-      },
-      {
-        winner: 'away',
-        outcomes: [
-          { scores: [[0, 3], [1, 3]], home: 3, away: 3 },
-          { scores: [[2, 3]], home: 3, away: 4 },
-        ],
-      },
-    ]);
-  });
-
-  it('keeps every score of a real match', () => {
+  it('groups the results by winner, each from its 3-0 to its 3-2', () => {
     const match = openMatches(pool).find((m) => m.status === 'scheduled')!;
-    const scores = groupStakes(matchStakes(pool, match)!).flatMap((g) => g.outcomes.flatMap((o) => o.scores));
-    expect(scores).toHaveLength(SIMULATED_SCORES.length);
-    expect(new Set(scores.map(String))).toEqual(new Set(SIMULATED_SCORES.map(String)));
+    const groups = groupStakes(matchStakes(pool, match)!);
+    expect(groups.map((g) => [g.winner, g.stakes.map((s) => s.score.join('-'))])).toEqual([
+      ['home', ['3-0', '3-1', '3-2']],
+      ['away', ['0-3', '1-3', '2-3']],
+    ]);
   });
 
-  it('names merged scores', () => {
-    expect(scoresLabel([[3, 1]])).toBe('3-1');
-    expect(scoresLabel([[3, 0], [3, 1]])).toBe('3-0 ou 3-1');
-    expect(scoresLabel([[0, 3], [1, 3], [2, 3]])).toBe('0-3 à 2-3');
+  it('says the lead of the team ahead, or a tie', () => {
+    expect(leadLabel(20, 15)).toBe('5 pts d’avance');
+    expect(leadLabel(16, 15)).toBe('1 pt d’avance');
+    expect(leadLabel(15, 15)).toBe('à égalité');
+    expect(leadLabel(15, 20)).toBeNull();
   });
 });
