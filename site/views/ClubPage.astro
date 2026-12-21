@@ -6,7 +6,7 @@ import TeamBadge from '../components/TeamBadge.astro';
 import SeasonSelect from '../components/SeasonSelect.astro';
 import VenueCard from '../components/VenueCard.astro';
 import { BUILD_DAY, href, isCurrentSeason, loadSeasons, pageSeason, seasonPath, seasonZones } from '../lib/data.ts';
-import { clubJourney } from '../lib/honours.ts';
+import { clubJourney, journeyTable } from '../lib/honours.ts';
 import Directions from '../components/Directions.astro';
 import { clubFigures, clubMatchDays, clubView, clubsOf, hasResult, seasonLabel, zoneOf } from '../lib/views.ts';
 import { dayMonth, dayOf, longDay, shortWeekday, timeOf } from '../lib/dates.ts';
@@ -39,7 +39,8 @@ const winShare = figures.played > 0 ? Math.round((100 * figures.won) / figures.p
 const upcomingDays = clubMatchDays(club, club.upcoming);
 const recentDays = clubMatchDays(club, club.recent);
 const journey = clubJourney(loadSeasons(), club.id);
-const titles = journey.filter((s) => s.finished).flatMap((s) => s.teams.filter((t) => t.rank === 1 && t.played > 0));
+const table = journeyTable(journey);
+const shortSeason = (year: number): string => `${year}-${String((year + 1) % 100).padStart(2, '0')}`;
 const seasonOf = (year: number) => loadSeasons().find((s) => s.season === year)!;
 ---
 
@@ -248,29 +249,87 @@ const seasonOf = (year: number) => loadSeasons().find((s) => s.season === year)!
             <h2 id="parcours">Saison par saison</h2>
             <a class="side-link" href={href('palmares/')}>Palmarès</a>
           </div>
-          <p class="muted club-titles">
-            {titles.length === 0
-              ? `Aucune première place de poule depuis ${seasonLabel(journey.at(-1)!.season)}.`
-              : `${titles.length === 1 ? 'Une première place' : `${titles.length} premières places`} de poule depuis ${seasonLabel(journey.at(-1)!.season)}.`}
-          </p>
-          <ol class="history club-journey">
-            {journey.map((s) => (
-              <li aria-current={s.season === season.season ? 'true' : undefined}>
-                <a class="history-season" href={href(seasonPath(seasonOf(s.season), `clubs/${club.id}/`))}>{seasonLabel(s.season)}</a>
-                <ul class="journey-teams">
-                  {s.teams.map((t) => (
-                    <li class:list={{ 'is-first': t.rank === 1 && t.played > 0 && s.finished }}>
-                      <TeamBadge team={t.team} />
-                      <span class="visually-hidden">{t.team.name}, </span>
-                      <span><span class="visually-hidden">poule </span>{t.pool}</span>
-                      <strong>{t.played > 0 ? ordinal(t.rank) : '–'}<span class="visually-hidden"> sur {t.teamsInPool}</span></strong>
-                    </li>
+          <dl class="facts journey-facts">
+            <div>
+              <dt>Saisons</dt>
+              <dd>{journey.length}</dd>
+              <dd class="facts-hint">depuis {seasonLabel(journey.at(-1)!.season)}</dd>
+            </div>
+            <div>
+              <dt>Premières places</dt>
+              <dd>{table.titles}</dd>
+              <dd class="facts-hint">de poule, saisons terminées</dd>
+            </div>
+            {table.best && (
+              <div>
+                <dt>Meilleur classement</dt>
+                <dd>{ordinal(table.best.rank)}<small> poule {table.best.pool}</small></dd>
+                <dd class="facts-hint">{table.best.team.name}, {seasonLabel(table.best.season)}</dd>
+              </div>
+            )}
+            <div>
+              <dt>En poule A</dt>
+              <dd>{table.seasonsInA}<small> {table.seasonsInA > 1 ? 'saisons' : 'saison'}</small></dd>
+            </div>
+          </dl>
+          <div class="table-wrap journey-wrap">
+            <table class="journey-table">
+              <caption class="visually-hidden">Poule et place de chaque équipe du club, saison par saison</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Saison</th>
+                  {table.columns.map((n) => (
+                    <th scope="col">{n === '' ? 'Équipe' : <><span class="journey-team-word">Équipe </span><span class="journey-team-short" aria-hidden="true">Éq. </span>{n}</>}</th>
                   ))}
-                </ul>
-                {!s.finished && <span class="tag">En cours</span>}
-              </li>
-            ))}
-          </ol>
+                </tr>
+              </thead>
+              <tbody>
+                {table.rows.map((row, i) => (
+                  <>
+                  {i > 0 && table.rows[i - 1]!.season - row.season > 1 && (
+                    <tr class="journey-gap">
+                      <td colspan={table.columns.length + 1}>
+                        Pas d’archives pour {seasonLabel(row.season + 1)}{table.rows[i - 1]!.season - row.season > 2 && <> {table.rows[i - 1]!.season - row.season === 3 ? 'et' : 'à'} {seasonLabel(table.rows[i - 1]!.season - 1)}</>}
+                      </td>
+                    </tr>
+                  )}
+                  <tr class:list={{ 'is-shown': row.season === season.season }}>
+                    <th scope="row">
+                      <a href={href(seasonPath(seasonOf(row.season), `clubs/${club.id}/`))}>
+                        <span aria-hidden="true">{shortSeason(row.season)}</span>
+                        <span class="visually-hidden">{seasonLabel(row.season)}</span>
+                      </a>
+                      {!row.finished && <span class="journey-now">en cours</span>}
+                    </th>
+                    {row.cells.map((cell) =>
+                      cell ? (
+                        <td class:list={{ 'is-first': cell.first }}>
+                          <a href={href(seasonPath(seasonOf(row.season), `equipes/${cell.place.team.id}/`))}>
+                            <span class="visually-hidden">{cell.place.team.name} : </span>
+                            <span class="journey-pool">
+                              {cell.move === 'up' && <span class="journey-move is-up" aria-label="monte">↑</span>}
+                              {cell.move === 'down' && <span class="journey-move is-down" aria-label="descend">↓</span>}
+                              <span class="visually-hidden">poule </span>{cell.place.pool}
+                            </span>
+                            <span class="journey-rank">
+                              {cell.place.played > 0 ? ordinal(cell.place.rank) : '–'}
+                              <span class="visually-hidden"> sur {cell.place.teamsInPool}</span>
+                            </span>
+                          </a>
+                        </td>
+                      ) : (
+                        <td class="journey-empty"><span class="visually-hidden">pas d’équipe</span></td>
+                      ),
+                    )}
+                  </tr>
+                  </>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p class="note journey-note">
+            <span class="journey-move is-up" aria-hidden="true">↑</span> montée et <span class="journey-move is-down" aria-hidden="true">↓</span> descente de poule depuis la saison précédente, en vert la première place de la poule. Une équipe est suivie par son numéro.
+          </p>
         </section>
       )
     }

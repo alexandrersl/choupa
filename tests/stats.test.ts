@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { Match, PoolData } from '../core/model.ts';
 import { computeStandings } from '../core/standings.ts';
-import { clubJourney, clubTitles, honours } from '../site/lib/honours.ts';
+import { clubJourney, clubTitles, honours, journeyTable } from '../site/lib/honours.ts';
 import { leaderBoards, seasonFacts, teamStats } from '../site/lib/stats.ts';
 import { buildSeason } from '../site/lib/views.ts';
 import { CURRENT_POOL_FIXTURES, parseFixture } from './helpers.ts';
@@ -150,5 +150,26 @@ describe('honours', () => {
 
   it('follows a club through the seasons', () => {
     expect(clubJourney(seasons, 'beta').map((s) => [s.season, s.teams.map((t) => t.rank)])).toEqual([[2026, [1]], [2025, [2]], [2024, [2]]]);
+  });
+});
+
+describe('club journey table', () => {
+  it('puts each team number in its column and marks pool changes', () => {
+    const season = (year: number, letters: Record<string, string>) =>
+      buildSeason(
+        Object.entries(letters).map(([letter, team]) => ({
+          season: year, pool: letter, fetchedAt: '2026-11-26T15:40:00+01:00',
+          teams: [team, 'Other 1', 'Other 2'].map((name, i) => ({ id: `${name.toLowerCase().replace(' ', '-')}-${letter}${i}`, name, club: name.split(' ')[0]! })),
+          matches: [],
+        })),
+      );
+    const seasons = [season(2024, { A: 'Club 2', B: 'Club 1' }), season(2025, { A: 'Club 1', C: 'Club 2' })];
+    const table = journeyTable(clubJourney(seasons, 'club'));
+    expect(table.columns).toEqual(['1', '2']);
+    expect(table.rows.map((r) => r.cells.map((c) => [c?.place.pool, c?.move]))).toEqual([
+      [['A', 'up'], ['C', 'down']],
+      [['B', null], ['A', null]],
+    ]);
+    expect(table.seasonsInA).toBe(2);
   });
 });
