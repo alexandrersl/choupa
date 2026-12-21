@@ -96,15 +96,3 @@ export function relativeWhen(isoDate: string, now: Date, pending = true): string
   if (days === 1) return 'Demain';
   return `Dans ${days} jours`;
 }
-
-const WEEKDAYS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
-
-/**
- * « Ce soir », « La soirée d’hier » or « La soirée de jeudi ». Also computed in the browser, the page
- * possibly built the day before.
- */
-export function eveningTitle(day: DayKey, today: DayKey): string {
-  if (day === today) return 'Ce soir';
-  if (day === addDays(today, -1)) return 'La soirée d’hier';
-  return `La soirée de ${WEEKDAYS[asUtcNoon(day).getUTCDay()]}`;
-}

@@ -198,10 +198,7 @@ nom), un avertissement tant qu'elles occupent les mêmes places.
   l'adversaire, « À domicile contre » ou « À l'extérieur contre », avec,
   sous ce match, un lien vers la prochaine soirée du championnat et son nombre
   de matchs ; sinon un accueil général : chiffres de la saison (sur une ligne sur téléphone), carte « Suivez votre
-  équipe », « La soirée d’hier » (dernière soirée avec un résultat, jusqu'à 4 jours avant : nouveau leader d'une
-  poule, surprises, une équipe battant une équipe classée au moins 3 places devant elle, chacune avec au moins 3 matchs,
-  matchs en 5 sets, puis tous ses matchs ; `lastEvening`, `site/lib/evening.ts`, titre recalculé sur l'horloge du
-  visiteur), à défaut les derniers résultats, prochains matchs, têtes des poules avec leurs matchs joués, séries de victoires),
+  équipe », derniers résultats, prochains matchs, têtes des poules avec leurs matchs joués, séries de victoires),
   `/matchs/` jour par jour
   (une barre des jours qui défile sur toute la saison, un calendrier des mois de la saison ; la page contient la
   semaine passée, en cours et suivante, les autres semaines sont chargées au choix d'un de leurs jours depuis
