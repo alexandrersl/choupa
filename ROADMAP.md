@@ -363,6 +363,10 @@ Critère : un résultat saisi sur le site source apparaît sans intervention.
 - [ ] Écrans de statistiques (demandé par le propriétaire le 11/12/2026), en commençant par les statistiques des
       équipes. La page équipe a pour l'instant un encart « Statistiques » : sets et points gagnés et perdus. Une
       grille des scores (combien de 3-0, 3-1… 0-3) y a été essayée puis retirée, jugée peu pertinente.
+      21/12/2026 (en local, pas encore validé ni poussé sur main) : onglet « Stats » de chaque poule, page
+      `/statistiques/` de la saison, page `/palmares/` depuis 2009 et « Saison par saison » sur la page d'un club.
+      Questions : un club est reconnu à son nom d'une saison à l'autre (MJC Azay-le-Rideau et Volley Azay Club comptent
+      comme deux clubs) ; « premier de poule » ne dit pas si la poule A désigne un champion départemental.
 
 ## Hors périmètre pour l'instant
 

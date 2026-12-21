@@ -5,7 +5,8 @@ import MatchRow from '../components/MatchRow.astro';
 import TeamBadge from '../components/TeamBadge.astro';
 import SeasonSelect from '../components/SeasonSelect.astro';
 import VenueCard from '../components/VenueCard.astro';
-import { BUILD_DAY, href, isCurrentSeason, pageSeason, seasonPath, seasonZones } from '../lib/data.ts';
+import { BUILD_DAY, href, isCurrentSeason, loadSeasons, pageSeason, seasonPath, seasonZones } from '../lib/data.ts';
+import { clubJourney } from '../lib/honours.ts';
 import Directions from '../components/Directions.astro';
 import { clubFigures, clubMatchDays, clubView, clubsOf, hasResult, seasonLabel, zoneOf } from '../lib/views.ts';
 import { dayMonth, dayOf, longDay, shortWeekday, timeOf } from '../lib/dates.ts';
@@ -37,6 +38,9 @@ const next = current ? club.upcoming[0] : undefined;
 const winShare = figures.played > 0 ? Math.round((100 * figures.won) / figures.played) : 0;
 const upcomingDays = clubMatchDays(club, club.upcoming);
 const recentDays = clubMatchDays(club, club.recent);
+const journey = clubJourney(loadSeasons(), club.id);
+const titles = journey.filter((s) => s.finished).flatMap((s) => s.teams.filter((t) => t.rank === 1 && t.played > 0));
+const seasonOf = (year: number) => loadSeasons().find((s) => s.season === year)!;
 ---
 
 <Base
@@ -237,6 +241,39 @@ const recentDays = clubMatchDays(club, club.recent);
       )
     }
 
+    {
+      journey.length > 1 && (
+        <section aria-labelledby="parcours" class="section club-area-history">
+          <div class="section-head">
+            <h2 id="parcours">Saison par saison</h2>
+            <a class="side-link" href={href('palmares/')}>Palmarès</a>
+          </div>
+          <p class="muted club-titles">
+            {titles.length === 0
+              ? `Aucune première place de poule depuis ${seasonLabel(journey.at(-1)!.season)}.`
+              : `${titles.length === 1 ? 'Une première place' : `${titles.length} premières places`} de poule depuis ${seasonLabel(journey.at(-1)!.season)}.`}
+          </p>
+          <ol class="history club-journey">
+            {journey.map((s) => (
+              <li aria-current={s.season === season.season ? 'true' : undefined}>
+                <a class="history-season" href={href(seasonPath(seasonOf(s.season), `clubs/${club.id}/`))}>{seasonLabel(s.season)}</a>
+                <ul class="journey-teams">
+                  {s.teams.map((t) => (
+                    <li class:list={{ 'is-first': t.rank === 1 && t.played > 0 && s.finished }}>
+                      <TeamBadge team={t.team} />
+                      <span class="visually-hidden">{t.team.name}, </span>
+                      <span><span class="visually-hidden">poule </span>{t.pool}</span>
+                      <strong>{t.played > 0 ? ordinal(t.rank) : '–'}<span class="visually-hidden"> sur {t.teamsInPool}</span></strong>
+                    </li>
+                  ))}
+                </ul>
+                {!s.finished && <span class="tag">En cours</span>}
+              </li>
+            ))}
+          </ol>
+        </section>
+      )
+    }
   </div>
 </Base>
 

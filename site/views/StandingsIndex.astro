@@ -25,6 +25,10 @@ const anyLate = [...late.values()].some((m) => m.size > 0);
     <p class="page-sub">
       {COUNTS[letters.length] ?? letters.length} poules, de la {letters[0]} (la plus forte) à la {letters.at(-1)}{current ? '.' : ', classements finaux.'}
     </p>
+    <ul class="head-links">
+      <li><a href={link('statistiques/')}>Statistiques</a></li>
+      <li><a href={href('palmares/')}>Palmarès depuis 2009</a></li>
+    </ul>
     {anyLate && <p class="late-legend"><LateMark count={1} legend /> match en retard : reporté, ou résultat pas encore saisi.</p>}
     <nav aria-label="Aller à une poule" class="pool-jump">
       <ul class="pool-switch">

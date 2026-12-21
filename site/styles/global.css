@@ -6967,3 +6967,406 @@ a:has(> .badge):hover > .badge + span > :first-child {
     display: none;
   }
 }
+
+/* Statistics and honours */
+
+@media (max-width: 39.99rem) {
+  .tab-long {
+    position: absolute !important;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+}
+
+@media (min-width: 40rem) {
+  .tab-short {
+    display: none;
+  }
+}
+
+.head-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.85rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.head-links a {
+  display: inline-block;
+  padding: 0.4rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 0.9rem;
+  font-weight: 550;
+}
+
+.head-links a:hover {
+  text-decoration: none;
+  border-color: var(--muted);
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr));
+  gap: 0.6rem;
+  margin: 0;
+}
+
+.facts > div {
+  padding: 0.7rem 0.85rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.facts dt {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.facts dd {
+  margin: 0.1rem 0 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.facts .facts-hint {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 450;
+}
+
+.boards {
+  display: grid;
+  gap: 0.75rem;
+}
+
+@media (min-width: 40rem) {
+  .boards {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.board {
+  padding: 0.9rem 1rem 0.5rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.section .board-title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 650;
+}
+
+.board-hint {
+  margin: 0.05rem 0 0.35rem;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.board-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.board-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.45rem 0;
+}
+
+.board-list li + li {
+  border-top: 1px solid var(--line);
+}
+
+.board-rank {
+  width: 1.1rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: 550;
+  font-variant-numeric: tabular-nums;
+}
+
+.board-team {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.board-team a {
+  color: var(--ink);
+}
+
+.board-detail {
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.board-detail .tag {
+  margin-left: 0.35rem;
+}
+
+.board-value {
+  font-size: 1.15rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.standings-stats td {
+  white-space: nowrap;
+}
+
+.pool-letter-small {
+  width: 1.5rem;
+  height: 1.5rem;
+  flex: none;
+  font-size: 0.78rem;
+  font-weight: 650;
+}
+
+.pool-facts .c-team a {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.long-sets {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.long-sets li + li {
+  border-top: 1px solid var(--line);
+}
+
+.long-sets a {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 0.65rem 0.9rem;
+  color: inherit;
+}
+
+.long-sets a:hover {
+  text-decoration: none;
+}
+
+.long-sets a:hover .long-set-teams {
+  text-decoration: underline;
+}
+
+.long-set-score {
+  min-width: 3.6rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.long-set-match {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.long-set-meta {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.title-list,
+.honours-pools {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.title-list {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.title-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.55rem 0.9rem;
+}
+
+.title-list li + li {
+  border-top: 1px solid var(--line);
+}
+
+.title-club {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.title-club a {
+  color: var(--ink);
+}
+
+.title-pools {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.title-count {
+  font-size: 1.2rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.honours-list {
+  display: grid;
+  gap: 0.75rem;
+}
+
+@media (min-width: 40rem) {
+  .honours-list {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.honours-season {
+  padding: 0.85rem 1rem 0.5rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.section .honours-season h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0 0 0.3rem;
+  font-size: 1rem;
+  font-weight: 650;
+}
+
+.honours-season h3 a {
+  color: var(--ink);
+}
+
+.honours-pools li {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.4rem 0;
+}
+
+.honours-pools li + li {
+  border-top: 1px solid var(--line);
+}
+
+.honours-pools a {
+  flex: 1;
+  min-width: 0;
+  color: var(--ink);
+}
+
+.honours-record {
+  color: var(--muted);
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.club-titles {
+  margin: -0.25rem 0 0.6rem;
+  font-size: 0.9rem;
+}
+
+.club-journey > li {
+  display: grid;
+  grid-template-columns: 6.5rem 1fr auto;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.55rem 0.9rem;
+  font-size: 0.9rem;
+}
+
+.club-journey > li + li {
+  border-top: 1px solid var(--line);
+}
+
+.club-journey > li[aria-current] {
+  background: var(--hover);
+}
+
+.club-journey .history-season {
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.journey-teams {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.9rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.journey-teams li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.journey-teams strong {
+  color: var(--ink);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.journey-teams li.is-first strong {
+  color: var(--win);
+}
+
+@media (min-width: 64rem) {
+  .club-layout.has-venue {
+    grid-template-areas: 'teams venue' 'matches matches' 'history history';
+  }
+
+  .club-layout.has-venue > .club-area-history {
+    grid-area: history;
+  }
+}
+
+.club-journey .journey-teams li {
+  border-top: 0;
+}
+
+@media (max-width: 39.99rem) {
+  .club-journey > li {
+    grid-template-columns: 5.6rem 1fr;
+  }
+
+  .club-journey > li > .tag {
+    grid-column: 2;
+    justify-self: start;
+  }
+}

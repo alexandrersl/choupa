@@ -1,0 +1,128 @@
+---
+import Base from '../layouts/Base.astro';
+import Facts from '../components/Facts.astro';
+import Leaderboards from '../components/Leaderboards.astro';
+import SeasonSelect from '../components/SeasonSelect.astro';
+import { href, isCurrentSeason, matchPath, pageSeason, seasonPath } from '../lib/data.ts';
+import { dayMonth, dayOf } from '../lib/dates.ts';
+import { leaderBoards, seasonFacts, teamStats, type LongSet } from '../lib/stats.ts';
+import { seasonLabel } from '../lib/views.ts';
+
+const season = pageSeason(Astro.locals);
+const current = isCurrentSeason(season);
+const link = (path: string): string => href(seasonPath(season, path));
+const facts = seasonFacts(season.pools);
+const boards = leaderBoards(season.pools.flatMap(teamStats), 5);
+const percent = new Intl.NumberFormat('fr-FR', { style: 'percent' });
+const decimal = new Intl.NumberFormat('fr-FR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+const nameOf = (id: string): string => season.teamById.get(id)!.team.name;
+// Archives have no match pages: their matches are found in the pool's list, which highlights the anchored one.
+const setLink = (s: LongSet): string =>
+  current ? href(matchPath(s.match.id)) : link(`poules/${s.pool.toLowerCase()}/matchs/#${s.match.id}`);
+---
+
+<Base
+  title="Statistiques"
+  section="classements"
+  description={`Meilleures attaques et défenses, bilans à domicile et à l’extérieur, séries de victoires de toutes les poules, saison ${seasonLabel(season.season)}.`}
+>
+  <div class="page-head wrap">
+    <div class="head-row">
+      <h1>Statistiques</h1>
+      <SeasonSelect target={() => 'statistiques/'} />
+    </div>
+    <p class="page-sub">Toutes les poules{current ? ', saison en cours' : ''}. Le détail d’une poule :</p>
+    <nav aria-label="Statistiques d’une poule">
+      <ul class="pool-switch">
+        {
+          season.pools.map((p) => (
+            <li>
+              <a href={link(`poules/${p.pool.toLowerCase()}/statistiques/`)} data-pool-group={current ? p.pool : undefined} data-keep-place aria-label={`Poule ${p.pool}`}>
+                {p.pool}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+  </div>
+
+  <div class="wrap stats-page">
+    {
+      facts.all.matches === 0 ? (
+        <p class="empty section">Pas encore de match joué cette saison.</p>
+      ) : (
+        <>
+          <section class="section" aria-labelledby="chiffres">
+            <h2 id="chiffres">En chiffres</h2>
+            <Facts facts={facts.all} />
+          </section>
+
+          <section class="section" aria-labelledby="poules">
+            <h2 id="poules">Poule par poule</h2>
+            <div class="table-wrap">
+              <table class="standings standings-stats pool-facts">
+                <caption class="visually-hidden">Chiffres de chaque poule</caption>
+                <thead>
+                  <tr>
+                    <th scope="col" class="c-team">Poule</th>
+                    <th scope="col"><abbr title="Matchs joués">J</abbr></th>
+                    <th scope="col"><abbr title="Matchs gagnés 3-0">3-0</abbr></th>
+                    <th scope="col"><abbr title="Matchs joués en 5 sets">5 sets</abbr></th>
+                    <th scope="col"><abbr title="Matchs gagnés à domicile">Dom.</abbr></th>
+                    <th scope="col" class="c-wide"><abbr title="Points par set, les deux équipes ensemble">Pts/set</abbr></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {facts.pools.map((f) => (
+                    <tr>
+                      <th scope="row" class="c-team">
+                        <a href={link(`poules/${f.pool.toLowerCase()}/statistiques/`)}>
+                          <span class="pool-letter pool-letter-small" aria-hidden="true">{f.pool}</span>
+                          <span>Poule {f.pool}</span>
+                        </a>
+                      </th>
+                      <td>{f.matches}</td>
+                      <td>{f.matches === 0 ? '–' : percent.format(f.threeNil)}</td>
+                      <td>{f.matches === 0 ? '–' : percent.format(f.fiveSets)}</td>
+                      <td>{f.matches === 0 ? '–' : percent.format(f.homeWins)}</td>
+                      <td class="c-wide">{f.pointsPerSet === null ? '–' : decimal.format(f.pointsPerSet)}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="section" aria-labelledby="meilleurs">
+            <h2 id="meilleurs">Les meilleurs, toutes poules confondues</h2>
+            <p class="note">Une équipe d’une poule plus faible a la tâche plus facile : ces chiffres se comparent mieux à l’intérieur d’une poule.</p>
+            <Leaderboards boards={boards} showPool />
+          </section>
+
+          {facts.longest.length > 0 && (
+            <section class="section" aria-labelledby="sets-longs">
+              <h2 id="sets-longs">Les sets les plus longs</h2>
+              <ol class="long-sets">
+                {facts.longest.map((s) => (
+                  <li>
+                    <a href={setLink(s)}>
+                      <span class="long-set-score">{s.score[0]}-{s.score[1]}</span>
+                      <span class="long-set-match">
+                        <span class="long-set-teams">{nameOf(s.match.home)} – {nameOf(s.match.away)}</span>
+                        <span class="long-set-meta">{s.set}{s.set === 1 ? 'er' : 'e'} set, poule {s.pool}, {dayMonth(dayOf(s.match.date))}</span>
+                      </span>
+                    </a>
+                  </li>
+                ))}
+              </ol>
+            </section>
+          )}
+        </>
+      )
+    }
+    <p class="side-link section">
+      <a href={href('palmares/')}>Palmarès depuis 2009</a>
+    </p>
+  </div>
+</Base>

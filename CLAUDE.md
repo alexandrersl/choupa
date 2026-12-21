@@ -228,6 +228,13 @@ nom), un avertissement tant qu'elles occupent les mêmes places.
   `clubMatchDays`), côte à côte sur grand écran, l'un ou l'autre sur téléphone avec « À venir / Résultats » ;
   gymnase principal en carte avec itinéraires, à droite des équipes sur grand écran, en bas sur téléphone), `/equipes/<équipe>/`, `/matchs/<match>/`, `/calendriers/<équipe>.ics`
   (abonnement au calendrier complet d'une équipe ; pas d'ajout d'un match seul, choix du 30/11/2026).
+  Statistiques (21/12/2026) : onglet « Stats » de chaque poule (`/poules/<lettre>/statistiques/`, archives comprises :
+  chiffres de la poule, meilleurs en attaque et défense par set, à domicile, à l'extérieur, au tie-break, séries,
+  victoires 3-0, tableau de toutes les équipes) et `/statistiques/` pour toute la saison (poule par poule, meilleurs
+  toutes poules confondues, sets les plus longs), `site/lib/stats.ts`, testé. Les forfaits comptent dans les bilans
+  et séries comme au classement, jamais dans les sets ni les points. `/palmares/` : le premier de chaque poule de
+  chaque saison et les clubs les plus titrés (saisons terminées seulement) ; « Saison par saison » en bas de la page
+  d'un club (`site/lib/honours.ts`). Liens depuis la page Classements.
   Pages d'information, sans lien dans le site (accessibles par leur adresse seulement, choix du propriétaire
   le 01/12/2026) : `/championnat/` (présentation) et `/reglement/` (l'essentiel
   du règlement, avec un lien vers le texte officiel). Pas de page des gymnases (retirée à la demande du propriétaire

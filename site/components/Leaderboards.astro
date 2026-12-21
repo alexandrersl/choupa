@@ -1,0 +1,43 @@
+---
+import TeamBadge from './TeamBadge.astro';
+import { href, pageSeason, seasonPath } from '../lib/data.ts';
+import type { Board } from '../lib/stats.ts';
+
+interface Props {
+  boards: Board[];
+  /** Shows the pool of each team: boards of a whole season. */
+  showPool?: boolean;
+}
+
+const { boards, showPool = false } = Astro.props;
+const season = pageSeason(Astro.locals);
+const link = (path: string): string => href(seasonPath(season, path));
+---
+
+<div class="boards">
+  {
+    boards.map((b) => (
+      <section class="board" aria-labelledby={`board-${b.id}`}>
+        <h3 id={`board-${b.id}`} class="board-title">{b.title}</h3>
+        <p class="board-hint">{b.hint}</p>
+        <ol class="board-list">
+          {b.leaders.map((l) => (
+            <li data-team={l.stats.team.id}>
+              <span class="board-rank">{l.rank}</span>
+              <TeamBadge team={l.stats.team} />
+              <span class="board-team">
+                <a href={link(`equipes/${l.stats.team.id}/`)}>{l.stats.team.name}</a>
+                <span class="board-detail">
+                  {showPool && <>Poule {l.stats.pool} · </>}
+                  {l.detail}
+                  {l.ongoing && <span class="tag">En cours</span>}
+                </span>
+              </span>
+              <span class="board-value">{l.value}</span>
+            </li>
+          ))}
+        </ol>
+      </section>
+    ))
+  }
+</div>

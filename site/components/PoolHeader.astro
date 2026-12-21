@@ -5,16 +5,17 @@ import { href, isCurrentSeason, pageSeason, seasonPath } from '../lib/data.ts';
 
 interface Props {
   pool: PoolData;
-  tab: 'classement' | 'matchs' | 'simulateur';
+  tab: 'classement' | 'matchs' | 'statistiques' | 'simulateur';
 }
 
 const { pool, tab } = Astro.props;
 const season = pageSeason(Astro.locals);
 const current = isCurrentSeason(season);
 const link = (path: string): string => href(seasonPath(season, path));
-const tabs: { id: Props['tab']; label: string; path: string }[] = [
+const tabs: { id: Props['tab']; label: string; short?: string; path: string }[] = [
   { id: 'classement', label: 'Classement', path: '' },
   { id: 'matchs', label: 'Matchs', path: 'matchs/' },
+  { id: 'statistiques', label: 'Statistiques', short: 'Stats', path: 'statistiques/' },
   ...(current ? [{ id: 'simulateur' as const, label: 'Simulateur', path: 'simulateur/' }] : []),
 ];
 const currentTab = tabs.find((t) => t.id === tab)!;
@@ -56,7 +57,14 @@ const archivePath = currentTab.id === 'simulateur' ? '' : currentTab.path;
       tabs.map((t) => (
         <li>
           <a href={link(`poules/${pool.pool.toLowerCase()}/${t.path}`)} aria-current={t.id === tab ? 'page' : undefined}>
-            {t.label}
+            {t.short ? (
+              <>
+                <span class="tab-short" aria-hidden="true">{t.short}</span>
+                <span class="tab-long">{t.label}</span>
+              </>
+            ) : (
+              t.label
+            )}
           </a>
         </li>
       ))

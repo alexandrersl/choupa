@@ -1,0 +1,30 @@
+---
+import type { PoolFacts } from '../lib/stats.ts';
+
+interface Props {
+  facts: PoolFacts;
+}
+
+const { facts } = Astro.props;
+const percent = new Intl.NumberFormat('fr-FR', { style: 'percent' });
+const decimal = new Intl.NumberFormat('fr-FR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+const items = [
+  { label: 'Matchs joués', value: String(facts.matches) },
+  { label: 'Gagnés 3-0', value: percent.format(facts.threeNil) },
+  { label: 'Joués en 5 sets', value: percent.format(facts.fiveSets) },
+  { label: 'Gagnés à domicile', value: percent.format(facts.homeWins) },
+  { label: 'Points par set', value: facts.pointsPerSet === null ? '–' : decimal.format(facts.pointsPerSet), hint: 'les deux équipes ensemble' },
+];
+---
+
+<dl class="facts">
+  {
+    items.map((item) => (
+      <div>
+        <dt>{item.label}</dt>
+        <dd>{item.value}</dd>
+        {item.hint && <dd class="facts-hint">{item.hint}</dd>}
+      </div>
+    ))
+  }
+</dl>

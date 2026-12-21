@@ -1,0 +1,96 @@
+---
+import Base from '../../layouts/Base.astro';
+import ClubBadge from '../../components/ClubBadge.astro';
+import TeamBadge from '../../components/TeamBadge.astro';
+import { slugify } from '../../../core/slug.ts';
+import { href, loadSeasons, seasonPath } from '../../lib/data.ts';
+import { clubTitles, honours } from '../../lib/honours.ts';
+import { seasonLabel } from '../../lib/views.ts';
+import { plural } from '../../lib/words.ts';
+
+const seasons = loadSeasons();
+const list = honours(seasons);
+const clubs = clubTitles(list);
+const seasonOf = (year: number) => seasons.find((s) => s.season === year)!;
+const first = Math.min(...seasons.map((s) => s.season));
+const missing: number[] = [];
+for (let year = first + 1; year < seasons[0]!.season; year++) if (!seasons.some((s) => s.season === year)) missing.push(year);
+/** Club page in the latest season the club played. */
+const clubLink = (id: string): string => {
+  const latest = seasons.find((s) => [...s.teamById.values()].some(({ team }) => slugify(team.club) === id))!;
+  return href(seasonPath(latest, `clubs/${id}/`));
+};
+const poolCounts = (pools: string[]): string =>
+  [...new Set(pools)]
+    .sort()
+    .map((p) => {
+      const n = pools.filter((x) => x === p).length;
+      return n > 1 ? `${p} ×${n}` : p;
+    })
+    .join(', ');
+---
+
+<Base
+  title="Palmarès"
+  section="classements"
+  description={`Le premier de chaque poule du championnat de volley UFOLEP-FSGT d’Indre-et-Loire, saison par saison depuis ${seasonLabel(first)}.`}
+>
+  <div class="page-head wrap">
+    <h1>Palmarès</h1>
+    <p class="page-sub">
+      Le premier de chaque poule, saison par saison depuis {seasonLabel(first)}, d’après les classements recalculés.
+      {missing.length > 0 && <> Pas d’archives pour {missing.map(seasonLabel).join(' et ')} sur le site du championnat.</>}
+    </p>
+  </div>
+
+  <div class="wrap honours-page">
+    <section class="section" aria-labelledby="clubs-titres">
+      <h2 id="clubs-titres">Les clubs les plus titrés</h2>
+      <p class="note">Nombre de premières places de poule, saisons terminées seulement.</p>
+      <ol class="title-list">
+        {
+          clubs.map((club) => (
+            <li>
+              <ClubBadge club={club.name} />
+              <span class="title-club">
+                <a href={clubLink(club.id)}>{club.name}</a>
+                <span class="title-pools">Poule {poolCounts(club.titles.map((t) => t.pool))}</span>
+              </span>
+              <span class="title-count">
+                {club.titles.length}
+                <span class="visually-hidden"> {club.titles.length > 1 ? 'titres' : 'titre'}</span>
+              </span>
+            </li>
+          ))
+        }
+      </ol>
+    </section>
+
+    <section class="section" aria-labelledby="saisons">
+      <h2 id="saisons">Saison par saison</h2>
+      <div class="honours-list">
+        {
+          list.map((s) => (
+            <section class="honours-season" aria-labelledby={`saison-${s.season}`}>
+              <h3 id={`saison-${s.season}`}>
+                <a href={href(seasonPath(seasonOf(s.season), 'poules/'))}>{seasonLabel(s.season)}</a>
+                {!s.finished && <span class="tag">En cours, en tête</span>}
+              </h3>
+              <ol class="honours-pools">
+                {s.champions.map((c) => (
+                  <li>
+                    <span class="pool-letter pool-letter-small" aria-hidden="true">{c.pool}</span>
+                    <span class="visually-hidden">Poule {c.pool} : </span>
+                    <TeamBadge team={c.team} />
+                    <a href={href(seasonPath(seasonOf(s.season), `equipes/${c.team.id}/`))}>{c.team.name}</a>
+                    <span class="honours-record">{plural(c.won, 'victoire')} sur {c.played}</span>
+                  </li>
+                ))}
+              </ol>
+            </section>
+          ))
+        }
+      </div>
+    </section>
+  </div>
+</Base>
