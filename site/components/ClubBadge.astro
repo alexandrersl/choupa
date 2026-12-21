@@ -14,7 +14,7 @@ const logo = clubLogo(club);
 
 {
   logo ? (
-    <span class:list={['badge', `badge-${size}`, 'badge-logo']} aria-hidden="true">
+    <span class:list={['badge', `badge-${size}`, 'badge-logo']} style={`--hue: ${clubHue(club)}`} aria-hidden="true">
       <img src={logo} alt="" loading="lazy" decoding="async" />
     </span>
   ) : (

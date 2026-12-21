@@ -3011,6 +3011,20 @@ h2 {
 }
 
 /* Seen from afar, the pins are dots of the club's colour; the selected one keeps its badge. */
+/* Leaflet resets the size of every image in its markers: a logo must keep the size of its badge. */
+.leaflet-container .leaflet-marker-pane .badge-logo img {
+  width: 100%;
+  height: 100%;
+}
+
+.club-pin .badge-logo {
+  width: 2rem;
+}
+
+.club-map-canvas.is-far .club-pin:not(.is-selected, .is-hover) .badge-logo img {
+  display: none;
+}
+
 .club-map-canvas.is-far .club-pin:not(.is-selected, .is-hover) .badge {
   min-width: 0;
   width: 0.85rem;
