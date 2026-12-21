@@ -38,7 +38,8 @@ on remplace `scraper/` et rien d'autre. `site/` et `core/` n'importent jamais ri
   sur l'horloge du visiteur, la page pouvant dater de la veille ; `relativeWhen`, `site/scripts/when.ts`) et, à l'accueil
   un jour de match, les prochains matchs remontés avant les derniers résultats, carte d'abonnement au calendrier d'une équipe
   (en bas de la page équipe et du bloc « mon équipe », repliée sur son titre une fois l'un de ses boutons utilisé,
-  localStorage), page Matchs (choix d'un jour dans la barre ou le calendrier, chargement de sa semaine, glissement
+  localStorage ; sur iPhone et Android, un seul bouton « Ajouter à mon agenda » vers l'agenda du téléphone et les
+  autres derrière « Un autre agenda », simplification du 21/12/2026 ; sur ordinateur et sans JavaScript, les quatre boutons), page Matchs (choix d'un jour dans la barre ou le calendrier, chargement de sa semaine, glissement
   d'un jour à l'autre ; sur la page principale de la saison en cours, « aujourd'hui » pris sur l'horloge du visiteur), filtre par poule des pages Matchs et Clubs (menu « Poules », choix commun aux deux pages gardé
   pour la visite en sessionStorage, toutes les poules par défaut), recherche et tri de la page Clubs, carte des clubs (bascule carte / liste sur téléphone), simulateur, carte du gymnase
   sur la page d'un match (Leaflet, chargé quand la carte apparaît à l'écran), bandeau compact d'un match (équipes et

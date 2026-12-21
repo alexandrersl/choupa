@@ -4207,6 +4207,46 @@ td > .late-mark {
   color: var(--muted);
 }
 
+/* On a phone, one button for the phone's own agenda; the others on demand (`site/scripts/calendar-card.ts`). */
+.agenda-main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3rem;
+  border-radius: 12px;
+  background: var(--ink);
+  color: var(--bg);
+  font-weight: 600;
+}
+
+.agenda-main[hidden],
+.agenda-others[hidden],
+.calendar-card.is-phone:not(.shows-all) .agenda-buttons {
+  display: none;
+}
+
+.agenda-main:hover {
+  text-decoration: none;
+  opacity: 0.9;
+}
+
+.calendar-card.is-phone .agenda-buttons {
+  margin-top: 0.75rem;
+}
+
+.agenda-others {
+  display: block;
+  margin: 0.6rem auto 0;
+  padding: 0.4rem 0.6rem;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.875rem;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
 /* The followed team stands out in standings and match lists. */
 
 .standings tr.is-mine > *,

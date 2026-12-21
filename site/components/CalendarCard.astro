@@ -20,17 +20,17 @@ const links = calendarLinks(absoluteUrl(calendarPath(team.id)), `${team.name} (v
       <path d="M3.5 10h17M8 3v4M16 3v4M9 15l2 2 4-4" />
     </svg>
     <div>
-      <h2 id={headingId}>Tous les matchs dans votre agenda</h2>
-      <p>
-        Abonnez-vous au calendrier de {team.name} : les nouveaux horaires et les reports s’y mettent à jour tout seuls.
-      </p>
+      <h2 id={headingId}>Les matchs dans votre agenda</h2>
+      <p>Horaires et reports s’y mettent à jour tout seuls.</p>
     </div>
     <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
   </summary>
+  <a class="agenda-main" hidden data-agenda-main data-apple={links.apple} data-google={links.google}>Ajouter à mon agenda</a>
   <ul class="agenda-buttons">
     <li><a class="agenda-button" href={links.apple}>iPhone, iPad et Mac</a></li>
     <li><a class="agenda-button" href={links.google} rel="noopener">Google Agenda</a></li>
     <li><a class="agenda-button" href={links.outlook} rel="noopener">Outlook</a></li>
     <li><a class="agenda-button agenda-download" href={links.file} download={`${team.id}.ics`}>Télécharger (.ics)</a></li>
   </ul>
+  <button type="button" class="agenda-others" hidden data-agenda-others aria-expanded="false">Un autre agenda</button>
 </details>
