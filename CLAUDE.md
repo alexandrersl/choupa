@@ -228,6 +228,10 @@ nom), un avertissement tant qu'elles occupent les mêmes places.
   `clubMatchDays`), côte à côte sur grand écran, l'un ou l'autre sur téléphone avec « À venir / Résultats » ;
   gymnase principal en carte avec itinéraires, à droite des équipes sur grand écran, en bas sur téléphone), `/equipes/<équipe>/`, `/matchs/<match>/`, `/calendriers/<équipe>.ics`
   (abonnement au calendrier complet d'une équipe ; pas d'ajout d'un match seul, choix du 30/11/2026).
+  « Saison par saison » en bas de la page d'un club (21/12/2026) : quatre chiffres (saisons, premières places de
+  poule des saisons terminées, meilleur classement, saisons en poule A), une courbe des poules de chaque équipe (SVG
+  dessiné à la construction) et un tableau saison × numéro d'équipe avec montées et descentes (`site/lib/honours.ts`,
+  testé). Une équipe y est suivie par son numéro, un club par son nom.
   Pages d'information, sans lien dans le site (accessibles par leur adresse seulement, choix du propriétaire
   le 01/12/2026) : `/championnat/` (présentation) et `/reglement/` (l'essentiel
   du règlement, avec un lien vers le texte officiel). Pas de page des gymnases (retirée à la demande du propriétaire

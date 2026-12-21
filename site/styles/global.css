@@ -6967,3 +6967,306 @@ a:has(> .badge):hover > .badge + span > :first-child {
     display: none;
   }
 }
+
+/* A club season by season */
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr));
+  gap: 0.6rem;
+  margin: 0;
+}
+
+.facts > div {
+  padding: 0.7rem 0.85rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.facts dt {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.facts dd {
+  margin: 0.1rem 0 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.facts .facts-hint {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 450;
+}
+
+.journey-facts {
+  margin-bottom: 0.75rem;
+  grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+}
+
+.journey-facts dd small {
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.journey-wrap {
+  overflow-x: auto;
+}
+
+.journey-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.journey-table th,
+.journey-table td {
+  padding: 0;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.journey-table thead th {
+  padding: 0.55rem 0.4rem;
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 550;
+}
+
+.journey-table tbody tr {
+  border-top: 1px solid var(--line);
+}
+
+.journey-table tbody tr.is-shown {
+  background: var(--hover);
+}
+
+.journey-table tbody th {
+  padding: 0.5rem 0.5rem 0.5rem 0.9rem;
+  text-align: left;
+  font-weight: 550;
+}
+
+.journey-table tbody th a {
+  color: var(--ink);
+}
+
+.journey-now {
+  display: block;
+  color: var(--muted);
+  font-size: 0.7rem;
+  font-weight: 450;
+}
+
+.journey-table td a {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.35rem;
+  padding: 0.55rem 0.3rem;
+  color: var(--ink);
+}
+
+.journey-table td a:hover {
+  text-decoration: none;
+  background: var(--hover);
+}
+
+.journey-pool {
+  color: var(--muted);
+  font-weight: 550;
+}
+
+.journey-rank {
+  min-width: 1.9rem;
+  font-weight: 650;
+  text-align: left;
+}
+
+.journey-table td.is-first a {
+  background: var(--win-bg);
+}
+
+.journey-table td.is-first .journey-rank {
+  color: var(--win);
+}
+
+.journey-move {
+  margin-right: 0.1rem;
+  font-weight: 700;
+}
+
+.journey-move.is-up {
+  color: var(--win);
+}
+
+.journey-move.is-down {
+  color: var(--loss);
+}
+
+.journey-note {
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+}
+
+.journey-team-short {
+  display: none;
+}
+
+@media (max-width: 39.99rem) {
+  .journey-team-word {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+
+  .journey-team-short {
+    display: inline;
+  }
+
+  .journey-table td a {
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+  }
+
+  .journey-rank {
+    min-width: 0;
+    text-align: center;
+  }
+}
+
+.journey-table tbody tr.journey-gap td {
+  padding: 0.35rem 0.9rem;
+  color: var(--muted);
+  font-size: 0.75rem;
+  text-align: left;
+  background: var(--bg);
+}
+
+@media (min-width: 40rem) {
+  .journey-table thead th:first-child,
+  .journey-table tbody th {
+    width: 8rem;
+  }
+}
+
+@media (min-width: 64rem) {
+  .journey-body {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    grid-template-areas: 'table facts' 'table chart';
+    column-gap: 1.5rem;
+    align-items: start;
+  }
+
+  .journey-body > .journey-wrap {
+    grid-area: table;
+  }
+
+  .journey-body > .journey-chart {
+    grid-area: chart;
+    margin: 0.75rem 0 0;
+    align-self: start;
+  }
+
+  .journey-body > .journey-facts {
+    grid-area: facts;
+    grid-template-columns: 1fr 1fr;
+    margin-bottom: 0;
+  }
+
+  .journey-table {
+    width: auto;
+  }
+
+  .journey-table thead th:not(:first-child),
+  .journey-table td {
+    width: 6.5rem;
+  }
+}
+
+.journey-chart {
+  margin: 0 0 0.75rem;
+  padding: 0.75rem 0.75rem 0.25rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.journey-chart svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.journey-chart figcaption {
+  margin: 0.25rem 0 0.4rem;
+  font-size: 0.78rem;
+}
+
+.journey-band {
+  fill: transparent;
+}
+
+.journey-band.is-odd {
+  fill: var(--fill);
+  opacity: 0.6;
+}
+
+.journey-axis {
+  fill: var(--muted);
+  font-size: 9px;
+  font-weight: 550;
+}
+
+.journey-line {
+  fill: none;
+  stroke: var(--muted);
+  stroke-width: 1.4;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  opacity: 0.55;
+}
+
+.journey-dot {
+  fill: var(--ink);
+}
+
+.journey-dot.is-first {
+  fill: var(--win);
+}
+
+.journey-end {
+  fill: var(--ink);
+}
+
+.journey-end-label {
+  fill: var(--bg);
+  font-size: 6.5px;
+  font-weight: 700;
+}
+
+.journey-series:hover .journey-line {
+  stroke: var(--ink);
+  opacity: 1;
+}
+
+@media (min-width: 64rem) {
+  .club-layout.has-venue {
+    grid-template-areas: 'teams venue' 'matches matches' 'history history';
+  }
+
+  .club-layout.has-venue > .club-area-history {
+    grid-area: history;
+  }
+}
