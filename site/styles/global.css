@@ -5899,8 +5899,8 @@ a.cal-day.is-selected {
   color: var(--loss);
 }
 
-/* What a match to play can change: rank of both teams for each result, laid out like the scoreboard (home team on
-   the left, away team on the right, score in the middle), grouped by winner. */
+/* What a match to play can change: points of both teams and the gap between them for each result, laid out like the
+   scoreboard (home team on the left, away team on the right, score in the middle), grouped by winner. */
 
 .stakes h3 {
   margin: 1.25rem 0 0.5rem;
@@ -6001,19 +6001,18 @@ a.cal-day.is-selected {
 }
 
 .stakes-table td strong {
-  display: inline-block;
-  min-width: 2.2rem;
-  margin-right: 0.3rem;
   font-weight: 650;
 }
 
-.stakes-table td.is-away strong {
-  text-align: right;
+.stakes-gained {
+  margin-left: 0.35rem;
+  color: var(--muted);
 }
 
-.stakes-table .impact-move {
-  display: inline-block;
-  min-width: 2.2rem;
+.stakes-lead {
+  display: block;
+  color: var(--muted);
+  font-size: 0.75rem;
 }
 
 .h2h-card {

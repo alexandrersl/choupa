@@ -166,7 +166,7 @@
   suivis dans d'autres fils) : rappel la veille de chaque match dans un second calendrier `.ics`, au choix sur la
   carte d'abonnement (Google Agenda et Outlook ignorent souvent les rappels d'un calendrier par abonnement ; « Supprimer
   les alertes » sur iPhone et Mac, à vérifier sur un vrai téléphone) ; pages `semaine/` des archives retirées (site de
-  225 à 167 Mo) ; adresse canonique, `sitemap.xml` et données structurées des matchs. Le plan du site n'est utile
+  225 à 167 Mo) ; adresse canonique, `sitemap.xml` et données structurées des matchs ; « Ce qui se joue » refait (points et écart). Le plan du site n'est utile
   que déclaré dans la Search Console de Google (propriétaire du site) ou avec un nom de domaine propre.
 - `npm test` (437 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
 - Dernière mise à jour : 21/12/2026
@@ -228,11 +228,8 @@ Modèle de données :
 
 Affichage :
 
-- « Ce qui se joue » (page d'un match à venir, `matchStakes` et `groupStakes` de `site/lib/simulator.ts`) : la
-  projection du rang après le match a peu de sens, relevé par le propriétaire le 11/12/2026. Une équipe ne perd
-  jamais de points (une défaite en rapporte au moins 1), et son rang après le match dépend surtout des autres matchs
-  de la journée, que la projection suppose non joués. À repenser : montrer plutôt les points en jeu, un écart à une
-  place, ou retirer le bloc.
+- « Ce qui se joue » : résolu le 21/12/2026, le propriétaire a choisi les points en jeu et l'écart entre les deux
+  équipes après chaque score (le rang projeté dépendait des autres matchs de la soirée).
 
 Divers :
 
