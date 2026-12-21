@@ -168,7 +168,7 @@
   les alertes » sur iPhone et Mac, à vérifier sur un vrai téléphone) ; pages `semaine/` des archives retirées (site de
   225 à 167 Mo) ; adresse canonique, `sitemap.xml` et données structurées des matchs ; « Ce qui se joue » refait (points et écart). Le plan du site n'est utile
   que déclaré dans la Search Console de Google (propriétaire du site) ou avec un nom de domaine propre.
-- `npm test` (437 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
+- `npm test` (436 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
 - Dernière mise à jour : 21/12/2026
 
 ## Questions ouvertes
