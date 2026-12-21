@@ -263,10 +263,11 @@ nom), un avertissement tant qu'elles occupent les mêmes places.
   équipe suivie marquée ; pas l'équipe qui a
   demandé un report, retirée à la demande du propriétaire), le détail des sets en tableau, « Au classement » (avant le match : extrait du classement autour des deux
   équipes ; après : rang de chaque équipe avant et après, d'après les résultats datés d'avant lui, sans rang « avant »
-  pour le premier match de la poule ; avant le match, « Ce qui se joue » : points des deux équipes après lui pour
-  chaque résultat de 3-0 à 0-3, points gagnés et écart entre elles (« 5 pts d'avance »), comparés à ceux du jour ;
-  disposé comme le tableau de score (domicile à gauche, score au milieu), groupé par vainqueur ; refait le 21/12/2026
-  au choix du propriétaire à la place d'un rang projeté qui dépendait des autres matchs de la soirée,
+  pour le premier match de la poule ; avant le match, « Ce qui se joue » : rang (avec la place gagnée ou perdue) et points des
+  deux équipes juste après lui pour chaque résultat de 3-0 à 0-3, les autres matchs restant à jouer, comparés à ceux
+  du jour, avec l'écart du jour entre elles (« 22 pts d'avance ») ; disposé comme le tableau de score (domicile à
+  gauche, score au milieu), groupé par vainqueur ; points ajoutés le 21/12/2026, le propriétaire tient au rang qui
+  leur donne un sens,
   `matchStakes`, `groupStakes` et `leadLabel` de `site/lib/simulator.ts`), « Face à
   face » (rencontres de toutes les saisons, datées, équipes reconnues à leur nom comme dans l'historique d'une
   équipe ; chacune mène à son match : sa page pour la saison en cours, sinon sa ligne, mise en évidence, dans les

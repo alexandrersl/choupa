@@ -46,6 +46,8 @@ export interface StakeSide {
   gained: number;
   /** Points after the match. */
   points: number;
+  /** Rank just after the match, the other matches left to play. */
+  rank: number;
 }
 
 export interface Stake {
@@ -56,19 +58,19 @@ export interface Stake {
 }
 
 /**
- * Points of the two teams after a match still to play, for each result it can have, and so the gap between them:
- * the only figures that depend on this match alone (owner's choice, 21/12/2026, over a projected rank that depended
- * on the other matches of the evening). `null` once the match has a result.
+ * Points and rank of the two teams after a match still to play, for each result it can have, the other matches left
+ * to play (owner's choice, 21/12/2026: points and gap, with the rank that gives them meaning). `null` once the match
+ * has a result, and before the pool's first result, when every rank is a tie.
  */
 export function matchStakes(pool: PoolData, match: Match): Stake[] | null {
-  if (hasResult(match)) return null;
+  if (hasResult(match) || !pool.matches.some(hasResult)) return null;
   const now = computeStandings(pool);
   const pointsNow = (team: string) => now.find((r) => r.team === team)!.points;
   return SIMULATED_SCORES.map((score) => {
     const rows = simulate(pool, { [match.id]: score });
     const side = (team: string): StakeSide => {
-      const points = rows.find((r) => r.team === team)!.points;
-      return { gained: points - pointsNow(team), points };
+      const { points, rank } = rows.find((r) => r.team === team)!;
+      return { gained: points - pointsNow(team), points, rank };
     };
     return { score, home: side(match.home), away: side(match.away) };
   });

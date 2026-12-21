@@ -6009,13 +6009,16 @@ a.cal-day.is-selected {
   text-align: center;
 }
 
-.stakes-table td strong {
+.stakes-table td strong,
+.stakes-now strong {
+  margin-right: 0.35rem;
   font-weight: 650;
 }
 
-.stakes-gained {
-  margin-left: 0.35rem;
+.stakes-points {
+  display: block;
   color: var(--muted);
+  font-size: 0.75rem;
 }
 
 .stakes-lead {
@@ -7308,4 +7311,9 @@ a:has(> .badge):hover > .badge + span > :first-child {
   .club-layout.has-venue > .club-area-history {
     grid-area: history;
   }
+}
+
+.stakes-now strong {
+  display: block;
+  color: var(--ink);
 }

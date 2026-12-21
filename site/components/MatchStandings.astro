@@ -22,6 +22,15 @@ const impact = played ? standingsImpact(pool, match) : null;
 const stakes = played ? null : matchStakes(pool, match);
 const standings = computeStandings(pool);
 const pointsNow = (team: string): number => standings.find((r) => r.team === team)!.points;
+const rankNow = (team: string): number => standings.find((r) => r.team === team)!.rank;
+/** Places won or lost from today's rank. */
+const move = (team: string, rank: number) => {
+  const moved = rankNow(team) - rank;
+  return {
+    className: moved > 0 ? 'is-up' : moved < 0 ? 'is-down' : 'is-same',
+    label: moved > 0 ? `▲ ${moved}` : moved < 0 ? `▼ ${-moved}` : '=',
+  };
+};
 const pts = (n: number): string => `${n} pt${n > 1 ? 's' : ''}`;
 const sides = impact
   ? [
@@ -86,7 +95,7 @@ const sides = impact
             <h3 id="enjeu">Ce qui se joue</h3>
             <div class="table-card">
               <table class="stakes-table">
-                <caption class="visually-hidden">Points de chaque équipe après le match, selon le score</caption>
+                <caption class="visually-hidden">Rang et points de chaque équipe après le match, selon le score</caption>
                 <colgroup>
                   <col />
                   <col class="stakes-score-col" />
@@ -112,11 +121,12 @@ const sides = impact
                       return (
                         <th scope="col" class:list={{ 'is-away': i === 1 }}>
                           <span class="visually-hidden">{team.name}, </span>
-                          {pts(pointsNow(team.id))} aujourd’hui
+                          <strong>{ordinal(rankNow(team.id))}</strong>
+                          <span class="stakes-points">{pts(pointsNow(team.id))}</span>
                           {lead && <span class="stakes-lead">{lead}</span>}
                         </th>
                       );
-                    }).flatMap((cell, i) => (i === 0 ? [cell, <th scope="col" class="stakes-score">Score</th>] : [cell]))}
+                    }).flatMap((cell, i) => (i === 0 ? [cell, <th scope="col" class="stakes-score">Aujourd’hui</th>] : [cell]))}
                   </tr>
                 </thead>
                 {groupStakes(stakes).map(({ winner, stakes: rows }) => (
@@ -126,16 +136,16 @@ const sides = impact
                     </tr>
                     {rows.map(({ score, home: h, away: a }) => (
                       <tr>
-                        {[
-                          [h, a],
-                          [a, h],
-                        ].map(([side, other], i) => {
-                          const lead = leadLabel(side!.points, other!.points);
+                        {[h, a].map((side, i) => {
+                          const team = i === 0 ? home : away;
+                          const moved = move(team.id, side.rank);
                           const cell = (
                             <td class:list={{ 'is-away': i === 1 }}>
-                              <strong>{pts(side!.points)}</strong>
-                              <span class="stakes-gained">+{side!.gained}</span>
-                              {lead && <span class="stakes-lead">{lead}</span>}
+                              <strong>{ordinal(side.rank)}</strong>
+                              <span class:list={['impact-move', moved.className]}>{moved.label}</span>
+                              <span class="stakes-points">
+                                {pts(side.points)} (+{side.gained})
+                              </span>
                             </td>
                           );
                           return i === 0 ? [cell, <th scope="row" class="stakes-score">{score[0]}-{score[1]}</th>] : [cell];
@@ -147,8 +157,8 @@ const sides = impact
               </table>
             </div>
             <p class="note">
-              Points de chaque équipe après ce match selon le score, et l’écart entre les deux. Victoire : 6 points ;
-              défaite : 1 point, plus 1 par set gagné.
+              Rang et points de chaque équipe juste après ce match selon le score, comparés à aujourd’hui ; les autres
+              matchs restent à jouer. Victoire : 6 points ; défaite : 1 point, plus 1 par set gagné.
             </p>
           </div>
         )}

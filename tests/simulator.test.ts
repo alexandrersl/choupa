@@ -48,10 +48,19 @@ describe('standings simulator', () => {
     expect(stakes[0]!.home.points).toBe(row(now, match.home).points + 6);
   });
 
-  it('has no stakes for a played match, but has some before the first result of the pool', () => {
+  it('gives the rank of both teams just after the match, as the simulator would', () => {
+    const match = openMatches(pool).find((m) => m.status === 'scheduled')!;
+    for (const stake of matchStakes(pool, match)!) {
+      const rows = simulate(pool, { [match.id]: stake.score });
+      expect(stake.home.rank).toBe(row(rows, match.home).rank);
+      expect(stake.away.rank).toBe(row(rows, match.away).rank);
+    }
+  });
+
+  it('has no stakes for a played match, nor before the first result of the pool', () => {
     expect(matchStakes(pool, pool.matches.find((m) => m.status === 'validated')!)).toBeNull();
     const fresh = { ...pool, matches: pool.matches.map((m) => ({ ...m, status: 'scheduled' as const, sets: [], score: null })) };
-    expect(matchStakes(fresh, fresh.matches[0]!)![0]!.home).toEqual({ gained: 6, points: 6 });
+    expect(matchStakes(fresh, fresh.matches[0]!)).toBeNull();
   });
 });
 

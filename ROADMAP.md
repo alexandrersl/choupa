@@ -165,9 +165,9 @@
 - Propositions du 21/12/2026 acceptées par le propriétaire (un rappel la veille de chaque match dans les
   calendriers, d'abord accepté, a été abandonné le même jour ; statistiques, palmarès et accueil selon l'actualité
   suivis dans d'autres fils) : pages `semaine/` des archives retirées (site de
-  225 à 167 Mo) ; adresse canonique, `sitemap.xml` et données structurées des matchs ; « Ce qui se joue » refait (points et écart). Le plan du site n'est utile
+  225 à 167 Mo) ; adresse canonique, `sitemap.xml` et données structurées des matchs ; « Ce qui se joue » complété (points et écart à côté du rang). Le plan du site n'est utile
   que déclaré dans la Search Console de Google (propriétaire du site) ou avec un nom de domaine propre.
-- `npm test` (440 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
+- `npm test` (441 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
 - Dernière mise à jour : 21/12/2026
 
 ## Questions ouvertes
@@ -227,8 +227,8 @@ Modèle de données :
 
 Affichage :
 
-- « Ce qui se joue » : résolu le 21/12/2026, le propriétaire a choisi les points en jeu et l'écart entre les deux
-  équipes après chaque score (le rang projeté dépendait des autres matchs de la soirée).
+- « Ce qui se joue » : résolu le 21/12/2026. Le propriétaire garde le rang projeté (les autres matchs restant à
+  jouer) et y ajoute les points de chaque équipe après chaque score et l'écart du jour entre elles.
 
 Divers :
 
