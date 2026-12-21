@@ -232,6 +232,12 @@ nom), un avertissement tant qu'elles occupent les mêmes places.
   poule des saisons terminées, meilleur classement, saisons en poule A), une courbe des poules de chaque équipe (SVG
   dessiné à la construction) et un tableau saison × numéro d'équipe avec montées et descentes (`site/lib/honours.ts`,
   testé). Une équipe y est suivie par son numéro, un club par son nom.
+  `/statistiques/` (21/12/2026, sur branche, pas encore publiée) : une seule page, saison en cours et archives,
+  bouton par poule (Toutes, A à F : chiffres, meilleurs en attaque et défense par set, domicile, extérieur,
+  tie-break, séries, 3-0 ; poule par poule et sets les plus longs pour toutes ; tableau des équipes pour une poule),
+  puis le palmarès depuis 2009 (clubs les plus titrés, premier de chaque poule par saison) ; `site/lib/stats.ts`,
+  testé. Les forfaits comptent dans les bilans et séries, jamais dans les sets ni les points. Pas de page Palmarès
+  à part (refusée le 21/12/2026). Lien depuis la page Classements.
   Pages d'information, sans lien dans le site (accessibles par leur adresse seulement, choix du propriétaire
   le 01/12/2026) : `/championnat/` (présentation) et `/reglement/` (l'essentiel
   du règlement, avec un lien vers le texte officiel). Pas de page des gymnases (retirée à la demande du propriétaire

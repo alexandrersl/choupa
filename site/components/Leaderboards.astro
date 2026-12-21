@@ -7,9 +7,11 @@ interface Props {
   boards: Board[];
   /** Shows the pool of each team: boards of a whole season. */
   showPool?: boolean;
+  /** Keeps heading ids unique when several groups of boards share a page. */
+  idPrefix?: string;
 }
 
-const { boards, showPool = false } = Astro.props;
+const { boards, showPool = false, idPrefix = 'board' } = Astro.props;
 const season = pageSeason(Astro.locals);
 const link = (path: string): string => href(seasonPath(season, path));
 ---
@@ -17,8 +19,8 @@ const link = (path: string): string => href(seasonPath(season, path));
 <div class="boards">
   {
     boards.map((b) => (
-      <section class="board" aria-labelledby={`board-${b.id}`}>
-        <h3 id={`board-${b.id}`} class="board-title">{b.title}</h3>
+      <section class="board" aria-labelledby={`${idPrefix}-${b.id}`}>
+        <h4 id={`${idPrefix}-${b.id}`} class="board-title">{b.title}</h4>
         <p class="board-hint">{b.hint}</p>
         <ol class="board-list">
           {b.leaders.map((l) => (

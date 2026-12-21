@@ -1,12 +1,11 @@
 ---
-import Base from '../../layouts/Base.astro';
-import ClubBadge from '../../components/ClubBadge.astro';
-import TeamBadge from '../../components/TeamBadge.astro';
-import { slugify } from '../../../core/slug.ts';
-import { href, loadSeasons, seasonPath } from '../../lib/data.ts';
-import { clubTitles, honours } from '../../lib/honours.ts';
-import { seasonLabel } from '../../lib/views.ts';
-import { plural } from '../../lib/words.ts';
+import ClubBadge from './ClubBadge.astro';
+import TeamBadge from './TeamBadge.astro';
+import { slugify } from '../../core/slug.ts';
+import { href, loadSeasons, seasonPath } from '../lib/data.ts';
+import { clubTitles, honours } from '../lib/honours.ts';
+import { seasonLabel } from '../lib/views.ts';
+import { plural } from '../lib/words.ts';
 
 const seasons = loadSeasons();
 const list = honours(seasons);
@@ -30,22 +29,14 @@ const poolCounts = (pools: string[]): string =>
     .join(', ');
 ---
 
-<Base
-  title="Palmarès"
-  section="classements"
-  description={`Le premier de chaque poule du championnat de volley UFOLEP-FSGT d’Indre-et-Loire, saison par saison depuis ${seasonLabel(first)}.`}
->
-  <div class="page-head wrap">
-    <h1>Palmarès</h1>
-    <p class="page-sub">
-      Le premier de chaque poule, saison par saison depuis {seasonLabel(first)}, d’après les classements recalculés.
-      {missing.length > 0 && <> Pas d’archives pour {missing.map(seasonLabel).join(' et ')} sur le site du championnat.</>}
-    </p>
-  </div>
-
-  <div class="wrap honours-page">
-    <section class="section" aria-labelledby="clubs-titres">
-      <h2 id="clubs-titres">Les clubs les plus titrés</h2>
+<section class="section honours-page" aria-labelledby="palmares">
+  <h2 id="palmares">Palmarès depuis {seasonLabel(first)}</h2>
+  <p class="note">
+    Le premier de chaque poule, d’après les classements recalculés.
+    {missing.length > 0 && <> Pas d’archives pour {missing.map(seasonLabel).join(' et ')} sur le site du championnat.</>}
+  </p>
+    <section aria-labelledby="clubs-titres" class="honours-block">
+      <h3 id="clubs-titres" class="honours-sub">Les clubs les plus titrés</h3>
       <p class="note">Nombre de premières places de poule, saisons terminées seulement.</p>
       <ol class="title-list">
         {
@@ -66,16 +57,16 @@ const poolCounts = (pools: string[]): string =>
       </ol>
     </section>
 
-    <section class="section" aria-labelledby="saisons">
-      <h2 id="saisons">Saison par saison</h2>
+    <section aria-labelledby="saisons" class="honours-block">
+      <h3 id="saisons" class="honours-sub">Saison par saison</h3>
       <div class="honours-list">
         {
           list.map((s) => (
             <section class="honours-season" aria-labelledby={`saison-${s.season}`}>
-              <h3 id={`saison-${s.season}`}>
+              <h4 id={`saison-${s.season}`}>
                 <a href={href(seasonPath(seasonOf(s.season), 'poules/'))}>{seasonLabel(s.season)}</a>
                 {!s.finished && <span class="tag">En cours, en tête</span>}
-              </h3>
+              </h4>
               <ol class="honours-pools">
                 {s.champions.map((c) => (
                   <li>
@@ -92,5 +83,4 @@ const poolCounts = (pools: string[]): string =>
         }
       </div>
     </section>
-  </div>
-</Base>
+</section>

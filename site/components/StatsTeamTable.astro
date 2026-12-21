@@ -1,0 +1,56 @@
+---
+import TeamBadge from './TeamBadge.astro';
+import type { PoolData } from '../../core/model.ts';
+import { computeStandings } from '../../core/standings.ts';
+import { href, pageSeason, seasonPath } from '../lib/data.ts';
+import { teamStats, type WinRecord } from '../lib/stats.ts';
+
+interface Props {
+  pool: PoolData;
+}
+
+const { pool } = Astro.props;
+const link = (path: string): string => href(seasonPath(pageSeason(Astro.locals), path));
+const order = new Map(computeStandings(pool).map((row) => [row.team, row.rank]));
+const rows = teamStats(pool).sort((a, b) => order.get(a.team.id)! - order.get(b.team.id)!);
+const decimal = new Intl.NumberFormat('fr-FR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+const perSet = (points: number, sets: number): string => (sets === 0 ? '–' : decimal.format(points / sets));
+const record = (r: WinRecord): string => (r.played === 0 ? '–' : `${r.won}/${r.played}`);
+---
+
+<div class="table-wrap">
+  <table class="standings standings-stats">
+    <caption class="visually-hidden">Statistiques des équipes de la poule {pool.pool}, dans l’ordre du classement</caption>
+    <thead>
+      <tr>
+        <th scope="col" class="c-rank"><abbr title="Rang">#</abbr></th>
+        <th scope="col" class="c-team">Équipe</th>
+        <th scope="col"><abbr title="Victoires à domicile sur matchs à domicile">Dom.</abbr></th>
+        <th scope="col"><abbr title="Victoires à l’extérieur sur matchs à l’extérieur">Ext.</abbr></th>
+        <th scope="col"><abbr title="Points marqués par set">Att.</abbr></th>
+        <th scope="col"><abbr title="Points encaissés par set">Déf.</abbr></th>
+        <th scope="col" class="c-wide"><abbr title="Matchs en 5 sets gagnés sur joués">5 sets</abbr></th>
+        <th scope="col" class="c-wide"><abbr title="Victoires 3-0">3-0</abbr></th>
+      </tr>
+    </thead>
+    <tbody>
+      {rows.map((s) => (
+        <tr data-team={s.team.id}>
+          <td class="c-rank">{order.get(s.team.id)}</td>
+          <th scope="row" class="c-team">
+            <a href={link(`equipes/${s.team.id}/`)}>
+              <TeamBadge team={s.team} />
+              <span>{s.team.name}</span>
+            </a>
+          </th>
+          <td>{record(s.home)}</td>
+          <td>{record(s.away)}</td>
+          <td>{perSet(s.pointsFor, s.sets)}</td>
+          <td>{perSet(s.pointsAgainst, s.sets)}</td>
+          <td class="c-wide">{record(s.fiveSets)}</td>
+          <td class="c-wide">{s.sweeps}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>
