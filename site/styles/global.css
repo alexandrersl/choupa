@@ -7457,3 +7457,32 @@ a:has(> .badge):hover > .badge + span > :first-child {
     width: 8rem;
   }
 }
+
+@media (min-width: 64rem) {
+  .journey-body {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-areas: 'table facts';
+    column-gap: 1.5rem;
+    align-items: start;
+  }
+
+  .journey-body > .journey-wrap {
+    grid-area: table;
+  }
+
+  .journey-body > .journey-facts {
+    grid-area: facts;
+    grid-template-columns: 1fr 1fr;
+    margin-bottom: 0;
+  }
+
+  .journey-table {
+    width: auto;
+  }
+
+  .journey-table thead th:not(:first-child),
+  .journey-table td {
+    width: 6.5rem;
+  }
+}

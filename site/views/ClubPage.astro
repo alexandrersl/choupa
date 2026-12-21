@@ -249,6 +249,7 @@ const seasonOf = (year: number) => loadSeasons().find((s) => s.season === year)!
             <h2 id="parcours">Saison par saison</h2>
             <a class="side-link" href={href('palmares/')}>Palmarès</a>
           </div>
+          <div class="journey-body">
           <dl class="facts journey-facts">
             <div>
               <dt>Saisons</dt>
@@ -326,6 +327,7 @@ const seasonOf = (year: number) => loadSeasons().find((s) => s.season === year)!
                 ))}
               </tbody>
             </table>
+          </div>
           </div>
           <p class="note journey-note">
             <span class="journey-move is-up" aria-hidden="true">↑</span> montée et <span class="journey-move is-down" aria-hidden="true">↓</span> descente de poule depuis la saison précédente, en vert la première place de la poule. Une équipe est suivie par son numéro.
