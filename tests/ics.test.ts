@@ -71,6 +71,18 @@ describe('team calendar (.ics)', () => {
     expect(cancelled.summary).toMatch(/^Reporté : /);
   });
 
+  it('has no reminder by default, and one the day before each upcoming match in the reminder version', () => {
+    expect(ics).not.toContain('BEGIN:VALARM');
+    const withReminder = parse(teamCalendar({ ...input, reminder: true }));
+    const alarms = (e: (typeof withReminder)[number]) => e.component.getAllSubcomponents('valarm');
+    const upcoming = withReminder.find((e) => e.uid === '2026-E-A9-rs-saint-cyr-4-us-chambray-1@volley37')!;
+    expect(alarms(upcoming)).toHaveLength(1);
+    expect(alarms(upcoming)[0]!.getFirstPropertyValue('trigger')!.toString()).toBe('-P1D');
+    expect(alarms(upcoming)[0]!.getFirstPropertyValue('action')).toBe('DISPLAY');
+    const played = withReminder.find((e) => e.uid === '2026-E-A1-eso-4-rs-saint-cyr-4@volley37')!;
+    expect(alarms(played)).toHaveLength(0);
+  });
+
   it('escapes commas and semicolons in text values', () => {
     const odd = { ...team, name: 'Équipe; test, 4' };
     const text = teamCalendar({ ...input, team: odd, teams: new Map([...input.teams, [team.id, odd]]) });

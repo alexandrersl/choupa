@@ -167,6 +167,9 @@ nom), un avertissement tant qu'elles occupent les mêmes places.
 - Survol d'un lien fait d'une pastille et d'un nom : seul le nom qui suit la pastille est souligné, jamais le rang, la
   poule ou le nombre à côté (règle commune `a:has(> .badge)`, `site/styles/global.css` ; demande du propriétaire, 07/12/2026).
 - Mention « Site non officiel » et lien vers le site source dans le pied de chaque page.
+- Référencement : adresse canonique sur chaque page, données structurées schema.org `SportsEvent` sur la page d'un
+  match (`site/lib/seo.ts`), `sitemap.xml` écrit à la fin de la construction (`astro.config.mjs`, sans les fragments
+  ni les pages `semaine/`). Pas de `robots.txt` : sous `/choupa/`, seul le propriétaire du domaine peut en publier un.
 - Partage d'un lien : balises Open Graph sur chaque page (titre, description, icône de l'application en image).
   Pour un match, la description résume score et sets, ou date, heure et gymnase, et l'image est un aperçu du match
   (1200 × 630, `/apercus/<match>.png`, équipes, score et sets ou date et gymnase) dessiné à la construction avec
@@ -227,7 +230,10 @@ nom), un avertissement tant qu'elles occupent les mêmes places.
   prochains matchs et derniers résultats groupés par jour (« Soirée à domicile » ou nombre de matchs à domicile,
   `clubMatchDays`), côte à côte sur grand écran, l'un ou l'autre sur téléphone avec « À venir / Résultats » ;
   gymnase principal en carte avec itinéraires, à droite des équipes sur grand écran, en bas sur téléphone), `/equipes/<équipe>/`, `/matchs/<match>/`, `/calendriers/<équipe>.ics`
-  (abonnement au calendrier complet d'une équipe ; pas d'ajout d'un match seul, choix du 30/11/2026).
+  (abonnement au calendrier complet d'une équipe ; pas d'ajout d'un match seul, choix du 30/11/2026) et
+  `/calendriers/rappel/<équipe>.ics` (le même avec un rappel la veille de chaque match à venir, 21/12/2026 : case
+  « Me rappeler chaque match la veille » de la carte d'abonnement, qui bascule les boutons en CSS, sans JavaScript ;
+  le calendrier sans rappel reste celui par défaut, et la carte explique comment retirer les rappels).
   Pages d'information, sans lien dans le site (accessibles par leur adresse seulement, choix du propriétaire
   le 01/12/2026) : `/championnat/` (présentation) et `/reglement/` (l'essentiel
   du règlement, avec un lien vers le texte officiel). Pas de page des gymnases (retirée à la demande du propriétaire
@@ -276,7 +282,8 @@ nom), un avertissement tant qu'elles occupent les mêmes places.
   le site est statique et ne peut pas savoir à l'avance quelle équipe le visiteur suit. L'identifiant d'un club est le slug de son nom (`rs-saint-cyr`).
   `/choisir-equipe/` est aussi un fragment : la liste du sélecteur d'équipe, chargée à son ouverture.
 - Saisons : la saison en cours est à la racine ; les archives reprennent les pages classements, poules, clubs,
-  équipes et matchs (jour par jour, mêmes routes `matchs/`, `matchs/semaine/` et `matchs/jours/`) sous `/saisons/<année>/` (mêmes vues dans `site/views/`, saison passée par `Astro.locals.season`).
+  équipes et matchs (jour par jour, routes `matchs/` et `matchs/jours/` ; pas de `matchs/semaine/`, retirées le
+  21/12/2026 pour alléger le site d'un quart : sans JavaScript, le lien d'un jour mène au fragment de sa semaine) sous `/saisons/<année>/` (mêmes vues dans `site/views/`, saison passée par `Astro.locals.season`).
   Un sélecteur de saison, réglé sur la saison en cours, mène à la page équivalente d'une autre saison.
   La page Matchs d'une saison passée s'ouvre au même moment de la saison (même date, un an ou plus avant),
   sur le premier jour de match qui suit. La barre des jours saute les semaines sans match (certaines saisons

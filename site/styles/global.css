@@ -4207,6 +4207,37 @@ td > .late-mark {
   color: var(--muted);
 }
 
+/* Two sets of buttons, without and with a reminder: the checkbox shows one, without JavaScript. */
+.agenda-reminder {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0 0 0.75rem;
+  font-size: 0.92rem;
+  font-weight: 550;
+  cursor: pointer;
+}
+
+.agenda-reminder input {
+  width: 1.15rem;
+  height: 1.15rem;
+  margin: 0;
+  accent-color: var(--ink);
+}
+
+.calendar-card:has(.agenda-reminder input:checked) .agenda-buttons[data-reminder='false'],
+.calendar-card:not(:has(.agenda-reminder input:checked)) .agenda-buttons[data-reminder='true'],
+.calendar-card:not(:has(.agenda-reminder input:checked)) .agenda-reminder-help {
+  display: none;
+}
+
+.agenda-reminder-help {
+  margin: 0.75rem 0 0;
+  color: var(--muted);
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+
 /* The followed team stands out in standings and match lists. */
 
 .standings tr.is-mine > *,
