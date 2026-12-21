@@ -76,6 +76,9 @@
   marges de sécurité d'iOS, sans effet. Cause : iOS 26 floute le haut d'une application installée sauf si une barre
   collante ou fixe, opaque et sur toute la largeur s'y trouve. La barre du haut reste donc fixée en haut sur
   téléphone aussi, et opaque. À revérifier sur le téléphone.
+- Accueil (21/12/2026, demande du propriétaire) : « La soirée d’hier » remplace les derniers résultats après un soir
+  de match (nouveau leader, surprises, matchs en 5 sets, puis les matchs de la soirée). Seuil d'une surprise
+  (3 places d'écart, 3 matchs joués chacune) choisi sans règle officielle, à ajuster.
 - Page Matchs : des modes d'affichage Liste et Calendrier ont été essayés puis retirés le 01/12/2026 à la demande
   du propriétaire ; la page reste en cartes, jour par jour.
 - Page Matchs (02/12/2026, demande du propriétaire) : commune du gymnase sous chaque match (aussi sur les autres

@@ -6967,3 +6967,73 @@ a:has(> .badge):hover > .badge + span > :first-child {
     display: none;
   }
 }
+
+.evening-sub {
+  margin: 0.15rem 0 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.evening-day {
+  display: inline-block;
+}
+
+.evening-day::first-letter {
+  text-transform: uppercase;
+}
+
+.evening-facts {
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.evening-facts li + li {
+  border-top: 1px solid var(--line);
+}
+
+.evening-facts a {
+  display: grid;
+  gap: 0.3rem;
+  padding: 0.65rem 0.9rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.evening-facts a:hover {
+  background: var(--hover);
+  text-decoration: none;
+}
+
+.evening-facts a:hover .evening-name {
+  text-decoration: underline;
+}
+
+.evening-kind {
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.evening-line {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.92rem;
+}
+
+.evening-name {
+  font-weight: 650;
+}
+
+.evening-score {
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}

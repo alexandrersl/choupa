@@ -1,0 +1,79 @@
+---
+import type { Team } from '../../core/model.ts';
+import MatchRow from './MatchRow.astro';
+import TeamBadge from './TeamBadge.astro';
+import { BUILD_DAY, href, matchPath } from '../lib/data.ts';
+import { eveningTitle, longDay } from '../lib/dates.ts';
+import type { EveningRecap } from '../lib/evening.ts';
+import { dayPath } from '../lib/match-days.ts';
+import { ordinal, plural } from '../lib/words.ts';
+
+interface Props {
+  recap: EveningRecap;
+  teams: Map<string, Team>;
+}
+
+const { recap, teams } = Astro.props;
+const { day, matches, results, leaders, upsets, tiebreaks } = recap;
+const highlights = leaders.length + upsets.length + tiebreaks.length;
+const count = results === matches.length ? plural(results, 'résultat') : `${plural(results, 'résultat')} sur ${plural(matches.length, 'match')}`;
+---
+
+<section class="section evening" aria-labelledby="soiree" data-home-results>
+  <div class="section-head">
+    <div>
+      <h2 id="soiree" data-evening={day}>{eveningTitle(day, BUILD_DAY)}</h2>
+      <p class="evening-sub"><span class="evening-day">{longDay(day)}</span> · {count}</p>
+    </div>
+    <a class="side-link" href={href(dayPath(day, BUILD_DAY))}>Tous les matchs</a>
+  </div>
+
+  {
+    highlights > 0 && (
+      <ul class="evening-facts">
+        {leaders.map(({ pool, leader, previous }) => (
+          <li>
+            <a href={href(`poules/${pool.toLowerCase()}/`)}>
+              <span class="evening-kind">Nouveau leader · Poule {pool}</span>
+              <span class="evening-line">
+                <TeamBadge team={leader} />
+                <span><span class="evening-name">{leader.name}</span> passe devant {previous.name}</span>
+              </span>
+            </a>
+          </li>
+        ))}
+        {upsets.map(({ pool, match, winner, loser, winnerRank, loserRank, score }) => (
+          <li>
+            <a href={href(matchPath(match.id))}>
+              <span class="evening-kind">Surprise · Poule {pool}</span>
+              <span class="evening-line">
+                <TeamBadge team={winner} />
+                <span>
+                  <span class="evening-name">{winner.name}</span> ({ordinal(winnerRank)}) bat {loser.name} ({ordinal(loserRank)}){' '}
+                  <span class="evening-score">{score.join('-')}</span>
+                </span>
+              </span>
+            </a>
+          </li>
+        ))}
+        {tiebreaks.map(({ pool, match, winner, loser }) => (
+          <li>
+            <a href={href(matchPath(match.id))}>
+              <span class="evening-kind">Au tie-break · Poule {pool}</span>
+              <span class="evening-line">
+                <TeamBadge team={winner} />
+                <span>
+                  <span class="evening-name">{winner.name}</span> bat {loser.name} <span class="evening-score">3-2</span>
+                </span>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    )
+  }
+
+  <ul class="match-list">
+    {matches.map(({ match, pool }) => <MatchRow match={match} teams={teams} pool={pool} />)}
+  </ul>
+</section>
