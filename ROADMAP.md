@@ -162,13 +162,12 @@
   donne son rang avant et après) ; rencontres du face-à-face datées ; accueil plus compact sur téléphone (chiffres
   sur une ligne) ; noms sur deux lignes dans le bandeau compact d'un match sur téléphone ; « 10e sur 12 » sur une
   ligne ; rang de l'équipe suivie dans le simulateur masqué quand sa ligne du classement est à l'écran.
-- Propositions du 21/12/2026 acceptées par le propriétaire (statistiques, palmarès et accueil selon l'actualité
-  suivis dans d'autres fils) : rappel la veille de chaque match dans un second calendrier `.ics`, au choix sur la
-  carte d'abonnement (Google Agenda et Outlook ignorent souvent les rappels d'un calendrier par abonnement ; « Supprimer
-  les alertes » sur iPhone et Mac, à vérifier sur un vrai téléphone) ; pages `semaine/` des archives retirées (site de
+- Propositions du 21/12/2026 acceptées par le propriétaire (un rappel la veille de chaque match dans les
+  calendriers, d'abord accepté, a été abandonné le même jour ; statistiques, palmarès et accueil selon l'actualité
+  suivis dans d'autres fils) : pages `semaine/` des archives retirées (site de
   225 à 167 Mo) ; adresse canonique, `sitemap.xml` et données structurées des matchs ; « Ce qui se joue » refait (points et écart). Le plan du site n'est utile
   que déclaré dans la Search Console de Google (propriétaire du site) ou avec un nom de domaine propre.
-- `npm test` (436 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
+- `npm test` (433 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
 - Dernière mise à jour : 21/12/2026
 
 ## Questions ouvertes

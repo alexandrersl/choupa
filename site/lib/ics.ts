@@ -43,8 +43,6 @@ export interface MatchEvent {
   endWall: string;
   /** Postponed without a new date: the event is cancelled. */
   cancelled: boolean;
-  /** Neither cancelled nor played: worth a reminder. */
-  upcoming: boolean;
   url: string;
 }
 
@@ -79,15 +77,11 @@ export function matchEvent(match: Match, context: MatchContext): MatchEvent {
     startWall: wallTime(match.date, 0),
     endWall: wallTime(match.date, DURATION_MINUTES),
     cancelled: waitingForDate,
-    upcoming: !waitingForDate && !withResult && match.status !== 'missing',
     url,
   };
 }
 
-/** Reminder the day before, at the time of the match, in the reminder version of a calendar. */
-const REMINDER = ['BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:Match demain', 'TRIGGER:-P1D', 'END:VALARM'];
-
-function eventLines(event: MatchEvent, fetchedAt: string, reminder: boolean): string[] {
+function eventLines(event: MatchEvent, fetchedAt: string): string[] {
   return [
     'BEGIN:VEVENT',
     `UID:${event.uid}`,
@@ -101,7 +95,6 @@ function eventLines(event: MatchEvent, fetchedAt: string, reminder: boolean): st
     `URL:${event.url}`,
     `STATUS:${event.cancelled ? 'CANCELLED' : 'CONFIRMED'}`,
     'TRANSP:OPAQUE',
-    ...(reminder && event.upcoming ? REMINDER : []),
     'END:VEVENT',
   ];
 }
@@ -130,17 +123,15 @@ export interface TeamCalendarInput extends MatchContext {
   matches: Match[];
   /** Collection time of the data, used as the stamp of every event. */
   fetchedAt: string;
-  /** Adds a reminder the day before each upcoming match (a separate feed, so subscribers choose). */
-  reminder?: boolean;
 }
 
 /** Subscription calendar (RFC 5545) with every match of a team. Event UIDs are the match ids, so updates replace events. */
 export function teamCalendar(input: TeamCalendarInput): string {
-  const { team, pool, season, matches, fetchedAt, reminder = false } = input;
+  const { team, pool, season, matches, fetchedAt } = input;
   return calendar(
     `${team.name} (volley)`,
     `Matchs de ${team.name}, poule ${pool}, saison ${season}-${season + 1}. Site non officiel.`,
-    [...matches].sort((a, b) => a.date.localeCompare(b.date)).map((match) => eventLines(matchEvent(match, input), fetchedAt, reminder)),
+    [...matches].sort((a, b) => a.date.localeCompare(b.date)).map((match) => eventLines(matchEvent(match, input), fetchedAt)),
     true,
   );
 }

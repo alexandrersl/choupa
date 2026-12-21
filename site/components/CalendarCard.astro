@@ -10,11 +10,7 @@ interface Props {
 }
 
 const { team, headingId } = Astro.props;
-const feeds = [false, true].map((reminder) => ({
-  reminder,
-  links: calendarLinks(absoluteUrl(calendarPath(team.id, reminder)), `${team.name} (volley)`),
-}));
-const reminderId = `${headingId}-rappel`;
+const links = calendarLinks(absoluteUrl(calendarPath(team.id)), `${team.name} (volley)`);
 ---
 
 <details class="calendar-card" open data-calendar-card={team.id}>
@@ -31,23 +27,10 @@ const reminderId = `${headingId}-rappel`;
     </div>
     <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
   </summary>
-  <label class="agenda-reminder">
-    <input type="checkbox" id={reminderId} />
-    <span>Me rappeler chaque match la veille</span>
-  </label>
-  {
-    feeds.map(({ reminder, links }) => (
-      <ul class="agenda-buttons" data-reminder={String(reminder)}>
-        <li><a class="agenda-button" href={links.apple}>iPhone, iPad et Mac</a></li>
-        <li><a class="agenda-button" href={links.google} rel="noopener">Google Agenda</a></li>
-        <li><a class="agenda-button" href={links.outlook} rel="noopener">Outlook</a></li>
-        <li><a class="agenda-button agenda-download" href={links.file} download={`${team.id}.ics`}>Télécharger (.ics)</a></li>
-      </ul>
-    ))
-  }
-  <p class="agenda-reminder-help">
-    Pour retirer les rappels plus tard : sur iPhone et Mac, activez « Supprimer les alertes » dans les réglages de
-    l’abonnement, ou supprimez l’abonnement et abonnez-vous de nouveau sans rappel. Google Agenda et Outlook ne
-    reprennent pas toujours ces rappels : réglez alors les notifications du calendrier dans leurs paramètres.
-  </p>
+  <ul class="agenda-buttons">
+    <li><a class="agenda-button" href={links.apple}>iPhone, iPad et Mac</a></li>
+    <li><a class="agenda-button" href={links.google} rel="noopener">Google Agenda</a></li>
+    <li><a class="agenda-button" href={links.outlook} rel="noopener">Outlook</a></li>
+    <li><a class="agenda-button agenda-download" href={links.file} download={`${team.id}.ics`}>Télécharger (.ics)</a></li>
+  </ul>
 </details>

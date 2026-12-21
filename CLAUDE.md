@@ -230,10 +230,8 @@ nom), un avertissement tant qu'elles occupent les mêmes places.
   prochains matchs et derniers résultats groupés par jour (« Soirée à domicile » ou nombre de matchs à domicile,
   `clubMatchDays`), côte à côte sur grand écran, l'un ou l'autre sur téléphone avec « À venir / Résultats » ;
   gymnase principal en carte avec itinéraires, à droite des équipes sur grand écran, en bas sur téléphone), `/equipes/<équipe>/`, `/matchs/<match>/`, `/calendriers/<équipe>.ics`
-  (abonnement au calendrier complet d'une équipe ; pas d'ajout d'un match seul, choix du 30/11/2026) et
-  `/calendriers/rappel/<équipe>.ics` (le même avec un rappel la veille de chaque match à venir, 21/12/2026 : case
-  « Me rappeler chaque match la veille » de la carte d'abonnement, qui bascule les boutons en CSS, sans JavaScript ;
-  le calendrier sans rappel reste celui par défaut, et la carte explique comment retirer les rappels).
+  (abonnement au calendrier complet d'une équipe ; pas d'ajout d'un match seul, choix du 30/11/2026). Pas de rappel avant les matchs dans les calendriers : essayé puis retiré le 21/12/2026 à la demande
+  du propriétaire.
   Pages d'information, sans lien dans le site (accessibles par leur adresse seulement, choix du propriétaire
   le 01/12/2026) : `/championnat/` (présentation) et `/reglement/` (l'essentiel
   du règlement, avec un lien vers le texte officiel). Pas de page des gymnases (retirée à la demande du propriétaire
