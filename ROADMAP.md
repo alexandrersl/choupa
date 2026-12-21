@@ -167,7 +167,7 @@
   suivis dans d'autres fils) : pages `semaine/` des archives retirées (site de
   225 à 167 Mo) ; adresse canonique, `sitemap.xml` et données structurées des matchs ; « Ce qui se joue » refait (points et écart). Le plan du site n'est utile
   que déclaré dans la Search Console de Google (propriétaire du site) ou avec un nom de domaine propre.
-- `npm test` (433 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
+- `npm test` (440 tests) et `npm run build` (vérification TypeScript puis construction Astro) passent.
 - Dernière mise à jour : 21/12/2026
 
 ## Questions ouvertes
@@ -365,6 +365,11 @@ Critère : un résultat saisi sur le site source apparaît sans intervention.
 - [ ] Écrans de statistiques (demandé par le propriétaire le 11/12/2026), en commençant par les statistiques des
       équipes. La page équipe a pour l'instant un encart « Statistiques » : sets et points gagnés et perdus. Une
       grille des scores (combien de 3-0, 3-1… 0-3) y a été essayée puis retirée, jugée peu pertinente.
+      21/12/2026 : « Saison par saison » sur la page d'un club (chiffres, courbe des poules, tableau avec montées
+      et descentes), en ligne. Une page Statistiques (saison et onglet par poule) et une page Palmarès sont prêtes
+      sur la branche `claude/project-thread-pd6pea`, mises de côté à la demande du propriétaire pour être retravaillées.
+      Questions : un club est reconnu à son nom d'une saison à l'autre (MJC Azay-le-Rideau et Volley Azay Club comptent
+      comme deux clubs), une équipe à son numéro.
 
 ## Hors périmètre pour l'instant
 

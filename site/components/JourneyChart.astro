@@ -1,0 +1,61 @@
+---
+import type { JourneyChart } from '../lib/honours.ts';
+
+interface Props {
+  chart: JourneyChart;
+}
+
+/** A club's teams season after season, drawn at build time: pool A at the top, one line per team number. */
+const { chart } = Astro.props;
+const COL = 22;
+const ROW = 30;
+const LEFT = 18;
+const TOP = 6;
+const RIGHT = 16;
+const seasons = chart.lastSeason - chart.firstSeason + 1;
+const width = LEFT + seasons * COL + RIGHT;
+const height = TOP + chart.pools.length * ROW + 20;
+const x = (season: number): number => LEFT + (season - chart.firstSeason + 0.5) * COL;
+const y = (level: number): number => TOP + level * ROW;
+const years = Array.from({ length: seasons }, (_, i) => chart.firstSeason + i);
+// One year label in two or three, depending on the span, always the last one.
+const step = seasons > 12 ? 3 : seasons > 6 ? 2 : 1;
+const shown = (year: number): boolean => year === chart.lastSeason || ((chart.lastSeason - year) % step === 0 && chart.lastSeason - year >= step);
+---
+
+<figure class="journey-chart">
+  <svg viewBox={`0 0 ${width} ${height}`} role="img" aria-label="Poule et place de chaque équipe du club, saison par saison ; le détail est dans le tableau ci-dessous.">
+    {
+      chart.pools.map((pool, i) => (
+        <>
+          <rect class:list={['journey-band', { 'is-odd': i % 2 === 1 }]} x={LEFT} y={TOP + i * ROW} width={seasons * COL} height={ROW} />
+          <text class="journey-axis" x={LEFT - 5} y={TOP + (i + 0.5) * ROW} text-anchor="end" dominant-baseline="central">{pool}</text>
+        </>
+      ))
+    }
+    {years.map((year) => shown(year) && (
+      <text class="journey-axis" x={x(year)} y={height - 6} text-anchor="middle">{String(year % 100).padStart(2, '0')}</text>
+    ))}
+    {
+      chart.series.map((s) => (
+        <g class="journey-series" data-number={s.number}>
+          {s.segments.map((segment) =>
+            segment.length > 1 && <polyline class="journey-line" points={segment.map((p) => `${x(p.season)},${y(p.level)}`).join(' ')} />,
+          )}
+          {s.segments.flat().map((p) => (
+            <circle class:list={['journey-dot', { 'is-first': p.first }]} cx={x(p.season)} cy={y(p.level)} r={p.first ? 3.2 : 2.2}>
+              <title>{p.label}</title>
+            </circle>
+          ))}
+          {s.number && (
+            <>
+              <circle class="journey-end" cx={x(s.last.season) + 9} cy={y(s.last.level)} r="5.5" />
+              <text class="journey-end-label" x={x(s.last.season) + 9} y={y(s.last.level)} text-anchor="middle" dominant-baseline="central">{s.number}</text>
+            </>
+          )}
+        </g>
+      ))
+    }
+  </svg>
+  <figcaption class="note">Poule de chaque équipe, de la A en haut à la {chart.pools.at(-1)} en bas, et sa place dans la poule. Point vert : première place. Années de début de saison en bas.</figcaption>
+</figure>
